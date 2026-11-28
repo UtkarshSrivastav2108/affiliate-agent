@@ -28,7 +28,7 @@ The single reference for this project. Detailed status lives in `STATUS.md`; thi
 ├── .env               all keys and switches (git-ignored; template: .env.example)
 └── .secrets/          OAuth client JSON (git-ignored)
 ```
-Logo files for upload: `~/Downloads/Going-Social-Logo/`.
+Logo files for upload: `~/GoingSocial/brand-assets/`.
 
 ## What runs by itself (launchd, IST; Mac must be awake or it runs on wake)
 | Time | Job | Does |
