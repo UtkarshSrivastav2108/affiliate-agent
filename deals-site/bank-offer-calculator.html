@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Bank offer calculator: real price after card discount &amp; EMI | Going Social Deals</title>
+<meta name="description" content="Free calculator for Indian shoppers. Enter the price, your card&#x27;s instant discount %, cap, cashback and EMI costs to see the net price you actually pay.">
+<link rel="canonical" href="https://goingsocial-deals.netlify.app/bank-offer-calculator.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bank offer calculator: real price after card discount &amp; EMI | Going Social Deals">
+<meta property="og:description" content="Free calculator for Indian shoppers. Enter the price, your card&#x27;s instant discount %, cap, cashback and EMI costs to see the net price you actually pay.">
+<meta property="og:url" content="https://goingsocial-deals.netlify.app/bank-offer-calculator.html">
+<meta property="og:image" content="https://goingsocial-deals.netlify.app/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --pink:#e9008a; --purple:#a83ba8; --blue:#24aae0;
+    --grad:linear-gradient(100deg,var(--pink) 0%,var(--purple) 50%,var(--blue) 100%);
+    --grad-ink:linear-gradient(100deg,#d4007e 0%,#9b35a0 50%,#1580b5 100%);
+    --grad-text:var(--grad-ink);
+    --bg:#fbf9fc; --surface:#ffffff; --text:#17131c; --muted:#5d5866; --line:#ebe6ef;
+    --link:#c20073; --chip:#f6eef6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#0f0d13; --surface:#18151e; --text:#f4f1f7; --muted:#a69fb0; --line:#2a2531;
+      --link:#ff5cb4; --chip:#221c29; --grad-text:var(--grad);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#0f0d13; --surface:#18151e; --text:#f4f1f7; --muted:#a69fb0; --line:#2a2531;
+    --link:#ff5cb4; --chip:#221c29; --grad-text:var(--grad);
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; overflow-wrap:break-word; }
+  a { color:var(--link); }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 16px; }
+  .narrow { max-width:760px; }
+
+  header { position:sticky; top:0; z-index:10; background:color-mix(in srgb,var(--bg) 85%,transparent);
+    backdrop-filter:saturate(1.4) blur(10px); -webkit-backdrop-filter:saturate(1.4) blur(10px);
+    border-bottom:1px solid var(--line); }
+  .bar { display:flex; align-items:center; justify-content:space-between; height:64px; gap:12px; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--text); font-weight:700; }
+  .brand img { width:36px; height:auto; display:block; flex:none; }
+  .brand-name { white-space:nowrap; }
+
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; border-radius:999px; padding:12px 20px;
+    font-weight:700; font-size:15px; text-decoration:none; white-space:nowrap; transition:transform .15s ease, box-shadow .15s ease; }
+  .btn:active { transform:scale(.98); }
+  .btn-primary { background:var(--grad-ink); color:#fff; box-shadow:0 6px 20px -8px rgba(233,0,138,.55); }
+  .btn-primary:hover { box-shadow:0 10px 26px -8px rgba(233,0,138,.7); }
+  .btn-ghost { color:var(--text); box-shadow:inset 0 0 0 1.5px var(--line); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .bar .btn { padding:9px 16px; font-size:14px; }
+
+  .crumbs { font-size:13px; color:var(--muted); margin:28px 0 0; }
+  .crumbs a { color:var(--muted); }
+  .crumbs ol { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:6px; }
+  .crumbs li + li::before { content:"›"; margin-right:6px; }
+  h1 { font-size:clamp(2rem,5.5vw,3.2rem); line-height:1.1; letter-spacing:-.025em; margin:16px 0 14px; font-weight:800; }
+  .grad-text { background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .lede { font-size:clamp(1.05rem,2.2vw,1.15rem); color:var(--muted); max-width:62ch; margin:0 0 14px; }
+  .meta { font-size:13px; color:var(--muted); margin:0 0 8px; }
+  h2 { font-size:clamp(1.35rem,3.2vw,1.75rem); letter-spacing:-.02em; margin:44px 0 12px; line-height:1.25; }
+  h3 { line-height:1.35; }
+  .prose p, .prose li { max-width:68ch; }
+  .prose ul, .prose ol { padding-left:22px; }
+  .prose li { margin-bottom:8px; }
+
+  .qa-table { width:100%; border-collapse:separate; border-spacing:0; background:var(--surface); border-radius:16px;
+    box-shadow:0 0 0 1px var(--line); overflow:hidden; font-size:15px; }
+  .qa-table caption { text-align:left; font-size:13px; color:var(--muted); padding:0 0 8px; caption-side:top; }
+  .qa-table th, .qa-table td { text-align:left; vertical-align:top; padding:12px 14px; border-bottom:1px solid var(--line); }
+  .qa-table thead th { background:var(--chip); font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+  .qa-table tbody tr:last-child th, .qa-table tbody tr:last-child td { border-bottom:0; }
+  .qa-table tbody th { font-weight:700; width:32%; }
+  .qa-table tbody th a { color:var(--text); text-decoration-color:var(--line); }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; }
+  .card { background:var(--surface); border-radius:16px; padding:18px; box-shadow:0 0 0 1px var(--line);
+    display:flex; flex-direction:column; gap:8px; scroll-margin-top:84px; }
+  .tag { align-self:flex-start; font-size:12px; font-weight:600; color:var(--muted); background:var(--chip); padding:3px 10px; border-radius:999px; }
+  .card h3 { font-size:16px; margin:2px 0 0; }
+  .card p { font-size:14px; color:var(--muted); margin:0; flex:1; }
+  .card .btn { margin-top:6px; }
+
+  .faq details { background:var(--surface); border-radius:14px; box-shadow:0 0 0 1px var(--line); margin-bottom:10px; }
+  .faq summary { cursor:pointer; padding:14px 16px; font-weight:700; list-style:none; display:flex; justify-content:space-between; gap:12px; }
+  .faq summary::-webkit-details-marker { display:none; }
+  .faq summary::after { content:"+"; font-weight:800; color:var(--muted); flex:none; }
+  .faq details[open] summary::after { content:"–"; }
+  .faq details p { margin:0; padding:0 16px 16px; color:var(--muted); }
+
+  .callout { background:var(--chip); border-radius:14px; padding:14px 16px; margin:20px 0; font-size:15px; }
+  .callout b { color:var(--text); }
+
+  .band { margin-top:48px; border-radius:24px; padding:36px 28px; background:var(--grad-ink); color:#fff; display:flex; flex-wrap:wrap;
+    align-items:center; justify-content:space-between; gap:20px; }
+  .band h2 { color:#fff; margin:0 0 6px; }
+  .band p { margin:0; opacity:.92; max-width:46ch; }
+  .band .btn { background:#fff; color:#17131c; }
+
+  .note { font-size:13px; color:var(--muted); margin:24px 0 0; }
+  footer { margin-top:56px; padding:32px 0 48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+  footer p { margin:0 0 8px; max-width:80ch; }
+
+  @media (max-width:560px) {
+    .bar .btn .long { display:none; }
+    .brand { font-size:15px; gap:8px; }
+    .brand img { width:32px; }
+    .band { padding:28px 20px; }
+    .band .btn { flex:1 1 100%; }
+    .qa-table, .qa-table tbody, .qa-table tr, .qa-table th, .qa-table td { display:block; width:auto; }
+    .qa-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+    .qa-table tbody tr { padding:12px 14px; border-bottom:1px solid var(--line); }
+    .qa-table tbody tr:last-child { border-bottom:0; }
+    .qa-table tbody th, .qa-table tbody td { padding:2px 0; border:0; width:auto; }
+    .qa-table tbody th { font-size:16px; margin-bottom:4px; }
+    .qa-table td::before { content:attr(data-label) ": "; font-weight:700; color:var(--text); }
+    .qa-table td { color:var(--muted); }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
+
+  .calc { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:20px; align-items:start; margin-top:24px; }
+  .panel { background:var(--surface); border-radius:18px; padding:20px; box-shadow:0 0 0 1px var(--line); min-width:0; }
+  .panel h2 { margin:0 0 14px; font-size:1.2rem; }
+  fieldset { border:0; margin:0 0 18px; padding:0; min-width:0; }
+  legend { font-weight:700; padding:0; margin-bottom:10px; }
+  .field { margin-bottom:14px; }
+  .field label { display:block; font-weight:600; font-size:15px; margin-bottom:6px; }
+  .hint { display:block; font-size:13px; color:var(--muted); margin-top:4px; }
+  .input { display:flex; align-items:center; background:var(--bg); border-radius:12px; box-shadow:inset 0 0 0 1.5px var(--line); }
+  .input:focus-within { box-shadow:inset 0 0 0 2px var(--purple); }
+  .input span { padding:0 0 0 12px; color:var(--muted); font-weight:600; }
+  .input span.suf { padding:0 12px 0 0; }
+  .input input { flex:1; min-width:0; border:0; background:transparent; color:var(--text); font:inherit; font-size:16px; padding:12px; outline:none; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .radios { display:flex; flex-wrap:wrap; gap:8px; }
+  .radios label { display:inline-flex; align-items:center; gap:6px; background:var(--chip); padding:8px 12px; border-radius:999px; font-size:14px; font-weight:600; cursor:pointer; }
+  .radios input { accent-color:var(--purple); }
+  .check { display:flex; align-items:center; gap:8px; font-size:14px; margin-top:4px; }
+  .check input { accent-color:var(--purple); width:18px; height:18px; }
+  .actions { display:flex; flex-wrap:wrap; gap:10px; }
+  .actions button { font:inherit; cursor:pointer; border:0; }
+  .result { position:sticky; top:84px; }
+  .big { font-size:clamp(2rem,7vw,2.6rem); font-weight:800; letter-spacing:-.02em; line-height:1.1; margin:2px 0 4px; }
+  .save { font-weight:700; color:var(--link); margin:0 0 14px; }
+  .rows { margin:0; }
+  .rows div { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-top:1px solid var(--line); font-size:15px; }
+  .rows dt { color:var(--muted); }
+  .rows dd { margin:0; font-weight:700; text-align:right; white-space:nowrap; }
+  .msg { font-size:14px; color:var(--muted); margin:12px 0 0; }
+  .msg:empty { display:none; }
+  #emi-fields[hidden] { display:none; }
+  @media (max-width:760px) { .calc { grid-template-columns:1fr; } .result { position:static; } }
+  @media (max-width:380px) { .two { grid-template-columns:1fr; } }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "name": "Bank offer calculator",
+ "description": "Free calculator for Indian shoppers. Enter the price, your card's instant discount %, cap, cashback and EMI costs to see the net price you actually pay.",
+ "url": "https://goingsocial-deals.netlify.app/bank-offer-calculator.html",
+ "inLanguage": "en-IN",
+ "dateModified": "2026-11-29"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://goingsocial-deals.netlify.app/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Bank offer calculator",
+   "item": "https://goingsocial-deals.netlify.app/bank-offer-calculator.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How is the bank offer discount calculated?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The instant discount is the offer percentage of the product price, limited to the maximum cap. If the order is below the offer's minimum transaction value, the discount does not apply. Cashback is subtracted separately because it usually reaches you later."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is no-cost EMI really free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The interest is usually offset by an upfront discount from the seller, but banks may charge GST (18%) on the interest and a processing fee. Enter those amounts here to see the real cost."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why doesn't this calculator show current bank offers?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Bank offers on Amazon and other stores change daily and differ by card. Check the offers listed on the product page and enter the one you plan to use."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="Going Social Deals home">
+      <img src="/logo.png" alt="" width="36" height="29">
+      <span class="brand-name">Going Social Deals</span>
+    </a>
+    <a class="btn btn-primary" href="https://t.me/goingsocial" target="_blank" rel="noopener" aria-label="Join our Telegram channel">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg>
+      <span>Join<span class="long"> Telegram</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Bank offer calculator</li></ol></nav>
+  <h1>Bank offer <span class="grad-text">calculator</span></h1>
+  <p class="lede">Card offers usually come with a cap, a minimum order or EMI strings attached. Enter the offer from the product page and see what you'll really pay.</p>
+  <p class="meta">Updated 29 Nov 2026 · By the Going Social team</p>
+  <p class="meta">Free to use. Nothing you type leaves your browser.</p>
+  <div class="calc">
+    <form class="panel" id="calc" novalidate>
+      <h2>Enter the offer</h2>
+      <div class="callout" style="margin-top:0">We don't list bank offers here because they change every day. <b>Check the offer on the product page and enter it below.</b></div>
+      <fieldset>
+        <legend>Price and card offer</legend>
+        <div class="field">
+          <label for="price">Product price</label>
+          <div class="input"><span aria-hidden="true">₹</span><input id="price" name="price" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 20000" aria-describedby="price-h"></div>
+          <span class="hint" id="price-h">The price shown on the product page before the bank offer.</span>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="pct">Instant discount</label>
+            <div class="input"><input id="pct" name="pct" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="e.g. 10" aria-describedby="pct-h"><span class="suf" aria-hidden="true">%</span></div>
+            <span class="hint" id="pct-h">Percent your card gets.</span>
+          </div>
+          <div class="field">
+            <label for="cap">Max discount (cap)</label>
+            <div class="input"><span aria-hidden="true">₹</span><input id="cap" name="cap" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 1500" aria-describedby="cap-h"></div>
+            <span class="hint" id="cap-h">"Up to ₹…". Leave blank if none.</span>
+          </div>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="min">Minimum order <small>(optional)</small></label>
+            <div class="input"><span aria-hidden="true">₹</span><input id="min" name="min" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 5000" aria-describedby="min-h"></div>
+            <span class="hint" id="min-h">Offer applies only above this.</span>
+          </div>
+          <div class="field">
+            <label for="cb">Flat cashback <small>(optional)</small></label>
+            <div class="input"><span aria-hidden="true">₹</span><input id="cb" name="cb" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 500" aria-describedby="cb-h"></div>
+            <span class="hint" id="cb-h">Usually credited later.</span>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>How you'll pay</legend>
+        <div class="radios" role="radiogroup">
+          <label><input type="radio" name="mode" value="full" checked> Full payment</label>
+          <label><input type="radio" name="mode" value="nocost"> No-cost EMI</label>
+          <label><input type="radio" name="mode" value="emi"> Regular EMI</label>
+        </div>
+        <div id="emi-fields" hidden>
+          <div class="two" style="margin-top:14px">
+            <div class="field">
+              <label for="interest">Total interest</label>
+              <div class="input"><span aria-hidden="true">₹</span><input id="interest" name="interest" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 1200" aria-describedby="int-h"></div>
+              <span class="hint" id="int-h">From the EMI plan details.</span>
+            </div>
+            <div class="field">
+              <label for="fee">Processing fee</label>
+              <div class="input"><span aria-hidden="true">₹</span><input id="fee" name="fee" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 199" aria-describedby="fee-h"></div>
+              <span class="hint" id="fee-h">Charged by your bank, if any.</span>
+            </div>
+          </div>
+          <label class="check"><input type="checkbox" id="gst" checked> Add 18% GST on interest and fee</label>
+          <span class="hint">With no-cost EMI the seller offsets the interest with a discount, so only the GST and fee count as extra cost.</span>
+        </div>
+      </fieldset>
+      <div class="actions">
+        <button type="button" class="btn btn-ghost" id="example">Fill an example</button>
+        <button type="reset" class="btn btn-ghost">Clear</button>
+      </div>
+    </form>
+
+    <section class="panel result" aria-labelledby="res-h">
+      <h2 id="res-h">What you'll actually pay</h2>
+      <div aria-live="polite" aria-atomic="true">
+        <div class="big" id="net">₹0</div>
+        <p class="save" id="save">Enter a price to start.</p>
+        <dl class="rows">
+          <div><dt>Product price</dt><dd id="r-price">₹0</dd></div>
+          <div><dt>Instant discount</dt><dd id="r-inst">−₹0</dd></div>
+          <div><dt>Cashback (later)</dt><dd id="r-cb">−₹0</dd></div>
+          <div><dt>EMI extra cost</dt><dd id="r-emi">+₹0</dd></div>
+          <div><dt>Paid at checkout</dt><dd id="r-checkout">₹0</dd></div>
+        </dl>
+        <p class="msg" id="msg"></p>
+      </div>
+    </section>
+  </div>
+
+  <div class="prose narrow">
+    <h2>How the math works</h2>
+    <ul>
+      <li><b>Instant discount</b> = price × discount %, but never more than the cap. Below the minimum order value it is zero.</li>
+      <li><b>Cashback</b> is subtracted from the net price, but it usually arrives later, often as a statement credit or wallet balance. Count it only if you'll actually use it.</li>
+      <li><b>No-cost EMI</b> adds the processing fee and GST on the interest and fee. <b>Regular EMI</b> also adds the interest itself.</li>
+      <li><b>Net price</b> = price − instant discount − cashback + EMI extra cost.</li>
+    </ul>
+    <p>Before trusting any discount, check the product's usual price too. Our guide on <a href="/fake-discount-guide.html">spotting fake discounts</a> explains how.</p>
+  </div>
+
+  <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>
+    <details><summary>How is the bank offer discount calculated?</summary><p>The instant discount is the offer percentage of the product price, limited to the maximum cap. If the order is below the offer&#x27;s minimum transaction value, the discount does not apply. Cashback is subtracted separately because it usually reaches you later.</p></details>
+    <details><summary>Is no-cost EMI really free?</summary><p>The interest is usually offset by an upfront discount from the seller, but banks may charge GST (18%) on the interest and a processing fee. Enter those amounts here to see the real cost.</p></details>
+    <details><summary>Why doesn&#x27;t this calculator show current bank offers?</summary><p>Bank offers on Amazon and other stores change daily and differ by card. Check the offers listed on the product page and enter the one you plan to use.</p></details>
+  </section>
+  <div class="band">
+    <div>
+      <h2>Get new picks on Telegram</h2>
+      <p>We post new picks and price drops on our Telegram channel first. It's free, and you can leave any time.</p>
+    </div>
+    <a class="btn" href="https://t.me/goingsocial" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg> Join @goingsocial</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Links on this page are affiliate links. We may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Prices and availability change often; always check the store page before buying.</p>
+    <p>© 2026 Going Social · <a href="/">Home</a> · <a href="/picks.html">All picks</a> · <a href="/devotional.html">Devotional</a> · <a href="/home-decor.html">Home decor</a> · <a href="/electronics.html">Electronics</a> · <a href="/home-kitchen.html">Home &amp; kitchen</a> · <a href="/grooming.html">Grooming</a> · <a href="/car.html">Car</a> · <a href="/privacy.html">Privacy policy</a></p>
+    <p>Guides &amp; tools: <a href="/guides/shiva-paintings-for-home.html">Shiva paintings</a> · <a href="/guides/budget-earbuds-smartwatches-power-banks.html">Earbuds, watches &amp; power banks</a> · <a href="/guides/kitchen-essentials-for-new-homes.html">New-home kitchen</a> · <a href="/fake-discount-guide.html">Spot fake discounts</a> · <a href="/bank-offer-calculator.html">Bank offer calculator</a></p>
+  </div>
+</footer>
+<script>
+(function () {
+  var f = document.getElementById('calc');
+  var inr = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 });
+  var rs = function (n) { return '₹' + inr.format(Math.round(n)); };
+  var num = function (id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) && v > 0 ? v : 0; };
+  var has = function (id) { return document.getElementById(id).value.trim() !== ''; };
+  var set = function (id, t) { document.getElementById(id).textContent = t; };
+  var emiBox = document.getElementById('emi-fields');
+
+  function calc() {
+    var mode = f.querySelector('input[name="mode"]:checked').value;
+    emiBox.hidden = mode === 'full';
+    var P = num('price'), pct = Math.min(num('pct'), 100), cap = num('cap'), min = num('min'), cb = num('cb');
+    var I = num('interest'), fee = num('fee'), gst = document.getElementById('gst').checked ? 0.18 : 0;
+    var notes = [];
+
+    var raw = P * pct / 100, inst = raw;
+    if (has('cap') && cap >= 0 && raw > cap) { inst = cap; notes.push('Cap reached: ' + pct + '% would be ' + rs(raw) + ', but the offer stops at ' + rs(cap) + '.'); }
+    if (min && P < min && raw > 0) { inst = 0; notes.push('This price is below the offer’s minimum order of ' + rs(min) + ', so the instant discount won’t apply.'); }
+
+    var emi = 0;
+    if (mode === 'nocost') emi = fee + gst * (I + fee);
+    if (mode === 'emi') emi = I + fee + gst * (I + fee);
+    if (mode === 'nocost' && emi > 0) notes.push('No-cost EMI still costs you ' + rs(emi) + ' in fees/GST here.');
+
+    var checkout = Math.max(P - inst, 0);
+    var net = Math.max(P - inst - cb + emi, 0);
+    var saved = P - net;
+
+    set('net', rs(net));
+    set('r-price', rs(P));
+    set('r-inst', '−' + rs(inst));
+    set('r-cb', '−' + rs(cb));
+    set('r-emi', '+' + rs(emi));
+    set('r-checkout', rs(checkout));
+    if (!P) set('save', 'Enter a price to start.');
+    else if (saved >= 0) set('save', 'You save ' + rs(saved) + ' (' + (saved / P * 100).toFixed(1) + '% of the price)');
+    else set('save', 'This costs ' + rs(-saved) + ' more than paying the price in full.');
+    set('msg', notes.join(' '));
+  }
+
+  f.addEventListener('input', calc);
+  f.addEventListener('change', calc);
+  f.addEventListener('submit', function (e) { e.preventDefault(); });
+  f.addEventListener('reset', function () { setTimeout(calc, 0); });
+  document.getElementById('example').addEventListener('click', function () {
+    var ex = { price: 20000, pct: 10, cap: 1500, min: 5000, cb: '', interest: '', fee: '' };
+    Object.keys(ex).forEach(function (k) { document.getElementById(k).value = ex[k]; });
+    f.querySelector('input[value="full"]').checked = true;
+    calc();
+  });
+  calc();
+})();
+</script>
+</body>
+</html>

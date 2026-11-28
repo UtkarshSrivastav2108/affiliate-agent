@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Going Social Deals | Today's best price drops in India</title>
+<meta name="description" content="Handpicked daily price drops from Amazon, Flipkart and Meesho. Real discounts only, posted instantly on our Telegram channel.">
+<meta property="og:title" content="Going Social Deals">
+<meta property="og:description" content="Handpicked daily price drops from Amazon, Flipkart and Meesho.">
+<meta property="og:image" content="https://goingsocial-deals.netlify.app/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --pink:#e9008a; --purple:#a83ba8; --blue:#24aae0;
+    --grad:linear-gradient(100deg,var(--pink) 0%,var(--purple) 50%,var(--blue) 100%);
+    /* deeper stops of the same gradient, used wherever white text sits on it (keeps contrast >= 4.5:1) */
+    --grad-ink:linear-gradient(100deg,#d4007e 0%,#9b35a0 50%,#1580b5 100%);
+    --grad-text:var(--grad-ink);
+    --bg:#fbf9fc; --surface:#ffffff; --text:#17131c; --muted:#5d5866; --line:#ebe6ef;
+    --link:#c20073; --chip:#f6eef6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#0f0d13; --surface:#18151e; --text:#f4f1f7; --muted:#a69fb0; --line:#2a2531;
+      --link:#ff5cb4; --chip:#221c29; --grad-text:var(--grad);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#0f0d13; --surface:#18151e; --text:#f4f1f7; --muted:#a69fb0; --line:#2a2531;
+    --link:#ff5cb4; --chip:#221c29; --grad-text:var(--grad);
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a { color:var(--link); }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 16px; }
+
+  header { position:sticky; top:0; z-index:10; background:color-mix(in srgb,var(--bg) 85%,transparent);
+    backdrop-filter:saturate(1.4) blur(10px); -webkit-backdrop-filter:saturate(1.4) blur(10px);
+    border-bottom:1px solid var(--line); }
+  .bar { display:flex; align-items:center; justify-content:space-between; height:64px; gap:12px; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--text); font-weight:700; }
+  .brand img { width:36px; height:auto; display:block; flex:none; }
+  .brand-name { white-space:nowrap; }
+
+  .btn { display:inline-flex; align-items:center; gap:8px; border-radius:999px; padding:12px 20px;
+    font-weight:700; font-size:15px; text-decoration:none; white-space:nowrap; transition:transform .15s ease, box-shadow .15s ease; }
+  .btn:active { transform:scale(.98); }
+  .btn-primary { background:var(--grad-ink); color:#fff; box-shadow:0 6px 20px -8px rgba(233,0,138,.55); }
+  .btn-primary:hover { box-shadow:0 10px 26px -8px rgba(233,0,138,.7); }
+  .btn-ghost { color:var(--text); box-shadow:inset 0 0 0 1.5px var(--line); }
+  .btn-ghost:hover { box-shadow:inset 0 0 0 1.5px var(--muted); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .bar .btn { padding:9px 16px; font-size:14px; }
+
+  .hero { padding-top:72px; padding-bottom:56px; }
+  .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:600; color:var(--muted);
+    background:var(--chip); padding:6px 12px; border-radius:999px; margin-bottom:20px; }
+  .dot { width:8px; height:8px; border-radius:50%; background:#22c55e; box-shadow:0 0 0 4px rgba(34,197,94,.18); }
+  h1 { font-size:clamp(2.3rem,6.5vw,4rem); line-height:1.05; letter-spacing:-.03em; margin:0 0 20px; font-weight:800; max-width:14ch; }
+  .grad-text { background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .lede { font-size:clamp(1.05rem,2.2vw,1.2rem); color:var(--muted); max-width:52ch; margin:0 0 32px; }
+  .ctas { display:flex; flex-wrap:wrap; gap:12px; }
+  .stores { display:flex; flex-wrap:wrap; gap:8px; margin-top:36px; color:var(--muted); font-size:14px; align-items:center; }
+  .store { padding:6px 12px; border-radius:8px; background:var(--surface); box-shadow:0 0 0 1px var(--line); font-weight:600; color:var(--text); }
+
+  section { padding:56px 0; border-top:1px solid var(--line); }
+  h2 { font-size:clamp(1.5rem,3.5vw,2rem); letter-spacing:-.02em; margin:0 0 8px; line-height:1.2; }
+  .sub { color:var(--muted); margin:0 0 28px; max-width:60ch; }
+
+  .cats { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:12px; }
+  .cat { background:var(--surface); border-radius:16px; padding:20px 18px; box-shadow:0 0 0 1px var(--line);
+    text-decoration:none; color:var(--text); display:flex; flex-direction:column; gap:10px; transition:box-shadow .15s ease, transform .15s ease; }
+  .cat:hover { box-shadow:0 0 0 1.5px var(--purple); transform:translateY(-2px); }
+  .cat .ico { font-size:26px; line-height:1; }
+  .cat b { font-size:15px; }
+  .cat span { font-size:13px; color:var(--muted); }
+
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; counter-reset:s; }
+  .step { background:var(--surface); border-radius:16px; padding:24px; box-shadow:0 0 0 1px var(--line); }
+  .step::before { counter-increment:s; content:counter(s); display:grid; place-items:center; width:32px; height:32px;
+    border-radius:10px; background:var(--grad-ink); color:#fff; font-weight:800; margin-bottom:14px; }
+  .step h3 { margin:0 0 6px; font-size:17px; }
+  .step p { margin:0; color:var(--muted); font-size:15px; }
+
+  .band { border-radius:24px; padding:40px 28px; background:var(--grad-ink); color:#fff; display:flex; flex-wrap:wrap;
+    align-items:center; justify-content:space-between; gap:24px; }
+  .band h2 { color:#fff; margin:0 0 6px; }
+  .band p { margin:0; opacity:.92; max-width:46ch; }
+  .band .btn { background:#fff; color:#17131c; }
+
+  footer { padding:40px 0 56px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+  footer p { margin:0 0 8px; max-width:80ch; }
+
+  @media (max-width:520px) {
+    .bar .btn .long { display:none; }
+    .brand { font-size:15px; gap:8px; }
+    .brand img { width:32px; }
+    .hero { padding-top:48px; padding-bottom:40px; }
+    .ctas .btn { flex:1 1 100%; justify-content:center; }
+    .band { padding:32px 20px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="Going Social Deals home">
+      <img src="/logo.png" alt="" width="36" height="29">
+      <span class="brand-name">Going Social Deals</span>
+    </a>
+    <a class="btn btn-primary" href="https://t.me/goingsocial" target="_blank" rel="noopener" aria-label="Join our Telegram channel">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg>
+      <span>Join<span class="long"> Telegram</span></span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="eyebrow"><span class="dot"></span> New picks added regularly</div>
+    <h1>Handpicked <span class="grad-text">finds</span> worth buying.</h1>
+    <p class="lede">Popular, well-rated products for your home, car and daily life, picked by hand from Amazon India. Tap any product to see today’s price on the store.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="https://t.me/goingsocial" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg>
+        Get deals on Telegram
+      </a>
+      <a class="btn btn-ghost" href="/picks.html">Browse all picks</a>
+    </div>
+    <div class="stores">Picks from <span class="store">Amazon</span> · Flipkart and Meesho coming soon</div>
+  </div>
+
+  <section id="categories">
+    <div class="wrap">
+      <h2>What we cover</h2>
+      <p class="sub">The categories people actually shop. New picks land on Telegram first, then here.</p>
+      <div class="cats">
+        <a class="cat" href="/home-decor.html"><span class="ico">🪴</span><b>Home Decor</b><span>Moon lamps, wall art, showpieces</span></a>
+        <a class="cat" href="/devotional.html"><span class="ico">🔱</span><b>Devotional</b><span>Shiva art, idols, keychains</span></a>
+        <a class="cat" href="/electronics.html"><span class="ico">🎧</span><b>Electronics</b><span>Earbuds, watches, power banks</span></a>
+        <a class="cat" href="/home-kitchen.html"><span class="ico">🍳</span><b>Home &amp; Kitchen</b><span>Kettles, mixers, storage</span></a>
+        <a class="cat" href="/car.html"><span class="ico">🚗</span><b>Car</b><span>Dashboard idols</span></a>
+        <a class="cat" href="/grooming.html"><span class="ico">🪒</span><b>Grooming</b><span>Trimmers, hair dryers</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How we pick</h2>
+      <p class="sub">No fake "90% off" stickers and no made-up prices.</p>
+      <div class="steps">
+        <div class="step"><h3>We shortlist popular products</h3><p>Things people in India actually buy, from brands and sellers with a track record.</p></div>
+        <div class="step"><h3>We keep the well-rated ones</h3><p>A product makes the list only if buyers rate it 3.5 stars or higher on the store.</p></div>
+        <div class="step"><h3>You check today’s price</h3><p>Prices change often, so every pick links straight to the store page with the live price.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>Never miss a price drop</h2>
+          <p>Join the Telegram channel and turn on notifications. It's free, and you can leave any time.</p>
+        </div>
+        <a class="btn" href="https://t.me/goingsocial" target="_blank" rel="noopener">Join @goingsocial</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Some links on this site and our channels are affiliate links. We may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Prices and availability change often; always check the store page before buying.</p>
+    <p>© 2026 Going Social · <a href="/" aria-current="page">Home</a> · <a href="/privacy.html">Privacy policy</a></p>
+  </div>
+</footer>
+</body>
+</html>

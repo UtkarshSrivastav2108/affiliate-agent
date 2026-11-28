@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>How to spot fake discounts and inflated MRPs in India | Going Social Deals</title>
+<meta name="description" content="A practical checklist for Indian shoppers: spot inflated MRPs, fake sale discounts, misleading deal badges, variant tricks and bank-offer traps before you pay.">
+<link rel="canonical" href="https://goingsocial-deals.netlify.app/fake-discount-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to spot fake discounts and inflated MRPs in India | Going Social Deals">
+<meta property="og:description" content="A practical checklist for Indian shoppers: spot inflated MRPs, fake sale discounts, misleading deal badges, variant tricks and bank-offer traps before you pay.">
+<meta property="og:url" content="https://goingsocial-deals.netlify.app/fake-discount-guide.html">
+<meta property="og:image" content="https://goingsocial-deals.netlify.app/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --pink:#e9008a; --purple:#a83ba8; --blue:#24aae0;
+    --grad:linear-gradient(100deg,var(--pink) 0%,var(--purple) 50%,var(--blue) 100%);
+    --grad-ink:linear-gradient(100deg,#d4007e 0%,#9b35a0 50%,#1580b5 100%);
+    --grad-text:var(--grad-ink);
+    --bg:#fbf9fc; --surface:#ffffff; --text:#17131c; --muted:#5d5866; --line:#ebe6ef;
+    --link:#c20073; --chip:#f6eef6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#0f0d13; --surface:#18151e; --text:#f4f1f7; --muted:#a69fb0; --line:#2a2531;
+      --link:#ff5cb4; --chip:#221c29; --grad-text:var(--grad);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#0f0d13; --surface:#18151e; --text:#f4f1f7; --muted:#a69fb0; --line:#2a2531;
+    --link:#ff5cb4; --chip:#221c29; --grad-text:var(--grad);
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; overflow-wrap:break-word; }
+  a { color:var(--link); }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 16px; }
+  .narrow { max-width:760px; }
+
+  header { position:sticky; top:0; z-index:10; background:color-mix(in srgb,var(--bg) 85%,transparent);
+    backdrop-filter:saturate(1.4) blur(10px); -webkit-backdrop-filter:saturate(1.4) blur(10px);
+    border-bottom:1px solid var(--line); }
+  .bar { display:flex; align-items:center; justify-content:space-between; height:64px; gap:12px; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--text); font-weight:700; }
+  .brand img { width:36px; height:auto; display:block; flex:none; }
+  .brand-name { white-space:nowrap; }
+
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; border-radius:999px; padding:12px 20px;
+    font-weight:700; font-size:15px; text-decoration:none; white-space:nowrap; transition:transform .15s ease, box-shadow .15s ease; }
+  .btn:active { transform:scale(.98); }
+  .btn-primary { background:var(--grad-ink); color:#fff; box-shadow:0 6px 20px -8px rgba(233,0,138,.55); }
+  .btn-primary:hover { box-shadow:0 10px 26px -8px rgba(233,0,138,.7); }
+  .btn-ghost { color:var(--text); box-shadow:inset 0 0 0 1.5px var(--line); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .bar .btn { padding:9px 16px; font-size:14px; }
+
+  .crumbs { font-size:13px; color:var(--muted); margin:28px 0 0; }
+  .crumbs a { color:var(--muted); }
+  .crumbs ol { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:6px; }
+  .crumbs li + li::before { content:"›"; margin-right:6px; }
+  h1 { font-size:clamp(2rem,5.5vw,3.2rem); line-height:1.1; letter-spacing:-.025em; margin:16px 0 14px; font-weight:800; }
+  .grad-text { background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .lede { font-size:clamp(1.05rem,2.2vw,1.15rem); color:var(--muted); max-width:62ch; margin:0 0 14px; }
+  .meta { font-size:13px; color:var(--muted); margin:0 0 8px; }
+  h2 { font-size:clamp(1.35rem,3.2vw,1.75rem); letter-spacing:-.02em; margin:44px 0 12px; line-height:1.25; }
+  h3 { line-height:1.35; }
+  .prose p, .prose li { max-width:68ch; }
+  .prose ul, .prose ol { padding-left:22px; }
+  .prose li { margin-bottom:8px; }
+
+  .qa-table { width:100%; border-collapse:separate; border-spacing:0; background:var(--surface); border-radius:16px;
+    box-shadow:0 0 0 1px var(--line); overflow:hidden; font-size:15px; }
+  .qa-table caption { text-align:left; font-size:13px; color:var(--muted); padding:0 0 8px; caption-side:top; }
+  .qa-table th, .qa-table td { text-align:left; vertical-align:top; padding:12px 14px; border-bottom:1px solid var(--line); }
+  .qa-table thead th { background:var(--chip); font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+  .qa-table tbody tr:last-child th, .qa-table tbody tr:last-child td { border-bottom:0; }
+  .qa-table tbody th { font-weight:700; width:32%; }
+  .qa-table tbody th a { color:var(--text); text-decoration-color:var(--line); }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; }
+  .card { background:var(--surface); border-radius:16px; padding:18px; box-shadow:0 0 0 1px var(--line);
+    display:flex; flex-direction:column; gap:8px; scroll-margin-top:84px; }
+  .tag { align-self:flex-start; font-size:12px; font-weight:600; color:var(--muted); background:var(--chip); padding:3px 10px; border-radius:999px; }
+  .card h3 { font-size:16px; margin:2px 0 0; }
+  .card p { font-size:14px; color:var(--muted); margin:0; flex:1; }
+  .card .btn { margin-top:6px; }
+
+  .faq details { background:var(--surface); border-radius:14px; box-shadow:0 0 0 1px var(--line); margin-bottom:10px; }
+  .faq summary { cursor:pointer; padding:14px 16px; font-weight:700; list-style:none; display:flex; justify-content:space-between; gap:12px; }
+  .faq summary::-webkit-details-marker { display:none; }
+  .faq summary::after { content:"+"; font-weight:800; color:var(--muted); flex:none; }
+  .faq details[open] summary::after { content:"–"; }
+  .faq details p { margin:0; padding:0 16px 16px; color:var(--muted); }
+
+  .callout { background:var(--chip); border-radius:14px; padding:14px 16px; margin:20px 0; font-size:15px; }
+  .callout b { color:var(--text); }
+
+  .band { margin-top:48px; border-radius:24px; padding:36px 28px; background:var(--grad-ink); color:#fff; display:flex; flex-wrap:wrap;
+    align-items:center; justify-content:space-between; gap:20px; }
+  .band h2 { color:#fff; margin:0 0 6px; }
+  .band p { margin:0; opacity:.92; max-width:46ch; }
+  .band .btn { background:#fff; color:#17131c; }
+
+  .note { font-size:13px; color:var(--muted); margin:24px 0 0; }
+  footer { margin-top:56px; padding:32px 0 48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+  footer p { margin:0 0 8px; max-width:80ch; }
+
+  @media (max-width:560px) {
+    .bar .btn .long { display:none; }
+    .brand { font-size:15px; gap:8px; }
+    .brand img { width:32px; }
+    .band { padding:28px 20px; }
+    .band .btn { flex:1 1 100%; }
+    .qa-table, .qa-table tbody, .qa-table tr, .qa-table th, .qa-table td { display:block; width:auto; }
+    .qa-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+    .qa-table tbody tr { padding:12px 14px; border-bottom:1px solid var(--line); }
+    .qa-table tbody tr:last-child { border-bottom:0; }
+    .qa-table tbody th, .qa-table tbody td { padding:2px 0; border:0; width:auto; }
+    .qa-table tbody th { font-size:16px; margin-bottom:4px; }
+    .qa-table td::before { content:attr(data-label) ": "; font-weight:700; color:var(--text); }
+    .qa-table td { color:var(--muted); }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "How to spot fake discounts and inflated MRPs in India",
+ "description": "A practical checklist for Indian shoppers: spot inflated MRPs, fake sale discounts, misleading deal badges, variant tricks and bank-offer traps before you pay.",
+ "datePublished": "2026-11-29",
+ "dateModified": "2026-11-29",
+ "author": {
+  "@type": "Organization",
+  "name": "Going Social",
+  "url": "https://goingsocial-deals.netlify.app/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://goingsocial-deals.netlify.app/apple-touch-icon.png"
+  }
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Going Social",
+  "url": "https://goingsocial-deals.netlify.app/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://goingsocial-deals.netlify.app/apple-touch-icon.png"
+  }
+ },
+ "mainEntityOfPage": "https://goingsocial-deals.netlify.app/fake-discount-guide.html",
+ "inLanguage": "en-IN"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://goingsocial-deals.netlify.app/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Spot fake discounts",
+   "item": "https://goingsocial-deals.netlify.app/fake-discount-guide.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is it legal to sell above MRP in India?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Under the Legal Metrology (Packaged Commodities) Rules, a packaged product cannot be sold above its printed MRP. Selling below MRP is allowed, which is why an inflated MRP can make a normal price look like a big discount."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I check if a sale price is real?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Look up the product's price history on a tracker such as Keepa, PriceHistory or BuyHatke and compare the sale price with what it sold for over the last 30 to 90 days."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is no-cost EMI really free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Often not completely. The bank still charges interest, which the seller offsets with a discount, but you may pay GST on that interest plus a processing fee. You may also lose an instant discount that applies only to full payment."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I complain about misleading discounts in India?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You can call the National Consumer Helpline on 1915 or file a complaint at consumerhelpline.gov.in."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="Going Social Deals home">
+      <img src="/logo.png" alt="" width="36" height="29">
+      <span class="brand-name">Going Social Deals</span>
+    </a>
+    <a class="btn btn-primary" href="https://t.me/goingsocial" target="_blank" rel="noopener" aria-label="Join our Telegram channel">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg>
+      <span>Join<span class="long"> Telegram</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Spot fake discounts</li></ol></nav>
+  <h1>How to spot a <span class="grad-text">fake discount</span></h1>
+  <p class="lede">Inflated MRPs, countdown timers and capped bank offers make ordinary prices look like steals. Eight quick checks to see the real deal.</p>
+  <p class="meta">Updated 29 Nov 2026 · By the Going Social team</p>
+  <div class="prose narrow">
+    <p>"Up to 80% off" is printed on half the internet in India. Some of those discounts are real. Many are built on an MRP the product never actually sold at. Here is a practical checklist to tell the difference in a couple of minutes, before you pay.</p>
+
+    <h2>Why "70% off" often isn't</h2>
+    <p>MRP is a ceiling, not a price. Indian rules stop sellers from charging <i>above</i> the printed MRP, but nothing stops a brand from printing a high one. If a product has always sold at around 30% of its MRP, a permanent "70% off" tag is just the normal price with a large number crossed out next to it.</p>
+
+    <h2>1. Check the price history</h2>
+    <p>This is the single most useful step. Free trackers such as Keepa, PriceHistory and BuyHatke show how a product's price has moved over weeks or months. If the "sale" price matches the usual price over the last 30 to 90 days, there is no deal. Watch for prices that rise before a big sale and then "drop" back.</p>
+
+    <h2>2. Compare what you pay, not the MRP</h2>
+    <p>Ignore the struck-out MRP entirely. Compare the final price for the same model on two or three stores and on the brand's own website. The real discount is the gap between today's price and the price it usually sells for, not the gap from the MRP.</p>
+
+    <h2>3. Check who is selling</h2>
+    <p>The seller's name appears near the Buy button. Prefer the brand's own store or an established seller, and read the return policy for that seller. A brand-new seller offering a popular product far below everyone else deserves extra caution.</p>
+
+    <h2>4. Read deal badges carefully</h2>
+    <p>"Deal of the Day", "Lightning Deal" and countdown timers create urgency, and the same price often returns days later. The Central Consumer Protection Authority's 2023 guidelines on dark patterns specifically name false urgency as a practice platforms should not use. Treat a timer as information, not a reason to hurry.</p>
+
+    <h2>5. Watch the variant price</h2>
+    <p>The headline discount may apply only to one colour, size or storage option. After you select the exact variant you want, check the price again. It can be quite different from the price shown when the page first loaded.</p>
+
+    <h2>6. Read reviews of the exact variant</h2>
+    <p>Listings often merge reviews across colours, sizes or even older models. Where the store lets you, filter reviews to the variant you are buying, and read the most recent ones, especially the critical ones.</p>
+
+    <h2>7. Do the bank-offer math</h2>
+    <p>"10% instant discount" almost always has a cap and often a minimum order value, and some offers apply only on EMI. On a ₹25,000 phone, "10% off up to ₹1,500" saves ₹1,500, which is 6%, not ₹2,500. With no-cost EMI, the interest is offset by a discount, but you may still pay GST on that interest and a processing fee. Our <a href="/bank-offer-calculator.html">bank offer calculator</a> does this math for you.</p>
+
+    <h2>8. Count the whole bill</h2>
+    <p>Delivery, handling, platform and cash-on-delivery fees can appear only at checkout. Compare the final payable amount, not the product price. Adding charges late in checkout ("drip pricing") is another practice named in the 2023 dark-pattern guidelines.</p>
+
+    <div class="callout"><b>If something looks misleading:</b> you can call the National Consumer Helpline on 1915 or file a complaint at <a href="https://consumerhelpline.gov.in" target="_blank" rel="noopener">consumerhelpline.gov.in</a>.</div>
+
+    <h2>How we handle this on Going Social</h2>
+    <p>We don't print prices or "% off" claims, because they change daily. We list well-rated products and link straight to the store page so you see today's price. Browse <a href="/picks.html">all our picks</a>.</p>
+  </div>
+
+  <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>
+    <details><summary>Is it legal to sell above MRP in India?</summary><p>No. Under the Legal Metrology (Packaged Commodities) Rules, a packaged product cannot be sold above its printed MRP. Selling below MRP is allowed, which is why an inflated MRP can make a normal price look like a big discount.</p></details>
+    <details><summary>How do I check if a sale price is real?</summary><p>Look up the product&#x27;s price history on a tracker such as Keepa, PriceHistory or BuyHatke and compare the sale price with what it sold for over the last 30 to 90 days.</p></details>
+    <details><summary>Is no-cost EMI really free?</summary><p>Often not completely. The bank still charges interest, which the seller offsets with a discount, but you may pay GST on that interest plus a processing fee. You may also lose an instant discount that applies only to full payment.</p></details>
+    <details><summary>Where can I complain about misleading discounts in India?</summary><p>You can call the National Consumer Helpline on 1915 or file a complaint at consumerhelpline.gov.in.</p></details>
+  </section>
+  <div class="band">
+    <div>
+      <h2>Get new picks on Telegram</h2>
+      <p>We post new picks and price drops on our Telegram channel first. It's free, and you can leave any time.</p>
+    </div>
+    <a class="btn" href="https://t.me/goingsocial" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg> Join @goingsocial</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Links on this page are affiliate links. We may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Prices and availability change often; always check the store page before buying.</p>
+    <p>© 2026 Going Social · <a href="/">Home</a> · <a href="/picks.html">All picks</a> · <a href="/devotional.html">Devotional</a> · <a href="/home-decor.html">Home decor</a> · <a href="/electronics.html">Electronics</a> · <a href="/home-kitchen.html">Home &amp; kitchen</a> · <a href="/grooming.html">Grooming</a> · <a href="/car.html">Car</a> · <a href="/privacy.html">Privacy policy</a></p>
+    <p>Guides &amp; tools: <a href="/guides/shiva-paintings-for-home.html">Shiva paintings</a> · <a href="/guides/budget-earbuds-smartwatches-power-banks.html">Earbuds, watches &amp; power banks</a> · <a href="/guides/kitchen-essentials-for-new-homes.html">New-home kitchen</a> · <a href="/fake-discount-guide.html">Spot fake discounts</a> · <a href="/bank-offer-calculator.html">Bank offer calculator</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Going Social Deals
+
+> Hand-picked Amazon India products for home, car and daily life, each rated 3.5 stars or higher by buyers. We do not publish prices: prices change daily and are always shown live on Amazon. New picks are posted first on our Telegram channel, https://t.me/goingsocial.
+
+Going Social Deals is a small, independent affiliate site for Indian shoppers. We shortlist popular products from brands and sellers with a track record, keep only well-rated ones, and link each straight to its Amazon India page so readers can check today's price there. We do not claim to have tested products; descriptions are based on the brands' listings. Links are affiliate links (as an Amazon Associate we earn from qualifying purchases). We also publish plain-English buying guides and free tools that help shoppers judge whether a discount is real.
+
+## Key pages
+
+- [Home](https://goingsocial-deals.netlify.app/): What the site covers, how products are picked, and the Telegram channel.
+- [All picks](https://goingsocial-deals.netlify.app/picks.html): Every product we currently list, filterable by category.
+- [Devotional](https://goingsocial-deals.netlify.app/devotional.html): Lord Shiva paintings, car dashboard idols and Mahadev keychains.
+- [Home decor](https://goingsocial-deals.netlify.app/home-decor.html): Buddha showpieces, wall clocks, floating shelves and a moon lamp.
+- [Electronics](https://goingsocial-deals.netlify.app/electronics.html): boAt earbuds and neckbands, Noise smartwatches, Ambrane power banks, speakers and accessories.
+- [Home & kitchen](https://goingsocial-deals.netlify.app/home-kitchen.html): Kettles, mixer grinders, storage containers, tiffins and LED bulbs.
+- [Grooming](https://goingsocial-deals.netlify.app/grooming.html): Beard trimmers and hair dryers.
+- [Car](https://goingsocial-deals.netlify.app/car.html): Car dashboard idols of Shiva, Hanuman and Ganesha.
+
+## Guides and tools
+
+- [Shiva paintings for home](https://goingsocial-deals.netlify.app/guides/shiva-paintings-for-home.html): How to choose a Lord Shiva wall painting by size, frame and placement, with our shortlist and Mahadev gift ideas.
+- [Budget earbuds, smartwatches and power banks](https://goingsocial-deals.netlify.app/guides/budget-earbuds-smartwatches-power-banks.html): Which boAt, Noise and Ambrane product suits which use, and what to check before buying.
+- [Kitchen essentials for new homes](https://goingsocial-deals.netlify.app/guides/kitchen-essentials-for-new-homes.html): A first-month kitchen checklist (kettle, mixer, storage, tiffin, bulbs) from Pigeon, Prestige, CELLO, Milton and Wipro.
+- [How to spot fake discounts](https://goingsocial-deals.netlify.app/fake-discount-guide.html): Eight checks for inflated MRPs, fake sale prices, deal badges, variant pricing and bank-offer math in India.
+- [Bank offer calculator](https://goingsocial-deals.netlify.app/bank-offer-calculator.html): Enter a product price and your card's discount %, cap, cashback and EMI costs to see the real net price.
+
+## Optional
+
+- [Privacy policy](https://goingsocial-deals.netlify.app/privacy.html): How the site handles data and affiliate links.

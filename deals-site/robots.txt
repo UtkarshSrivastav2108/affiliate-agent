@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://goingsocial-deals.netlify.app/sitemap.xml

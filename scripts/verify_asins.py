@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""Check that each ASIN in a JSON list is a live amazon.in product page.
+
+Usage: python3 scripts/verify_asins.py candidates.json verified.json
+Reads a JSON array of {asin, title, ...}; writes only items whose product page
+loads and has a product title. Prints a short report. Polite: one request
+every ~2 seconds, no images or prices are fetched or stored.
+"""
+import html
+import json
+import re
+import sys
+import time
+import urllib.request
+
+RATINGS = {}  # asin -> (stars, review_count); used only for filtering, never displayed
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+
+
+def page_title(asin):
+    req = urllib.request.Request(f"https://www.amazon.in/dp/{asin}", headers={"User-Agent": UA, "Accept-Language": "en-IN,en;q=0.9"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            body = r.read(400_000).decode("utf-8", "ignore")
+    except Exception as e:  # 404, 503, timeouts
+        return None, str(e)[:60]
+    r = re.search(r'([0-5](?:\.[0-9])?) out of 5 stars', body)
+    n = re.search(r'id="acrCustomerReviewText"[^>]*>\s*\(?([\d,]+)', body)
+    RATINGS[asin] = (float(r.group(1)) if r else None, int(n.group(1).replace(",", "")) if n else None)
+    m = re.search(r'id="productTitle"[^>]*>\s*(.*?)\s*</span>', body, re.S)
+    if m:
+        return html.unescape(re.sub(r"\s+", " ", m.group(1))).strip(), "ok"
+    if "captcha" in body.lower():
+        return None, "captcha"
+    # Page exists (HTTP 200) but uses a layout without #productTitle: still a live listing.
+    t = re.search(r"<title>\s*(.*?)\s*</title>", body, re.S)
+    title = html.unescape(t.group(1)).replace("Amazon.in:", "").strip() if t else ""
+    if "page not found" in title.lower():
+        return None, "not found"
+    return (title or "(live page, title not parsed)"), "ok"
+
+
+def main(src, dst, min_rating=None):
+    items = json.load(open(src))
+    good, seen, pending, streak = [], set(), [], 0
+    for idx, it in enumerate(items):
+        if streak >= 3:  # Amazon is rate-limiting us: stop and keep the rest for later
+            pending.extend(items[idx:])
+            print(f"STOP  3 captchas in a row; {len(items) - idx} items saved for a later retry")
+            break
+        asin = (it.get("asin") or "").strip().upper()
+        if not re.fullmatch(r"[A-Z0-9]{10}", asin) or asin in seen:
+            print(f"skip  {asin or '?'}  invalid/duplicate")
+            continue
+        seen.add(asin)
+        title, status = page_title(asin)
+        if status == "captcha":
+            streak += 1
+            pending.append(it)
+            print(f"WAIT  {asin}  captcha, will retry later")
+            time.sleep(6)
+            continue
+        streak = 0
+        stars, reviews = RATINGS.get(asin, (None, None))
+        if title and min_rating is not None and (stars is None or stars < min_rating):
+            print(f"LOW   {asin}  rating={stars} reviews={reviews}  {title[:50]}")
+        elif title:
+            it["asin"] = asin
+            it["amazon_title"] = title[:160]
+            it["_stars"], it["_reviews"] = stars, reviews
+            good.append(it)
+            print(f"ok    {asin}  {stars}★ ({reviews})  {title[:60]}")
+        else:
+            print(f"FAIL  {asin}  {status}  ({it.get('title', '')[:50]})")
+        time.sleep(6)
+    json.dump(good, open(dst, "w"), indent=1, ensure_ascii=False)
+    if pending:
+        json.dump(pending, open(dst.replace(".json", "") + "-pending.json", "w"), indent=1, ensure_ascii=False)
+    print(f"\n{len(good)}/{len(items)} verified -> {dst}  |  pending retry: {len(pending)}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2], float(sys.argv[3]) if len(sys.argv) > 3 else None)

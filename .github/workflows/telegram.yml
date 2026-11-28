@@ -1,0 +1,43 @@
+name: Telegram posts
+
+# Every 3 hours, 08:00-23:00 IST (02:30-17:30 UTC), 2 products per run.
+on:
+  schedule:
+    - cron: "30 2-17/3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Post next products
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+          AMAZON_TRACKING_ID: ${{ secrets.AMAZON_TRACKING_ID }}
+        run: python3 scripts/telegram_post.py --count 2
+
+      # Runs even if a post failed, so items already sent are still recorded.
+      - name: Commit posted.json
+        if: always()
+        run: |
+          git add data/posted.json
+          if git diff --cached --quiet; then
+            echo "posted.json unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Record Telegram posts"
+          git pull --rebase
+          git push

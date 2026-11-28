@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""Post the next unposted products from data/products.json to the Telegram channel.
+
+Keeps track of what was already posted in data/posted.json, so each run posts
+only new items. Spaced out on purpose: posting 70 items at once would annoy
+subscribers and look like spam.
+
+Products are picked round-robin across categories (Shiva art, home decor,
+electronics, kitchen, ...) continuing from the category of the last post, so
+consecutive posts vary. Use --order file to post in products.json order.
+Credentials come from .env, or from environment variables (GitHub Actions).
+
+Run:  python3 scripts/telegram_post.py --count 3
+"""
+import argparse
+import json
+import os
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data" / "products.json"
+POSTED = ROOT / "data" / "posted.json"
+SITE = "https://goingsocial-deals.netlify.app"
+ICONS = {
+    "Shiva Paintings": "🔱", "Deity Paintings": "🖼️", "Car Dashboard Idols": "🚗",
+    "Keychains": "🔑", "Devotional": "📿", "Electronics": "🎧", "Home & Kitchen": "🍳",
+    "Personal Care": "🪒", "Car Accessories": "🛞", "Gifts & Decor": "🎁",
+    "Fashion": "👜", "Beauty": "💄", "Home Decor": "🪴",
+}
+# Category rotation for --order mix. Categories not listed rotate in after these.
+ROTATION = [
+    "Shiva Paintings", "Home Decor", "Electronics", "Home & Kitchen", "Car Dashboard Idols",
+    "Personal Care", "Deity Paintings", "Gifts & Decor", "Keychains", "Devotional",
+    "Car Accessories", "Fashion", "Beauty",
+]
+
+
+def env(key):
+    """Value from the project .env if present, else from the environment."""
+    path = ROOT / ".env"
+    if path.exists():
+        for line in path.read_text().splitlines():
+            if line.startswith(key + "="):
+                return line.split("=", 1)[1].strip()
+    if os.environ.get(key):
+        return os.environ[key]
+    raise SystemExit(f"{key} missing in .env and environment")
+
+
+def key(p):
+    return p.get("asin") or p.get("url")
+
+
+def pick_mixed(unposted, products, history, n):
+    """Next n products, one category at a time, continuing after the last posted category."""
+    by_cat = {}
+    for p in unposted:
+        by_cat.setdefault(p["category"], []).append(p)
+    order = ROTATION + [c for c in by_cat if c not in ROTATION]
+    cats = [c for c in order if c in by_cat]
+    cat_of = {key(p): p["category"] for p in products}
+    last = next((cat_of[k] for k in reversed(history) if k in cat_of), None)
+    if last in order:
+        start = next((i for i, c in enumerate(cats) if order.index(c) > order.index(last)), 0)
+        cats = cats[start:] + cats[:start]
+    picked = []
+    while len(picked) < n and any(by_cat.values()):
+        for c in cats:
+            if by_cat[c] and len(picked) < n:
+                picked.append(by_cat[c].pop(0))
+    return picked
+
+
+def link(p, tag):
+    if p.get("store", "amazon") == "amazon":
+        return f"https://www.amazon.in/dp/{p['asin']}?tag={urllib.parse.quote(tag)}"
+    return p["url"]
+
+
+def esc(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def message(p, tag):
+    store = {"amazon": "Amazon", "wishlink": "Amazon", "flipkart": "Flipkart", "meesho": "Meesho"}.get(p.get("store", "amazon"))
+    return (
+        f"{ICONS.get(p['category'], '🏷️')} <b>{esc(p['title'])}</b>\n\n"
+        f"{esc(p.get('blurb', ''))}\n\n"
+        f"🛒 <a href=\"{link(p, tag)}\">Check today's price on {store}</a>\n"
+        f"🗂 More picks: {SITE}/picks.html\n\n"
+        f"<i>#ad · affiliate link</i>"
+    )
+
+
+def send(token, chat, text):
+    data = urllib.parse.urlencode({
+        "chat_id": chat, "text": text, "parse_mode": "HTML",
+        "link_preview_options": json.dumps({"is_disabled": False, "prefer_large_media": True}),
+    }).encode()
+    with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30) as r:
+        return json.load(r)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--count", type=int, default=1)
+    ap.add_argument("--gap", type=float, default=3.0, help="seconds between posts in one run")
+    ap.add_argument("--order", choices=["mix", "file"], default="mix",
+                    help="mix: round-robin by category (default); file: products.json order")
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+
+    token, chat, tag = env("TELEGRAM_BOT_TOKEN"), env("TELEGRAM_CHANNEL"), env("AMAZON_TRACKING_ID")
+    products = json.loads(DATA.read_text())
+    history = json.loads(POSTED.read_text()) if POSTED.exists() else []  # oldest first
+    unposted = [p for p in products if key(p) not in set(history)]
+    if a.order == "mix":
+        queue = pick_mixed(unposted, products, history, a.count)
+    else:
+        queue = unposted[: a.count]
+    if not queue:
+        print("Nothing new to post.")
+        return
+    for i, p in enumerate(queue):
+        text = message(p, tag)
+        if a.dry_run:
+            print(text, "\n---")
+            continue
+        res = send(token, chat, text)
+        if not res.get("ok"):
+            raise SystemExit(f"Telegram error: {res.get('description')}")
+        history.append(key(p))
+        POSTED.write_text(json.dumps(history, indent=1) + "\n")
+        print(f"posted: {p['title'][:60]}")
+        if i < len(queue) - 1:
+            time.sleep(a.gap)
+
+
+if __name__ == "__main__":
+    main()
