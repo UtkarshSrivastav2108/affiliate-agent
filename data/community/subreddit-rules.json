@@ -1,0 +1,1101 @@
+{
+ "subreddits": {
+  "askreddit": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Read \"best purchase under $X\" threads for product themes. Never link.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "todayilearned": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "explainlikeimfive": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "nostupidquestions": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Trend-watching only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "lifeprotips": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Source ideas for the fake-discount guide. No links.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "youshouldknow": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research consumer-trap topics. No links.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "mildlyinteresting": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "damnthatsinteresting": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "outoftheloop": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "beamazed": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "pics": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "showerthoughts": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indiashopping": {
+   "tier": "1 (prov.)",
+   "rule_hint": "Unverified",
+   "approach": "Top candidate if it exists and is active. Answer first. Link a guide only if the rules allow, with disclosure.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "deals": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "buyitforlife": {
+   "tier": "3",
+   "rule_hint": "Unverified. Hint: mirror text says no referral or affiliate links in comments.",
+   "approach": "Use for \"durable kitchenware\" research. Answer Indian askers without a link.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "frugal": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research bank-offer and fake-MRP themes.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "shutupandtakemymoney": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Trend-spotting only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "helpmefind": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Answer India-located \"find this idol / art / brass item\" posts. Name the item type and search term. Link only if the rules allow.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "didntknowiwantedthat": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "No answer format.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "gifts": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research gift framing. Answer Indian askers without a link.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "giftideas": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Same as r/gifts.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "anticonsumption": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified. Hint: a mirror thread title reads \"why we don't allow brand recommendations\" (Jul 2024).",
+   "approach": "Never promote here.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "frugalmalefashion": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Not our category or geography.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "gamedeals": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "gadgets": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Trends only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "technology": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "buildapc": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Out of scope.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indiangaming": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Watch for India price-trap complaints that suit the fake-discount guide.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "gadgetsindia": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Answer questions about smartwatches, power banks and audio over ₹3k. Skip budget-earbud threads.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indiatech": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Answer buying questions without a link by default. The bank-offer calculator fits \"card offer\" threads if the rules allow.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "headphones": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "budgetaudiophile": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "earbuds": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "smartwatch": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "android": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "smarthome": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indianhomedecor": {
+   "tier": "1 (prov.)",
+   "rule_hint": "Unverified",
+   "approach": "Best-fit community if active. Give placement, size and material advice first. A guide link only where allowed.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "homedecorindia": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Confirm it exists. Same approach as row 37.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "designmyroom": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Answer Indian posters only, with layout and sizing advice. No link unless allowed and useful.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "homedecorating": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 39.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "interiordecorating": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 39.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "budgetdecor": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 39. Small, so check activity.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "interiordesign": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research visual trends.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "homeimprovement": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "organization": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research storage themes for home-kitchen.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "cooking": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research cookware questions. Answer Indian askers without a link.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indianfood": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Answer tool questions (\"which pressure cooker\") without a link. Mine questions for the kitchen guide.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "cookware": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only (global stores).",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "castiron": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research seasoning and care for the kitchen guide.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "airfryer": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research capacity and basket-vs-oven questions (see thread T1).",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "cleaningtips": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research brass and idol cleaning questions (devotional care content).",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "declutter": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Anti-buying context.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "ikea": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Brand-specific.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "malelivingspace": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research décor for first apartments.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "amateurroomporn": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Photo-only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "cozyplaces": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Photo-only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "houseplants": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Irrelevant.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "apartmentliving": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "kitchens": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research chimney and hob layouts.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "carsindia": {
+   "tier": "1 (prov.)",
+   "rule_hint": "Unverified",
+   "approach": "Answer accessory questions (dashcam, inflator, seat covers, cleaning). Use the specs Team-BHP owners care about (capacitor dashcam, Starvis 2). Link only if allowed.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indianbikes": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research. Answer inflator questions without a link.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "autodetailing": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Answer India-located posters (pH-neutral shampoo, microfibre). A link only if allowed. Otherwise research.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "dashcam": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Answer Indian posters on capacitor vs battery for Indian heat.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "cars": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Trends only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "mechanicadvice": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Out of scope.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "cartalk": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Trends only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "whatcarshouldibuy": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "We do not sell cars.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "chatgpt": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Trends only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "saas": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research later for SaaS CPA programmes.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "productivity": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "entrepreneur": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Read; no promotion.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "sideproject": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "One possible \"built a free bank-offer calculator\" post, with no affiliate links on the shared page. Only if the rules allow.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null,
+   "note": "not a product-question community (only a possible one-off calculator post, by hand)"
+  },
+  "aiart": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Share art only, not products.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "stablediffusion": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research tooling.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "midjourney": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "startups": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Read only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "juststart": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Learn SEO and affiliate tactics. Never promote.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "affiliatemarketing": {
+   "tier": "3",
+   "rule_hint": "Unverified. A third-party guide says affiliate links are banned there.",
+   "approach": "Learn only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "seo": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Learn only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "instagrammarketing": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Learn only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indiehackers": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Read only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "startupindia": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Read only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "newtubers": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Not our channel.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "creditcardsindia": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Learn which sale-time card offers confuse people, and improve the calculator. No affiliate links. Only share the calculator (no affiliate links on it) if the rules allow.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "personalfinanceindia": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Read only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indiainvestments": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Off-topic.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indianstreetbets": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Off-topic.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "personalfinance": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Off-topic.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "hinduism": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Answer \"which murti / where to place / material\" questions from tradition. Default is no link. Never pitch.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null,
+   "answer_only": true,
+   "note": "research: religious community; answer from tradition, never pitch or link"
+  },
+  "hindu": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Same as r/hinduism.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null,
+   "answer_only": true,
+   "note": "research: religious community; answer from tradition, never pitch or link"
+  },
+  "shaivism": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Answer about forms of Shiva in art and lingam material. No link by default.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null,
+   "answer_only": true,
+   "note": "research: religious community; answer from tradition, never pitch or link"
+  },
+  "vedanta": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Read only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "advaitavedanta": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Read only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "krishna": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research art preferences.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "bhagavadgita": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Read only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "iskcon": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Read only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indianart": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Share original art only, never product links.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "astrology": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Don't attach products to astrological claims.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "meditation": {
+   "tier": "Excluded",
+   "rule_hint": "Unverified",
+   "approach": "Not a buying context.",
+   "source": "research/reddit-community-database.md",
+   "excluded": true,
+   "fetched_at": null,
+   "flags": null
+  },
+  "india": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Trends (sale-season complaints, fake discounts).",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indiaspeaks": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Trends only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indiasocial": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Trends only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "askindia": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Answer buying questions without a link.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "bangalore": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Answer local-shopping questions with local tips, no link.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "mumbai": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 104.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "delhi": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 104.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "pune": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 104.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "hyderabad": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 104.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "chennai": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 104.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "kolkata": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 104.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "gurgaon": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 104.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "noida": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Same as row 104.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "kerala": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research mural-art interest.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indianskincareaddicts": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Answer men's grooming questions only where the rules allow. No link by default.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indianmakeupaddicts": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research for a possible beauty page (6.4%).",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "indianfashionaddicts": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "nri": {
+   "tier": "2",
+   "rule_hint": "Unverified",
+   "approach": "Answer \"gift for parents in India / Diwali / puja items to send home\" questions. A link only if allowed.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "abcdesis": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research diaspora décor interest.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "malegrooming": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "wicked_edge": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  },
+  "beards": {
+   "tier": "3",
+   "rule_hint": "Unverified",
+   "approach": "Research only.",
+   "source": "research/reddit-community-database.md",
+   "excluded": null,
+   "fetched_at": null,
+   "flags": null
+  }
+ },
+ "_about": "Per-subreddit rules registry. rules/flags/fetched_at come from the official API (/r/{sub}/about/rules). override: allows|forbids|silent set by the owner after reading the rules (wins). answer_only: never mention products. Seed rows from research/reddit-community-database.md are UNVERIFIED until fetched."
+}

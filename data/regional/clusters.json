@@ -1,0 +1,119 @@
+{
+ "_about": "Tier 2/3 regional TEST MARKETS for Instagram/Facebook. Cities are labels for UTM campaigns and optional ad-draft locations only; organic posts cannot be guaranteed to reach a city. Cities as given by the owner (29 Nov 2026).",
+ "label": "test markets",
+ "clusters": [
+  {
+   "id": "north",
+   "name": "North",
+   "cities": [
+    "Lucknow",
+    "Kanpur",
+    "Varanasi",
+    "Prayagraj",
+    "Agra",
+    "Jaipur",
+    "Ajmer",
+    "Dehradun",
+    "Meerut",
+    "Gorakhpur"
+   ],
+   "languages": [
+    "hinglish",
+    "hi",
+    "en"
+   ]
+  },
+  {
+   "id": "central",
+   "name": "Central",
+   "cities": [
+    "Indore",
+    "Bhopal",
+    "Ujjain",
+    "Jabalpur",
+    "Gwalior",
+    "Raipur"
+   ],
+   "languages": [
+    "hinglish",
+    "hi",
+    "en"
+   ]
+  },
+  {
+   "id": "east",
+   "name": "East",
+   "cities": [
+    "Patna",
+    "Ranchi",
+    "Dhanbad",
+    "Bhubaneswar",
+    "Cuttack",
+    "Siliguri",
+    "Guwahati"
+   ],
+   "languages": [
+    "hinglish",
+    "hi",
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "south-west",
+   "name": "South-West",
+   "cities": [
+    "Coimbatore",
+    "Vijayawada",
+    "Mysuru",
+    "Nagpur",
+    "Surat",
+    "Nashik",
+    "Vadodara"
+   ],
+   "languages": [
+    "hinglish",
+    "en",
+    "mr",
+    "gu",
+    "kn",
+    "ta",
+    "te"
+   ]
+  }
+ ],
+ "languages": {
+  "always": [
+   "hinglish",
+   "hi",
+   "en"
+  ],
+  "extra": [
+   "bn",
+   "mr",
+   "gu",
+   "ta",
+   "te",
+   "kn"
+  ],
+  "extra_enabled": false,
+  "extra_note": "Extra languages are natural copy (not literal translation) and stay marked needs_native_qa until a native speaker reviews them or the cluster performs."
+ },
+ "categories": [
+  "under-299",
+  "kitchen-home",
+  "everyday-gadgets",
+  "home-organization",
+  "pooja-room",
+  "gifts",
+  "festival",
+  "price-drops"
+ ],
+ "cooldown_days": 7,
+ "ads": {
+  "objective": "OUTCOME_TRAFFIC",
+  "radius_km": 25,
+  "budget_inr": null,
+  "status": "DRAFT_ONLY"
+ }
+}

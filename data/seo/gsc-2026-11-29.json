@@ -1,0 +1,5 @@
+{
+ "date": "2026-11-29",
+ "status": "NOT_CONFIGURED",
+ "reason": "missing GSC_REFRESH_TOKEN, GSC_SITE_URL"
+}

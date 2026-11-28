@@ -1,0 +1,9 @@
+{
+ "schedule": "weekly",
+ "weekday": 6,
+ "items_per_issue": 6,
+ "max_per_category": 2,
+ "dedupe_days": 28,
+ "category_lists": {},
+ "category_issues": false
+}

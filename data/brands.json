@@ -1,0 +1,7 @@
+{
+ "_note": "Brands shown on product cards and used as a filter. A brand is shown only when the product title starts with one of these names (case-insensitive) or the product has an override here. Never guess: unknown -> no brand. overrides: {ASIN: \"Brand\"} or {ASIN: \"\"} to hide.",
+ "known": ["Noise", "Ambrane", "Portronics", "ZEBRONICS", "boAt", "Pigeon", "Prestige", "Wipro", "CELLO", "MILTON",
+           "Philips", "Xiaomi", "Nova", "Havells", "ESPLANADE", "SAF", "Tamatina", "Sikhash", "Global Grabbers",
+           "URBAN INSPIRATIONS", "Sehaz Artworks", "VM DECOR", "Awestuffs", "Shoppersduniya"],
+ "overrides": {}
+}

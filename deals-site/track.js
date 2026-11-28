@@ -1,11 +1,31 @@
-/* Going Social Deals: outbound affiliate click events.
- * Sends an "outbound" event (store, product id, category, page, source) to Umami if its
- * script is on the page (configured via ANALYTICS_UMAMI_WEBSITE_ID at build time).
- * Without Umami this file does nothing. No cookies, no personal data.
+/* Going Social Deals: privacy-friendly events.
+ * window.gsTrack(name, data) sends a named event to Umami if its script is on the page (configured via
+ * ANALYTICS_UMAMI_WEBSITE_ID at build time). Without Umami nothing is sent. No cookies, no personal data:
+ * only event names, page paths, store/product ids, categories, offer ids and the traffic source.
+ *
+ * Events (exactly one event per store click: affiliate_outbound_clicked, sent here; site.js never sends it):
+ *   affiliate_outbound_clicked  any click to a store/affiliate host (store, product, category, placement, source;
+ *                               alias: "outbound", the name used before 29 Nov 2026). A click is not a purchase:
+ *                               the store's own affiliate reports are the source of truth for orders.
+ *   search_used, search_result_clicked, filter_applied, sort_changed, product_card_clicked, product_detail_viewed,
+ *   wishlist_added, collection_clicked, theme_toggle            (site.js; counts and ids only, never search text)
+ *   newsletter_signup_submit, push_optin_shown / _dismissed / _subscribed   (only when those features are configured)
+ *   telegram_cta_impression     sticky Telegram bar shown            (cta.js)
+ *   telegram_cta_click          "Join Telegram" in the bar tapped     (cta.js)
+ *   telegram_cta_dismiss        bar dismissed for the session         (cta.js)
+ *   under299_product_click      "View Deal" on /under-299.html        (data-track attributes)
+ *   under299_share              share button used (method: web-share | copy)
+ *   bank_offer_calculator_use   calculator used (tool, store, amount band; never the exact amount)
+ *   bank_offer_affiliate_click  card-offer affiliate link tapped (offer id, bank)
  */
 (function () {
   var STORES = { "amazon.in": "amazon", "wishlink.com": "wishlink", "ekaro.in": "earnkaro", "fktr.in": "earnkaro", "myntr.it": "earnkaro", "linkredirect.in": "earnkaro",
     "linksredirect.com": "cuelinks", "flipkart.com": "flipkart", "meesho.com": "meesho" };
+  var ALLOWED = { affiliate_outbound_clicked: 1, telegram_cta_impression: 1, telegram_cta_click: 1, telegram_cta_dismiss: 1,
+    under299_product_click: 1, under299_share: 1, bank_offer_calculator_use: 1, bank_offer_affiliate_click: 1,
+    search_used: 1, search_result_clicked: 1, filter_applied: 1, sort_changed: 1, product_card_clicked: 1,
+    product_detail_viewed: 1, wishlist_added: 1, collection_clicked: 1, theme_toggle: 1,
+    newsletter_signup_submit: 1, push_optin_shown: 1, push_optin_dismissed: 1, push_optin_subscribed: 1 };
   function storeOf(host) {
     for (var k in STORES) { if (host === k || host.slice(-k.length - 1) === "." + k) return STORES[k]; }
     return null;
@@ -19,21 +39,42 @@
     } catch (e) { return "unknown"; }
   }
   var src = source();
+  function clean(data) {
+    var out = { page: location.pathname, source: src };
+    for (var k in data || {}) {
+      var v = data[k];
+      if (typeof v === "number" || typeof v === "boolean") out[k] = v;
+      else if (v != null) out[k] = String(v).slice(0, 60);
+    }
+    return out;
+  }
+  window.gsTrack = function (name, data) {
+    if (!ALLOWED[name]) return;
+    if (window.umami && typeof window.umami.track === "function") {
+      try { window.umami.track(name, clean(data)); } catch (e) {}
+    }
+  };
   document.addEventListener("click", function (ev) {
     var a = ev.target.closest ? ev.target.closest("a[href]") : null;
     if (!a) return;
+    var named = a.getAttribute("data-track");
+    if (named === "under299_product_click") {
+      window.gsTrack(named, { product: a.getAttribute("data-product"), retailer: a.getAttribute("data-retailer"),
+        category: a.getAttribute("data-category") });
+    }
+    if (a.hasAttribute("data-offer")) {
+      window.gsTrack("bank_offer_affiliate_click", { offer: a.getAttribute("data-offer"), bank: a.getAttribute("data-bank") });
+    }
     var url;
     try { url = new URL(a.href); } catch (e) { return; }
     var store = storeOf(url.hostname);
     if (!store) return;
     var m = url.pathname.match(/\/dp\/([A-Z0-9]{10})/);
-    var card = a.closest("article, section[data-cat]");
-    var cat = card ? (card.getAttribute("data-cat") ||
-      ((card.querySelector(".tag, .pick-top span:last-child") || {}).textContent || "")) : "";
-    var data = { store: store, product: m ? m[1] : url.pathname.slice(0, 60),
-      category: cat.trim().slice(0, 40), page: location.pathname, source: src };
-    if (window.umami && typeof window.umami.track === "function") {
-      try { window.umami.track("outbound", data); } catch (e) {}
-    }
+    var card = a.closest("article, section[data-cat], .pd");
+    var cat = card ? (card.getAttribute("data-category") || card.getAttribute("data-cat") ||
+      ((card.querySelector(".tag, .pick-top span:last-child") || {}).textContent || "")) : (document.body.getAttribute("data-category") || "");
+    var place = a.closest("[data-placement]");
+    window.gsTrack("affiliate_outbound_clicked", { store: store, product: m ? m[1] : url.pathname.slice(0, 60), category: cat.trim().slice(0, 40),
+      placement: place ? place.getAttribute("data-placement") : (document.body.getAttribute("data-product") ? "detail" : ""), alias: "outbound" });
   }, true);
 })();

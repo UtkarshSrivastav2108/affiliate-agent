@@ -18,7 +18,7 @@
     <string>site</string>
     <string>scripts/daily_run.py</string>
     <string>--only</string>
-    <string>content,build,deploy</string>
+    <string>content,revenue_prep,growth_content,build,deploy,growth_publish,newsletter_push,community,telegram_growth,seo_report,revenue_report</string>
   </array>
   <key>StartCalendarInterval</key>
   <array>

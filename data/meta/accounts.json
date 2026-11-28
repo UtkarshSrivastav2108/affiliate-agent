@@ -1,0 +1,8 @@
+{
+ "_about": "Which products go to which Meta account. Instagram = @formless.realm_ (owner's devotional-art account, chosen 29 Nov 2026): only devotional/decor/gift products, to keep its audience. Facebook Page = Going Social Deals: all verified products.",
+ "instagram": {
+  "handle": "formless.realm_",
+  "allowed_categories": ["Shiva Paintings", "Deity Paintings", "Car Dashboard Idols", "Devotional", "Keychains", "Home Decor", "Gifts & Decor"]
+ },
+ "facebook": {"page": "Going Social Deals", "allowed_categories": null}
+}

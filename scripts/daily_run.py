@@ -30,6 +30,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -53,9 +54,11 @@ VERIFY_BATCH = int(os.environ.get("VERIFY_BATCH", "50"))  # ~6 s each; Amazon ra
 
 # Expected commission by category (research/affiliate-market-2026.md, Amazon India fee schedule
 # checked Nov 2026; devotional assumed "All other" 5%, LOW confidence). Used only for scoring.
-COMMISSION = {"Shiva Paintings": 5.0, "Deity Paintings": 5.0, "Car Dashboard Idols": 5.0, "Keychains": 5.0,
-              "Devotional": 5.0, "Home Decor": 3.61, "Gifts & Decor": 3.61, "Home & Kitchen": 3.2,
-              "Car Accessories": 3.78, "Fashion": 5.63, "Beauty": 6.4, "Personal Care": 5.0, "Electronics": 2.24}
+# Amazon.in Associates fee schedule, TABLE 1 (Nov 2026), verified 29 Nov 2026 — see data/revenue/fee-schedule.json
+# for the source URL and which mappings are uncertain (paintings/idols/devotional -> "Home" 3.61%, keychains -> bags 5.63%).
+COMMISSION = {"Shiva Paintings": 3.61, "Deity Paintings": 3.61, "Car Dashboard Idols": 3.61, "Keychains": 5.63,
+              "Devotional": 3.61, "Home Decor": 3.61, "Gifts & Decor": 3.61, "Home & Kitchen": 3.2,
+              "Car Accessories": 3.78, "Fashion": 5.63, "Beauty": 6.4, "Personal Care": 3.78, "Electronics": 2.24}
 # Audience fit with our strongest traffic (Formless Realm devotional audience, home decor demand).
 AUDIENCE = {"Shiva Paintings": 1.0, "Deity Paintings": 0.9, "Car Dashboard Idols": 0.9, "Keychains": 0.8,
             "Devotional": 0.9, "Home Decor": 0.8, "Gifts & Decor": 0.7, "Home & Kitchen": 0.6,
@@ -249,7 +252,12 @@ def step_build(state, ctx):
     ctx["checks_ok"] = out.strip().endswith("OK")
     if not ctx["checks_ok"]:
         raise RuntimeError("site checks failed; deploy blocked:\n" + out[-800:])
-    return "build + checks OK"
+    # Pre-deploy gate: full test suite, feed, JSON-LD, affiliate tags (scripts/predeploy_gate.py).
+    gate = run([PY, "scripts/predeploy_gate.py"], check=False)
+    if "DEPLOY BLOCKED" in gate:
+        ctx["checks_ok"] = False
+        raise RuntimeError("pre-deploy gate failed; deploy blocked:\n" + gate[-800:])
+    return "build + checks + pre-deploy gate OK"
 
 
 def step_deploy(state, ctx):
@@ -350,7 +358,8 @@ def step_report(state, ctx, results):
     errors = [k for k, v in results.items() if str(v).startswith("ERROR")]
     notify(state, f"Going Social {TODAY}: +{ctx.get('products_added', 0)} products, "
                   f"{len(products)} live, deploy {'yes' if ctx.get('deployed') else 'no'}"
-                  + (f", errors: {', '.join(errors)}" if errors else ", no errors") + f". Report: reports/daily/{TODAY}.md")
+                  + (f", errors: {', '.join(errors)}" if errors else ", no errors") + f". Report: reports/daily/{TODAY}.md"
+                  + (f". {ctx['community_pending']}" if ctx.get("community_pending") else ""))
     return str(path.relative_to(ROOT))
 
 
@@ -399,8 +408,129 @@ def step_pool(state, ctx):
     return tail[0].split("] ", 1)[-1]
 
 
-STEPS = ["catalog", "trending", "merge", "verify", "pool", "research", "content", "social", "build", "deploy", "feed_check",
-         "telegram_queue", "shorts_review", "backup", "summary"]
+def step_community(state, ctx):
+    """Reddit/Quora community module (docs/community-module.md): discover -> draft -> auto-publish only to the
+    owner's own subreddit (needs COMMUNITY_AUTO_PUBLISH=1 + REDDIT_AUTO_POST=1 + Reddit API) -> daily report.
+    Third-party Reddit needs per-item `community_review.py approve`; Quora is manual. Switch: ENABLE_COMMUNITY=1."""
+    if env("ENABLE_COMMUNITY") != "1":
+        return "skipped (ENABLE_COMMUNITY is off)"
+    extra = ["--dry-run", "--no-agent"] if "--dry-run" in sys.argv else []
+    notes = []
+    for cmd in (["scripts/community_discover.py", *extra], ["scripts/community_draft.py", *extra],
+                ["scripts/community_publish.py", "report" if extra else "auto"]):
+        out = run([PY, *cmd], timeout=2400, check=False)
+        tail = [l for l in out.strip().splitlines() if "[community]" in l][-1:] or ["no output"]
+        notes.append(tail[0].split("] ", 1)[-1][:160])
+    try:  # owner notification: ready-draft count + top 3 (sent with the daily report notify; no action required)
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import community_publish
+        waiting = community_publish.pending()
+        if waiting:
+            ctx["community_pending"] = f"{len(waiting)} community drafts ready, no action needed (top: " + "; ".join(
+                f"{i['id']} {i['platform']} {i['title'][:40]}" for i in waiting[:3]) + ")"
+            notes.append(ctx["community_pending"])
+    except Exception as e:
+        notes.append(f"pending count unavailable: {str(e)[:80]}")
+    return " | ".join(notes)
+
+
+def step_telegram_growth(state, ctx):
+    """Telegram growth (docs/telegram-growth.md): discover public deal channels (isolated web-only agent),
+    qualify via Bot API (read-only), email outreach only where publicly invited (ENABLE_TELEGRAM_OUTREACH=1),
+    report to the owner's private chat. Promo posts run at slots from the telegram-post job, not here.
+    Switch: ENABLE_TELEGRAM_GROWTH=1."""
+    if env("ENABLE_TELEGRAM_GROWTH") != "1":
+        return "skipped (ENABLE_TELEGRAM_GROWTH is off)"
+    cmd = [PY, "scripts/telegram_growth.py", "daily"] + (["--dry-run"] if "--dry-run" in sys.argv else [])
+    out = run(cmd, timeout=2400, check=False)
+    tail = [l for l in out.strip().splitlines() if "[telegram-growth]" in l][-1:] or ["no output"]
+    return tail[0].split("] ", 1)[-1][:300]
+
+
+def step_revenue_prep(state, ctx):
+    """Import any Associates report downloads (data/revenue/imports/) and refresh the 10 focus products
+    (data/revenue/focus-<date>.json; daily_pool boosts them)."""
+    a = run([PY, "scripts/associates_import.py"], check=False)
+    b = run([PY, "scripts/focus_products.py"], check=False)
+    return ((a.strip().splitlines() or ["import: no output"])[-1][:140] + " | "
+            + (b.strip().splitlines() or ["focus: no output"])[-1][:140])
+
+
+def step_revenue_report(state, ctx):
+    """Revenue model + daily revenue report (reports/revenue/<date>.md): actual vs estimate clearly labelled."""
+    run([PY, "scripts/revenue_model.py"], check=False)
+    out = run([PY, "scripts/revenue_daily_report.py"], check=False)
+    return (out.strip().splitlines() or ["revenue report written"])[-1][:300]
+
+
+def step_growth_content(state, ctx):
+    """Content engine (docs/growth/): one verified product -> Telegram/Pinterest/Reel/FB/WhatsApp/newsletter bundle,
+    regional IG/FB calendar, WhatsApp-ready Channel text. Media for Meta + the IndexNow key file are copied into
+    deals-site so the next build/deploy serves them. Local files only; publishing happens in growth_publish."""
+    dry = "--dry-run" in sys.argv
+    out = run([PY, "scripts/content_engine.py", "--limit", "10", "--regional", *(["--dry-run"] if dry else [])], check=False)
+    if not dry:
+        run([PY, "scripts/whatsapp_messages.py"], check=False)
+        key = next((p for p in (DATA / "indexnow").glob("*.txt")), None)
+        if key and not (ROOT / "deals-site" / key.name).exists():
+            shutil.copy(key, ROOT / "deals-site" / key.name)
+        if env("ENABLE_META") == "1":
+            run([PY, "scripts/meta_publish.py", "prepare-media"], check=False)
+            src, dst = DATA / "meta" / "media", ROOT / "deals-site" / "media"
+            if src.exists():
+                shutil.copytree(src, dst, dirs_exist_ok=True)
+    return (out.strip().splitlines() or ["content engine: no output"])[-1][:300]
+
+
+def step_growth_publish(state, ctx):
+    """After deploy: IndexNow (ENABLE_INDEXNOW), Meta calendar publishing (ENABLE_META + META_PUBLISH),
+    weekly influencer discovery on Mondays (ENABLE_INFLUENCER_DISCOVERY). Each script enforces its own switch."""
+    dry = ["--dry-run"] if "--dry-run" in sys.argv else []
+    notes = []
+    for cmd in ([PY, "scripts/indexnow.py", "submit", *dry], [PY, "scripts/meta_publish.py", "publish", "--source", "calendar", *dry]):
+        out = run(cmd, check=False)
+        notes.append((out.strip().splitlines() or ["no output"])[-1][:140])
+    if dt.date.today().weekday() == 0 and env("ENABLE_INFLUENCER_DISCOVERY") == "1" and not dry:
+        out = run([PY, "scripts/influencer_discovery.py"], timeout=2400, check=False)
+        notes.append((out.strip().splitlines() or ["influencers: no output"])[-1][:140])
+    return " | ".join(notes)
+
+
+def step_growth_insights(state, ctx):
+    """22:30: Meta insights + regional performance report (only when Meta is connected)."""
+    if env("ENABLE_META") != "1":
+        return "skipped (ENABLE_META is off)"
+    run([PY, "scripts/meta_publish.py", "insights"], check=False)
+    out = run([PY, "scripts/meta_publish.py", "report"], check=False)
+    return (out.strip().splitlines() or ["meta report written"])[-1][:300]
+
+
+def step_newsletter_push(state, ctx):
+    """Newsletter (Brevo, weekly by default) + web push (OneSignal, max 1/day). Each script is gated by its own
+    switches (ENABLE_NEWSLETTER/NEWSLETTER_SEND, ENABLE_PUSH/PUSH_SEND) and reports NOT_CONFIGURED without keys."""
+    dry = ["--dry-run"] if "--dry-run" in sys.argv else []
+    a = run([PY, "scripts/newsletter.py", *dry], check=False)
+    b = run([PY, "scripts/push_notify.py", *dry], check=False)
+    if not dry:
+        run([PY, "scripts/newsletter.py", "--report"], check=False)
+    return ((a.strip().splitlines() or ["newsletter: no output"])[-1][:150] + " | "
+            + (b.strip().splitlines() or ["push: no output"])[-1][:150])
+
+
+def step_seo_report(state, ctx):
+    """Daily SEO + affiliate performance report (docs/seo/): every metric tagged actual|estimate|unavailable."""
+    out = run([PY, "scripts/seo_daily_report.py"], check=False)
+    return (out.strip().splitlines() or ["seo report written"])[-1][:300]
+
+
+def step_health(state, ctx):
+    """Scheduler health (docs/operations.md): job runs, failures, missed slots; alerts the owner once per issue."""
+    run([PY, "scripts/health_check.py", "--alert", "--quiet"], check=False)
+    return f"health check written (reports/health-{TODAY}.md)"
+
+
+STEPS = ["catalog", "trending", "merge", "verify", "pool", "research", "content", "social", "revenue_prep", "growth_content", "build", "deploy", "growth_publish", "feed_check",
+         "telegram_queue", "newsletter_push", "shorts_review", "community", "telegram_growth", "seo_report", "revenue_report", "growth_insights", "backup", "health", "summary"]
 AGENT_STEPS = {"research", "content", "social"}
 
 
@@ -436,7 +566,7 @@ def main():
             if name == "backup" and env("AUTO_COMMIT") != "1":
                 results[name] = "skipped (AUTO_COMMIT is off; changes stay local)"
                 continue
-            if a.dry_run and name in {"deploy", "backup", "verify", "shorts_review"}:
+            if a.dry_run and name in {"deploy", "backup", "verify", "shorts_review", "health", "trending"}:
                 results[name] = "skipped (dry run)"
                 continue
             for attempt in (1, 2):

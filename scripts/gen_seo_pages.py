@@ -6,17 +6,20 @@ from pathlib import Path
 ROOT = Path("/Users/utkarshsrivastav/GoingSocial/affiliate-agent")
 SITE = ROOT / "deals-site"
 BASE = "https://goingsocial-deals.netlify.app"
-TAG = "formlessrealm-21"
+TAG = "formlessrealm-21"  # fallback; the web tracking ID wins when configured (see below)
 UPDATED_ISO = "2026-11-29"
 UPDATED_TXT = "29 Nov 2026"
 
 PRODUCTS = {p["asin"]: p for p in json.load(open(ROOT / "data/products.json"))}
 E = html.escape
+sys.path.insert(0, str(ROOT / "scripts"))
+import product_images  # noqa: E402  (same image resolver as build_site product cards)
 
 def link(asin):
     p = PRODUCTS[asin]
     assert p["store"] == "amazon", asin
-    return f"https://www.amazon.in/dp/{asin}?tag={TAG}"
+    import gs_common as _gs  # website channel tracking ID (AMAZON_TAG_WEB), else the main Store ID
+    return f"https://www.amazon.in/dp/{asin}?tag={_gs.amazon_tag('web') or TAG}"
 
 TG_SVG = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg>')
 
@@ -264,7 +267,11 @@ def cards(heading, items, hid, rows):
     out = [f'  <h2 id="{hid}">{heading}</h2>', '  <div class="grid">']
     for asin, tag, text in items:
         assert asin in PRODUCTS, asin
+        img = product_images.resolve(PRODUCTS[asin], write=False)[0]
+        if not img:
+            continue  # no valid image: card not shown (reports/missing-images.md)
         out.append(f"""    <article class="card" id="p-{asin}">
+      {product_images.media_html(img, names[asin])}
       <span class="tag">{E(tag)}</span>
       <h3>{E(names[asin])}</h3>
       <p>{text}</p>
@@ -454,7 +461,7 @@ fd_body = """  <div class="prose narrow">
   </div>
 
   """ + faq_html(fd_faqs)
-fd_title = "How to spot fake discounts and inflated MRPs in India | Going Social Deals"
+fd_title = "How to spot fake discounts & inflated MRPs in India"
 fd_desc = "A practical checklist for Indian shoppers: spot inflated MRPs, fake sale discounts, misleading deal badges, variant tricks and bank-offer traps before you pay."
 fd_page = page("fake-discount-guide.html", fd_title, fd_desc, "Spot fake discounts",
     'How to spot a <span class="grad-text">fake discount</span>',
@@ -659,7 +666,7 @@ calc_js = r"""<script>
   calc();
 })();
 </script>"""
-calc_title = "Bank offer calculator: real price after card discount & EMI | Going Social Deals"
+calc_title = "Bank offer calculator: real price after card discounts"
 calc_desc = "Free calculator for Indian shoppers. Enter the price, your card's instant discount %, cap, cashback and EMI costs to see the net price you actually pay."
 calc_page = page("bank-offer-calculator.html", calc_title, calc_desc, "Bank offer calculator",
     'Bank offer <span class="grad-text">calculator</span>',
@@ -708,7 +715,7 @@ outputs = {
     "fake-discount-guide.html": fd_page,
     "guides/shiva-paintings-for-home.html": guide(
         "guides/shiva-paintings-for-home.html",
-        "Shiva paintings for home: framed, unframed & large canvas picks | Going Social Deals",
+        "Shiva paintings for home: how to choose size and frame",
         "How to choose a Lord Shiva wall painting for your home or pooja room by size, frame and placement, plus our shortlist of Mahadev canvases, idols and keychains.",
         "Shiva paintings for home",
         'Shiva paintings for your <span class="grad-text">home</span>',
@@ -716,7 +723,7 @@ outputs = {
         shiva_intro, shiva_rows, shiva_choose, shiva_cards, shiva_faqs, shiva_after),
     "guides/budget-earbuds-smartwatches-power-banks.html": guide(
         "guides/budget-earbuds-smartwatches-power-banks.html",
-        "Budget earbuds, smartwatches & power banks: boAt, Noise, Ambrane | Going Social Deals",
+        "Budget earbuds, smartwatches & power banks (boAt, Noise)",
         "Which boAt earbuds or neckband, Noise calling smartwatch and Ambrane 10000mAh power bank suits you, with what to check before buying. Prices live on Amazon India.",
         "Earbuds, smartwatches & power banks",
         'Budget <span class="grad-text">earbuds</span>, smartwatches &amp; power banks',
@@ -724,7 +731,7 @@ outputs = {
         elec_intro, elec_rows, elec_choose, elec_cards, elec_faqs, elec_after),
     "guides/kitchen-essentials-for-new-homes.html": guide(
         "guides/kitchen-essentials-for-new-homes.html",
-        "Kitchen essentials for a new home in India: first-month checklist | Going Social Deals",
+        "Kitchen essentials for a new home: first-month checklist",
         "Setting up a new kitchen? A short checklist of Pigeon, Prestige, CELLO, Milton and Wipro essentials we list from Amazon India, with what each is best for.",
         "Kitchen essentials for new homes",
         'Kitchen essentials for a <span class="grad-text">new home</span>',

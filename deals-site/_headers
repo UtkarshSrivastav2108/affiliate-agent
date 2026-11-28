@@ -1,0 +1,11 @@
+# Netlify response headers (static). Design-system assets are referenced with ?v=<content hash>, so they can be
+# cached for a year; the search index and pages stay fresh.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/img/*
+  Cache-Control: public, max-age=604800
+/search-index.json
+  Cache-Control: public, max-age=300
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

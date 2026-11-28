@@ -1,0 +1,90 @@
+# Operations: scheduled jobs, health checks, alerts, deploy gate
+
+Everything runs from macOS **launchd** on this Mac (Claude Code and Terminal can be closed). Installed
+plists live in `~/Library/LaunchAgents/com.goingsocial.*.plist` (copies in `ops/`). Times are IST.
+
+| Job | Schedule | What it does | Log |
+|---|---|---|---|
+| telegram-post | 08:00 11:00 14:00 17:00 20:00 23:00 | `scripts/run_scheduled_post.sh`: 2 posts to @goingsocial from today's pool, then Telegram-growth promo slots (only if `ENABLE_TELEGRAM_PROMOTION=1`) | `logs/telegram-post.log` |
+| discovery | 08:30 | `daily_run.py --only catalog,trending,merge,verify,pool`: trending discovery (`ENABLE_TRENDING`), Amazon verification, daily pool | `logs/job-discovery.log`, `logs/daily-<date>.log` |
+| daily | 09:00 | `daily_run.py --only content,build,deploy`: build site + checks; deploy only with `AUTO_DEPLOY=1` | `logs/job-daily.log` |
+| feed-check | 09:30 | `feed_check.py`: validates local + live Pinterest RSS feed | `logs/job-feed-check.log` |
+| youtube-upload | 11:00 18:00 | `auto_video_shorts.py --mode branded --limit 1 --upload` (uploads only with `YOUTUBE_UPLOAD=1`) | `logs/job-youtube-upload.log` |
+| summary | 22:30 | `daily_run.py --only telegram_queue,summary`: daily summary report | `logs/job-summary.log` |
+
+Each `run_job.sh` job writes `<ts> [job] start: …` and `<ts> [job] exit N`; a lock (`data/.job-<job>.lockdir`)
+prevents overlapping runs (stale after 3 h). If the Mac is asleep at a scheduled time, launchd runs the job
+once when it wakes; if it is shut down, that run is skipped.
+
+## Health check
+
+```
+python3 scripts/health_check.py            # writes data/health.json + reports/health-<date>.md, prints it
+python3 scripts/health_check.py --alert    # also alerts the owner about NEW issues (one per issue per day)
+python3 scripts/health_check.py --strict   # exit 1 if there are issues (for scripts)
+```
+
+Status per job:
+- **ok**: ran for its latest slot and exited 0.
+- **failed**: last run exited non-zero, logged `error:`/a traceback, or started without an exit line (crash).
+- **running**: started, lock present, not finished yet.
+- **missed**: nothing ran within 45 min after a due slot. "(Mac likely asleep/off)" = no job at all ran in
+  that window, so the Mac was probably asleep or off — not a code problem.
+- **not_loaded**: the plist is installed but launchd hasn't loaded it (`launchctl bootstrap` it again).
+- **never_ran**: installed after its last slot; waiting for the first run (not an issue).
+
+`daily_run` steps (from `data/state.json`): `ERROR: …` = failed (an issue); `skipped (X is off …)` = **off by
+flag**, listed separately and never counted as a failure. Switches are shown as 0/1/private/public only and
+credentials as set/missing names only — values are never printed.
+
+Other checks: free disk space (< 5 GB = issue), stale locks (> 3 h = issue).
+
+## Alerts
+
+`--alert` uses the existing owner notification path (`daily_run.notify`): a private Telegram message from
+@goingsocialdeals_bot **after the owner sends `/start` to the bot once**, otherwise a macOS notification.
+Each issue (e.g. `daily:failed`) is alerted at most once per day (`data/health-alerts.json`).
+
+## Pre-deploy gate
+
+```
+python3 scripts/predeploy_gate.py [--skip-tests]   # exit 0 = deploy allowed, 1 = blocked
+```
+Checks: full unittest suite, `check_site.py`, `feed.xml` parses with items, JSON-LD validator
+(`.claude/skills/seo-schema-validator/scripts/validate_schema.py`, if present), every amazon.in product link
+carries one of our Associates tags. Result in `data/predeploy-gate.json`.
+
+## Re-running a job by hand
+
+```
+launchctl kickstart -k gui/$(id -u)/com.goingsocial.daily      # run now
+launchctl print gui/$(id -u)/com.goingsocial.daily             # state, last exit
+tail -f logs/job-daily.log
+```
+
+## Mac sleep
+
+To make the 08:00–09:30 jobs run even if the Mac is asleep (keep it plugged in):
+```
+sudo pmset repeat wakeorpoweron MTWRFSU 07:55:00
+pmset -g sched    # check
+```
+
+## Hooks to wire in (for the coordinator)
+
+1. `scripts/daily_run.py` — add a step and register it:
+   ```python
+   def step_health(state, ctx):
+       out = run([PY, "scripts/health_check.py", "--alert", "--quiet"], check=False)
+       return "health check written (reports/health-%s.md)" % TODAY
+   ```
+   and add `"health"` to `STEPS` right before `"summary"`.
+2. Summary job (22:30) — `ops/com.goingsocial.summary.plist` ProgramArguments `--only` value:
+   `telegram_queue,health,summary` (then re-copy + `launchctl bootout/bootstrap` the same label; no new job).
+3. Deploy gate — in `step_build` (after `check_site.py` passes), add:
+   ```python
+   gate = run([PY, "scripts/predeploy_gate.py"], check=False)
+   if "DEPLOY BLOCKED" in gate:
+       raise RuntimeError("pre-deploy gate failed; deploy blocked:\n" + gate[-800:])
+   ```
+   (`step_deploy` already skips when the build step did not report OK.)

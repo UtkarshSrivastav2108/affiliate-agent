@@ -52,17 +52,28 @@ def base_score(p):
         return 50
 
 
-def build(products, today, recent_pool_keys, drops, size=15):
+FOCUS_BOOST = 15  # revenue-sprint focus products (scripts/focus_products.py) rank higher in the daily pool
+
+
+def focus_keys():
+    """Keys of the current focus campaign (data/revenue/focus-latest.json), empty if none."""
+    data = gs.load_json(gs.DATA / "revenue" / "focus-latest.json", {})
+    return {f.get("key") for f in data.get("focus", []) if f.get("key")}
+
+
+def build(products, today, recent_pool_keys, drops, size=15, focus=None):
     ok, _ = gs.eligible_products(products)
+    focus = focus_keys() if focus is None else set(focus)
     rows = []
     for p in ok:
         k = gs.product_key(p)
         if k in recent_pool_keys:
             continue
         ts, ds, bs = trend_score(p, today), deal_score(p, drops), base_score(p)
+        boost = FOCUS_BOOST if k in focus else 0
         rows.append({"key": k, "title": p["title"], "category": p["category"], "store": p.get("store", "amazon"),
-                     "trend_score": ts, "deal_score": ds, "base_score": round(bs, 1),
-                     "final": round(0.5 * bs + 0.4 * ts + 0.1 * ds, 1),
+                     "trend_score": ts, "deal_score": ds, "base_score": round(bs, 1), "focus": bool(boost),
+                     "final": round(0.5 * bs + 0.4 * ts + 0.1 * ds + boost, 1),
                      "kind": "trending" if ts else ("deal" if ds else "evergreen"),
                      "trend": p.get("trend") or None})
     rows.sort(key=lambda r: -r["final"])

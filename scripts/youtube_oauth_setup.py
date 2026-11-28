@@ -7,8 +7,10 @@ Before running:
   2. Credentials → Create credentials → OAuth client ID → Application type "Desktop app".
   3. Put the values in .env (never in chat):  YT_CLIENT_ID=...   YT_CLIENT_SECRET=...
 Then run:  python3 scripts/youtube_oauth_setup.py
-A browser opens; sign in with the channel's account and allow "Manage your YouTube videos" (upload).
-The refresh token is saved to .env as YT_REFRESH_TOKEN. Nothing is printed.
+A browser opens; sign in with the channel's account, pick the Going Social Deals channel and allow access.
+The script then shows the channel name/ID and, only after you confirm, saves YT_REFRESH_TOKEN and
+YT_CHANNEL_ID to .env (secrets are never printed). Tip: set the OAuth app to "In production" first,
+otherwise Google expires the refresh token after 7 days (Testing mode).
 """
 import http.server
 import secrets
@@ -72,8 +74,26 @@ def main():
     if not tok.get("refresh_token"):
         print("Google did not return a refresh token (try again; prompt=consent should force one).")
         return 1
+    # Show which channel this login controls; save nothing unless the owner confirms it.
+    import json
+    import urllib.request
+    req = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=snippet,status,statistics&mine=true",
+                                 headers={"Authorization": f"Bearer {tok['access_token']}"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        items = json.load(r).get("items", [])
+    if len(items) != 1:
+        print(f"This login has {len(items)} YouTube channels; sign in again and pick the Going Social Deals channel.")
+        return 1
+    ch = items[0]
+    print(f"\nChannel: {ch['snippet']['title']}  ({ch['id']})"
+          f"\n  videos: {ch['statistics'].get('videoCount')}  subscribers: {ch['statistics'].get('subscriberCount')}"
+          f"  made for kids: {ch['status'].get('madeForKids')}")
+    if input("Is this the channel Going Social Shorts should go to? [y/N] ").strip().lower() != "y":
+        print("Nothing saved.")
+        return 1
     set_env("YT_REFRESH_TOKEN", tok["refresh_token"])
-    print("Saved YT_REFRESH_TOKEN to .env. Uploads stay off until YOUTUBE_UPLOAD=1.")
+    set_env("YT_CHANNEL_ID", ch["id"])
+    print("Saved YT_REFRESH_TOKEN and YT_CHANNEL_ID to .env. Uploads only go to this channel.")
     return 0
 
 

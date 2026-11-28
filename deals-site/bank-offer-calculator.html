@@ -7,14 +7,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon.png?v=2">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-<title>Bank offer calculator: real price after card discount &amp; EMI | Going Social Deals</title>
+<title>Bank offer calculator: real price after card discounts</title>
 <meta name="description" content="Free calculator for Indian shoppers. Enter the price, your card&#x27;s instant discount %, cap, cashback and EMI costs to see the net price you actually pay.">
 <link rel="canonical" href="https://goingsocial-deals.netlify.app/bank-offer-calculator.html">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Bank offer calculator: real price after card discount &amp; EMI | Going Social Deals">
+<meta property="og:title" content="Bank offer calculator: real price after card discounts">
 <meta property="og:description" content="Free calculator for Indian shoppers. Enter the price, your card&#x27;s instant discount %, cap, cashback and EMI costs to see the net price you actually pay.">
 <meta property="og:url" content="https://goingsocial-deals.netlify.app/bank-offer-calculator.html">
-<meta property="og:image" content="https://goingsocial-deals.netlify.app/apple-touch-icon.png">
+<meta property="og:image" content="https://goingsocial-deals.netlify.app/assets/og/og-default-74c752e6-1200.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -164,6 +164,17 @@
   .msg:empty { display:none; }
   #emi-fields[hidden] { display:none; }
   @media (max-width:760px) { .calc { grid-template-columns:1fr; } .result { position:static; } }
+  .offers .panel { margin-bottom:14px; }
+  .offers .field { max-width:320px; }
+  .select { width:100%; font:inherit; font-size:16px; color:var(--text); background:var(--bg); border:0; border-radius:12px;
+    box-shadow:inset 0 0 0 1.5px var(--line); padding:12px; }
+  .select:focus { outline:none; box-shadow:inset 0 0 0 2px var(--purple); }
+  .table-wrap { margin-top:6px; }
+  .cmp-table td.na { color:var(--muted); }
+  .cmp-table td[colspan]::before { content:none; }
+  .offer-list { padding-left:20px; }
+  .offer-list li { margin-bottom:10px; max-width:75ch; }
+  .offers .panel[hidden] { display:none; }
   @media (max-width:380px) { .two { grid-template-columns:1fr; } }
 </style>
 <script type="application/ld+json">
@@ -220,31 +231,64 @@
   },
   {
    "@type": "Question",
-   "name": "Why doesn't this calculator show current bank offers?",
+   "name": "Which card offers does this page list?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Bank offers on Amazon and other stores change daily and differ by card. Check the offers listed on the product page and enter the one you plan to use."
+    "text": "Only offers whose terms and dates we confirmed on the official Amazon, Flipkart or bank page, and only until they expire. Offers change daily and differ by card, so check the product page and enter the one you plan to use."
    }
   }
  ]
 }
 </script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bank offer calculator: real price after card discounts">
+<meta name="twitter:description" content="Free calculator for Indian shoppers. Enter the price, your card&#x27;s instant discount %, cap, cashback and EMI costs to see the net price you actually pay.">
+<meta name="twitter:image" content="https://goingsocial-deals.netlify.app/assets/og/og-default-74c752e6-1200.jpg">
+<meta name="robots" content="max-image-preview:large">
+<!-- GSHEAD:START -->
+<script>(function(){try{var t=localStorage.getItem('gs-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=2a915f49fa">
+<script defer src="/assets/site.js?v=2a915f49fa"></script>
+<!-- GSHEAD:END -->
 </head>
 <body>
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="/" aria-label="Going Social Deals home">
-      <img src="/logo.png" alt="" width="36" height="29">
-      <span class="brand-name">Going Social Deals</span>
-    </a>
-    <a class="btn btn-primary" href="https://t.me/goingsocial" target="_blank" rel="noopener" aria-label="Join our Telegram channel">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg>
-      <span>Join<span class="long"> Telegram</span></span>
-    </a>
+<!-- GSHEADER:START -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="gs-header">
+  <div class="gs-container gs-header__row">
+    <a class="gs-brand" href="/" aria-label="Going Social Deals home"><img src="/logo.png" alt="" width="34" height="27"><span>Going Social Deals</span></a>
+    <div class="gs-header__search"><form class="gs-search" role="search" action="/search.html" method="get" data-suggest="header" data-prefill autocomplete="off"><label class="vh" for="gs-q-header">Search the catalogue</label><div class="gs-search__field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input class="gs-search__input" id="gs-q-header" type="search" name="q" placeholder="Search products, brands, categories" enterkeyhint="search" spellcheck="false"><button class="gs-search__clear" type="button" aria-label="Clear search" hidden><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><button class="gs-search__go" type="submit">Search</button></div><div class="gs-suggest" hidden></div></form></div>
+    <nav class="gs-nav" aria-label="Main">
+      <div class="gs-dd"><button class="gs-nav__link" type="button" data-dd-btn aria-expanded="false" aria-controls="gs-dd-shop">Shop <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="gs-dd__menu" id="gs-dd-shop" hidden><a href="/picks.html">All picks <span aria-hidden="true">107</span></a><a href="/devotional.html">Devotional <span aria-hidden="true">21</span></a><a href="/home-decor.html">Home decor <span aria-hidden="true">55</span></a><a href="/home-kitchen.html">Home &amp; kitchen <span aria-hidden="true">17</span></a><a href="/electronics.html">Electronics <span aria-hidden="true">6</span></a><a href="/grooming.html">Grooming <span aria-hidden="true">6</span></a><a href="/car.html">Car <span aria-hidden="true">6</span></a><a href="/fashion.html">Fashion <span aria-hidden="true">2</span></a></div></div>
+      <a class="gs-nav__link" href="/trending.html">Trending</a>
+      <a class="gs-nav__link" href="/guides.html" aria-current="page">Guides</a>
+    </nav>
+    <div class="gs-actions">
+      <button class="gs-icon-btn gs-only-mobile" type="button" data-search-toggle aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <a class="gs-icon-btn" href="/saved.html" aria-label="Saved products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="gs-badge-count" data-saved-count hidden></span></a>
+      <button class="gs-icon-btn gs-theme" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <a class="gs-btn gs-btn--dark gs-btn--sm gs-tg-btn" href="https://t.me/goingsocial" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg>Join Telegram</a>
+      <button class="gs-icon-btn gs-only-mobile" type="button" data-menu-open aria-expanded="false" aria-controls="gs-menu" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
   </div>
 </header>
+<div class="gs-drawer" id="gs-menu" hidden aria-label="Menu">
+  <div class="gs-drawer__head"><a class="gs-brand" href="/"><img src="/logo.png" alt="" width="30" height="24"><span>Going Social Deals</span></a>
+    <button class="gs-icon-btn" type="button" data-menu-close aria-label="Close menu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="gs-drawer__body">
+    <h3>Shop</h3><a href="/picks.html">All picks <span aria-hidden="true">107</span></a><a href="/devotional.html">Devotional <span aria-hidden="true">21</span></a><a href="/home-decor.html">Home decor <span aria-hidden="true">55</span></a><a href="/home-kitchen.html">Home &amp; kitchen <span aria-hidden="true">17</span></a><a href="/electronics.html">Electronics <span aria-hidden="true">6</span></a><a href="/grooming.html">Grooming <span aria-hidden="true">6</span></a><a href="/car.html">Car <span aria-hidden="true">6</span></a><a href="/fashion.html">Fashion <span aria-hidden="true">2</span></a>
+    <h3>Discover</h3><a href="/trending.html">Trending today</a><a href="/sale-amazon-black-friday.html">Amazon Black Friday picks</a><a href="/devotional.html">Devotional picks</a><a href="/saved.html">Saved products</a>
+    <h3>Help</h3><a href="/guides.html" aria-current="page">Guides &amp; tools</a><a href="/about.html">About &amp; how we pick</a>
+    <p style="margin-top:20px"><a class="gs-btn gs-btn--primary gs-btn--block" href="https://t.me/goingsocial" target="_blank" rel="noopener" style="justify-content:center"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></svg>Join Telegram</a></p>
+  </div>
+</div>
+<!-- GSHEADER:END -->
 
-<main class="wrap">
+<main id="main" tabindex="-1" class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Bank offer calculator</li></ol></nav>
   <h1>Bank offer <span class="grad-text">calculator</span></h1>
   <p class="lede">Card offers usually come with a cap, a minimum order or EMI strings attached. Enter the offer from the product page and see what you'll really pay.</p>
@@ -253,7 +297,7 @@
   <div class="calc">
     <form class="panel" id="calc" novalidate>
       <h2>Enter the offer</h2>
-      <div class="callout" style="margin-top:0">We don't list bank offers here because they change every day. <b>Check the offer on the product page and enter it below.</b></div>
+      <div class="callout" style="margin-top:0">Card offers change often. <b>Enter the offer you see on the product page.</b> Offers we could confirm on an official page are compared below.</div>
       <fieldset>
         <legend>Price and card offer</legend>
         <div class="field">
@@ -333,6 +377,24 @@
     </section>
   </div>
 
+<!-- BANK_OFFERS:START -->
+<section class="offers" aria-labelledby="offers-h">
+  <h2 id="offers-h">Compare current card offers</h2>
+  <div class="panel" id="offer-compare" hidden>
+    <div class="field"><label for="cmp-amount">Order amount</label>
+      <div class="input"><span aria-hidden="true">₹</span><input id="cmp-amount" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 5000"></div></div>
+    <div class="field"><label for="cmp-store">Store</label>
+      <select id="cmp-store" class="select"><option value="">All stores</option><option value="amazon">Amazon</option><option value="flipkart">Flipkart</option></select></div>
+    <div class="table-wrap"><table class="qa-table cmp-table"><caption>Best saving first. Ranked only by what you save, never by commission.</caption>
+      <thead><tr><th scope="col">Offer</th><th scope="col">Advertised</th><th scope="col">You save</th><th scope="col">You pay</th></tr></thead>
+      <tbody id="cmp-rows"><tr><td colspan="4">Enter an amount to compare.</td></tr></tbody></table></div>
+  </div>
+  <p class="callout" style="margin-top:0">No card offer is verified on an official page right now, so we are not listing any. Enter the offer you see on the product page in the calculator above.</p>
+  <p class="note">Some links on this page may be affiliate links. We may earn a commission if you apply or purchase through them, at no additional cost to you.</p>
+  <script type="application/json" id="bank-offers-data">[]</script>
+</section>
+<!-- BANK_OFFERS:END -->
+
   <div class="prose narrow">
     <h2>How the math works</h2>
     <ul>
@@ -347,7 +409,7 @@
   <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>
     <details><summary>How is the bank offer discount calculated?</summary><p>The instant discount is the offer percentage of the product price, limited to the maximum cap. If the order is below the offer&#x27;s minimum transaction value, the discount does not apply. Cashback is subtracted separately because it usually reaches you later.</p></details>
     <details><summary>Is no-cost EMI really free?</summary><p>The interest is usually offset by an upfront discount from the seller, but banks may charge GST (18%) on the interest and a processing fee. Enter those amounts here to see the real cost.</p></details>
-    <details><summary>Why doesn&#x27;t this calculator show current bank offers?</summary><p>Bank offers on Amazon and other stores change daily and differ by card. Check the offers listed on the product page and enter the one you plan to use.</p></details>
+    <details><summary>Which card offers does this page list?</summary><p>Only offers whose terms and dates we confirmed on the official Amazon, Flipkart or bank page, and only until they expire. Offers change daily and differ by card, so check the product page and enter the one you plan to use.</p></details>
   </section>
   <div class="band">
     <div>
@@ -358,13 +420,28 @@
   </div>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p>Links on this page are affiliate links. We may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Prices and availability change often; always check the store page before buying.</p>
-    <p>© 2026 Going Social · <a href="/">Home</a> · <a href="/picks.html">All picks</a> · <a href="/devotional.html">Devotional</a> · <a href="/home-decor.html">Home decor</a> · <a href="/electronics.html">Electronics</a> · <a href="/home-kitchen.html">Home &amp; kitchen</a> · <a href="/grooming.html">Grooming</a> · <a href="/car.html">Car</a> · <a href="/privacy.html">Privacy policy</a></p>
-    <p>Guides &amp; tools: <a href="/guides/shiva-paintings-for-home.html">Shiva paintings</a> · <a href="/guides/budget-earbuds-smartwatches-power-banks.html">Earbuds, watches &amp; power banks</a> · <a href="/guides/kitchen-essentials-for-new-homes.html">New-home kitchen</a> · <a href="/fake-discount-guide.html">Spot fake discounts</a> · <a href="/bank-offer-calculator.html">Bank offer calculator</a></p>
+<!-- GSFOOTER:START -->
+<footer class="gs-footer">
+  <div class="gs-container">
+    <div class="gs-footer__grid">
+      <div class="gs-footer__about">
+        <a class="gs-brand" href="/"><img src="/logo.png" alt="" width="30" height="24" loading="lazy"><span>Going Social Deals</span></a>
+        <p style="margin-top:12px">Hand-checked product picks from Indian stores. We list live, well-rated products and send you to the store for today’s price.</p>
+        <p><a href="https://t.me/goingsocial" target="_blank" rel="noopener">Telegram: @goingsocial</a></p>
+      </div>
+      <div><h2>Shop</h2><ul><li><a href="/picks.html">All picks</a></li><li><a href="/devotional.html">Devotional</a></li><li><a href="/home-decor.html">Home decor</a></li><li><a href="/home-kitchen.html">Home &amp; kitchen</a></li><li><a href="/electronics.html">Electronics</a></li><li><a href="/grooming.html">Grooming</a></li><li><a href="/car.html">Car</a></li><li><a href="/fashion.html">Fashion</a></li></ul></div>
+      <div><h2>Discover</h2><ul><li><a href="/trending.html">Trending today</a></li><li><a href="/saved.html">Saved products</a></li>
+        <li><a href="/guides.html">Guides &amp; tools</a></li><li><a href="/bank-offer-calculator.html">Bank offer calculator</a></li><li><a href="/fake-discount-guide.html">Spot fake discounts</a></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="/about.html">About &amp; how we pick</a></li><li><a href="/affiliate-disclosure.html">Affiliate disclosure</a></li>
+        <li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms of use</a></li><li><a href="/about.html#contact">Contact</a></li></ul></div>
+    </div>
+    <div class="gs-footer__legal">
+      <p>Links to stores are affiliate links: we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. We are not the seller; prices and availability are set by the store and change often.</p>
+      <p>© 2026 Going Social · <button class="gs-footer__theme" type="button" data-theme-reset>Use device theme</button></p>
+    </div>
   </div>
 </footer>
+<!-- GSFOOTER:END -->
 <script>
 (function () {
   var f = document.getElementById('calc');
@@ -418,10 +495,65 @@
     calc();
   });
   calc();
+  var used = false;
+  function used1(tool) {
+    if (used) return; used = true;
+    var P = num('price') || parseFloat((document.getElementById('cmp-amount') || {}).value) || 0;
+    var band = P < 1000 ? 'under-1k' : P < 5000 ? '1k-5k' : P < 20000 ? '5k-20k' : '20k+';
+    if (window.gsTrack) window.gsTrack('bank_offer_calculator_use', { tool: tool, amount_band: band,
+      store: (document.getElementById('cmp-store') || {}).value || 'any' });
+  }
+  f.addEventListener('change', function () { if (num('price')) used1('calculator'); });
+
+  // Compare verified card offers (injected by build_site.py from data/bank-offers.json).
+  var dataEl = document.getElementById('bank-offers-data');
+  var offers = [];
+  try { offers = JSON.parse(dataEl ? dataEl.textContent : '[]'); } catch (e) { offers = []; }
+  var amt = document.getElementById('cmp-amount'), store = document.getElementById('cmp-store'), rows = document.getElementById('cmp-rows');
+  var LABEL = { instant: 'instant discount', cashback: 'cashback (credited later)', EMI: 'instant discount on EMI only', reward: 'reward points' };
+  var ORDER = { instant: 0, EMI: 1, cashback: 2, reward: 3 };
+  function saving(o, a) {
+    if (!(a > 0) || (o.min_txn && a < o.min_txn)) return 0;
+    var b = o.pct ? a * o.pct / 100 : (o.flat || 0);
+    if (o.max) b = Math.min(b, o.max);
+    return Math.round(Math.min(b, a) * 100) / 100;
+  }
+  function adv(o) {
+    var s = o.pct ? o.pct + '% ' + LABEL[o.type] + (o.max ? ' up to ' + rs(o.max) : '') : 'Flat ' + rs(o.flat) + ' ' + LABEL[o.type];
+    return s + (o.min_txn ? ' on orders of ' + rs(o.min_txn) + '+' : '');
+  }
+  function esc(t) { var d = document.createElement('div'); d.textContent = t == null ? '' : String(t); return d.innerHTML; }
+  function compare() {
+    if (!rows) return;
+    var a = parseFloat(amt.value), s = store.value;
+    if (!(a > 0)) { rows.innerHTML = '<tr><td colspan="4">Enter an amount to compare.</td></tr>'; return; }
+    var list = offers.filter(function (o) { return !s || o.retailer === s; }).map(function (o) {
+      var v = saving(o, a), atCheckout = o.type === 'instant' || o.type === 'EMI';
+      return { o: o, v: v, pay: atCheckout ? a - v : a, eff: a - v };
+    }).sort(function (x, y) { return (y.v - x.v) || (ORDER[x.o.type] - ORDER[y.o.type]) || (x.o.bank < y.o.bank ? -1 : 1); });
+    if (!list.length) { rows.innerHTML = '<tr><td colspan="4">No verified offer for this store right now.</td></tr>'; return; }
+    rows.innerHTML = list.map(function (r) {
+      var o = r.o, why = !r.v && o.min_txn && a < o.min_txn ? 'Needs ' + rs(o.min_txn) + '+' : '';
+      var pay = rs(r.pay) + (o.type === 'cashback' ? ' (then ' + rs(r.eff) + ' after cashback)' : o.type === 'reward' ? ' (points extra)' : '');
+      var link = o.affiliate_url ? ' <a href=\x22' + esc(o.affiliate_url) + '\x22 target="_blank" rel="sponsored nofollow noopener" data-offer="' + esc(o.offer_id) + '" data-bank="' + esc(o.bank) + '">Apply</a>' : '';
+      return '<tr><th scope="row">' + esc(o.bank) + ' · ' + esc(o.retailer) + '<br><small>' + esc(o.card || '') + '</small>' + link + '</th>'
+        + '<td data-label="Advertised">' + esc(adv(o)) + '</td>'
+        + '<td data-label="You save"' + (r.v ? '' : ' class="na"') + '>' + (r.v ? rs(r.v) : (why || '₹0')) + '</td>'
+        + '<td data-label="You pay">' + esc(pay) + '</td></tr>';
+    }).join('');
+  }
+  if (amt) {
+    amt.addEventListener('input', compare);
+    store.addEventListener('change', compare);
+    amt.addEventListener('change', function () { if (parseFloat(amt.value) > 0) used1('compare'); });
+  }
 })();
 </script>
 <!-- ANALYTICS:START -->
 <script defer src="/track.js"></script>
 <!-- ANALYTICS:END -->
+<!-- TGCTA:START -->
+<script defer src="/cta.js"></script>
+<!-- TGCTA:END -->
 </body>
 </html>

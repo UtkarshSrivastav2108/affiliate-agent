@@ -12,3 +12,6 @@ logs/
 data/.*.lock
 data/.job-*.lockdir/
 *.tmp
+
+# temp files from interrupted pin renders
+deals-site/pins/p/.*

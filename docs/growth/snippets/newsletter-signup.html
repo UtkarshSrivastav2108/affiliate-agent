@@ -1,0 +1,31 @@
+<!--
+  STAGED SNIPPET: newsletter signup block (not wired into the site yet).
+  Uses the Brevo-hosted form so double opt-in, consent records and unsubscribe are handled by Brevo.
+  Setup: Brevo > Contacts > Forms > Create a subscription form > "Double opt-in" ON, add a "List selection"
+  field (one Brevo list per category the reader may choose) > Share > copy the form action URL.
+  Replace BREVO_FORM_ACTION_URL below with that URL (looks like https://<id>.sibforms.com/serve/<token>).
+  If Brevo's list-selection field names differ, copy the exact input names/values from Brevo's embed code.
+  Styling uses the site's design tokens (var(--surface), var(--line), ...).
+-->
+<section class="newsletter" aria-labelledby="nl-title">
+  <h2 id="nl-title">Get our handpicked finds by email</h2>
+  <p>One short email a week with well-rated products we picked. No spam; unsubscribe in one click.</p>
+  <form method="POST" action="BREVO_FORM_ACTION_URL" target="_blank" rel="noopener">
+    <label for="nl-email">Email address</label>
+    <input id="nl-email" type="email" name="EMAIL" autocomplete="email" required>
+    <fieldset>
+      <legend>What would you like to hear about? (optional)</legend>
+      <label><input type="checkbox" name="lists[]" value="LIST_ID_HOME_KITCHEN"> Home &amp; kitchen</label>
+      <label><input type="checkbox" name="lists[]" value="LIST_ID_HOME_DECOR"> Home decor</label>
+      <label><input type="checkbox" name="lists[]" value="LIST_ID_DEVOTIONAL"> Devotional &amp; pooja</label>
+      <label><input type="checkbox" name="lists[]" value="LIST_ID_GADGETS"> Budget gadgets</label>
+    </fieldset>
+    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required>
+      I agree to receive the Going Social Deals email. Emails contain affiliate links. See our
+      <a href="/privacy.html">privacy policy</a>.</label>
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-5000px">
+    <input type="hidden" name="locale" value="en">
+    <button type="submit" class="btn btn-primary" data-track="newsletter_signup_submit">Subscribe</button>
+    <p class="fine">You'll get a confirmation email; you're only subscribed after you click the link in it.</p>
+  </form>
+</section>

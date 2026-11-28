@@ -13,10 +13,16 @@ git pull -q --rebase --autostash || echo "warn: git pull failed, posting with lo
 
 if [ "${DRY_RUN:-0}" = "1" ]; then
   "$PY" scripts/telegram_post.py --count 2 --dry-run
+  "$PY" scripts/telegram_growth_publish.py slots --dry-run || echo "warn: promo slot dry run failed"
   exit 0
 fi
 
 "$PY" scripts/telegram_post.py --count 2 || { echo "error: telegram_post failed"; exit 1; }
+
+# Telegram growth promo slots (TELEGRAM_PROMO_TIMES, default 11:00,20:00): runs at most once per slot
+# (data/telegram-growth/slot-ledger.json) and posts nothing unless ENABLE_TELEGRAM_PROMOTION=1.
+# Never fails this job.
+"$PY" scripts/telegram_growth_publish.py slots || echo "warn: telegram growth promo slot failed"
 
 AUTO_COMMIT=$(grep -E '^AUTO_COMMIT=' .env 2>/dev/null | cut -d= -f2 | cut -d' ' -f1)
 if [ "$AUTO_COMMIT" != "1" ]; then

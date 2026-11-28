@@ -47,7 +47,9 @@ Logs: `logs/job-<name>.log`, `logs/telegram-post.log`. Commands: `launchctl list
 | Script | Use |
 |---|---|
 | `verify_asins.py in.json out.json 3.5` | check Amazon products (live, rating, internal price/availability, 0% flag) |
-| `build_site.py` → `build_feed.py` → `check_site.py` | build pages, feed, run all checks |
+| `build_site.py` → `build_feed.py` → `check_site.py` | build pages, feed, run all checks (also: Telegram CTA, under-₹299 page, verified card offers) |
+| `research_bank_offers.py [--no-agent] [--merge]` | manual: find card offers (isolated web-only agent), confirm on official pages, merge into `data/bank-offers.json` |
+| `bank_offers.py` | list which card offers are shown/hidden and why |
 | `daily_run.py [--dry-run] [--only steps]` | the daily pipeline |
 | `telegram_post.py --count N [--dry-run]` | post next verified products |
 | `auto_video_shorts.py --mode branded --limit 1 [--upload]` | render (and upload) a Short |

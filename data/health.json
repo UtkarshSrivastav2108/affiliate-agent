@@ -1,0 +1,147 @@
+{
+ "checked_at": "2026-11-29T03:32",
+ "jobs": [
+  {
+   "job": "daily",
+   "label": "com.goingsocial.daily",
+   "schedule": [
+    "09:00"
+   ],
+   "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/job-site.log",
+   "runs_logged": 0,
+   "expected_last_slot": "2026-11-28T09:00:00",
+   "last_start": null,
+   "last_exit": null,
+   "status": "never_ran",
+   "detail": "no scheduled slot has come due since it was installed"
+  },
+  {
+   "job": "discovery",
+   "label": "com.goingsocial.discovery",
+   "schedule": [
+    "08:30"
+   ],
+   "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/job-discovery.log",
+   "runs_logged": 0,
+   "expected_last_slot": "2026-11-28T08:30:00",
+   "last_start": null,
+   "last_exit": null,
+   "status": "never_ran",
+   "detail": "no scheduled slot has come due since it was installed"
+  },
+  {
+   "job": "feed-check",
+   "label": "com.goingsocial.feed-check",
+   "schedule": [
+    "09:30"
+   ],
+   "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/job-feed-check.log",
+   "runs_logged": 1,
+   "expected_last_slot": "2026-11-28T09:30:00",
+   "last_start": "2026-11-29T02:14:51",
+   "last_exit": 0,
+   "status": "ok",
+   "detail": "last run 29 Nov 02:14"
+  },
+  {
+   "job": "summary",
+   "label": "com.goingsocial.summary",
+   "schedule": [
+    "22:30"
+   ],
+   "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/job-summary.log",
+   "runs_logged": 0,
+   "expected_last_slot": "2026-11-28T22:30:00",
+   "last_start": null,
+   "last_exit": null,
+   "status": "never_ran",
+   "detail": "no scheduled slot has come due since it was installed"
+  },
+  {
+   "job": "telegram-post",
+   "label": "com.goingsocial.telegram-post",
+   "schedule": [
+    "08:00",
+    "11:00",
+    "14:00",
+    "17:00",
+    "20:00",
+    "23:00"
+   ],
+   "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/telegram-post.log",
+   "runs_logged": 0,
+   "expected_last_slot": "2026-11-28T23:00:00",
+   "last_start": null,
+   "last_exit": null,
+   "status": "never_ran",
+   "detail": "no scheduled slot has come due since it was installed"
+  },
+  {
+   "job": "youtube-upload",
+   "label": "com.goingsocial.youtube-upload",
+   "schedule": [
+    "11:00",
+    "18:00"
+   ],
+   "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/job-youtube-upload.log",
+   "runs_logged": 0,
+   "expected_last_slot": "2026-11-28T18:00:00",
+   "last_start": null,
+   "last_exit": null,
+   "status": "never_ran",
+   "detail": "no scheduled slot has come due since it was installed"
+  }
+ ],
+ "not_installed_from_ops": [
+  "cuelinks",
+  "pinterest",
+  "price-watcher",
+  "syndicate",
+  "telegram-growth",
+  "video-shorts"
+ ],
+ "steps": {
+  "failed": {},
+  "off_by_flag": {},
+  "skipped": {},
+  "ok": {
+   "merge": "added 68, rejected 92, total verified 109",
+   "build": "build + checks OK",
+   "report": "reports/daily/2026-11-29.md"
+  }
+ },
+ "last_daily_run": "2026-11-29",
+ "flags": {
+  "AUTO_COMMIT": "0",
+  "AUTO_DEPLOY": "0",
+  "ENABLE_AGENTS": "0",
+  "ENABLE_TRENDING": "1",
+  "YOUTUBE_UPLOAD": "0",
+  "YT_PRIVACY": "private"
+ },
+ "credentials": {
+  "AMAZON_TRACKING_ID": "set",
+  "TELEGRAM_BOT_TOKEN": "set",
+  "TELEGRAM_CHANNEL": "set",
+  "NETLIFY_SITE_ID": "set",
+  "YT_CLIENT_ID": "set",
+  "YT_CLIENT_SECRET": "set",
+  "YT_REFRESH_TOKEN": "set",
+  "YT_CHANNEL_ID": "missing",
+  "REDDIT_CLIENT_ID": "missing",
+  "REDDIT_CLIENT_SECRET": "missing",
+  "OUTREACH_SMTP_USER": "missing",
+  "OUTREACH_SMTP_PASS": "missing",
+  "ANALYTICS_UMAMI_WEBSITE_ID": "missing",
+  "UMAMI_API_KEY": "missing",
+  "GSC_REFRESH_TOKEN": "missing",
+  "META_LONG_LIVED_TOKEN": "missing",
+  "AMAZON_TAG_WEB": "missing",
+  "AMAZON_TAG_TELEGRAM": "missing"
+ },
+ "disk_free_gb": 31.3,
+ "low_disk": false,
+ "stale_locks": [],
+ "launchctl_available": true,
+ "issues": []
+}

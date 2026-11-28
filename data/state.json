@@ -1,22 +1,13 @@
 {
- "merged_files": [],
+ "merged_files": [
+  "verified-batch1-pending.json",
+  "verified-batch1-rejected.json",
+  "verified-batch1.json"
+ ],
  "last_run": "2026-11-29",
  "last_results": {
-  "catalog": "catalog sync: 0 change(s); catalog offers annotated: 0 changed; duplicates: 0",
-  "trending": "skipped (ENABLE_TRENDING is off)",
-  "merge": "added 0, rejected 0, total verified 41",
-  "verify": "skipped (dry run)",
-  "pool": "2026-11-29: 15 products {'trending': 0, 'deal': 0, 'evergreen': 15}",
-  "research": "skipped (ENABLE_AGENTS is off)",
-  "content": "skipped (ENABLE_AGENTS is off)",
-  "social": "skipped (ENABLE_AGENTS is off)",
-  "build": "build + checks OK",
-  "deploy": "skipped (AUTO_DEPLOY is off; site built and checked locally)",
-  "feed_check": "feed valid",
-  "telegram_queue": "prepared 12 drafts; 36 verified products not yet posted; campaign queue (telegram): 6 picks prepared, nothing sent",
-  "shorts_review": "skipped (dry run)",
-  "backup": "skipped (AUTO_COMMIT is off; changes stay local)",
-  "summary": "written reports/daily/summary-2026-11-29.md",
+  "revenue_prep": "2026-11-29T04:00:10 [associates-import] imported 0 new file(s); totals: 0 order rows, 0 earnings rows, 0 click rows | 2026-11-29T04:00:10 [focus] focus campaign: 10 products (excluded 0) -> data/revenue/focus-2026-11-29.json",
+  "revenue_report": "2026-11-29T04:00:11 [revenue-report] revenue report -> reports/revenue/2026-11-29.md (₹3,297/day needed)",
   "report": "skipped (dry run)"
  },
  "feed": {

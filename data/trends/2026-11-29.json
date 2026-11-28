@@ -2,28 +2,32 @@
  "date": "2026-11-29",
  "google_trends_in": [
   {
+   "topic": "dhurandhar",
+   "traffic": "100+"
+  },
+  {
+   "topic": "moneycontrol",
+   "traffic": "200+"
+  },
+  {
    "topic": "mika godts",
    "traffic": "100+"
   },
   {
-   "topic": "madrid match",
-   "traffic": "100+"
-  },
-  {
-   "topic": "psg",
+   "topic": "bihar",
    "traffic": "500+"
   },
   {
    "topic": "real madrid match",
-   "traffic": "200+"
+   "traffic": "500+"
   },
   {
    "topic": "thibaut courtois",
    "traffic": "200+"
   },
   {
-   "topic": "nani",
-   "traffic": "100+"
+   "topic": "real madrid vs deportivo alavés lineups",
+   "traffic": "5000+"
   },
   {
    "topic": "pramila srinivasan",
@@ -35,11 +39,7 @@
   },
   {
    "topic": "imtiaz ali",
-   "traffic": "100+"
-  },
-  {
-   "topic": "एलेस्टेयर कुक",
-   "traffic": "100+"
+   "traffic": "200+"
   }
  ],
  "context": [

@@ -1,0 +1,26 @@
+{
+ "about": "Card/bank offers for deals-site/bank-offer-calculator.html. Only status=verified offers with an official source_url, last_verified and an unexpired validity.to are shown (scripts/bank_offers.py). Research: scripts/research_bank_offers.py (isolated web-only agent + direct page check). Never invent offers, dates or affiliate URLs.",
+ "fields": {
+  "offer_id": "stable id",
+  "bank": "issuer",
+  "card": "eligible cards",
+  "retailer": "amazon | flipkart",
+  "type": "instant | cashback | EMI | reward (kept distinct)",
+  "pct": "percent or null",
+  "flat": "flat rupees or null (optional)",
+  "max": "cap in rupees or null",
+  "min_txn": "minimum order or null",
+  "eligible_variants": "text",
+  "validity": {
+   "from": "YYYY-MM-DD",
+   "to": "YYYY-MM-DD"
+  },
+  "exclusions": "text or null",
+  "source_url": "official retailer/bank page",
+  "last_verified": "ISO time or null",
+  "status": "verified | unverified | expired",
+  "affiliate_url": "null unless the owner provides one"
+ },
+ "updated": null,
+ "offers": []
+}

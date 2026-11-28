@@ -1,0 +1,194 @@
+{
+ "B09N3XMZ5F": {
+  "at": "2026-11-29T03:27:44",
+  "status": "published",
+  "message_id": 7,
+  "reason": "0% (Amazon India: earphones under ₹3,000)"
+ },
+ "B0GCJ7YLR3": {
+  "at": "2026-11-29T03:27:45",
+  "status": "published",
+  "message_id": 14,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0CNCFRQD5": {
+  "at": "2026-11-29T03:27:46",
+  "status": "published",
+  "message_id": 22,
+  "reason": "rating None (min 3.5)"
+ },
+ "B08KCG2PBZ": {
+  "at": "2026-11-29T03:27:47",
+  "status": "published",
+  "message_id": 23,
+  "reason": "rating 1.0 (min 3.5)"
+ },
+ "B0C3MK2BHL": {
+  "at": "2026-11-29T03:27:48",
+  "status": "published",
+  "message_id": 25,
+  "reason": "currently unavailable"
+ },
+ "B0H3C9FW4H": {
+  "at": "2026-11-29T03:27:49",
+  "status": "published",
+  "message_id": 26,
+  "reason": "rating 2.9 (min 3.5)"
+ },
+ "B08MVCK5L4": {
+  "at": "2026-11-29T03:27:50",
+  "status": "published",
+  "message_id": 32,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0CD1V4NZB": {
+  "at": "2026-11-29T03:27:51",
+  "status": "published",
+  "message_id": 33,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0CYHG36QS": {
+  "at": "2026-11-29T03:27:52",
+  "status": "published",
+  "message_id": 40,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0GL7L5LJR": {
+  "at": "2026-11-29T03:27:53",
+  "status": "published",
+  "message_id": 41,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0GMCDCXZP": {
+  "at": "2026-11-29T03:27:54",
+  "status": "published",
+  "message_id": 42,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0H1R56R76": {
+  "at": "2026-11-29T03:27:55",
+  "status": "published",
+  "message_id": 43,
+  "reason": "rating 3.0 (min 3.5)"
+ },
+ "B0D9WMC1Q7": {
+  "at": "2026-11-29T03:27:56",
+  "status": "published",
+  "message_id": 48,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0DHSLXVD9": {
+  "at": "2026-11-29T03:30:50",
+  "status": "failed",
+  "message_id": 50,
+  "reason": "rating None (min 3.5) | error HTTP Error 400: Bad Request"
+ },
+ "B0GC5C136K": {
+  "at": "2026-11-29T03:28:29",
+  "status": "published",
+  "message_id": 51,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0CPSJ3ZTS": {
+  "at": "2026-11-29T03:28:50",
+  "status": "published",
+  "message_id": 55,
+  "reason": "currently unavailable"
+ },
+ "B0FQ1TVV6H": {
+  "at": "2026-11-29T03:28:51",
+  "status": "published",
+  "message_id": 56,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0CF25BXPB": {
+  "at": "2026-11-29T03:28:52",
+  "status": "published",
+  "message_id": 61,
+  "reason": "currently unavailable"
+ },
+ "B0D9H96ZTV": {
+  "at": "2026-11-29T03:28:53",
+  "status": "published",
+  "message_id": 62,
+  "reason": "rating None (min 3.5)"
+ },
+ "B07XZF38HZ": {
+  "at": "2026-11-29T03:28:54",
+  "status": "published",
+  "message_id": 63,
+  "reason": "currently unavailable"
+ },
+ "B0F3TJPLCM": {
+  "at": "2026-11-29T03:28:55",
+  "status": "published",
+  "message_id": 67,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0F3TPNR3P": {
+  "at": "2026-11-29T03:29:16",
+  "status": "published",
+  "message_id": 72,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0D9H8Q5GB": {
+  "at": "2026-11-29T03:29:38",
+  "status": "published",
+  "message_id": 76,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0D186D862": {
+  "at": "2026-11-29T03:29:39",
+  "status": "published",
+  "message_id": 79,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0G2HG28GM": {
+  "at": "2026-11-29T03:29:39",
+  "status": "published",
+  "message_id": 82,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0HDK9WMMB": {
+  "at": "2026-11-29T03:29:40",
+  "status": "published",
+  "message_id": 87,
+  "reason": "currently unavailable"
+ },
+ "B0BYQ8T4YD": {
+  "at": "2026-11-29T03:29:41",
+  "status": "published",
+  "message_id": 93,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0GHRCG944": {
+  "at": "2026-11-29T03:30:02",
+  "status": "published",
+  "message_id": 94,
+  "reason": "HTTP Error 404: Not Found"
+ },
+ "B09Z6T5DQ5": {
+  "at": "2026-11-29T03:30:03",
+  "status": "published",
+  "message_id": 106,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0F3TZHZX4": {
+  "at": "2026-11-29T03:30:04",
+  "status": "published",
+  "message_id": 113,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0DDCCJH89": {
+  "at": "2026-11-29T03:30:05",
+  "status": "published",
+  "message_id": 120,
+  "reason": "rating None (min 3.5)"
+ },
+ "B0F3DGC6NT": {
+  "at": "2026-11-29T03:30:07",
+  "status": "published",
+  "message_id": 123,
+  "reason": "rating None (min 3.5)"
+ }
+}

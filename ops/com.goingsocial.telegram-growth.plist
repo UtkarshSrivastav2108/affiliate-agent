@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- NOT LOADED and normally NOT NEEDED. Telegram growth already runs inside existing jobs:
+       daily discovery/qualify/outreach/report -> com.goingsocial.daily (step "telegram_growth", 09:00)
+       promo slots (TELEGRAM_PROMO_TIMES)       -> com.goingsocial.telegram-post via scripts/run_scheduled_post.sh
+     This standalone job exists only for running the slot check without the telegram-post job (e.g. if that job
+     is moved to the cloud). Loading it AS WELL would not double-post (slot ledger is idempotent) but is pointless.
+     Install: cp ops/com.goingsocial.telegram-growth.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.telegram-growth.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.telegram-growth</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>telegram-growth</string>
+    <string>scripts/telegram_growth_publish.py</string>
+    <string>slots</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>11</integer><key>Minute</key><integer>5</integer></dict>
+    <dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>5</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-telegram-growth.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-telegram-growth.log</string>
+</dict>
+</plist>

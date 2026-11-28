@@ -18,7 +18,7 @@
     <string>summary</string>
     <string>scripts/daily_run.py</string>
     <string>--only</string>
-    <string>telegram_queue,summary</string>
+    <string>telegram_queue,growth_insights,health,summary</string>
   </array>
   <key>StartCalendarInterval</key>
   <array>

@@ -1,25 +1,39 @@
 #!/usr/bin/env python3
-"""Build the product pages of the deals site from data/products.json.
+"""Build the deals site (deals-site/) from data/products.json with the shared design system.
 
-Generates:
-  deals-site/picks.html        every product, grouped by category, with filter chips
-  deals-site/devotional.html   devotional categories only (Shiva art, idols, keychains)
+Generates (all through scripts/site_layout.py: one header/search/nav/footer, assets/site.css + site.js):
+  index.html                 homepage: hero + search, editor's picks, trending rail, categories, collections, more picks
+  picks.html, <category>.html, devotional.html, trending.html, campaign pages
+                             listing pages with search-within, filters (category/brand/type/store; price only when
+                             verified prices exist), sort, URL state, load more; cards keep id=<ASIN> anchors
+  p/<ASIN>.html              product detail pages (noindex,follow: catalogue text is still short)
+  search.html, saved.html    client-side search results / wishlist (noindex)
+  guides.html, about.html, affiliate-disclosure.html, terms.html
+  search-index.json          public catalogue fields only (no internal ratings/prices)
+  under-299.html             verified prices <= ₹299 only (scripts/under299.py; skipped when none qualify)
+Also: product images on hand-written guides (product_images.inject_static), the shared layout on hand-written
+pages (site_layout.inject_layout), verified card offers on the calculator (bank_offers.inject), analytics + the
+sticky Telegram CTA between markers (inject_snippets), sitemap.xml and robots.txt.
 
-Amazon rules followed: no prices or Amazon images (those are allowed only via
-PA-API), every link carries the Associates tag, links are rel="sponsored".
+Amazon rules followed: no Amazon prices, ratings or images unless from Amazon's API; every link carries the
+Associates tag and rel="sponsored"; we never present ourselves as the seller.
 Run:  python3 scripts/build_site.py
 """
+import collections
+import datetime as dt
 import html
 import json
 import os
 import re
-from collections import OrderedDict
+import sys
 from pathlib import Path
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "products.json"
 SITE = ROOT / "deals-site"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import site_layout as L  # noqa: E402
 
 DEVOTIONAL = ["Shiva Paintings", "Deity Paintings", "Car Dashboard Idols", "Keychains", "Devotional"]
 ORDER = DEVOTIONAL + ["Electronics", "Home & Kitchen", "Personal Care", "Car Accessories",
@@ -28,9 +42,35 @@ ICONS = {
     "Shiva Paintings": "🔱", "Deity Paintings": "🖼️", "Car Dashboard Idols": "🚗",
     "Keychains": "🔑", "Devotional": "📿", "Electronics": "🎧", "Home & Kitchen": "🍳",
     "Personal Care": "🪒", "Car Accessories": "🛞", "Gifts & Decor": "🎁",
-    "Fashion": "👜", "Beauty": "💄",
+    "Fashion": "👜", "Beauty": "💄", "Home Decor": "🪴",
 }
 STORE_LABEL = {"amazon": "Amazon", "wishlink": "Amazon", "flipkart": "Flipkart", "meesho": "Meesho"}
+# Pages that never get the sticky Telegram bar (legal page; Search Console files are skipped separately).
+CTA_EXCLUDE = {"privacy.html"}
+FOOTER_EXTRA = ""  # kept for compatibility (under-299 link now lives in the homepage collections)
+PRICE_SOURCES = {"pa-api", "creators-api", "network-feed", "earnkaro"}
+FRESH_HOURS = 48
+INDEX_PRODUCT_PAGES = False  # product pages are noindex,follow until each has more than a one-line blurb
+e = html.escape
+
+# (file, categories, <title>, h1, short label, intro)
+CATEGORY_PAGES = [
+    ("devotional.html", DEVOTIONAL, "Shiva paintings, dashboard idols & devotional gifts",
+     "Devotional", "Devotional", "Devotional art, idols and pooja essentials for home and car."),
+    ("home-decor.html", ["Home Decor", "Gifts & Decor"], "Home decor finds: wall clocks, shelves, Buddha statues",
+     "Home decor", "Home decor", "Pieces that change how a room feels."),
+    ("home-kitchen.html", ["Home & Kitchen"], "Kitchen essentials: kettles, mixer grinders, storage",
+     "Home &amp; kitchen", "Home & kitchen", "Everyday home and kitchen basics from brands Indian homes already use."),
+    ("electronics.html", ["Electronics"], "Budget electronics: smart watches, power banks, speakers",
+     "Electronics", "Electronics", "Practical gadgets for daily use."),
+    ("grooming.html", ["Personal Care", "Beauty"], "Grooming picks: beard trimmers and hair dryers",
+     "Grooming &amp; care", "Grooming", "Grooming and personal care from well-known brands."),
+    ("car.html", ["Car Accessories", "Car Dashboard Idols"], "For your car: dashboard idols and accessories",
+     "For your car", "Car", "Dashboard idols and handy car accessories."),
+    ("fashion.html", ["Fashion"], "Fashion accessories: wallets, bags and watches",
+     "Fashion", "Fashion", "Clothing and accessories."),
+]
+PLURAL = {"Keyboard & mouse": "keyboard & mouse sets", "Product": "other finds"}
 
 
 def env(key, default=""):
@@ -47,279 +87,740 @@ def affiliate_url(p, tag):
     store = p.get("store", "amazon")
     if store == "amazon":
         return f"https://www.amazon.in/dp/{p['asin']}?tag={quote(tag)}"
-    return p["url"]  # Flipkart/Meesho: url must already be an affiliate link (Cuelinks)
+    return p["url"]  # Flipkart/Meesho: url must already be an affiliate link
 
 
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-def card(p, tag):
-    e = html.escape
+def pkey(p):
+    return p.get("asin") or slug(p["title"])[:40]
+
+
+IMAGES = {}  # product key -> resolved image entry (scripts/product_images.py), filled in main()
+RANK = {}    # product key -> recommended position (trend + buyer signals; see about.html)
+ADDED = {}   # product key -> ISO date first verified (data/catalog.json)
+DROPS = {}   # price drops from PA-API prices (price_drop_watcher.py)
+EDITORIAL = {}  # ASIN -> {"best_for", "why", "guide", "guide_title"} from our own guide tables
+PAGE_TITLES = {}  # product key -> unique short name for its detail page <title>
+
+
+def unique_short_titles(products, n=44):
+    """Short names for <title>; when two products cut to the same text, keep their distinguishing last word (e.g. CR-273)."""
+    out, seen = {}, {}
+    for p in products:
+        seen.setdefault(short_title(p["title"], n), []).append(p)
+    for s, ps in seen.items():
+        for p in ps:
+            tail = p["title"].split()[-1]
+            out[pkey(p)] = s if len(ps) == 1 else f"{short_title(p['title'], n - len(tail) - 1).rstrip('…')} {tail}"
+    return out
+
+
+def image_for(p):
+    """Resolved image for a product card, or None (then the card is not rendered)."""
+    import product_images as pi
+    return IMAGES.get(pi.key(p)) or pi.resolve(p, write=False)[0]
+
+
+def store_label(p):
     s = p.get("store", "amazon")
-    store = p.get("store_name") or STORE_LABEL.get(s) or s.title()
+    return p.get("store_name") or STORE_LABEL.get(s) or s.title()
+
+
+_BRANDS = None
+
+
+def brand_of(p):
+    """Brand only when the title starts with a known brand (data/brands.json); never guessed."""
+    global _BRANDS
+    if _BRANDS is None:
+        f = ROOT / "data" / "brands.json"
+        cfg = json.loads(f.read_text()) if f.exists() else {}
+        _BRANDS = (cfg.get("overrides", {}), sorted(cfg.get("known", []), key=len, reverse=True))
+    over, known = _BRANDS
+    if pkey(p) in over:
+        return over[pkey(p)] or ""
+    if p.get("brand"):
+        return p["brand"]
+    t = (p.get("title") or "").lower()
+    for b in known:
+        if t.startswith(b.lower() + " ") or t == b.lower():
+            return b
+    return ""
+
+
+def type_label(p):
+    import product_images as pi
+    return pi.LABELS[pi.product_type(p)]
+
+
+def plural(label):
+    if label in PLURAL:
+        return PLURAL[label]
+    low = label[0].lower() + label[1:] if not label[:2].isupper() else label
+    if low.endswith("s"):
+        return low
+    return low + ("es" if low.endswith(("ch", "sh", "x")) else "s")
+
+
+def verified_price(p, now=None):
+    """(price, source, verified_at) only for an authorized, fresh price; Amazon only via Amazon's API."""
+    src, price, when = p.get("price_source"), p.get("price_inr"), p.get("price_verified_at")
+    if src not in PRICE_SOURCES or not isinstance(price, (int, float)) or not when:
+        return None
+    if p.get("store", "amazon") in ("amazon", "wishlink") and src not in ("pa-api", "creators-api"):
+        return None
+    try:
+        t = dt.datetime.fromisoformat(str(when).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    now = now or dt.datetime.now(t.tzinfo)
+    if (now - t).total_seconds() > FRESH_HOURS * 3600:
+        return None
+    return price, src, t
+
+
+def short_title(s, n):
+    """Product name cut at a word boundary (no trailing separators)."""
+    if len(s) <= n:
+        return s
+    return s[:n].rsplit(" ", 1)[0].rstrip(" ,-–|&(") + "…"
+
+
+def clip(s, n):
+    return s if len(s) <= n else s[:n - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+
+
+def badge(p):
+    d = DROPS.get(p.get("asin")) if p.get("asin") in DROPS and p.get("price_source") == "pa-api" else None
+    return f'<span class="pcard__badge">🔥 Price Drop · {d["pct"]}% lower</span>' if d else ""
+
+
+def card(p, tag, placement=""):
+    """Product card (shared everywhere). Empty string when the product has no valid image."""
+    img = image_for(p)
+    if not img:
+        return ""  # never a card without an image; listed in reports/missing-images.md
+    import product_images as pi
+    k, brand, typ = pkey(p), brand_of(p), type_label(p)
+    vp = verified_price(p)
+    meta = (f"<b>{e(brand)}</b><span aria-hidden=\"true\">·</span>" if brand else "") + f"<span>{e(typ)}</span>"
+    price_attr = f' data-price="{vp[0]}" data-price-source="{e(vp[1])}"' if vp else ""
+    price = (f'<p class="pcard__price">₹{vp[0]:,}<small>verified {vp[2]:%-d %b, %H:%M}</small></p>' if vp else "")
     return f"""
-      <article class="card" id="{e(p.get('asin') or slug(p['title'])[:40])}" data-cat="{e(slug(p['category']))}">
-        <div class="card-top"><span class="ico">{ICONS.get(p['category'], '🏷️')}</span><span class="tag">{e(p['category'])}</span></div>
-        <h3>{e(p['title'])}</h3>
-        <p>{e(p.get('blurb', ''))}</p>
-        <a class="btn btn-primary" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener">Check price on {store}</a>
+      <article class="pcard" id="{e(k)}" data-key="{e(k)}" data-title="{e(p['title'])}" data-brand="{e(brand)}" data-category="{e(p['category'])}" data-type="{e(typ)}" data-store="{e(store_label(p))}" data-rank="{RANK.get(k, 999)}" data-added="{ADDED.get(k, '')}"{price_attr}{f' data-placement="{e(placement)}"' if placement else ''}>
+        <div class="pcard__media">{pi.media_html(img, p['title'])}</div>{badge(p)}
+        <button class="pcard__save" type="button" data-save="{e(k)}" aria-pressed="false" aria-label="Save {e(p['title'])}">{L.I['heart']}</button>
+        <div class="pcard__body">
+          <div class="pcard__meta">{meta}</div>
+          <h3 class="pcard__title"><a href="/p/{e(k)}.html">{e(p['title'])}</a></h3>
+          <p class="pcard__blurb">{e(p.get('blurb', ''))}</p>{price}
+          <div class="pcard__foot"><a class="gs-btn gs-btn--primary pcard__buy" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener"><span>Check price<span class="on-store"> on {e(store_label(p))}</span></span></a>
+            <p class="pcard__fine">Sold by the store · affiliate link</p></div>
+        </div>
       </article>"""
 
 
-PAGE = """<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="/favicon.ico?v=2" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
-<link rel="icon" type="image/png" sizes="192x192" href="/icon.png?v=2">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-<title>{title}</title>
-<meta name="description" content="{desc}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root {{
-    --pink:#e9008a; --purple:#a83ba8; --blue:#24aae0;
-    --grad:linear-gradient(100deg,var(--pink) 0%,var(--purple) 50%,var(--blue) 100%);
-    --bg:#fbf9fc; --surface:#ffffff; --text:#17131c; --muted:#5d5866; --line:#ebe6ef; --link:#c20073; --chip:#f6eef6;
-  }}
-  @media (prefers-color-scheme: dark) {{ :root:not([data-theme="light"]) {{
-    --bg:#0f0d13; --surface:#18151e; --text:#f4f1f7; --muted:#a69fb0; --line:#2a2531; --link:#ff5cb4; --chip:#221c29; }} }}
-  :root[data-theme="dark"] {{ --bg:#0f0d13; --surface:#18151e; --text:#f4f1f7; --muted:#a69fb0; --line:#2a2531; --link:#ff5cb4; --chip:#221c29; }}
-  * {{ box-sizing:border-box; }}
-  body {{ margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }}
-  a {{ color:var(--link); }}
-  .wrap {{ max-width:1080px; margin:0 auto; padding:0 16px; }}
-  header {{ position:sticky; top:0; z-index:10; background:color-mix(in srgb,var(--bg) 85%,transparent);
-    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }}
-  .bar {{ display:flex; align-items:center; justify-content:space-between; height:64px; gap:12px; }}
-  .brand {{ display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--text); font-weight:700; }}
-  .brand-mark {{ width:36px; height:36px; border-radius:10px; background:#fff; display:grid; place-items:center; box-shadow:0 0 0 1px var(--line); }}
-  .brand-mark img {{ width:28px; height:auto; display:block; }}
-  .btn {{ display:inline-flex; align-items:center; justify-content:center; gap:8px; border-radius:999px; padding:11px 18px;
-    font-weight:700; font-size:14px; text-decoration:none; white-space:nowrap; }}
-  .btn-primary {{ background:var(--grad); color:#fff; }}
-  h1 {{ font-size:clamp(1.9rem,5vw,3rem); line-height:1.1; letter-spacing:-.02em; margin:48px 0 10px; }}
-  .grad-text {{ background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; }}
-  .lede {{ color:var(--muted); max-width:60ch; margin:0 0 24px; }}
-  .chips {{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:28px; }}
-  .chip {{ border:0; cursor:pointer; font:inherit; font-size:14px; font-weight:600; padding:8px 14px; border-radius:999px;
-    background:var(--chip); color:var(--text); }}
-  .chip[aria-pressed="true"] {{ background:var(--grad); color:#fff; }}
-  h2 {{ font-size:1.35rem; margin:36px 0 14px; }}
-  .grid {{ display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; }}
-  .card {{ background:var(--surface); border-radius:16px; padding:18px; box-shadow:0 0 0 1px var(--line); display:flex; flex-direction:column; gap:8px; }}
-  .card-top {{ display:flex; align-items:center; gap:8px; }}
-  .ico {{ font-size:22px; }}
-  .tag {{ font-size:12px; font-weight:600; color:var(--muted); background:var(--chip); padding:3px 10px; border-radius:999px; }}
-  .card h3 {{ font-size:15px; line-height:1.4; margin:4px 0 0; }}
-  .card p {{ font-size:14px; color:var(--muted); margin:0; flex:1; }}
-  .card .btn {{ margin-top:6px; }}
-  .note {{ font-size:13px; color:var(--muted); margin:28px 0 0; }}
-  footer {{ margin-top:56px; padding:32px 0 48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }}
-  footer p {{ margin:0 0 8px; max-width:80ch; }}
-  @media (max-width:520px) {{ .bar .btn span {{ display:none; }} }}
-</style>
-</head>
-<body>
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="/"><span class="brand-mark"><img src="/logo.png" alt="" width="28" height="22"></span>Going Social Deals</a>
-    <a class="btn btn-primary" href="https://t.me/goingsocial" target="_blank" rel="noopener">✈︎ <span>Join Telegram</span></a>
-  </div>
-</header>
-<main class="wrap">
-  <h1>{h1}</h1>
-  <p class="lede">{lede}</p>
-  <div class="chips" role="group" aria-label="Filter by category">
-    <button class="chip" aria-pressed="true" data-filter="all">All ({count})</button>{chips}
-  </div>
-  {sections}
-  <p class="note">Prices change often and are shown on the store page. Tap "Check price" to see today's price.</p>
-</main>
-<footer>
-  <div class="wrap">
-    <p>Links on this page are affiliate links. We may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases.</p>
-    <p>© 2026 Going Social · <a href="/">Home</a> · <a href="/picks.html">All picks</a> · <a href="/trending.html">Trending</a> · <a href="/devotional.html">Devotional</a> · <a href="/home-decor.html">Home decor</a> · <a href="/electronics.html">Electronics</a> · <a href="/home-kitchen.html">Home &amp; kitchen</a> · <a href="/privacy.html">Privacy policy</a></p>
-  </div>
-</footer>
-<script>
-  const chips = document.querySelectorAll('.chip');
-  chips.forEach(c => c.addEventListener('click', () => {{
-    chips.forEach(x => x.setAttribute('aria-pressed', x === c));
-    const f = c.dataset.filter;
-    document.querySelectorAll('section[data-cat]').forEach(s => {{
-      s.hidden = !(f === 'all' || s.dataset.cat === f);
-    }});
-  }}));
-</script>
-</body>
-</html>
-"""
+# ------------------------------------------------------------------ listing (filters + sort + search-within)
+
+def facet(group, legend, values, labels=None, visible=8):
+    def opt(v, n):
+        lbl = (labels or {}).get(v, v)
+        return (f'<label class="fopt"><input type="checkbox" data-f="{group}" value="{e(v)}" data-label="{e(lbl)}">'
+                f'<span>{e(lbl)}</span><em>{n}</em></label>')
+    head = "".join(opt(v, n) for v, n in values[:visible])
+    rest = values[visible:]
+    more = (f'<div class="fmore" id="fmore-{group}" hidden>{"".join(opt(v, n) for v, n in rest)}</div>'
+            f'<button class="fmore-btn" type="button" data-fmore aria-expanded="false" aria-controls="fmore-{group}">Show all {len(values)}</button>') if rest else ""
+    return f'<fieldset class="fgroup"><legend>{e(legend)}</legend>{head}{more}</fieldset>'
+
+
+def listing(items, tag, placement="listing", search_placeholder="Search within these products"):
+    shown = [p for p in items if image_for(p)]
+    cards = "".join(card(p, tag, placement) for p in sorted(shown, key=lambda p: RANK.get(pkey(p), 999)))
+    groups = []
+    cats = collections.Counter(p["category"] for p in shown)
+    brands = collections.Counter(brand_of(p) for p in shown if brand_of(p))
+    types = collections.Counter(type_label(p) for p in shown)
+    stores = collections.Counter(store_label(p) for p in shown)
+    if len(cats) > 1:
+        groups.append(facet("category", "Category", sorted(cats.items(), key=lambda x: (-x[1], x[0]))))
+    if len(types) > 1:
+        groups.append(facet("type", "Product type", sorted(types.items(), key=lambda x: (-x[1], x[0]))))
+    if len(brands) > 1:
+        groups.append(facet("brand", "Brand", sorted(brands.items(), key=lambda x: x[0].lower())))
+    if len(stores) > 1:
+        groups.append(facet("store", "Store", sorted(stores.items())))
+    priced = [p for p in shown if verified_price(p)]
+    if len(priced) >= 3:  # price filter only with verified prices
+        groups.append('<fieldset class="fgroup"><legend>Price (₹, verified)</legend><div class="frange">'
+                      '<label><span class="vh">Minimum price</span><input type="number" inputmode="numeric" min="0" placeholder="Min" data-min></label>'
+                      '<label><span class="vh">Maximum price</span><input type="number" inputmode="numeric" min="0" placeholder="Max" data-max></label></div></fieldset>')
+    sorts = [("rec", "Recommended"), ("name", "Name A–Z")]
+    if len({ADDED.get(pkey(p)) for p in shown if ADDED.get(pkey(p))}) > 1:
+        sorts.insert(1, ("new", "Newest"))
+    if len(priced) >= 3:
+        sorts += [("price-asc", "Price: low to high"), ("price-desc", "Price: high to low")]
+    has_filters = bool(groups)
+    filters = (f"""<aside class="filters" aria-label="Filters" tabindex="-1">
+        <div class="filters__head"><h2>Filters</h2><button class="gs-icon-btn" type="button" data-filters-close aria-label="Close filters">{L.I['x']}</button></div>
+        <div class="filters__body">{''.join(groups)}</div>
+        <div class="filters__foot"><button class="gs-btn gs-btn--outline" type="button" data-filters-reset>Reset</button><button class="gs-btn gs-btn--dark" type="button" data-filters-apply>Show results</button></div>
+      </aside>""" if has_filters else "")
+    sort_opts = "".join(f'<option value="{v}">{l}</option>' for v, l in sorts)
+    return f"""<div class="listing{'' if has_filters else ' listing--nofilters'}" data-listing>
+      {filters}
+      <div>
+        <div class="toolbar">
+          <p class="toolbar__count" data-count aria-live="polite"><b>{len(shown)}</b> products</p>
+          <div class="toolbar__search">{L.search_form("listing", search_placeholder, prefill=False, label="Search within this page")}</div>
+          {'<button class="gs-btn gs-btn--outline toolbar__filters" type="button" data-filters-open aria-expanded="false">' + L.I['filter'] + 'Filters</button>' if has_filters else ''}
+          <label class="gs-select"><span class="vh">Sort by</span><select data-sort aria-label="Sort products">{sort_opts}</select></label>
+        </div>
+        <div class="chips-active" data-chips hidden></div>
+        <div class="pgrid">{cards}
+        </div>
+        <div class="empty" data-empty hidden>{L.I['empty']}<h2>No products match</h2><p>Try removing a filter or searching for a shorter word.</p>
+          <button class="gs-btn gs-btn--dark" type="button" data-clear-all>Clear all filters</button></div>
+        <div class="loadmore" data-more hidden><button class="gs-btn gs-btn--outline" type="button">Show more</button></div>
+      </div>
+    </div>"""
+
+
+def related_cats(current):
+    links = [f'<a class="gs-quick-a" href="/{f}">{e(lbl)}</a>' for f, cats, _, _, lbl, _ in CATEGORY_PAGES
+             if f != current and (SITE / f).exists()]
+    return ('<section class="gs-section"><div class="gs-container"><div class="gs-section__head"><div><h2>Related categories</h2></div></div>'
+            f'<div class="gs-quick">{"".join(links)}<a href="/picks.html">All picks</a></div></div></section>') if links else ""
+
+
+def listing_page(items, tag, *, path, title, desc, h1, lede, crumb, nav, active=None, robots=None, kicker="Shop",
+                 placement="listing", related=True):
+    items = [p for p in items if image_for(p)]
+    crumbs = [("Home", "/"), (crumb, None)]
+    body = f"""<div class="gs-container">
+  {L.crumbs(crumbs)}
+  <div class="gs-pagehead"><p class="gs-kicker">{e(kicker)}</p><h1 class="gs-display">{h1}</h1><p>{e(lede)}</p></div>
+  {listing(items, tag, placement)}
+  <p class="gs-note">Prices and availability are shown on the store page and change often. Tap “Check price” to see today’s price. We are not the seller.</p>
+</div>
+{related_cats(path.lstrip('/')) if related else ''}"""
+    lds = [L.crumbs_ld(crumbs, path),
+           {"@context": "https://schema.org", "@type": "CollectionPage", "name": re.sub("<[^>]+>", "", h1).replace("&amp;", "&"),
+            "description": desc, "url": L.SITE_URL + path, "inLanguage": "en-IN"}]
+    return L.page(title=title, desc=desc, path=path, body=body, nav=nav, active=active or path, robots=robots, lds=lds)
 
 
 def render(products, tag, title, desc, h1, lede):
-    groups = OrderedDict()
-    for cat in ORDER:
-        items = [p for p in products if p["category"] == cat]
-        if items:
-            groups[cat] = items
-    for p in products:  # any category not in ORDER
-        groups.setdefault(p["category"], []).append(p) if p["category"] not in ORDER else None
-    chips = "".join(
-        f'\n    <button class="chip" aria-pressed="false" data-filter="{slug(c)}">{ICONS.get(c, "🏷️")} {html.escape(c)} ({len(v)})</button>'
-        for c, v in groups.items())
-    sections = "".join(
-        f'\n  <section data-cat="{slug(c)}"><h2>{ICONS.get(c, "🏷️")} {html.escape(c)}</h2><div class="grid">'
-        + "".join(card(p, tag) for p in v) + "\n  </div></section>"
-        for c, v in groups.items())
-    return PAGE.format(title=html.escape(title), desc=html.escape(desc), h1=h1, lede=html.escape(lede),
-                       count=sum(len(v) for v in groups.values()), chips=chips, sections=sections)
+    """Backward-compatible wrapper (older callers): a listing page at /picks.html-style URL."""
+    return listing_page(products, tag, path="/picks.html", title=title, desc=desc, h1=h1, lede=lede, crumb="All picks",
+                        nav=NAV or build_nav([p for p in products if image_for(p)]))
+
+
+# ------------------------------------------------------------------ homepage
+
+def home_page(products, featured, trending, more, collections_, tag, nav, cat_tiles):
+    import product_images as pi
+    lead, side = (featured[0], featured[1:5]) if featured else (None, [])
+    lead_html = ""
+    if lead:
+        img = image_for(lead)
+        ed = EDITORIAL.get(lead.get("asin"), {})
+        lead_html = f"""<article class="feature__lead" data-key="{e(pkey(lead))}" data-placement="home-feature">
+          <a href="/p/{e(pkey(lead))}.html" tabindex="-1" aria-hidden="true">{pi.media_html(img, lead['title'], eager=True)}</a>{badge(lead)}
+          <div class="feature__body">
+            <p class="gs-kicker">Editor’s pick · {e(type_label(lead))}</p>
+            <h3><a href="/p/{e(pkey(lead))}.html">{e(lead['title'])}</a></h3>
+            <p>{e(lead.get('blurb', ''))}{(' ' + e(ed['best_for']) + '.') if ed.get('best_for') else ''}</p>
+            <div class="pd__row"><a class="gs-btn gs-btn--primary" href="{e(affiliate_url(lead, tag))}" target="_blank" rel="sponsored nofollow noopener">Check price on {e(store_label(lead))}</a>
+              <a class="gs-btn gs-btn--outline" href="/p/{e(pkey(lead))}.html">Details</a></div>
+            <p class="pd__fine">Sold by the merchant · we may earn a commission</p>
+          </div></article>"""
+    side_html = "".join(card(p, tag, "home-feature") for p in side)
+    rail = "".join(card(p, tag, "home-trending") for p in trending)
+    more_html = "".join(card(p, tag, "home-more") for p in more)
+    import banners  # owner's banner images (scripts/ingest_banners.py); absent -> current design unchanged
+    tiles = "".join(f'<a class="cat-tile{" cat-tile--photo" if banners.cat_picture(f) else ""}" href="/{f}" data-collection="{e(f)}">'
+                    + (banners.cat_picture(f) or f'<img src="{e(src)}" alt="" width="800" height="500" loading="lazy" decoding="async">')
+                    + f'<div><b>{e(lbl)}</b><span>{n} {"pick" if n == 1 else "picks"} · {e(", ".join(t[:2]))}</span></div></a>'
+                    for f, lbl, n, src, t in cat_tiles)
+    hero_pic, seasonal = banners.hero_picture(), banners.seasonal_html()
+    colls = "".join(f'<a class="coll" href="{e(h)}" data-collection="{e(h)}"><small>{e(k)}</small><b>{e(t)}</b><span>{e(s)}</span></a>'
+                    for k, t, s, h in collections_)
+    quick = "".join(f'<a href="/{f}">{e(lbl)}</a>' for f, lbl, n, _, _ in cat_tiles)
+    total = len(products)
+    trust = "".join(f'<li>{L.I["check"]}<span><b>{b}</b>{s}</span></li>' for b, s in [
+        ("Live listings, checked", "Every pick is a real, available listing on the store."),
+        ("Well rated by buyers", "We only keep products buyers rate highly on the store."),
+        ("No paid placements", "Brands can’t pay to appear here."),
+        ("Prices from the store", "We never invent prices or discounts; the store shows today’s price.")])
+    hero_copy = f"""<p class="gs-kicker">Hand-checked picks from Indian stores</p>
+    <h1 class="gs-display">Useful finds, <em>checked</em> before we list them.</h1>
+    <p class="gs-hero__lede">{total} well-rated products for your home, kitchen, car and daily life. Search, compare, and see today’s price on the store.</p>
+    {L.search_form("hero", "Search products or brands", prefill=False)}
+    <div class="gs-quick" aria-label="Popular categories">{quick}<a href="/trending.html">Trending today</a></div>"""
+    trust_box = f"""<aside class="gs-trust" aria-label="How we pick"><h2>Why trust these picks</h2><ul>{trust}</ul>
+    <a class="gs-link-more" href="/about.html#how-we-pick">How we pick {L.I['arrow']}</a></aside>"""
+    if hero_pic:  # owner's banner: image hero (text on the calm left side; on phones the image sits above the text)
+        hero_html = f"""<section class="gs-hero gs-hero--image">{hero_pic}
+<div class="gs-container gs-hero__inner"><div class="gs-hero__copy">
+    {hero_copy}
+  </div></div></section>
+<section class="gs-trustbar"><div class="gs-container">{trust_box.replace('class="gs-trust"', 'class="gs-trust gs-trust--row"')}</div></section>"""
+    else:
+        hero_html = f"""<section class="gs-hero"><div class="gs-container gs-hero__grid">
+  <div>
+    {hero_copy}
+  </div>
+  {trust_box}
+</div></section>"""
+    body = f"""{hero_html}
+{seasonal}
+
+<section class="gs-section"><div class="gs-container">
+  <div class="gs-section__head"><div><p class="gs-kicker">Editor’s picks</p><h2 class="gs-display">Worth a look this week</h2></div>
+    <a class="gs-link-more" href="/picks.html">All {total} picks {L.I['arrow']}</a></div>
+  <div class="feature">{lead_html}<div class="feature__side">{side_html}</div></div>
+</div></section>
+
+{f'''<section class="gs-section"><div class="gs-container rail-wrap">
+  <div class="gs-section__head"><div><p class="gs-kicker">Updated daily</p><h2 class="gs-display">Trending today</h2><p>Seasonal, trending and evergreen picks from today’s list.</p></div>
+    <div class="rail__nav"><button class="gs-icon-btn" type="button" data-rail-dir="-1" aria-label="Scroll left">‹</button><button class="gs-icon-btn" type="button" data-rail-dir="1" aria-label="Scroll right">›</button>
+    <a class="gs-link-more" href="/trending.html">See all {L.I['arrow']}</a></div></div>
+  <div class="rail"><div class="rail__track" tabindex="0" aria-label="Trending products">{rail}</div></div>
+</div></section>''' if rail else ''}
+
+<section class="gs-section"><div class="gs-container">
+  <div class="gs-section__head"><div><p class="gs-kicker">Browse</p><h2 class="gs-display">Shop by category</h2></div></div>
+  <div class="cat-grid">{tiles}</div>
+</div></section>
+
+<section class="gs-section" data-recent hidden><div class="gs-container rail-wrap">
+  <div class="gs-section__head"><div><h2 class="gs-display">Recently viewed</h2><p>Saved only on this device.</p></div>
+    <button class="gs-btn gs-btn--ghost gs-btn--sm" type="button" data-recent-clear>Clear</button></div>
+  <div class="rail"><div class="rail__track"></div></div>
+</div></section>
+
+{f'''<section class="gs-section"><div class="gs-container">
+  <div class="gs-section__head"><div><p class="gs-kicker">More to explore</p><h2 class="gs-display">More picks</h2></div>
+    <a class="gs-link-more" href="/picks.html">Browse all {total} {L.I['arrow']}</a></div>
+  <div class="pgrid">{more_html}</div>
+</div></section>''' if more_html else ''}
+
+<section class="gs-section"><div class="gs-container">
+  <div class="gs-section__head"><div><p class="gs-kicker">Collections &amp; guides</p><h2 class="gs-display">Start with a shortlist</h2></div></div>
+  <div class="coll-grid">{colls}</div>
+</div></section>
+
+<section class="gs-section"><div class="gs-container">
+  <div class="gs-section__head"><div><p class="gs-kicker">Our method</p><h2 class="gs-display">How a product gets on this site</h2></div>
+    <a class="gs-link-more" href="/about.html#how-we-pick">Read the full method {L.I['arrow']}</a></div>
+  <div class="steps3"><div><h3>We shortlist popular products</h3><p>Things people in India actually buy, from brands and sellers with a track record.</p></div>
+    <div><h3>We check every listing</h3><p>It must be live, available and well rated by buyers on the store before it appears here.</p></div>
+    <div><h3>You check today’s price</h3><p>Prices change often, so every pick links to the store page with the live price.</p></div></div>
+</div></section>
+
+<section class="gs-section"><div class="gs-container"><div class="gs-band">
+  <div><h2 class="gs-display">Get new picks on Telegram</h2><p>Join the free channel for new finds and genuine price drops. Leave any time.</p></div>
+  <a class="gs-btn" href="{L.TELEGRAM}" target="_blank" rel="noopener">{L.I['tg']}Join @goingsocial</a>
+</div></div></section>"""
+    lds = [{"@context": "https://schema.org", "@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/",
+            "logo": L.SITE_URL + "/icon.png", "sameAs": [L.TELEGRAM]},
+           {"@context": "https://schema.org", "@type": "WebSite", "name": L.NAME, "url": L.SITE_URL + "/", "inLanguage": "en-IN",
+            "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": L.SITE_URL + "/search.html?q={search_term_string}"},
+                                "query-input": "required name=search_term_string"}}]
+    return L.page(title="Going Social Deals: hand-checked product picks from Indian stores",
+                  desc=f"{total} well-rated products for home, kitchen, car and daily life, hand-checked on Amazon India. Search, compare and see today’s price on the store.",
+                  path="/", body=body, nav=nav, active="/", lds=lds,
+                  head_more='\n<meta name="p:domain_verify" content="473f9920ff0e4c8be7f17c556f524c86"/>')
+
+
+# ------------------------------------------------------------------ product detail
+
+def cat_page_of(p):
+    for f, cats, _, _, lbl, _ in CATEGORY_PAGES:
+        if f != "devotional.html" and p["category"] in cats and (SITE / f).exists():
+            return f, lbl
+    for f, cats, _, _, lbl, _ in CATEGORY_PAGES:
+        if p["category"] in cats and (SITE / f).exists():
+            return f, lbl
+    return "picks.html", "All picks"
+
+
+def detail_page(p, tag, related, nav):
+    import product_images as pi
+    k, img, brand, typ = pkey(p), image_for(p), brand_of(p), type_label(p)
+    cf, clbl = cat_page_of(p)
+    ed = EDITORIAL.get(p.get("asin"), {})
+    added = ADDED.get(k)
+    vp = verified_price(p)
+    crumbs = [("Home", "/"), (clbl, "/" + cf), (p["title"][:60] + ("…" if len(p["title"]) > 60 else ""), None)]
+    why = (f'<p>{e(ed["why"])}</p><p class="pd__fine">From our guide: <a href="/{e(ed["guide"])}">{e(ed["guide_title"])}</a></p>'
+           if ed.get("why") else
+           '<p>It passed the checks every pick goes through: a live listing that is available and well rated by buyers on the store when we checked. '
+           '<a href="/about.html#how-we-pick">How we pick</a></p>')
+    facts = [("Category", f'<a href="/{e(cf)}">{e(p["category"])}</a>'), ("Type", e(typ))]
+    if brand:
+        facts.append(("Brand", e(brand)))
+    facts.append(("Store", e(store_label(p))))
+    if added:
+        facts.append(("Listing checked", dt.date.fromisoformat(added[:10]).strftime("%-d %b %Y")))
+    price = (f'<p class="pcard__price">₹{vp[0]:,}<small>verified {vp[2]:%-d %b, %H:%M}</small></p>' if vp else "")
+    rel = "".join(card(r, tag, "detail-related") for r in related)
+    abs_img = L.SITE_URL + img["image_url"] if img["image_url"].startswith("/") else img["image_url"]
+    body = f"""<div class="gs-container">
+  {L.crumbs(crumbs)}
+  <div class="pd" data-key="{e(k)}">
+    <div class="pd__media">{pi.media_html(img, p['title'], eager=True)}</div>
+    <div class="pd__info">
+      <div class="pd__meta">{f'<span class="pd__tag">{e(brand)}</span>' if brand else ''}<span class="pd__tag">{e(typ)}</span><a class="pd__tag" href="/{e(cf)}">{e(p['category'])}</a></div>
+      <h1>{e(p['title'])}</h1>
+      <p class="pd__lede">{e(p.get('blurb', ''))}</p>{price}
+      <div class="pd__box pd__cta">
+        <a class="gs-btn gs-btn--primary gs-btn--block" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener">Check price on {e(store_label(p))}</a>
+        <p class="pd__fine">Sold and shipped by the merchant on {e(store_label(p))}, which shows today’s price and delivery. We may earn a commission; it doesn’t change your price.</p>
+        <div class="pd__row"><button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-save="{e(k)}" aria-pressed="false">{L.I['heart']}Save</button>
+          <button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-share="{L.SITE_URL}/p/{e(k)}.html" data-title="{e(p['title'])}">{L.I['share']}Share</button></div>
+      </div>
+      <div class="pd__box"><h2>Why it’s on our list</h2>{why}</div>
+      {f'<div class="pd__box"><h2>May suit</h2><p>{e(ed["best_for"])}.</p></div>' if ed.get('best_for') else ''}
+      <div class="pd__box"><h2>Details</h2><dl class="pd__facts">{''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a, b in facts)}</dl>
+        <p class="pd__fine" style="margin-top:12px">Specifications, photos and reviews are on the store page. Our image is an illustration of the product type.</p></div>
+    </div>
+  </div>
+</div>
+{f'''<section class="gs-section gs-section--rule"><div class="gs-container rail-wrap">
+  <div class="gs-section__head"><div><h2 class="gs-display">You may also like</h2></div><a class="gs-link-more" href="/{e(cf)}">More in {e(clbl)} {L.I['arrow']}</a></div>
+  <div class="rail"><div class="rail__track" tabindex="0" aria-label="Related products">{rel}</div></div></div></section>''' if rel else ''}
+<section class="gs-section" data-recent hidden><div class="gs-container rail-wrap">
+  <div class="gs-section__head"><div><h2 class="gs-display">Recently viewed</h2><p>Saved only on this device.</p></div>
+    <button class="gs-btn gs-btn--ghost gs-btn--sm" type="button" data-recent-clear>Clear</button></div>
+  <div class="rail"><div class="rail__track"></div></div></div></section>"""
+    prod_ld = {"@context": "https://schema.org", "@type": "Product", "name": p["title"], "image": [OG.get(k) or abs_img],
+               "description": p.get("blurb", ""), "category": p["category"], "url": f"{L.SITE_URL}/p/{k}.html"}
+    if brand:
+        prod_ld["brand"] = {"@type": "Brand", "name": brand}
+    title = f"{PAGE_TITLES.get(k) or short_title(p['title'], 44)} | {L.NAME}"
+    desc = clip(f"{short_title(p['title'], 60)}: {p.get('blurb', '')} Hand-checked on {store_label(p)}; see today’s price on the store.", 160)
+    return L.page(title=title, desc=desc, path=f"/p/{k}.html", body=body, nav=nav, active="/" + cf,
+                  robots=None if INDEX_PRODUCT_PAGES else "noindex, follow", og_image=OG.get(k) or abs_img, og_type="product",
+                  lds=[L.crumbs_ld(crumbs, f"/p/{k}.html"), prod_ld],
+                  body_attrs=f' data-product="{e(k)}" data-category="{e(p["category"])}"')
+
+
+# ------------------------------------------------------------------ simple pages
+
+def prose_page(path, title, desc, h1, kicker, inner, nav, robots=None):
+    crumbs = [("Home", "/"), (re.sub("<[^>]+>", "", h1).replace("&amp;", "&"), None)]
+    body = f"""<div class="gs-container">{L.crumbs(crumbs)}
+  <div class="gs-pagehead"><p class="gs-kicker">{e(kicker)}</p><h1 class="gs-display">{h1}</h1></div>
+  <div class="gs-prose">{inner}</div></div>"""
+    return L.page(title=title, desc=desc, path=path, body=body, nav=nav, active=path, robots=robots, lds=[L.crumbs_ld(crumbs, path)])
+
+
+def about_html():
+    return f"""
+<p class="pd__lede">Going Social Deals is a small, independent shortlist of useful products from Indian stores, mainly Amazon India. We point you to well-rated, available products and send you to the store to check today’s price. We don’t sell anything ourselves.</p>
+<h2 id="how-we-pick">How we pick</h2>
+<ol>
+  <li><strong>Shortlist.</strong> We look for products people in India actually buy: seasonal and trending searches, store bestseller lists, and everyday needs for home, kitchen, car and devotion.</li>
+  <li><strong>Check the listing.</strong> Before a product appears, we open its store listing and keep it only if it is live, available, rated 3.5 stars or higher by buyers on the store, and can be linked with our affiliate tag. Products that fail are not published.</li>
+  <li><strong>Re-check.</strong> Listings change, so products are checked again over time and removed when they stop meeting these rules.</li>
+  <li><strong>No invented numbers.</strong> We don’t publish prices, discounts or star ratings unless they come from the store’s official data feed with a time stamp. Today the store shows the price; we link you there.</li>
+</ol>
+<h2>How products are ordered</h2>
+<p>Category and search pages are ordered by trend signals (what is seasonal or trending today) and how well buyers rate a product on the store. The daily “Trending” list and the homepage spotlight also give more space to categories where we can earn a commission; for example, many electronics pay us nothing on Amazon India, so they appear less often there. Brands cannot pay for a place, and every store link is marked as an affiliate link.</p>
+<h2>About our images</h2>
+<p>Until the store’s official product data is available to us, product images on this site are illustrations of the product type, labelled as such. Real photos, specifications and reviews are on the store page.</p>
+<h2 id="contact">Contact</h2>
+<p>The quickest way to reach us is our Telegram channel, <a href="{L.TELEGRAM}" target="_blank" rel="noopener">@goingsocial</a>. You can also send a short note below.</p>
+<form class="gs-form" name="contact" method="POST" action="/about.html?sent=1#contact" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="contact">
+  <p class="vh"><label>Leave this empty <input name="bot-field"></label></p>
+  <label>Message<textarea name="message" required maxlength="2000"></textarea></label>
+  <label>Email (optional, only if you want a reply)<input type="email" name="email" autocomplete="email"></label>
+  <p class="pd__fine">We only use your message to reply. See our <a href="/privacy.html">privacy policy</a>.</p>
+  <button class="gs-btn gs-btn--dark" type="submit">Send message</button>
+</form>"""
+
+
+def disclosure_html():
+    return """
+<p class="pd__lede">Going Social Deals earns money through affiliate links. Here is exactly what that means.</p>
+<h2>Amazon Associates</h2>
+<p><strong>As an Amazon Associate we earn from qualifying purchases.</strong> When you tap “Check price on Amazon” and buy something, Amazon may pay us a small commission. Your price is the same.</p>
+<h2>Other stores and networks</h2>
+<p>Some links (for example to Flipkart or Meesho, when we list them) go through affiliate networks such as EarnKaro, Cuelinks or Wishlink. They work the same way: a possible commission for us, no extra cost for you.</p>
+<h2>How we mark affiliate links</h2>
+<ul><li>Store buttons on this site (“Check price on …”) are affiliate links and are marked <code>rel="sponsored"</code> for search engines.</li>
+<li>Posts on our Telegram channel that contain store links are marked <strong>#ad · affiliate link</strong>.</li>
+<li>Every page repeats this disclosure in the footer.</li></ul>
+<h2>What we don’t do</h2>
+<ul><li>We are not the seller. The store sets the price, stock, delivery and returns.</li>
+<li>Brands cannot pay to be listed, and we don’t publish invented prices, discounts or ratings.</li>
+<li>A click on a store link is not a purchase. The store’s own reports are the only record of what was bought.</li></ul>"""
+
+
+def terms_html():
+    return f"""
+<p class="pd__lede">Last updated 29 November 2026. By using this site you agree to these terms.</p>
+<h2>What this site is</h2><p>Going Social Deals publishes product recommendations and links to third-party stores. We do not sell products, take payments or handle orders.</p>
+<h2>Prices and product information</h2><p>Product details on this site are short summaries we write from the store listing. Prices, availability, specifications, delivery and returns are set by the store and can change at any time; always check the store page before buying.</p>
+<h2>Affiliate links</h2><p>Store links are affiliate links. See our <a href="/affiliate-disclosure.html">affiliate disclosure</a>.</p>
+<h2>No warranty</h2><p>We check listings carefully but cannot guarantee that every detail is correct or current. Purchases are between you and the store.</p>
+<h2>Content and trademarks</h2><p>Our text and illustrations belong to Going Social. Product names, brands and trademarks belong to their owners and are used only to identify products.</p>
+<h2>External sites</h2><p>We are not responsible for the content or policies of stores and other sites we link to.</p>
+<h2>Changes and contact</h2><p>We may update these terms; the date above shows the latest version. Questions: <a href="{L.TELEGRAM}" target="_blank" rel="noopener">Telegram @goingsocial</a>.</p>"""
+
+
+def guides_list():
+    out = []
+    for g in sorted((SITE / "guides").glob("*.html")):
+        t = g.read_text(encoding="utf-8")
+        m = re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S)
+        d = re.search(r'<meta name="description" content="([^"]*)"', t)
+        out.append((f"guides/{g.name}", html.unescape(re.sub("<[^>]+>", "", m.group(1))).strip() if m else g.stem,
+                    html.unescape(d.group(1)) if d else ""))
+    return out
+
+
+def load_editorial():
+    """Our own 'Best for / Why' lines from the guide comparison tables, keyed by ASIN."""
+    ed = {}
+    for rel, title, _ in guides_list():
+        t = (SITE / rel).read_text(encoding="utf-8")
+        for m in re.finditer(r'<tr><th scope="row"><a href="#p-([A-Z0-9]{10})">.*?</a></th><td[^>]*>(.*?)</td><td[^>]*>(.*?)</td></tr>', t, re.S):
+            ed.setdefault(m.group(1), {"best_for": html.unescape(m.group(2)).strip().rstrip("."),
+                                       "why": html.unescape(m.group(3)).strip(), "guide": rel, "guide_title": title})
+    return ed
+
+
+# ------------------------------------------------------------------ analytics/CTA snippets (unchanged contract)
+
+def snippet_for(page_rel, umami):
+    """Analytics + (unless excluded) Telegram CTA snippets for one page, each between its own markers."""
+    s = "<!-- ANALYTICS:START -->\n"
+    if umami:
+        s += f'<script defer src="https://cloud.umami.is/script.js" data-website-id="{html.escape(umami)}"></script>\n'
+    s += '<script defer src="/track.js"></script>\n<!-- ANALYTICS:END -->\n'
+    if str(page_rel) not in CTA_EXCLUDE:
+        s += '<!-- TGCTA:START -->\n<script defer src="/cta.js"></script>\n<!-- TGCTA:END -->\n'
+    return s
+
+
+def inject_snippets(site, umami=""):
+    """Idempotent: strips old blocks, then adds the current ones before </body>. Returns pages with the CTA."""
+    with_cta = []
+    for page_file in Path(site).rglob("*.html"):
+        text = page_file.read_text(encoding="utf-8")
+        if "</body>" not in text or page_file.name.startswith("google"):
+            continue
+        rel = page_file.relative_to(site).as_posix()
+        text = re.sub(r"<!-- ANALYTICS:START -->.*?<!-- ANALYTICS:END -->\n?", "", text, flags=re.S)
+        text = re.sub(r"<!-- TGCTA:START -->.*?<!-- TGCTA:END -->\n?", "", text, flags=re.S)
+        snip = snippet_for(rel, umami)
+        page_file.write_text(text.replace("</body>", snip + "</body>", 1), encoding="utf-8")
+        if "TGCTA" in snip:
+            with_cta.append(rel)
+    return sorted(with_cta)
+
+
+# ------------------------------------------------------------------ newsletter + push (config-gated)
+
+def newsletter_block(action, lists):
+    """Brevo-hosted double opt-in form (docs/growth/snippets/newsletter-signup.html), only for an https action URL."""
+    if not action.startswith("https://"):
+        return ""
+    boxes = "".join(f'<label class="fopt"><input type="checkbox" name="lists[]" value="{e(v)}"><span>{e(k)}</span></label>'
+                    for k, v in lists)
+    topics = f'<fieldset class="gs-news__topics"><legend>Topics (optional)</legend>{boxes}</fieldset>' if boxes else ""
+    return f"""
+    <section class="gs-news" aria-labelledby="nl-title">
+      <div><h2 id="nl-title" class="gs-display">Get our handpicked finds by email</h2>
+        <p>One short email a week with well-rated products we picked. No spam; unsubscribe in one click.</p></div>
+      <form class="gs-news__form" method="POST" action="{e(action)}" target="_blank" rel="noopener" data-newsletter>
+        <label for="nl-email">Email address</label>
+        <div class="gs-news__row"><input id="nl-email" type="email" name="EMAIL" autocomplete="email" required placeholder="you@example.com">
+          <button type="submit" class="gs-btn gs-btn--dark">Subscribe</button></div>
+        {topics}
+        <label class="gs-news__consent"><input type="checkbox" name="OPT_IN" value="1" required>
+          <span>I agree to receive the Going Social Deals email. Emails contain affiliate links. See our <a href="/privacy.html">privacy policy</a>.</span></label>
+        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="vh">
+        <input type="hidden" name="locale" value="en">
+        <p class="pd__fine">You’ll get a confirmation email; you’re only subscribed after you click the link in it.</p>
+      </form>
+    </section>"""
+
+
+def configure_growth():
+    """Newsletter form and web push are rendered only when configured (.env / environment)."""
+    action = env("NEWSLETTER_FORM_URL") or env("BREVO_FORM_ACTION_URL")
+    lists = [tuple(x.split("=", 1)) for x in env("NEWSLETTER_LISTS").split(",") if "=" in x]  # "Home & kitchen=12,Home decor=13"
+    L.GROWTH["newsletter"] = newsletter_block(action, lists)
+    app_id = env("ONESIGNAL_APP_ID")
+    snip, worker = ROOT / "docs" / "growth" / "snippets" / "push-optin.js", ROOT / "docs" / "growth" / "snippets" / "OneSignalSDKWorker.js"
+    push_on = bool(re.fullmatch(r"[0-9a-f-]{36}", app_id or "")) and snip.exists() and worker.exists()
+    L.GROWTH["push"] = push_on
+    for f, src in ((SITE / "assets" / "push.js", snip), (SITE / "OneSignalSDKWorker.js", worker)):
+        if push_on:
+            f.write_text(src.read_text().replace('"ONESIGNAL_APP_ID"', json.dumps(app_id)))
+        elif f.exists():
+            f.unlink()
+    return bool(L.GROWTH["newsletter"]), push_on
+
+
+# ------------------------------------------------------------------ build
+
+NAV = None
+OG = {}  # product key -> 1200x630 social card URL (scripts/banners.ensure_og)
+
+
+def build_nav(products, collections_=()):
+    cats = []
+    for f, c, _, _, lbl, _ in CATEGORY_PAGES:
+        n = sum(1 for p in products if p["category"] in c)
+        if n:
+            cats.append((lbl, "/" + f, n))
+    return {"cats": cats, "total": len(products), "collections": list(collections_)}
+
+
+def compute_rank(products, pool_keys):
+    """Recommended order: today's trending pool first (pool order), then buyer signals (internal only, never shown)."""
+    pos = {k: i for i, k in enumerate(pool_keys)}
+    ordered = sorted(products, key=lambda p: (pos.get(pkey(p), 10_000), -(p.get("_stars") or 0), -(p.get("_reviews") or 0), p["title"]))
+    return {pkey(p): i + 1 for i, p in enumerate(ordered)}
+
+
+def search_index(products, tag):
+    items = []
+    for p in sorted(products, key=lambda p: RANK.get(pkey(p), 999)):
+        img = image_for(p)
+        if not img:
+            continue
+        vp = verified_price(p)
+        it = {"key": pkey(p), "title": p["title"], "brand": brand_of(p), "category": p["category"], "type": type_label(p),
+              "blurb": p.get("blurb", ""), "url": f"/p/{pkey(p)}.html", "buy": affiliate_url(p, tag), "store": store_label(p),
+              "img": img["image_url"], "fb": img.get("fallbacks", []), "photo": img.get("kind") == "photo",
+              "rank": RANK.get(pkey(p), 999), "added": ADDED.get(pkey(p), "")}
+        if vp:
+            it.update(price=vp[0], price_source=vp[1], price_verified_at=vp[2].isoformat(timespec="minutes"))
+        items.append(it)
+    return {"generated": dt.datetime.now().isoformat(timespec="minutes"), "count": len(items), "items": items}
 
 
 def main():
+    global NAV, RANK, ADDED, DROPS, EDITORIAL
     # Website-specific tracking ID if the owner created one (Associates report then splits
     # website vs Telegram vs Instagram); otherwise the main tag.
     tag = env("AMAZON_TAG_WEB") or env("AMAZON_TRACKING_ID")
     if not tag:
         raise SystemExit("AMAZON_TRACKING_ID missing in .env")
     products = json.loads(DATA.read_text())
-    (SITE / "picks.html").write_text(render(
-        products, tag,
-        "All picks | Going Social Deals",
-        "Handpicked products from Amazon India: electronics, home and kitchen, car accessories, gifts, fashion and devotional items.",
-        'Our <span class="grad-text">handpicked</span> products',
-        "Useful, popular products across categories. Tap any product to see today's price on the store."))
-    dev = [p for p in products if p["category"] in DEVOTIONAL]
-    (SITE / "devotional.html").write_text(render(
-        dev, tag,
-        "Shiva paintings, car dashboard idols & devotional gifts | Going Social Deals",
-        "Lord Shiva and Mahadev paintings, deity wall art, car dashboard idols, keychains and devotional gifts from Amazon India.",
-        'Mahadev &amp; <span class="grad-text">devotional</span> picks',
-        "Shiva paintings, deity wall art, car dashboard idols, keychains and pooja essentials."))
-    print(f"picks.html: {len(products)} products | devotional.html: {len(dev)} products")
+    # Products Amazon pays 0% on (fee schedule, e.g. audio under ₹3,000 MRP) are kept out of every listing,
+    # like the feed and Telegram already do via gs.eligible_products.
+    zero = [p for p in products if p.get("_commission_note")]
+    products = [p for p in products if not p.get("_commission_note")]
+    if zero:
+        print(f"excluded {len(zero)} product(s) with a 0% commission note")
+    nl_on, push_on = configure_growth()
+    print(f"newsletter form: {'on' if nl_on else 'off (NEWSLETTER_FORM_URL not set)'} | web push: {'on' if push_on else 'off (ONESIGNAL_APP_ID not set)'}")
+    # Every listing (category, homepage, trending, campaign pages) shows only products with a valid image.
+    import product_images
+    products, missing_img, image_map = product_images.resolve_all(products)
+    IMAGES.update(image_map)
+    print(f"images: {len(products)} products with a verified image, {len(missing_img)} hidden "
+          f"(reports/missing-images.md)")
+    # 1200x630 social cards (link previews, Google Discover): default brand card + one per product. Incremental.
+    import banners
+    L.DEFAULT_OG, OG_CARDS = banners.ensure_og(products, SITE, label_of=type_label)
+    OG.update(OG_CARDS)
+    print(f"og cards: default + {len(OG_CARDS)} products")
 
-    # One SEO page per category group: (file, categories, <title>, description, h1, lede)
-    groups = [
-        ("home-decor.html", ["Home Decor", "Gifts & Decor"],
-         "Home decor finds on Amazon India: wall art, lamps, showpieces | Going Social Deals",
-         "Well-rated home decor from Amazon India: moon lamps, wall art, showpieces, photo frames and more.",
-         'Home <span class="grad-text">decor</span> finds', "Well-rated wall art, lamps, showpieces and frames to refresh a room."),
-        ("electronics.html", ["Electronics"],
-         "Budget electronics on Amazon India: earbuds, smartwatches, power banks | Going Social Deals",
-         "Well-rated budget earbuds, neckbands, smartwatches, power banks and speakers from Amazon India.",
-         'Budget <span class="grad-text">electronics</span>', "Earbuds, smartwatches, power banks and speakers from brands people trust."),
-        ("home-kitchen.html", ["Home & Kitchen"],
-         "Home & kitchen essentials on Amazon India: kettles, mixers, storage | Going Social Deals",
-         "Well-rated kettles, mixer grinders, choppers, lunch boxes and storage containers from Amazon India.",
-         'Home &amp; <span class="grad-text">kitchen</span> essentials', "Kettles, mixers, choppers, tiffins and storage that buyers rate well."),
-        ("grooming.html", ["Personal Care", "Beauty"],
-         "Grooming & personal care on Amazon India: trimmers, hair dryers | Going Social Deals",
-         "Well-rated beard trimmers, hair dryers and personal care products from Amazon India.",
-         'Grooming &amp; <span class="grad-text">care</span>', "Trimmers, hair dryers and everyday care products buyers rate well."),
-        ("car.html", ["Car Accessories", "Car Dashboard Idols"],
-         "Car accessories & dashboard idols on Amazon India | Going Social Deals",
-         "Car dashboard idols (Shiva, Hanuman, Ganesha) and useful car accessories from Amazon India.",
-         'For your <span class="grad-text">car</span>', "Dashboard idols and handy car accessories."),
-        ("fashion.html", ["Fashion"],
-         "Fashion accessories on Amazon India: wallets, backpacks, watches | Going Social Deals",
-         "Well-rated wallets, backpacks, belts and watches from Amazon India.",
-         'Fashion <span class="grad-text">accessories</span>', "Wallets, backpacks, belts and watches."),
-    ]
-    pages = ["", "picks.html", "devotional.html", "privacy.html"]
-    # Hand-written SEO pages (made by scripts/gen_seo_pages.py); listed only if the file exists.
-    for extra in ["bank-offer-calculator.html", "fake-discount-guide.html"]:
-        if (SITE / extra).exists():
-            pages.append(extra)
-    # every guide in deals-site/guides/ (including ones the content agent adds) goes in the sitemap
-    pages += sorted(f"guides/{g.name}" for g in (SITE / "guides").glob("*.html"))
-    for fname, cats, title, desc, h1, lede in groups:
+    cat_file = ROOT / "data" / "catalog.json"
+    catalog = json.loads(cat_file.read_text()) if cat_file.exists() else {}
+    for p in products:
+        hist = (catalog.get(pkey(p)) or {}).get("history", [])
+        first = next((h["at"] for h in hist if h.get("status") == "verified" and h.get("at")), "")
+        if first:
+            ADDED[pkey(p)] = first[:10]
+    drops = json.loads((ROOT / "data" / "price-drops.json").read_text()) if (ROOT / "data" / "price-drops.json").exists() else {}
+    DROPS = {k: d for k, d in drops.items() if d.get("new") and d.get("old")}
+    EDITORIAL = load_editorial()
+
+    pool = {}
+    for back in range(0, 3):  # today's pool, or the latest one from the last 2 days
+        pf = ROOT / "data" / "pool" / f"{dt.date.today() - dt.timedelta(days=back)}.json"
+        if pf.exists():
+            pool = json.loads(pf.read_text())
+            break
+    by_key = {(p.get("asin") or p.get("url")): p for p in products}
+    pool_products = [by_key[i["key"]] for i in pool.get("items", []) if i.get("key") in by_key]
+    RANK = compute_rank(products, [pkey(p) for p in pool_products])
+
+    # Under ₹299 (verified prices only). Decided first so collections link it only when indexable.
+    import under299
+    u_count, u_index, u_rejected = under299.build(products, SITE)
+    status = {"date": dt.datetime.now().isoformat(timespec="minutes"), "eligible": u_count, "indexable": u_index,
+              "published": u_count > 0, "excluded": under299.summary(u_rejected)}
+    (ROOT / "data" / "under-299-status.json").write_text(json.dumps(status, indent=1, ensure_ascii=False) + "\n")
+    print(f"under-299.html: {u_count} eligible"
+          + (" (indexed)" if u_index else " (noindex, not in sitemap)" if u_count else " (page not written)")
+          + f"; excluded: {status['excluded']}")
+
+    # Campaigns (active, enough products) decide collection links before pages are rendered.
+    camp_pages = []
+    try:
+        import campaigns as campaign_engine
+        all_camps = campaign_engine.campaigns()
+    except Exception as ex:  # never break the site build because of campaign data
+        print("campaign pages skipped:", ex)
+        all_camps, campaign_engine = [], None
+    for c in all_camps:
+        if not c.get("page"):
+            continue
+        items = campaign_engine.products_for(c, products)
+        target = SITE / c["page"]
+        if c["status"] != "active" or len(items) < c.get("min_products", 4):
+            if target.exists():
+                target.unlink()
+            continue
+        camp_pages.append((c, sorted(items, key=lambda p: -campaign_engine.score_offer(p, c))))
+    collections_nav = [(c["name"], "/" + c["page"]) for c, _ in camp_pages] + [("Devotional picks", "/devotional.html")]
+    NAV = build_nav(products, collections_nav)
+
+    pages = ["", "picks.html"]
+    total = len(products)
+    (SITE / "picks.html").write_text(listing_page(
+        products, tag, path="/picks.html", title=f"All picks: hand-checked Amazon India finds | {L.NAME}",
+        desc=f"Browse all {total} hand-checked picks for home, kitchen, gadgets, grooming, car and devotion. Filter by category, type and brand.",
+        h1='All <em>picks</em>', lede="Every product we currently list. Filter by category, type or brand, or search within the list.",
+        crumb="All picks", nav=NAV, kicker="Shop", placement="picks"))
+    print(f"picks.html: {total} products")
+
+    for fname, cats, title, h1, lbl, intro in CATEGORY_PAGES:
         items = [p for p in products if p["category"] in cats]
         target = SITE / fname
         if not items:
             if target.exists():
                 target.unlink()
             continue
-        target.write_text(render(items, tag, title, desc, h1, lede))
+        types = [t for t, _ in collections.Counter(type_label(p) for p in items).most_common(3)]
+        type_txt = ", ".join(plural(t) for t in types[:-1]) + (" and " if len(types) > 1 else "") + plural(types[-1])
+        type_txt = type_txt[0].upper() + type_txt[1:]
+        desc = f"{type_txt}: {len(items)} hand-checked {'pick' if len(items) == 1 else 'picks'} from Amazon India. Compare and see today’s price on the store."
+        real = [plural(x) for x in types if x != "Product"][:2]
+        dyn = f"{lbl}: {' & '.join(real)}" if real else title
+        if len(dyn) > 44 and len(real) > 1:
+            dyn = f"{lbl}: {real[0]} & more"
+        target.write_text(listing_page(items, tag, path="/" + fname, title=f"{dyn} | {L.NAME}", desc=desc, h1=h1,
+                                       lede=f"{intro} Most popular here: {type_txt[0].lower() + type_txt[1:]}. {len(items)} {'pick' if len(items) == 1 else 'picks'}, checked on the store.",
+                                       crumb=lbl, nav=NAV, kicker="Category", placement="category"))
         pages.append(fname)
         print(f"{fname}: {len(items)} products")
 
-    # Homepage "Popular picks": 6 well-rated products from higher-commission categories,
-    # max 2 per category. Electronics is skipped (Amazon India pays ~0% on many items).
-    priority = DEVOTIONAL + ["Home Decor", "Gifts & Decor", "Beauty", "Fashion", "Car Accessories",
-                             "Home & Kitchen", "Personal Care"]
-    ranked = sorted((p for p in products if p["category"] in priority),
-                    key=lambda p: (-(p.get("_stars") or 0), priority.index(p["category"])))
-    featured, per_cat = [], {}
-    for p in ranked:
-        if per_cat.get(p["category"], 0) < 2:
-            featured.append(p)
-            per_cat[p["category"]] = per_cat.get(p["category"], 0) + 1
-        if len(featured) == 6:
-            break
-    e = html.escape
-    # "🔥 Price Drop" badge: only for drops detected by price_drop_watcher.py from PA-API prices.
-    drops = json.loads((ROOT / "data" / "price-drops.json").read_text()) if (ROOT / "data" / "price-drops.json").exists() else {}
-    drop_keys = {k for k, d in drops.items() if d.get("new") and d.get("old")}
-    featured = sorted(featured, key=lambda p: p.get("asin") not in drop_keys)  # drops first
-    def badge(p):
-        d = drops.get(p.get("asin")) if p.get("asin") in drop_keys and p.get("price_source") == "pa-api" else None
-        return f'<span class="badge">🔥 Price Drop · {d["pct"]}% lower</span>' if d else ""
-    cards = "".join(
-        f'\n        <article class="pick"><div class="pick-top"><span class="ico">{ICONS.get(p["category"], "🏷️")}</span>'
-        f'<span>{e(p["category"])}</span></div>{badge(p)}<h3>{e(p["title"])}</h3><p>{e(p.get("blurb", ""))}</p>'
-        f'<a class="btn btn-primary" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener">'
-        f'Check price on {e(STORE_LABEL.get(p.get("store", "amazon")) or p.get("store", "store").title())}</a></article>'
-        for p in featured)
-    index_path = SITE / "index.html"
-    page = index_path.read_text()
-    start, end = "<!-- FEATURED:START -->", "<!-- FEATURED:END -->"
-    if start in page and end in page:
-        head, rest = page.split(start, 1)
-        _, tail = rest.split(end, 1)
-        index_path.write_text(head + start + cards + "\n" + end + tail)
-        print(f"index.html: {len(featured)} featured picks")
-
-    # Measurement: every page loads /track.js (outbound-click events). If an Umami Cloud
-    # website ID is configured (free Hobby plan), its script is added too; without it,
-    # track.js is inert. Injected between markers so re-running is idempotent.
-    umami = env("ANALYTICS_UMAMI_WEBSITE_ID")
-    snippet = "<!-- ANALYTICS:START -->\n"
-    if umami:
-        snippet += f'<script defer src="https://cloud.umami.is/script.js" data-website-id="{html.escape(umami)}"></script>\n'
-    snippet += '<script defer src="/track.js"></script>\n<!-- ANALYTICS:END -->\n'
-    for page_file in SITE.rglob("*.html"):
-        text = page_file.read_text(encoding="utf-8")
-        if "</body>" not in text or page_file.name.startswith("google"):
-            continue
-        text = re.sub(r"<!-- ANALYTICS:START -->.*?<!-- ANALYTICS:END -->\n?", "", text, flags=re.S)
-        page_file.write_text(text.replace("</body>", snippet + "</body>", 1), encoding="utf-8")
-
-    # Pinterest RSS feed is built by scripts/build_feed.py (needs Pillow for the pin images).
-
-    # Campaign landing pages (campaign engine): one page per ACTIVE campaign that has a page slug and
-    # >= min_products verified products. No prices/discounts (none verified). Pages of campaigns that are
-    # no longer active are removed so expired sales stop being promoted.
-    try:
-        import campaigns as campaign_engine
-        all_camps = campaign_engine.campaigns()
-    except Exception as ex:  # never break the site build because of campaign data
-        print("campaign pages skipped:", ex)
-        all_camps = []
-    for c in all_camps:
-        if not c.get("page"):
-            continue
-        target = SITE / c["page"]
-        items = campaign_engine.products_for(c, products)
-        if c["status"] != "active" or len(items) < c.get("min_products", 4):
-            if target.exists():
-                target.unlink()
-            continue
-        items = sorted(items, key=lambda p: -campaign_engine.score_offer(p, c))
+    for c, items in camp_pages:
         sale, ev = c.get("sale") or {}, c.get("event") or {}
         if sale:
             how = {"confirmed": "as announced", "reported": "dates as reported in the news"}.get(sale["confidence"], sale["confidence"])
@@ -331,37 +832,135 @@ def main():
             when = ""
         lede = (when + "These are our well-rated picks for it. Prices and any sale offers are shown on the store page; "
                 "tap to check today's price.")
-        target.write_text(render(items, campaign_engine.campaign_tag(c), f"{c['name']} | Going Social Deals",
-                                 f"{c['name']}: hand-picked, well-rated products from Amazon India.",
-                                 html.escape(c["name"]), lede))
+        (SITE / c["page"]).write_text(listing_page(
+            items, campaign_engine.campaign_tag(c), path="/" + c["page"], title=f"{c['name']}: our picks | {L.NAME}",
+            desc=f"{c['name']}: {len(items)} hand-picked, well-rated products from Amazon India. Sale prices are shown on the store page.",
+            h1=html.escape(c["name"]), lede=lede, crumb=c["name"], nav=NAV, kicker="Collection", placement="campaign"))
         pages.append(c["page"])
         print(f"{c['page']}: {len(items)} products (campaign {c['id']})")
 
-    # Stable /trending.html from today's daily pool (scripts/daily_pool.py); one page, updated daily.
-    import datetime as _dt2
-    pool = {}
-    for back in range(0, 3):  # today's pool, or the latest one from the last 2 days
-        pf = ROOT / "data" / "pool" / f"{_dt2.date.today() - _dt2.timedelta(days=back)}.json"
-        if pf.exists():
-            pool = json.loads(pf.read_text()); break
-    by_key = {(p.get("asin") or p.get("url")): p for p in products}
-    pool_products = [by_key[i["key"]] for i in pool.get("items", []) if i.get("key") in by_key]
     if pool_products:
-        (SITE / "trending.html").write_text(render(
-            pool_products, tag,
-            "Trending today on Amazon India: hand-picked finds | Going Social Deals",
-            "Today's hand-picked list of well-rated products people are shopping for in India, refreshed daily.",
-            'Trending <span class="grad-text">today</span>',
-            f"Today's picks (updated {pool.get('date', '')}): trending, seasonal and evergreen favourites. Tap to see today's price on the store."))
+        (SITE / "trending.html").write_text(listing_page(
+            pool_products, tag, path="/trending.html", title=f"Trending today: {len(pool_products)} hand-picked finds | {L.NAME}",
+            desc="Today's hand-picked list of well-rated products people are shopping for in India: seasonal, trending and evergreen picks, refreshed daily.",
+            h1='Trending <em>today</em>', lede=f"Today’s list (updated {pool.get('date', '')}): trending, seasonal and evergreen favourites.",
+            crumb="Trending today", nav=NAV, kicker="Updated daily", placement="trending"))
         pages.append("trending.html")
         print(f"trending.html: {len(pool_products)} products")
 
-    base = "https://goingsocial-deals.netlify.app/"
-    urls = "".join(f"  <url><loc>{base}{p}</loc></url>\n" for p in pages)
+    # Homepage: editor's picks (higher-commission categories, max 2 per category, price drops first),
+    # trending rail and "more picks", with no product repeated across sections.
+    priority = DEVOTIONAL + ["Home Decor", "Gifts & Decor", "Beauty", "Fashion", "Car Accessories",
+                             "Home & Kitchen", "Personal Care"]
+    ranked = sorted((p for p in products if p["category"] in priority),
+                    key=lambda p: (-(p.get("_stars") or 0), priority.index(p["category"])))
+    featured, per_cat = [], {}
+    for p in ranked:
+        if per_cat.get(p["category"], 0) < 2:
+            featured.append(p)
+            per_cat[p["category"]] = per_cat.get(p["category"], 0) + 1
+        if len(featured) == 6:
+            break
+    featured = sorted(featured, key=lambda p: p.get("asin") not in DROPS)[:5]
+    used = {pkey(p) for p in featured}
+    trending = [p for p in pool_products if pkey(p) not in used][:10]
+    used |= {pkey(p) for p in trending}
+    more = [p for p in sorted(products, key=lambda p: RANK.get(pkey(p), 999)) if pkey(p) not in used][:8]
+    cat_tiles = []
+    for f, cats, _, _, lbl, _ in CATEGORY_PAGES:
+        items = sorted((p for p in products if p["category"] in cats), key=lambda p: RANK.get(pkey(p), 999))
+        if items and (SITE / f).exists():
+            types = [t for t, _ in collections.Counter(type_label(p) for p in items).most_common(2)]
+            cat_tiles.append((f, lbl, len(items), image_for(items[0])["image_url"], [plural(t) for t in types]))
+    colls = [("Collection", c["name"], f"{len(items)} picks for the sale; prices on the store", "/" + c["page"]) for c, items in camp_pages]
+    colls += [("Guide", t, d[:110] + ("…" if len(d) > 110 else ""), "/" + r) for r, t, d in guides_list()]
+    colls += [("Tool", "Bank offer calculator", "Work out your real price after a card discount.", "/bank-offer-calculator.html"),
+              ("Guide", "How to spot a fake discount", "How inflated MRPs work during sales, and how to check.", "/fake-discount-guide.html")]
+    if u_index:
+        colls.insert(0, ("Budget", "Under ₹299", "Small finds with prices we verified.", "/under-299.html"))
+    (SITE / "index.html").write_text(home_page(products, featured, trending, more, colls, tag, NAV, cat_tiles))
+    print(f"index.html: {len(featured)} editor's picks, {len(trending)} trending, {len(more)} more")
+
+    # Product detail pages (one per shown product); stale ones removed.
+    pdir = SITE / "p"
+    pdir.mkdir(exist_ok=True)
+    PAGE_TITLES.update(unique_short_titles(products))
+    keep = set()
+    for p in products:
+        same_type = [r for r in products if r is not p and type_label(r) == type_label(p)]
+        same_cat = [r for r in products if r is not p and r["category"] == p["category"] and r not in same_type]
+        related = sorted(same_type, key=lambda r: RANK.get(pkey(r), 999)) + sorted(same_cat, key=lambda r: RANK.get(pkey(r), 999))
+        (pdir / f"{pkey(p)}.html").write_text(detail_page(p, tag, related[:8], NAV))
+        keep.add(f"{pkey(p)}.html")
+    for f in pdir.glob("*.html"):
+        if f.name not in keep:
+            f.unlink()
+    print(f"p/: {len(keep)} product pages ({'indexed' if INDEX_PRODUCT_PAGES else 'noindex,follow'})")
+
+    # Search results, saved list, hubs and trust pages.
+    (SITE / "search.html").write_text(listing_page(
+        products, tag, path="/search.html", title=f"Search | {L.NAME}", desc="Search every product we list by name, brand, type or category, then filter and sort the results.",
+        h1="Search", lede="Type in the box to search all products. Filters and sorting work with your search.",
+        crumb="Search", nav=NAV, robots="noindex, follow", kicker="Find", placement="search", related=False))
+    saved_body = f"""<div class="gs-container">{L.crumbs([("Home", "/"), ("Saved", None)])}
+  <div class="gs-pagehead"><p class="gs-kicker">Your list</p><h1 class="gs-display">Saved products</h1>
+    <p>Saved only in this browser on this device. Nothing is sent to us.</p></div>
+  <div data-saved-page><div class="toolbar"><p class="toolbar__count">Tap ♡ on any product to save it here.</p>
+    <button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-saved-clear hidden>Clear saved list</button></div>
+    <div class="pgrid" hidden></div>
+    <div class="empty" data-empty>{L.I['heart']}<h2>Nothing saved yet</h2><p>Tap the heart on a product to keep it here for later.</p><a class="gs-btn gs-btn--dark" href="/picks.html">Browse all picks</a></div></div>
+</div>"""
+    (SITE / "saved.html").write_text(L.page(title=f"Saved products | {L.NAME}", desc="Products you saved with the heart button. Your list stays in this browser on this device and is never sent to us.",
+                                            path="/saved.html", body=saved_body, nav=NAV, active="/saved.html", robots="noindex, follow"))
+    gl = guides_list()
+    hub = "".join(f'<a class="coll" href="/{e(r)}" data-collection="{e(r)}"><small>Guide</small><b>{e(t)}</b><span>{e(d)}</span></a>' for r, t, d in gl)
+    hub += ('<a class="coll" href="/bank-offer-calculator.html" data-collection="calculator"><small>Tool</small><b>Bank offer calculator</b><span>Work out your real price after a card discount, with minimum spend and caps.</span></a>'
+            '<a class="coll" href="/fake-discount-guide.html" data-collection="fake-discounts"><small>Guide</small><b>How to spot a fake discount</b><span>How inflated MRPs work during sales, and how to check a deal.</span></a>')
+    (SITE / "guides.html").write_text(prose_page(
+        "/guides.html", f"Buying guides & tools | {L.NAME}",
+        "Short, practical buying guides and tools: choosing a Shiva painting, kitchen essentials, budget gadgets, bank offers and fake discounts.",
+        "Guides &amp; tools", "Before you buy", f'<div class="coll-grid" style="max-width:none">{hub}</div>', NAV).replace('class="gs-prose"', 'class="gs-prose" style="max-width:none"'))
+    (SITE / "about.html").write_text(prose_page("/about.html", f"About us and how we pick products | {L.NAME}",
+                                                "Who runs Going Social Deals, how products are checked before they are listed, how they are ordered, and how to contact us.",
+                                                "About &amp; how we pick", "About", about_html(), NAV))
+    (SITE / "affiliate-disclosure.html").write_text(prose_page("/affiliate-disclosure.html", f"Affiliate disclosure | {L.NAME}",
+                                                               "How Going Social Deals earns money: Amazon Associates and other affiliate networks, how links are marked, and what we never do.",
+                                                               "Affiliate disclosure", "Transparency", disclosure_html(), NAV))
+    (SITE / "terms.html").write_text(prose_page("/terms.html", f"Terms of use | {L.NAME}",
+                                                "Terms for using Going Social Deals: we link to stores and do not sell products; prices and availability are set by the store.",
+                                                "Terms of use", "Legal", terms_html(), NAV))
+    pages += ["guides.html", "about.html", "affiliate-disclosure.html", "terms.html", "privacy.html"]
+    for extra in ["bank-offer-calculator.html", "fake-discount-guide.html"]:
+        if (SITE / extra).exists():
+            pages.append(extra)
+    pages += sorted(f"guides/{g.name}" for g in (SITE / "guides").glob("*.html"))
+
+    (SITE / "search-index.json").write_text(json.dumps(search_index(products, tag), ensure_ascii=False, separators=(",", ":")) + "\n")
+    print(f"search-index.json: {len(products)} products")
+
+    # Product images on hand-written pages (guides): same resolver as the generated cards.
+    static = product_images.inject_static(SITE, IMAGES, json.loads(DATA.read_text()))
+    if static:
+        print("images on guide pages:", ", ".join(f"{k} {v}" for k, v in sorted(static.items())))
+    # Card offers: only verified, unexpired offers from data/bank-offers.json reach the calculator page.
+    import bank_offers
+    shown = bank_offers.inject(SITE)
+    if shown is not None:
+        print(f"bank-offer-calculator.html: {shown} verified card offers shown")
+    # Shared head/header/footer on every page (generated pages already have them; hand-written ones get them).
+    print(f"layout: {len(L.inject_layout(SITE, NAV))} pages")
+    # Measurement + the sticky Telegram CTA, between markers (idempotent); CTA skipped on CTA_EXCLUDE pages.
+    cta_pages = inject_snippets(SITE, env("ANALYTICS_UMAMI_WEBSITE_ID"))
+    print(f"telegram CTA on {len(cta_pages)} pages (excluded: {', '.join(sorted(CTA_EXCLUDE))})")
+
+    if u_index:
+        pages.append("under-299.html")
+    base = L.SITE_URL + "/"
+    urls = "".join(f"  <url><loc>{base}{p}</loc></url>\n" for p in dict.fromkeys(pages))
     (SITE / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
-    print("sitemap.xml:", len(pages), "urls")
+    print("sitemap.xml:", len(dict.fromkeys(pages)), "urls")
 
 
 if __name__ == "__main__":

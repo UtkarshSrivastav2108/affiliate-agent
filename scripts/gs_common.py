@@ -163,10 +163,29 @@ class History:
 
 # ------------------------------------------------------------------ products & links
 
+# Per-channel Amazon tracking IDs (created once in Associates Central -> Manage Tracking IDs). Unset -> main Store ID.
+CHANNEL_TAG_ENV = {"web": "AMAZON_TAG_WEB", "telegram": "AMAZON_TAG_TELEGRAM", "pinterest": "AMAZON_TAG_PINTEREST",
+                   "youtube": "AMAZON_TAG_YOUTUBE", "facebook": "AMAZON_TAG_FACEBOOK", "instagram": "AMAZON_TAG_INSTAGRAM",
+                   "reddit": "AMAZON_TAG_REDDIT", "quora": "AMAZON_TAG_QUORA", "newsletter": "AMAZON_TAG_NEWSLETTER",
+                   "whatsapp": "AMAZON_TAG_WHATSAPP"}
+
+
 def amazon_tag(channel=None):
-    specific = {"web": "AMAZON_TAG_WEB", "telegram": "AMAZON_TAG_TELEGRAM",
-                "pinterest": "AMAZON_TAG_PINTEREST", "youtube": "AMAZON_TAG_YOUTUBE"}.get(channel or "")
+    specific = CHANNEL_TAG_ENV.get(channel or "")
     return (env(specific) if specific else "") or env("AMAZON_TRACKING_ID")
+
+
+def all_amazon_tags():
+    """Every tracking ID we own: main Store ID + any configured channel IDs."""
+    return {t for t in [env("AMAZON_TRACKING_ID")] + [env(k) for k in CHANNEL_TAG_ENV.values()] if t}
+
+
+def channel_of_tag(tag):
+    """Which channel a tracking ID belongs to ('main' for the Store ID, None if not ours)."""
+    for ch, k in CHANNEL_TAG_ENV.items():
+        if tag and env(k) == tag:
+            return ch
+    return "main" if tag and tag == env("AMAZON_TRACKING_ID") else None
 
 
 def affiliate_link(p, channel=None):
@@ -184,8 +203,7 @@ def is_our_link(url, channel=None):
         return False
     host = urllib.parse.urlparse(url).netloc.lower()
     if "amazon." in host:
-        tags = {t for t in (env("AMAZON_TRACKING_ID"), amazon_tag(channel), env("AMAZON_TAG_WEB"),
-                            env("AMAZON_TAG_TELEGRAM")) if t}
+        tags = all_amazon_tags() | ({amazon_tag(channel)} if amazon_tag(channel) else set())
         q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
         return bool(tags & set(q.get("tag", [])))
     return any(host == h or host.endswith("." + h) for h in NETWORK_HOSTS)
@@ -218,7 +236,9 @@ def eligible_products(products, need_image=False, need_price=False, min_stars=3.
         elif need_image and not (p.get("image_url") and p.get("image_source") in ("pa-api", "network-feed", "owner")):
             reason = "no licensed image (Amazon images only via PA-API)"
         elif need_price and not (isinstance(p.get("price_inr"), (int, float)) and p.get("price_inr") > 0
-                                 and p.get("price_source") in ("pa-api", "network-feed")):
+                                 and (p.get("price_source") in ("pa-api", "network-feed")
+                                      # owner-confirmed EarnKaro price; never valid for Amazon (PA-API only)
+                                      or (p.get("price_source") == "earnkaro" and p.get("store", "amazon") != "amazon"))):
             reason = "no verified price from an authorized source"
         if reason:
             rejected.append((p, reason))

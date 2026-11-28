@@ -1,0 +1,343 @@
+{
+ "date": "2026-11-29",
+ "revenue": {
+  "commission": {
+   "value": 0.0,
+   "kind": "actual"
+  },
+  "ordered": {
+   "value": 0,
+   "kind": "actual"
+  },
+  "shipped": {
+   "value": null,
+   "kind": "missing",
+   "note": "no earnings report imported"
+  },
+  "clicks": {
+   "value": 16,
+   "kind": "actual"
+  },
+  "commission_per_click": {
+   "value": null,
+   "kind": "missing",
+   "note": "needs ≥30 clicks"
+  },
+  "conversion": {
+   "value": null,
+   "kind": "missing",
+   "note": "needs ≥3 orders"
+  }
+ },
+ "target": {
+  "remaining": 300000,
+  "days_left": 91,
+  "per_day": 3297,
+  "days_left_alt": 64,
+  "per_day_alt": 4688
+ },
+ "products": {
+  "top_orders": [],
+  "top_commission": [],
+  "stop": [
+   [
+    "B07TBFY4VF",
+    "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)"
+   ],
+   [
+    "B09V2W1PRB",
+    "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)"
+   ]
+  ]
+ },
+ "channels": [
+  {
+   "channel": "Website",
+   "tracking_id": null,
+   "clicks": {
+    "value": null,
+    "kind": "missing"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   }
+  },
+  {
+   "channel": "Telegram",
+   "tracking_id": null,
+   "clicks": {
+    "value": null,
+    "kind": "missing"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   }
+  },
+  {
+   "channel": "Pinterest",
+   "tracking_id": null,
+   "clicks": {
+    "value": null,
+    "kind": "missing"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   }
+  },
+  {
+   "channel": "YouTube",
+   "tracking_id": null,
+   "clicks": {
+    "value": null,
+    "kind": "missing"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   }
+  },
+  {
+   "channel": "Facebook",
+   "tracking_id": null,
+   "clicks": {
+    "value": null,
+    "kind": "missing"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   }
+  },
+  {
+   "channel": "Instagram",
+   "tracking_id": null,
+   "clicks": {
+    "value": null,
+    "kind": "missing"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   }
+  },
+  {
+   "channel": "Reddit",
+   "tracking_id": null,
+   "clicks": {
+    "value": null,
+    "kind": "missing"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   }
+  },
+  {
+   "channel": "Quora",
+   "tracking_id": null,
+   "clicks": {
+    "value": null,
+    "kind": "missing"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   }
+  },
+  {
+   "channel": "Newsletter",
+   "tracking_id": null,
+   "clicks": {
+    "value": null,
+    "kind": "missing"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   }
+  },
+  {
+   "channel": "WhatsApp",
+   "tracking_id": null,
+   "clicks": {
+    "value": null,
+    "kind": "missing"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   }
+  }
+ ],
+ "actions": [
+  "Download today's Associates **Orders** report (Reports → Orders → Download CSV) into `data/revenue/imports/` — without it no product-level sales data exists.",
+  "Create channel tracking IDs in Associates (Account → Manage Tracking IDs) and set AMAZON_TAG_TELEGRAM / _WEB / _FACEBOOK / _INSTAGRAM in .env so orders can be attributed.",
+  "Push focus #1 everywhere today: THE DECOR COMPANY Metal Analog Wall Clock Floral Design (score 67.0)."
+ ],
+ "focus": [
+  {
+   "key": "B0CWLPD8VP",
+   "title": "THE DECOR COMPANY Metal Analog Wall Clock Floral Design",
+   "score": 67.0
+  },
+  {
+   "key": "B0CH4Q3M2D",
+   "title": "ULTRA SHINE Metal Wall Art, Mountain with Deer",
+   "score": 66.3
+  },
+  {
+   "key": "B0CLHWY2WN",
+   "title": "Fabture Woolen Shawl for Women Winter Wear Warm Shawls Green",
+   "score": 63.3
+  },
+  {
+   "key": "B0DH2BX11X",
+   "title": "Fully Plain Pashmina Stole Shawl Scarf for Women and Girls Grey",
+   "score": 61.4
+  },
+  {
+   "key": "B0CPYHZLV5",
+   "title": "Ritwika's Abstract Lord Shiva Canvas, Brown",
+   "score": 59.7
+  },
+  {
+   "key": "B0DDY6MJGR",
+   "title": "999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Port",
+   "score": 58.0
+  },
+  {
+   "key": "B0CJTKBMK7",
+   "title": "amazon basics Electric Multipurpose Kettle Stainless Steel Auto Shut-o",
+   "score": 57.0
+  },
+  {
+   "key": "B0756K5DYZ",
+   "title": "Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar",
+   "score": 55.9
+  },
+  {
+   "key": "B0DF5D9241",
+   "title": "Nozvera Radha Krishna Painting, Round Golden Frame",
+   "score": 51.8
+  },
+  {
+   "key": "B0C5MT21KB",
+   "title": "Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated",
+   "score": 51.6
+  }
+ ],
+ "content": {
+  "bundles": 12,
+  "bundle_dir": "data/content/2026-11-29",
+  "calendar": [
+   {
+    "slot": "primary",
+    "format": "reel",
+    "category": "pooja-room",
+    "products": [
+     "B0CHWFS59C"
+    ]
+   },
+   {
+    "slot": "secondary",
+    "format": "carousel",
+    "category": "everyday-gadgets",
+    "products": [
+     "B0CQRQK8L8",
+     "B0BVR7PGQ7",
+     "B0CTQ9CZ1N",
+     "B0CVRXDBFN",
+     "B07TBFY4VF"
+    ]
+   },
+   {
+    "slot": "story",
+    "format": "story",
+    "category": "pooja-room",
+    "products": [
+     "B0CHWFS59C"
+    ]
+   }
+  ]
+ },
+ "technical": {
+  "link_errors": 0,
+  "link_warnings": 0,
+  "health_issues": []
+ },
+ "experiments": [
+  {
+   "id": "exp-reel-demo-vs-static",
+   "status": "planned",
+   "end": null
+  },
+  {
+   "id": "exp-hindi-vs-hinglish",
+   "status": "planned",
+   "end": null
+  },
+  {
+   "id": "exp-category-ab",
+   "status": "planned",
+   "end": null
+  },
+  {
+   "id": "exp-cta-wording",
+   "status": "planned",
+   "end": null
+  },
+  {
+   "id": "exp-product-vs-category-landing",
+   "status": "planned",
+   "end": null
+  },
+  {
+   "id": "exp-telegram-format",
+   "status": "planned",
+   "end": null
+  }
+ ]
+}

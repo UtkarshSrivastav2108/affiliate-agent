@@ -1,0 +1,8 @@
+{
+ "date": "2026-11-29",
+ "owned_blockers": {
+  "(none)": [
+   "no own subreddit configured in data/community/owned-subreddits.json"
+  ]
+ }
+}

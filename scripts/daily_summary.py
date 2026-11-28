@@ -24,6 +24,20 @@ def earnkaro_status():
     return len(todo), len(converted), pending
 
 
+def community_status():
+    """Ready-draft count + top 3 (only when ENABLE_COMMUNITY=1); see docs/community-module.md."""
+    if gs.env("ENABLE_COMMUNITY") != "1":
+        return "off (ENABLE_COMMUNITY=0)"
+    try:
+        import community_publish
+        waiting = community_publish.pending()
+    except Exception as e:
+        return f"unavailable ({str(e)[:60]})"
+    top = "; ".join(f"{i['id']} {i['platform']}: {i['title'][:40]}" for i in waiting[:3])
+    return f"{len(waiting)} drafts ready (no action needed)" + (f" — top: {top}" if top else "") + \
+        f" · full texts: data/community/reports/{TODAY}.md"
+
+
 def build(today=TODAY):
     cat = catalog.load()
     s = catalog.summary(cat)
@@ -59,6 +73,7 @@ def build(today=TODAY):
          f"| YouTube uploads | {len(yt_ok)} published ({', '.join(v.get('privacy', '?') + ' ' + v.get('url', '') for v in yt_ok) or 'none'}); {len(yt_fail)} failed attempts on record |",
          f"| Price drops | {len(drops)} active (PA-API not configured: no real price source yet) |",
          f"| EarnKaro links | {conv_ek}/{total_ek} converted; {len(pending_ek)} awaiting conversion |",
+         f"| Community (Reddit/Quora) | {community_status()} |",
          "", "## Status by component", "",
          "| Component | Local | Tested | API verified | Deployed | Published |", "|---|---|---|---|---|---|",
          "| Website + category pages + Popular picks | ✅ | ✅ check_site | n/a | ✅ | ✅ |",

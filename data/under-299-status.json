@@ -1,0 +1,10 @@
+{
+ "date": "2026-11-29T03:58",
+ "eligible": 0,
+ "indexable": false,
+ "published": false,
+ "excluded": {
+  "no verified price (only an internal page price)": 63,
+  "no verified price": 44
+ }
+}

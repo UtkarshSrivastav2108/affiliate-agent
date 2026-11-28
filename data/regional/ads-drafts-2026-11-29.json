@@ -1,0 +1,42 @@
+{
+ "status": "DRAFT_ONLY",
+ "note": "No ads API is called. Budget empty until the owner approves a budget.",
+ "drafts": [
+  {
+   "cluster": "north",
+   "objective": "OUTCOME_TRAFFIC",
+   "locations": [],
+   "needs_cities": true,
+   "budget_inr": null,
+   "creative": null,
+   "status": "DRAFT_ONLY"
+  },
+  {
+   "cluster": "central",
+   "objective": "OUTCOME_TRAFFIC",
+   "locations": [],
+   "needs_cities": true,
+   "budget_inr": null,
+   "creative": "primary",
+   "status": "DRAFT_ONLY"
+  },
+  {
+   "cluster": "east",
+   "objective": "OUTCOME_TRAFFIC",
+   "locations": [],
+   "needs_cities": true,
+   "budget_inr": null,
+   "creative": null,
+   "status": "DRAFT_ONLY"
+  },
+  {
+   "cluster": "south-west",
+   "objective": "OUTCOME_TRAFFIC",
+   "locations": [],
+   "needs_cities": true,
+   "budget_inr": null,
+   "creative": null,
+   "status": "DRAFT_ONLY"
+  }
+ ]
+}

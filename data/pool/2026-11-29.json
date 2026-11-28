@@ -2,189 +2,237 @@
  "date": "2026-11-29",
  "size": 15,
  "mix": {
-  "trending": 0,
+  "trending": 12,
   "deal": 0,
-  "evergreen": 15
+  "evergreen": 3
  },
  "note": "",
  "items": [
   {
-   "key": "B0CHWFS59C",
-   "title": "SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273",
-   "category": "Shiva Paintings",
-   "store": "amazon",
-   "trend_score": 0,
-   "deal_score": 0,
-   "base_score": 74.7,
-   "final": 37.4,
-   "kind": "evergreen",
-   "trend": null
-  },
-  {
-   "key": "B0D9KB25P5",
-   "title": "Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev Murti, 12.7 cm",
+   "key": "B0C5MT21KB",
+   "title": "Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated",
    "category": "Car Dashboard Idols",
    "store": "amazon",
-   "trend_score": 0,
+   "trend_score": 70,
    "deal_score": 0,
-   "base_score": 73.7,
-   "final": 36.9,
-   "kind": "evergreen",
-   "trend": null
+   "base_score": 72.7,
+   "final": 64.3,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Appears in Amazon.in Dashboard Figurines & Idols bestseller list; boosted by Diwali gifting tail",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/automotive/5816261031/ref=sr_bs_1_5816261031_1"
+   }
   },
   {
-   "key": "B0F2SJKH5J",
-   "title": "Hanuman Ji & Ganesha Idol for Car Dashboard Blessing Showpiece",
-   "category": "Car Dashboard Idols",
+   "key": "B0BGM5VH4S",
+   "title": "Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chandan",
+   "category": "Devotional",
    "store": "amazon",
-   "trend_score": 0,
+   "trend_score": 50,
    "deal_score": 0,
-   "base_score": 73.7,
-   "final": 36.9,
-   "kind": "evergreen",
-   "trend": null
+   "base_score": 75.2,
+   "final": 57.6,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Post-Diwali puja season and ongoing wedding ceremonies sustain strong agarbatti demand on Amazon.in",
+    "evidence_url": "https://www.amazon.in/best-agarbatti-fragrance/s?k=best+agarbatti+fragrance"
+   }
   },
   {
-   "key": "B0CFDWCYLQ",
-   "title": "Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home & Office Showpiece",
-   "category": "Car Dashboard Idols",
-   "store": "amazon",
-   "trend_score": 0,
-   "deal_score": 0,
-   "base_score": 73.1,
-   "final": 36.5,
-   "kind": "evergreen",
-   "trend": null
-  },
-  {
-   "key": "B0CHWD6M18",
-   "title": "SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272",
+   "key": "B0DDY6MJGR",
+   "title": "999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait",
    "category": "Shiva Paintings",
    "store": "amazon",
-   "trend_score": 0,
+   "trend_score": 50,
    "deal_score": 0,
-   "base_score": 72.1,
-   "final": 36.0,
-   "kind": "evergreen",
-   "trend": null
+   "base_score": 74.9,
+   "final": 57.5,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Post-Diwali home décor refresh and devotional gifting drive strong demand for Shiva canvas paintings",
+    "evidence_url": "https://www.amazon.in/shiva-canvas-painting/s?k=shiva+canvas+painting"
+   }
   },
   {
-   "key": "B09MMFCCX2",
-   "title": "Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain",
-   "category": "Keychains",
-   "store": "amazon",
-   "trend_score": 0,
-   "deal_score": 0,
-   "base_score": 68.4,
-   "final": 34.2,
-   "kind": "evergreen",
-   "trend": null
-  },
-  {
-   "key": "B07PNJGH6Q",
-   "title": "Tamatina Religious Art Canvas Painting - Shiva Mahadev - Lord Shiva - Large Wall Painting",
-   "category": "Shiva Paintings",
-   "store": "amazon",
-   "trend_score": 0,
-   "deal_score": 0,
-   "base_score": 66.7,
-   "final": 33.4,
-   "kind": "evergreen",
-   "trend": null
-  },
-  {
-   "key": "B0CHN76Y2H",
-   "title": "Sikhash Modern Art Canvas Paintings, Lord Shiva, Mahadev, Unframed, 27 X 15 inches",
-   "category": "Shiva Paintings",
-   "store": "amazon",
-   "trend_score": 0,
-   "deal_score": 0,
-   "base_score": 66.7,
-   "final": 33.4,
-   "kind": "evergreen",
-   "trend": null
-  },
-  {
-   "key": "B07LF3PQYF",
-   "title": "Global Grabbers Meditating Sitting Buddha Idol Statue Showpiece",
-   "category": "Home Decor",
-   "store": "amazon",
-   "trend_score": 0,
-   "deal_score": 0,
-   "base_score": 61.4,
-   "final": 30.7,
-   "kind": "evergreen",
-   "trend": null
-  },
-  {
-   "key": "B0B93PRF8G",
-   "title": "Havells HD1903 1200W Hair Dryer",
-   "category": "Personal Care",
-   "store": "amazon",
-   "trend_score": 0,
-   "deal_score": 0,
-   "base_score": 61.0,
-   "final": 30.5,
-   "kind": "evergreen",
-   "trend": null
-  },
-  {
-   "key": "B0DB2R2HXX",
-   "title": "Modern Floating Wall Shelves, Set of 3",
-   "category": "Home Decor",
-   "store": "amazon",
-   "trend_score": 0,
-   "deal_score": 0,
-   "base_score": 60.1,
-   "final": 30.1,
-   "kind": "evergreen",
-   "trend": null
-  },
-  {
-   "key": "B08NYJKG4D",
-   "title": "Awestuffs 3D LED Moon Night Light with Stand",
-   "category": "Home Decor",
-   "store": "amazon",
-   "trend_score": 0,
-   "deal_score": 0,
-   "base_score": 56.9,
-   "final": 28.4,
-   "kind": "evergreen",
-   "trend": null
-  },
-  {
-   "key": "B0F195HLY2",
-   "title": "URBAN INSPIRATIONS Antique Decorative Metal Wall Clock",
-   "category": "Home Decor",
-   "store": "amazon",
-   "trend_score": 0,
-   "deal_score": 0,
-   "base_score": 56.4,
-   "final": 28.2,
-   "kind": "evergreen",
-   "trend": null
-  },
-  {
-   "key": "B0834Q1VK4",
-   "title": "MILTON Delicious Lunch Box, 3 Steel Containers + Tumbler",
+   "key": "B0FN6BPW8J",
+   "title": "AmazonBasics Compact Portable Room Heater Electric Convection",
    "category": "Home & Kitchen",
    "store": "amazon",
+   "trend_score": 70,
+   "deal_score": 0,
+   "base_score": 54.0,
+   "final": 55.0,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Listed in Amazon.in Room Heaters bestseller category as North India winter demand peaks in November",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/kitchen/2083424031"
+   }
+  },
+  {
+   "key": "B0CP9VC4TY",
+   "title": "Deepam Multi Fragrance Agarbatti for Puja 6 Fragrance 100 Sticks",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 50,
+   "deal_score": 0,
+   "base_score": 69.4,
+   "final": 54.7,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Diwali festive puja season and daily devotional use drive strong agarbatti sales in India",
+    "evidence_url": "https://www.amazon.in/best-agarbatti-fragrance/s?k=best+agarbatti+fragrance"
+   }
+  },
+  {
+   "key": "B0HBR7B2WZ",
+   "title": "Just Herbs Festive Makeup Kit Complete Face Eye Lip Diwali Gift",
+   "category": "Beauty",
+   "store": "amazon",
+   "trend_score": 50,
+   "deal_score": 0,
+   "base_score": 66.0,
+   "final": 53.0,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Diwali festive gifting and wedding season lift demand for curated beauty gift kits in India",
+    "evidence_url": "https://www.amazon.in/diwali-makeup/s?k=diwali+makeup"
+   }
+  },
+  {
+   "key": "B0G52HVDWR",
+   "title": "300ml Essential Oil Diffuser & Humidifier LED Night Light",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 70,
+   "deal_score": 0,
+   "base_score": 46.5,
+   "final": 51.2,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Ranked #6 in Scented Oil Diffusers on Amazon.in and #3,415 overall in Health & Personal Care",
+    "evidence_url": "https://www.amazon.in/300ml-Essential-Oil-Diffuser-Humidifier/dp/B0G52HVDWR"
+   }
+  },
+  {
+   "key": "B0BFCZTYJH",
+   "title": "Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 50,
+   "deal_score": 0,
+   "base_score": 62.0,
+   "final": 51.0,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Diwali lighting and December Christmas décor together drive LED string light demand through November",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/kitchen/1380500031"
+   }
+  },
+  {
+   "key": "B0HLSSVFM1",
+   "title": "Nature Prime Celebration Pack Dry Fruits Gift Hamper 4 Jars 400g",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 50,
+   "deal_score": 0,
+   "base_score": 60.9,
+   "final": 50.5,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Post-Diwali corporate gifting tail and November wedding season drive dry fruit hamper demand in India",
+    "evidence_url": "https://www.amazon.in/diwali-dryfruit-gift-hamper/s?k=diwali+dryfruit+gift+hamper"
+   }
+  },
+  {
+   "key": "B0FWKK76M1",
+   "title": "Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 50,
+   "deal_score": 0,
+   "base_score": 59.9,
+   "final": 50.0,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Diwali/Dhanteras décor and gifting season drives strong demand for diya stands and tealight holders",
+    "evidence_url": "https://www.amazon.in/diwali-decor-2026/s?k=diwali+decor+2026"
+   }
+  },
+  {
+   "key": "B0CWLPD8VP",
+   "title": "THE DECOR COMPANY Metal Analog Wall Clock Floral Design",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 40,
+   "deal_score": 0,
+   "base_score": 67.4,
+   "final": 49.7,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding season and housewarming gifting in November–December boost decorative wall clock sales on Amazon.in",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CLHWY2WN",
+   "title": "Fabture Woolen Shawl for Women Winter Wear Warm Shawls Green",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 40,
+   "deal_score": 0,
+   "base_score": 65.9,
+   "final": 49.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Peak November–December winter season drives woolen shawl sales on Amazon India",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CPYHZLV5",
+   "title": "Ritwika's Abstract Lord Shiva Canvas, Brown",
+   "category": "Shiva Paintings",
+   "store": "amazon",
    "trend_score": 0,
    "deal_score": 0,
-   "base_score": 53.9,
-   "final": 26.9,
+   "base_score": 81.8,
+   "final": 40.9,
    "kind": "evergreen",
    "trend": null
   },
   {
-   "key": "B0756K5DYZ",
-   "title": "Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar",
-   "category": "Home & Kitchen",
+   "key": "B0DF5D9241",
+   "title": "Nozvera Radha Krishna Painting, Round Golden Frame",
+   "category": "Deity Paintings",
    "store": "amazon",
    "trend_score": 0,
    "deal_score": 0,
-   "base_score": 53.5,
-   "final": 26.8,
+   "base_score": 81.2,
+   "final": 40.6,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0B18R54LD",
+   "title": "Panchmukhi Rudraksha Mala, 108 Beads",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 79.0,
+   "final": 39.5,
    "kind": "evergreen",
    "trend": null
   }

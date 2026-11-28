@@ -104,10 +104,19 @@ def message(p, tag):
     )
 
 
-def send(token, chat, text):
+def preview_options(preview_url=None):
+    """Telegram builds the link preview (title + product photo) itself from the store page; we never
+    download or host the store's images. Large media, shown above the text, for the product's own link."""
+    opts = {"is_disabled": False, "prefer_large_media": True, "show_above_text": True}
+    if preview_url:
+        opts["url"] = preview_url
+    return opts
+
+
+def send(token, chat, text, preview_url=None):
     data = urllib.parse.urlencode({
         "chat_id": chat, "text": text, "parse_mode": "HTML",
-        "link_preview_options": json.dumps({"is_disabled": False, "prefer_large_media": True}),
+        "link_preview_options": json.dumps(preview_options(preview_url)),
     }).encode()
     with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30) as r:
         return json.load(r)
@@ -172,7 +181,7 @@ def main():
         if a.dry_run:
             print(text, "\n---")
             continue
-        res = send(token, chat, text)
+        res = send(token, chat, text, preview_url=link(p, tag))
         if not res.get("ok"):
             raise SystemExit(f"Telegram error: {res.get('description')}")
         history.append(key(p))

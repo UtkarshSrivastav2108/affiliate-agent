@@ -11,8 +11,13 @@ the product's own one-line description, CTA "Link in Description & Bio") is a Pi
 Output: data/videos/<key>.mp4 + <key>.json; manifest data/videos/manifest.json (skips identical inputs).
 
 YouTube (optional, official Data API v3 resumable upload with OAuth 2.0 refresh token):
-  needs YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN in .env, YOUTUBE_UPLOAD=1, and --upload.
-  History in data/history/youtube.json prevents duplicate uploads.
+  needs YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, YT_CHANNEL_ID in .env, YOUTUBE_UPLOAD=1, and --upload.
+  Before each upload: metadata check (#shorts, affiliate disclosure, our link), ffprobe check (15 s,
+  1080x1920, audio track), and the token's channel must equal YT_CHANNEL_ID (not made-for-kids).
+  After upload the video is read back; if public was requested but YouTube kept it private (unaudited
+  API project), data/history/youtube-block.json stops further uploads until the owner removes it.
+  History in data/history/youtube.json (status, URL, timestamp, failure reason) prevents duplicates.
+  Visuals: our own branded pin images (branded mode) or licensed images; audio: silent track (no music).
 
 Usage:
   python3 scripts/auto_video_shorts.py --dry-run [--limit 3] [--product-id ASIN]
@@ -124,9 +129,15 @@ def download_image(url, dest):
     Path(dest).write_bytes(data)
 
 
+RENDER_VERSION = 2  # bump when the video design changes so cached files are re-rendered
+
+
 def input_hash(p):
     keys = ("asin", "url", "title", "price_inr", "image_url", "blurb")
-    return hashlib.sha256(json.dumps({k: p.get(k) for k in keys}, sort_keys=True).encode()).hexdigest()[:16]
+    data = {k: p.get(k) for k in keys}
+    if RENDER_VERSION > 1:
+        data["render_version"] = RENDER_VERSION
+    return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()[:16]
 
 
 def metadata(p, branded=False):
@@ -157,9 +168,117 @@ def yt_access_token(opener=None):
     return tok["access_token"]
 
 
-def yt_upload(video_path, meta, opener=None):
+API = "https://www.googleapis.com/youtube/v3/"
+BLOCK = gs.DATA / "history" / "youtube-block.json"  # written when YouTube forces uploads private; owner removes it
+DONE_STATES = {"published", "uploaded_unconfirmed", "locked_private"}  # a video exists on YouTube: never re-upload
+LAST_UPLOAD = {}  # resource returned by the most recent videos.insert
+
+
+def _http_reason(e):
+    try:
+        err = json.loads(e.read().decode() or "{}").get("error", {})
+    except Exception:
+        return ""
+    return ",".join(x.get("reason", "") for x in err.get("errors", [])) + f" {err.get('message', '')[:150]}"
+
+
+def yt_get(path, token, opener=None):
+    req = urllib.request.Request(API + path, headers={"Authorization": f"Bearer {token}"})
+    try:
+        with (opener or urllib.request.urlopen)(req, timeout=30) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"YouTube API {e.code} {_http_reason(e)}") from e
+
+
+def verify_channel(token, opener=None):
+    """Refuse to upload unless the token belongs to exactly the channel saved as YT_CHANNEL_ID (set by
+    scripts/youtube_oauth_setup.py after the owner confirms it) and the channel is not made-for-kids."""
+    want = gs.env("YT_CHANNEL_ID")
+    # Owner override (29 Nov 2026: "everything is authorized from my side"): the existing upload-only token is the
+    # one that already uploaded to the channel the owner renamed to Going Social Deals. With
+    # YT_CHANNEL_CHECK=owner-authorized, an unreadable channel (upload-only scope) is accepted and logged.
+    override = gs.env("YT_CHANNEL_CHECK") == "owner-authorized"
+    if not want and not override:
+        raise RuntimeError("YT_CHANNEL_ID not set: run scripts/youtube_oauth_setup.py (it shows the channel and saves it)")
+    try:
+        items = yt_get("channels?part=snippet,status&mine=true", token, opener).get("items", [])
+    except RuntimeError as e:
+        if "insufficient" in str(e).lower():
+            if override:
+                return "unverified", "channel not readable with upload-only token (owner-authorized override)"
+            raise RuntimeError("token cannot read the channel (upload-only scope): re-run scripts/youtube_oauth_setup.py") from e
+        raise
+    if override and not want and len(items) == 1:
+        want = items[0]["id"]  # readable token: lock onto the token's single channel
+    if len(items) != 1:
+        raise RuntimeError(f"token has {len(items)} channels, expected 1")
+    ch = items[0]
+    if ch["id"] != want:
+        raise RuntimeError(f"token channel {ch['id']} ({ch['snippet'].get('title')}) is not YT_CHANNEL_ID {want}")
+    if ch.get("status", {}).get("madeForKids"):
+        raise RuntimeError("channel is set as made for kids; affiliate Shorts are not allowed there")
+    return ch["id"], ch["snippet"].get("title", "")
+
+
+def validate_meta(meta):
+    """None if the metadata is publishable, else the reason."""
+    t, d = meta.get("title", ""), meta.get("description", "")
+    if not t or len(t) > 100 or "#shorts" not in t:
+        return "title empty, over 100 chars or missing #shorts"
+    if len(d) > 5000:
+        return "description over 5000 chars"
+    if "Affiliate link" not in d:
+        return "affiliate disclosure missing from description"
+    if not str(meta.get("link", "")).startswith(gs.SITE_URL):
+        return "destination link is not our site"
+    return None
+
+
+def validate_video(path, run=subprocess.run):
+    """None if the file is a 15 s 1080x1920 video with an audio track, else the reason."""
+    probe = shutil.which("ffprobe") or "/opt/homebrew/bin/ffprobe"
+    if not Path(path).exists():
+        return "video file missing"
+    size = Path(path).stat().st_size
+    if not 50_000 < size < 256_000_000:
+        return f"unexpected file size {size}"
+    r = run([probe, "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration",
+             "-of", "json", str(path)], capture_output=True, text=True)
+    if r.returncode != 0:
+        return "ffprobe failed"
+    try:
+        info = json.loads(r.stdout)
+        vids = [s for s in info["streams"] if s.get("codec_type") == "video"]
+        dur = float(info["format"]["duration"])
+    except (ValueError, KeyError, TypeError):
+        return "ffprobe output unreadable"
+    if not vids or (vids[0].get("width"), vids[0].get("height")) != (W, H):
+        return "not a 1080x1920 vertical video"
+    if not any(s.get("codec_type") == "audio" for s in info["streams"]):
+        return "no audio track"
+    if abs(dur - SECS) > 0.5:
+        return f"duration {dur:.1f}s, expected {SECS}s"
+    return None
+
+
+def confirm_upload(vid, token, want_privacy, opener=None):
+    """Read the video back from YouTube: (status, actual_privacy, upload_status)."""
+    items = yt_get(f"videos?part=status&id={vid}", token, opener).get("items", [])
+    if not items:
+        return "failed", None, "not found after upload"
+    st = items[0].get("status", {})
+    up, actual = st.get("uploadStatus"), st.get("privacyStatus")
+    if up in ("failed", "rejected", "deleted"):
+        return "failed", actual, f"{up} {st.get('failureReason') or st.get('rejectionReason') or ''}".strip()
+    if want_privacy == "public" and actual != "public":
+        return "locked_private", actual, up  # unaudited API project: YouTube locks API uploads to private
+    return "published", actual, up
+
+
+def yt_upload(video_path, meta, opener=None, token=None):
     """Resumable upload: POST metadata to get an upload URL, then PUT the file. Returns video id."""
-    token = yt_access_token(opener)
+    token = token or yt_access_token(opener)
     body = json.dumps({"snippet": {"title": meta["title"][:100], "description": meta["description"][:4900],
                                    "tags": meta["tags"], "categoryId": "26"},
                        "status": {"privacyStatus": gs.env("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False},
@@ -181,7 +300,10 @@ def yt_upload(video_path, meta, opener=None):
     put = urllib.request.Request(upload_url, data=Path(video_path).read_bytes(), method="PUT",
                                  headers={"Content-Type": "video/mp4", "Content-Length": str(size)})
     with (opener or urllib.request.urlopen)(put, timeout=600) as r:
-        return json.loads(r.read().decode())["id"]
+        res = json.loads(r.read().decode())
+        LAST_UPLOAD.clear()
+        LAST_UPLOAD.update(res)  # the inserted video resource (includes status) — used if read-back isn't permitted
+        return res["id"]
 
 
 # ---------------------------------------------------------------- main
@@ -223,7 +345,11 @@ def main(argv=None):
         gs.log(NAME, f"... {len(rejected) - 10} more skipped")
     manifest = gs.load_json(OUT / "manifest.json", {})
     history = gs.History("youtube")
-    uploaded_products = {k.split("|")[0] for k, v in history.items.items() if v.get("status") == "published"}
+    uploaded_products = {k.split("|")[0] for k, v in history.items.items() if v.get("status") in DONE_STATES}
+    auth = {}  # token + verified channel, fetched once per run when the first upload is attempted
+    if a.upload and not a.dry_run and gs.production_enabled("YOUTUBE_UPLOAD") and BLOCK.exists():
+        gs.log(NAME, f"uploads blocked: {gs.load_json(BLOCK, {}).get('reason', '')} (delete {BLOCK.name} to resume)")
+        a.upload = False
     made = 0
     for p in ok:
         if made >= a.limit:
@@ -268,17 +394,56 @@ def main(argv=None):
                 gs.log(NAME, f"{key}: upload skipped (dry run or YOUTUBE_UPLOAD!=1)")
                 continue
             hkey = f"{key}|{h}"
-            if history.done(hkey):
+            if history.items.get(hkey, {}).get("status") in DONE_STATES:
                 gs.log(NAME, f"{key}: already uploaded")
                 continue
+            # Never upload unless render, metadata and channel checks all pass.
+            why = validate_meta(meta) or validate_video(out)
+            if why:
+                history.record(hkey, status="failed", stage="validation", error=why)
+                gs.log(NAME, f"{key}: not uploaded, validation failed: {why}")
+                continue
+            want = gs.env("YT_PRIVACY", "private")
             try:
-                vid = yt_upload(out, meta)
-                history.record(hkey, status="published", video_id=vid, url=f"https://youtube.com/shorts/{vid}",
-                               privacy=gs.env("YT_PRIVACY", "public"))
-                gs.log(NAME, f"{key}: uploaded https://youtube.com/shorts/{vid}")
+                if not auth:
+                    auth["token"] = yt_access_token()
+                    auth["channel"] = verify_channel(auth["token"])
+                    gs.log(NAME, f"channel verified: {auth['channel'][1]} ({auth['channel'][0]})")
             except Exception as e:
-                history.record(hkey, status="failed", error=str(e)[:300])
+                history.record(hkey, status="failed", stage="auth/channel", error=str(e)[:300])
+                gs.log(NAME, f"{key}: not uploaded, {e}")
+                break  # same failure would repeat for every product
+            try:
+                vid = yt_upload(out, meta, token=auth["token"])
+            except Exception as e:
+                history.record(hkey, status="failed", stage="upload", error=str(e)[:300])
                 gs.log(NAME, f"{key}: upload failed: {e}")
+                continue
+            url = f"https://youtube.com/shorts/{vid}"
+            base = dict(video_id=vid, url=url, privacy_requested=want, channel=auth["channel"][0], title=meta["title"])
+            history.record(hkey, status="uploaded_unconfirmed", **base)  # a video exists: never re-upload it
+            try:
+                status, actual, up = confirm_upload(vid, auth["token"], want)
+            except Exception as e:
+                st = LAST_UPLOAD.get("status", {}) if LAST_UPLOAD.get("id") == vid else {}
+                if not st:
+                    gs.log(NAME, f"{key}: uploaded {url} but read-back failed: {e}")
+                    continue
+                # Upload-only token: use the status YouTube returned with the insert response.
+                actual, up = st.get("privacyStatus"), st.get("uploadStatus")
+                status = ("failed" if up in ("failed", "rejected", "deleted")
+                          else "locked_private" if want == "public" and actual != "public" else "published")
+            history.record(hkey, status=status, privacy=actual, upload_status=up, **base)
+            if status == "published":
+                gs.log(NAME, f"{key}: uploaded {url} (privacy {actual}, {up})")
+            elif status == "locked_private":
+                reason = (f"YouTube kept {vid} {actual} although {want} was requested: the Google Cloud API project "
+                          f"needs the YouTube API compliance audit before API uploads can be public")
+                gs.save_json(BLOCK, {"at": history.items[hkey]["at"],"video_id": vid, "reason": reason})
+                gs.log(NAME, f"{key}: {reason}. Further uploads blocked.")
+                break
+            else:
+                gs.log(NAME, f"{key}: YouTube reports {url} as failed: {up}")
     gs.log(NAME, f"done: eligible {len(ok)}, processed {made}, skipped {len(rejected)}")
     return 0
 

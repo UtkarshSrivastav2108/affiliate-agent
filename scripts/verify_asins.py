@@ -15,14 +15,17 @@ import urllib.request
 
 RATINGS = {}  # asin -> (stars, review_count); used only for filtering, never displayed
 EXTRA = {}    # asin -> {_price_inr, _available}; internal decisions only, never displayed
-ZERO_COMMISSION = re.compile(r"earbud|earphone|neckband|headphone|airdopes|\btws\b", re.I)
+# Fee schedule (Nov 2026): "All Earphones, Headphones, Speakers and Audio Accessories below Rs. 3000 MRP" = 0%
+ZERO_COMMISSION = re.compile(r"earbud|earphone|neckband|headphone|airdopes|\btws\b|speaker|soundbar|audio", re.I)
 
 
 def commission_note(item, price):
     """Amazon India pays 0% on earphones under ₹3,000 (fee schedule, Nov 2026)."""
     if item.get("category") == "Electronics" and ZERO_COMMISSION.search(item.get("title", "")) \
             and price is not None and price < 3000:
-        return "0% (Amazon: earphones under ₹3,000)"
+        return "0% (Amazon: earphones/speakers/audio under ₹3,000 MRP)"
+    if item.get("category") == "Electronics" and ZERO_COMMISSION.search(item.get("title", "")) and price is None:
+        return "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)"
     return None
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 

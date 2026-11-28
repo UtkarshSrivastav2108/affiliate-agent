@@ -1,0 +1,30 @@
+{
+ "checked_at": "2026-11-29T04:01",
+ "deploy_allowed": true,
+ "checks": {
+  "tests": {
+   "pass": true,
+   "detail": "Ran 281 tests in 38.216s OK"
+  },
+  "site": {
+   "pass": true,
+   "detail": "OK"
+  },
+  "feed": {
+   "pass": true,
+   "detail": "107 items"
+  },
+  "schema": {
+   "pass": true,
+   "detail": "no JSON-LD errors"
+  },
+  "tags": {
+   "pass": true,
+   "detail": "all Amazon product links tagged"
+  },
+  "links": {
+   "pass": true,
+   "detail": "link audit: 1439 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-11-29.md"
+  }
+ }
+}

@@ -1,0 +1,403 @@
+{
+ "communities": {
+  "c-desidime-com": {
+   "id": "c-desidime-com",
+   "name": "DesiDime",
+   "url": "https://www.desidime.com",
+   "platform": "forum",
+   "topic": "India's largest online shopping community for hot deals, coupons, and freebies from 1500+ stores including Amazon, Flipkart, Myntra, Ajio, Swiggy",
+   "members": 500000,
+   "members_source": "https://www.desidime.com/about",
+   "members_seen_at": "2026-11-29",
+   "rules_url": "https://www.desidime.com/faqs",
+   "rules_quote": "",
+   "link_policy": "no_links",
+   "deal_submissions": "allowed",
+   "submission_method": "thread",
+   "required_fields": [],
+   "format_notes": "Self-promotion in forums not allowed; merchants must register via Merchant-Hub. Affiliate links not allowed for regular users. Strict ban-on-sight policy for spammers, self-promoters and fake accounts. Trading/exchanging coupons allowed in designated Trading section.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 65,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus",
+    "public member count 500,000 (https://www.desidime.com/about)"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-11-29T04:02:05",
+   "updated_at": "2026-11-29T04:02:05",
+   "history": [
+    {
+     "at": "2026-11-29T04:02:05",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-dealsheist-com": {
+   "id": "c-dealsheist-com",
+   "name": "Deals Heist",
+   "url": "https://dealsheist.com",
+   "platform": "forum",
+   "topic": "India's community-driven deal aggregation platform, voucher code directory, and bargain forum; relies on democratic community curation",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://dealsheist.com/guidelines",
+   "rules_quote": "Link straight to the product page — no shorteners, no referral or affiliate links. | Use the real product name and the price you actually pay, in ₹. | Mark an end date if the offer has one, so it expires cleanly. | Search first. If the deal is already posted, comment on it instead of reposting. | Be useful and be civil. | Referral and affiliate links from members are not allowed. | We may edit, hide or remove any post, and warn, suspend or ban any account, when the guidelines are broken.",
+   "link_policy": "no_links",
+   "deal_submissions": "allowed",
+   "submission_method": "deal_form",
+   "required_fields": [
+    "price",
+    "original_price",
+    "promo_code",
+    "end_date",
+    "category",
+    "merchant"
+   ],
+   "format_notes": "Click 'Share a Deal' in nav bar; paste product or promotional URL; fill in final deal price after discounts, original list price, any required promo code, notes explaining how to claim savings, shopping category, and merchant tag.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "not_allowed",
+   "status_reason": "rules forbid promotion/affiliate posts or links",
+   "discovered_at": "2026-11-29T04:02:05",
+   "updated_at": "2026-11-29T04:02:05",
+   "history": [
+    {
+     "at": "2026-11-29T04:02:05",
+     "from": null,
+     "to": "not_allowed",
+     "actor": "auto",
+     "note": "rules forbid promotion/affiliate posts or links"
+    }
+   ]
+  },
+  "c-drillthedeal-com": {
+   "id": "c-drillthedeal-com",
+   "name": "Drillthedeal",
+   "url": "https://drillthedeal.com",
+   "platform": "forum",
+   "topic": "India's community for sharing best online deals, discount coupons, shopping tips, and loot offers",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://drillthedeal.com/terms-of-service",
+   "rules_quote": "Members may not inject personal affiliate tracking tags, URL shorteners masking personal affiliate cookies, or unapproved promotional redirect links. | Each member is permitted exactly one account. Creating multiple or duplicate accounts...is strictly prohibited. | Referral links must only be shared through legitimate personal channels. Automated click farming, self-referrals, proxy networks, fake registrations, or botting are deemed fraudulent. | spam, deceptive pricing, duplicate threads, pyramid schemes, illegal pirated material, copyrighted media without authorization, harmful scripts, or offensive language [are prohibited].",
+   "link_policy": "no_links",
+   "deal_submissions": "allowed",
+   "submission_method": "thread",
+   "required_fields": [],
+   "format_notes": "Forum section 'Hot and Best Deals Online' (55 posts), Coupons (23), Freebies and Contests (9), General Discussion (231). Use 'Start New Topic'. No personal affiliate or tracking links; submit authentic deals with accurate info; no reposting existing bargains.",
+   "account_requirements": "One account per member only",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "not_allowed",
+   "status_reason": "rules forbid links",
+   "discovered_at": "2026-11-29T04:02:05",
+   "updated_at": "2026-11-29T04:02:05",
+   "history": [
+    {
+     "at": "2026-11-29T04:02:05",
+     "from": null,
+     "to": "not_allowed",
+     "actor": "auto",
+     "note": "rules forbid links"
+    }
+   ]
+  },
+  "c-communitydeals-in": {
+   "id": "c-communitydeals-in",
+   "name": "Community Deals India",
+   "url": "https://www.communitydeals.in",
+   "platform": "forum",
+   "topic": "India's emerging online deals sharing community for hand-picked deals and coupons from Amazon, Flipkart, Myntra",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://www.communitydeals.in/acceptable-use-policy",
+   "rules_quote": "Post any unauthorized advertising, promotions, 'junk mail,' 'spam,' 'chain letters,' or any other form of appeal or self-promotion [is prohibited]. | You are not permitted to mention or link to competitive sites of Community Deals. | Intentionally tag posts inaccurately or misleadingly [is prohibited]. | Offer to buy/sell anything from other members [is prohibited].",
+   "link_policy": "unknown",
+   "deal_submissions": "allowed",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "Three-step community process: members contribute deals, community votes on submissions, staff selects top offerings for homepage.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "not_allowed",
+   "status_reason": "rules forbid promotion/affiliate posts or links",
+   "discovered_at": "2026-11-29T04:02:05",
+   "updated_at": "2026-11-29T04:02:05",
+   "history": [
+    {
+     "at": "2026-11-29T04:02:05",
+     "from": null,
+     "to": "not_allowed",
+     "actor": "auto",
+     "note": "rules forbid promotion/affiliate posts or links"
+    }
+   ]
+  },
+  "c-mytokri-com": {
+   "id": "c-mytokri-com",
+   "name": "MyTokri",
+   "url": "https://www.mytokri.com",
+   "platform": "forum",
+   "topic": "Indian shopping community and forum for hot deals, coupons, and freebies; human-verified deals since 2012",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "admin_approved",
+   "required_fields": [],
+   "format_notes": "Every deal is checked and approved by a human before publication; price, link, and offer verified. Some links (currently Amazon) are affiliate links at no extra cost to users. Contact via contact page for missed deals or corrections.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-11-29T04:02:05",
+   "updated_at": "2026-11-29T04:02:05",
+   "history": [
+    {
+     "at": "2026-11-29T04:02:05",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-indiafreestuff-in-forum": {
+   "id": "c-indiafreestuff-in-forum",
+   "name": "India Free Stuff Forum",
+   "url": "https://www.indiafreestuff.in/forum/",
+   "platform": "forum",
+   "topic": "Indian forum for freebies, discounts, coupons, shopping deals, and giveaways; includes Hot Deals, Deal Forum, Coupon, Freebie sections",
+   "members": 123539,
+   "members_source": "https://www.indiafreestuff.in/forum/",
+   "members_seen_at": "2026-11-29",
+   "rules_url": "https://www.indiafreestuff.in/faqs",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "allowed",
+   "submission_method": "thread",
+   "required_fields": [
+    "title",
+    "description"
+   ],
+   "format_notes": "Post in the correct forum category (deals in Deal Forum, coupons in Coupon section); click 'Start New Topic'; write topic title and description; click Submit. Each new deal earns 1 point; superdeals featured on front page earn 200 additional points (201 total). 10 points = ₹1.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 65,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus",
+    "public member count 123,539 (https://www.indiafreestuff.in/forum/)"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-11-29T04:02:05",
+   "updated_at": "2026-11-29T04:02:05",
+   "history": [
+    {
+     "at": "2026-11-29T04:02:05",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-deals4india-in-forums": {
+   "id": "c-deals4india-in-forums",
+   "name": "Deals4India Forum",
+   "url": "https://deals4india.in/forums/",
+   "platform": "forum",
+   "topic": "Indian deals forum for sharing deals, coupons, and cashback; earns up to ₹10 per unique deal posted; 9,863 topics",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://deals4india.in/forums/online-deals/",
+   "rules_quote": "Please no spam or self-promotion or else you will be banned from this website forever. | Get upto Rs.10/- By posting Unique Deals at Deals4India Forum.",
+   "link_policy": "no_links",
+   "deal_submissions": "allowed",
+   "submission_method": "thread",
+   "required_fields": [
+    "title",
+    "store",
+    "category"
+   ],
+   "format_notes": "Forum sections: Online Deals, Coupons, Freebies. Users earn DIPs (Deals4India Points) for posting and participation. Dedicated guide exists: 'Important Method of Posting Deals into the Forum'.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "not_allowed",
+   "status_reason": "rules forbid promotion/affiliate posts or links",
+   "discovered_at": "2026-11-29T04:02:05",
+   "updated_at": "2026-11-29T04:02:05",
+   "history": [
+    {
+     "at": "2026-11-29T04:02:05",
+     "from": null,
+     "to": "not_allowed",
+     "actor": "auto",
+     "note": "rules forbid promotion/affiliate posts or links"
+    }
+   ]
+  },
+  "c-facebook-com-groups-homedesign": {
+   "id": "c-facebook-com-groups-homedesign",
+   "name": "Home Design and Decor (Facebook Group)",
+   "url": "https://www.facebook.com/groups/homedesign/",
+   "platform": "facebook-group",
+   "topic": "Public Facebook group for home design and decor discussions; large India-oriented audience (Hindi-language interface); global membership base",
+   "members": 5010000,
+   "members_source": "https://www.facebook.com/groups/homedesign/",
+   "members_seen_at": "2026-11-29",
+   "rules_url": "https://www.facebook.com/groups/homedesign/",
+   "rules_quote": "No spam and no nicknames. | No advertising. | Be kind and courteous. | Keep it relevant. | Advertising your own business or other business will result in immediate and permanent removal from this group.",
+   "link_policy": "no_links",
+   "deal_submissions": "not_allowed",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "Only home design and decor content allowed. No business promotion of any kind. Established March 9, 2018.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 54,
+   "relevance_reasons": [
+    "India focus",
+    "matches our categories: Home Decor, Gifts & Decor",
+    "public member count 5,010,000 (https://www.facebook.com/groups/homedesign/)"
+   ],
+   "status": "not_allowed",
+   "status_reason": "rules forbid promotion/affiliate posts or links",
+   "discovered_at": "2026-11-29T04:02:05",
+   "updated_at": "2026-11-29T04:02:05",
+   "history": [
+    {
+     "at": "2026-11-29T04:02:05",
+     "from": null,
+     "to": "not_allowed",
+     "actor": "auto",
+     "note": "rules forbid promotion/affiliate posts or links"
+    }
+   ]
+  },
+  "c-indusladies-com-community": {
+   "id": "c-indusladies-com-community",
+   "name": "IndusLadies Community",
+   "url": "https://indusladies.com/community/",
+   "platform": "forum",
+   "topic": "Largest online community for Indian women (1.6M monthly visitors); includes Home Decoration & Improvement and Shopping sections",
+   "members": 192076,
+   "members_source": "https://indusladies.com/about-us/",
+   "members_seen_at": "2026-11-29",
+   "rules_url": "http://indusladies.com/community/threads/forum-etiquette.2676/",
+   "rules_quote": "",
+   "link_policy": "no_links",
+   "deal_submissions": "not_allowed",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "No affiliate links or self-promotional links; no personal or indirect gain from posting any link. Violations result in progressive infraction points and eventual loss of posting privileges. Advertising contact: support@indusladies.com.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 89,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus",
+    "matches our categories: Home Decor, Gifts & Decor",
+    "public member count 192,076 (https://indusladies.com/about-us/)"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-11-29T04:02:05",
+   "updated_at": "2026-11-29T04:02:05",
+   "history": [
+    {
+     "at": "2026-11-29T04:02:05",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-discord-com-servers-indian-tech-central-1373406696487129259": {
+   "id": "c-discord-com-servers-indian-tech-central-1373406696487129259",
+   "name": "Indian Tech Central",
+   "url": "https://discord.com/servers/indian-tech-central-1373406696487129259",
+   "platform": "discord",
+   "topic": "India's Discord community for PC builders, gamers, smartphone and laptop users, tech enthusiasts — includes daily deals roundup, gadget comparisons, and electronics discussions",
+   "members": 2227,
+   "members_source": "https://discord.com/servers/indian-tech-central-1373406696487129259",
+   "members_seen_at": "2026-11-29",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "Invite: https://discord.com/invite/qxGasmBhGH. Established May 17, 2025. Weekly PC Build Show & Tell, live troubleshooting, gadget comparisons, daily tech news and deals roundup.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 72,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus",
+    "matches our categories: Electronics",
+    "public member count 2,227 (https://discord.com/servers/indian-tech-central-1373406696487129259)"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-11-29T04:02:05",
+   "updated_at": "2026-11-29T04:02:05",
+   "history": [
+    {
+     "at": "2026-11-29T04:02:05",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  }
+ },
+ "updated_at": "2026-11-29T04:02:05",
+ "telegram_refs": [
+  "https://t.me/DealsBaba_Best_Loot_Deals_Offers",
+  "https://t.me/GrabOnIndiaOfficial",
+  "https://t.me/OMGDeals",
+  "https://t.me/TrickXpert",
+  "https://t.me/buyhatkedeals"
+ ]
+}

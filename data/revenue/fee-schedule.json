@@ -1,0 +1,64 @@
+{
+ "source_url": "https://affiliate-program.amazon.in/help/node/topic/GRXPHT8U84RAYDXZ",
+ "source_title": "Associates Program Advertising Fee Schedule (Amazon.in)",
+ "table_label": "TABLE 1 - Advertising Rates (Nov 2026)",
+ "fetched_at": "2026-11-29",
+ "quote": "Most advertising fees are calculated as a percentage of Qualifying Revenues based on the tables below ... 'Qualifying Revenues' mean amounts we receive from customers' Qualifying Purchases, excluding shipping, handling, and gift-wrapping fees, taxes, and service charges, and less any rebates, credit card processing fees, returns, and bad debt.",
+ "note": "Rates copied from the official page. Where the page lists several categories followed by several rates on one row (e.g. 'Jewelry | Shoes | Watches | 4.90% | 5.25% | 6%'), the rates are assumed to follow the same order (marked order_assumed). Which fee category Amazon assigns to a given product is decided by Amazon, so product->fee mappings below are labelled likely/uncertain.",
+ "rates": {
+  "Beauty": {"rate": 6.4}, "Luxury Beauty": {"rate": 6.4},
+  "Apparel & Accessories": {"rate": 5.63}, "Luggage & Bags": {"rate": 5.63},
+  "Jewelry": {"rate": 4.90, "order_assumed": true}, "Shoes": {"rate": 5.25, "order_assumed": true}, "Watches": {"rate": 6.0, "order_assumed": true},
+  "Kitchen": {"rate": 3.20}, "Furniture": {"rate": 3.20},
+  "Home": {"rate": 3.61}, "Home Improvement": {"rate": 3.61}, "Office Products": {"rate": 3.61},
+  "Wireless Accessories": {"rate": 2.89, "order_assumed": true}, "Musical Instruments": {"rate": 2.56, "order_assumed": true},
+  "Health & Personal Care": {"rate": 3.4}, "Pet products": {"rate": 3.4},
+  "Baby products": {"rate": 3.78}, "Personal Care Appliances": {"rate": 3.78}, "Books": {"rate": 3.78}, "Sports": {"rate": 3.78}, "Automotive": {"rate": 3.78},
+  "Business & Industrial Supplies": {"rate": 2.53, "order_assumed": true}, "Toys": {"rate": 4.26, "order_assumed": true},
+  "PC": {"rate": 1.84, "order_assumed": true}, "Camera": {"rate": 2.10, "order_assumed": true},
+  "Electronics": {"rate": 2.24}, "Video Games": {"rate": 2.24}, "Lawn & Garden": {"rate": 2.24},
+  "Amazon Fresh": {"rate": 1.75}, "Grocery": {"rate": 1.75},
+  "Home Entertainment": {"rate": 1.72}, "Major Appliances": {"rate": 1.72},
+  "Mobile Phones": {"rate": 1.0},
+  "All Other Categories": {"rate": 5.0}
+ },
+ "zero_rate": [
+  "All Earphones, Headphones, Speakers and Audio Accessories below Rs. 3000 MRP (0%)",
+  "Apple Products (MacBooks, Apple Watch, iPads, PC Accessories) (0%)",
+  "Listed headset brands (0%)",
+  "All Microwaves & Semi-Automatic Washing Machines (0%)",
+  "Listed mobile phone models (0% or 0.5%)"
+ ],
+ "excluded": ["Flight Bookings and Gift Cards", "Video Gaming Consoles & Hardware", "Prime Membership", "Kindle EBooks", "Gold & Silver Coins"],
+ "payout": {
+  "rule": "Paid approximately 60 days after the end of the month in which fees are earned; minimum INR 2500 (smaller amounts roll into the next month).",
+  "sources": ["https://affiliate-program.amazon.in/help/node/topic/GKAW759DTHJ9SWE3",
+              "https://affiliate-program.amazon.in/help/node/topic/GJCKWFEECYW25FGJ"],
+  "implication": "Commission earned in December 2026 is paid around late February 2027, not on 1 January."
+ },
+ "catalog_mapping": {
+  "Shiva Paintings": {"fee_category": "Home", "confidence": "likely", "why": "wall art sits under Home & Kitchen > Home Decor on amazon.in"},
+  "Deity Paintings": {"fee_category": "Home", "confidence": "likely", "why": "wall art"},
+  "Car Dashboard Idols": {"fee_category": "Home", "confidence": "uncertain", "why": "listed as showpieces (Home); could be Automotive 3.78%"},
+  "Keychains": {"fee_category": "Luggage & Bags", "confidence": "uncertain", "why": "keyrings are often under Bags/Wallets; could be All Other 5%"},
+  "Devotional": {"fee_category": "Home", "confidence": "uncertain", "why": "pooja items/incense usually Home; some may be Health & Personal Care 3.4%"},
+  "Home Decor": {"fee_category": "Home", "confidence": "likely", "why": "Home Decor"},
+  "Gifts & Decor": {"fee_category": "Home", "confidence": "likely", "why": "decor gifts"},
+  "Home & Kitchen": {"fee_category": "Kitchen", "confidence": "likely", "why": "kettles, mixers, storage; bulbs are Home Improvement 3.61%"},
+  "Car Accessories": {"fee_category": "Automotive", "confidence": "likely", "why": "car accessories"},
+  "Fashion": {"fee_category": "Apparel & Accessories", "confidence": "likely", "why": "shawls, wallets, accessories"},
+  "Beauty": {"fee_category": "Beauty", "confidence": "likely", "why": "beauty"},
+  "Personal Care": {"fee_category": "Personal Care Appliances", "confidence": "likely", "why": "trimmers, hair dryers"},
+  "Electronics": {"fee_category": "Electronics", "confidence": "likely", "why": "default; product types refine it (speakers <Rs 3000 = 0%, power banks/cables = Wireless Accessories, keyboards = PC)"}
+ },
+ "type_overrides": {
+  "speaker": {"fee_category": "Audio below Rs 3000 MRP", "rate_if_price_below_3000": 0.0, "else": "Electronics", "confidence": "likely"},
+  "powerbank": {"fee_category": "Wireless Accessories", "confidence": "uncertain"},
+  "cable": {"fee_category": "Wireless Accessories", "confidence": "uncertain"},
+  "keyboard": {"fee_category": "PC", "confidence": "uncertain"},
+  "watch": {"fee_category": "Electronics", "confidence": "uncertain", "why": "smartwatches are usually Electronics > Wearables; could be Watches 6%"},
+  "bulb": {"fee_category": "Home Improvement", "confidence": "likely"},
+  "trimmer": {"fee_category": "Personal Care Appliances", "confidence": "likely"},
+  "hairdryer": {"fee_category": "Personal Care Appliances", "confidence": "likely"}
+ }
+}
