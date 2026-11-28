@@ -7,3 +7,6 @@ __pycache__/
 .netlify/
 *.pyc
 logs/
+.secrets/
+data/videos/
+!.env.example

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- 08:30 discovery + verification (agents only if ENABLE_AGENTS=1).
+     PROPOSED, NOT loaded (owner approval required). See docs/schedule-proposal.md.
+     Install:   cp ops/com.goingsocial.discovery.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.discovery.plist
+     Run now:   launchctl kickstart -k gui/$(id -u)/com.goingsocial.discovery
+     Inspect:   launchctl print gui/$(id -u)/com.goingsocial.discovery ; tail -f logs/job-discovery.log
+     Uninstall: launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.discovery.plist
+     Asleep at the scheduled time? launchd runs it once on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.discovery</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>discovery</string>
+    <string>scripts/daily_run.py</string>
+    <string>--only</string>
+    <string>catalog,merge,verify,research</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>8</integer><key>Minute</key><integer>30</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-discovery.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-discovery.log</string>
+</dict>
+</plist>

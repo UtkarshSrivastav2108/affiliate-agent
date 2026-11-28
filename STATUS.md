@@ -8,7 +8,7 @@ Fully automated Amazon affiliate engine on channels we own. First target: 3 qual
 ## Where everything lives
 | What | Where |
 |---|---|
-| Project folder (all code + data) | `~/Downloads/Personal/Apps/affiliate-agent/` |
+| Project folder (all code + data) | `~/GoingSocial/affiliate-agent/` |
 | Website source | `deals-site/` (static HTML) |
 | Live website | https://goingsocial-deals.netlify.app (Netlify project `goingsocial-deals`, team "Going Social") |
 | Telegram channel | https://t.me/goingsocial (bot `@goingsocialdeals_bot` is admin) |
@@ -58,3 +58,104 @@ Fully automated Amazon affiliate engine on channels we own. First target: 3 qual
 4. Tell Claude when Pinterest approves the app.
 5. Rotate the Telegram bot token in BotFather (it was pasted in chat) and put the new one in `.env` and GitHub Secrets.
 6. Change the Cuelinks password (it was pasted in chat), and Gmail's if it's the same.
+
+---
+
+## Automation system (added 29 Nov 2026, night)
+
+All of the below is **local and uncommitted** unless noted. Nothing here publishes live until its production flag is set in `.env`.
+
+### Scripts
+| Script | Responsibility | Default mode |
+|---|---|---|
+| `scripts/gs_common.py` | shared: .env, NOT_CONFIGURED status, HTTP retries/backoff/429, lock, publish history, product eligibility, affiliate-link validation, logging | — |
+| `scripts/daily_run.py` | Business Manager: merge verified → verify next batch → (agents) research/content/social → build → checks → (deploy) → (commit) → daily report + notification | agents/deploy/commit OFF |
+| `scripts/verify_asins.py` | live listing + rating + internal price/availability + 0%-commission flag; stops on captchas; writes `*-rejected.json` | — |
+| `scripts/build_site.py` / `check_site.py` | pages, homepage Popular picks + price-drop badge, sitemap (all guides auto), analytics snippet / site checks | local |
+| `scripts/telegram_post.py` + `run_scheduled_post.sh` | 2 verified products per run, category rotation, UTM on site links, channel tag if set | **live (launchd, approved earlier)** |
+| `scripts/auto_video_shorts.py` | 15 s 9:16 Ken Burns Shorts (FFmpeg + Pillow overlay); optional YouTube Data API v3 upload | render local; upload OFF |
+| `scripts/auto_pinterest.py` | Pinterest API v5 publisher | **BLOCKED**: Pinterest API trial denied; RSS feed (`deals-site/feed.xml`) is the Pinterest route |
+| `scripts/price_drop_watcher.py` | PA-API 5.0 prices (SigV4), history, drop rules, homepage badge, Telegram alert once per drop | NOT_CONFIGURED |
+| `scripts/auto_syndicate.py` | Blogger API v3 summary + backlink; Medium adapter | NOT_CONFIGURED |
+| `scripts/cuelinks_sync.py` | Cuelinks adapter (endpoint taken from Cuelinks docs via .env, never guessed) | NOT_CONFIGURED |
+| `scripts/earnings_report.py` | EPC/conversion from `data/earnings-log.csv` (pending/approved/paid separate) | — |
+| `scripts/run_job.sh` | launchd wrapper: lock dir, timestamped logs in `logs/job-<name>.log` | — |
+| `agents/*.md` | prompts for headless Claude agents (product research, SEO guide, social drafts) used by daily_run when `ENABLE_AGENTS=1` | OFF |
+
+### Environment variables (`.env`, git-ignored; never in plists)
+| Variable | Used by | Status |
+|---|---|---|
+| AMAZON_TRACKING_ID | all | set |
+| AMAZON_TAG_WEB / AMAZON_TAG_TELEGRAM / AMAZON_TAG_PINTEREST / AMAZON_TAG_YOUTUBE | per-channel Amazon reports | **owner to create in Associates** |
+| TELEGRAM_BOT_TOKEN / TELEGRAM_CHANNEL | Telegram, alerts | set (rotate token: it was pasted in chat) |
+| NETLIFY_SITE_ID | deploy | set |
+| ANALYTICS_UMAMI_WEBSITE_ID | track.js page views + outbound events | owner: free Umami Cloud site |
+| PINTEREST_ACCESS_TOKEN, PINTEREST_BOARD_ID, PINTEREST_PUBLISH=1 | auto_pinterest | API trial **denied**; not used |
+| YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, YT_PRIVACY, YOUTUBE_UPLOAD | YouTube upload | set 29 Nov; Data API enabled in project 745154371431; **1 private test upload succeeded** (https://youtube.com/shorts/wCZkn6Wzkic) but it landed on the account's default channel "Little Glow Tales" → **YOUTUBE_UPLOAD=0 (paused)** until the owner renames that channel or creates a Going Social brand channel and re-runs `scripts/youtube_oauth_setup.py`. App in Testing: refresh token expires every 7 days. Rotate the client secret (pasted in chat). |
+| PAAPI_ACCESS_KEY, PAAPI_SECRET_KEY, PAAPI_PARTNER_TAG, PRICE_DROP_PCT, PRICE_ALERTS=1 | price watcher | locked until 3 sales |
+| BLOGGER_BLOG_ID, BLOGGER_CLIENT_ID, BLOGGER_CLIENT_SECRET, BLOGGER_REFRESH_TOKEN, BLOGGER_PUBLISH=1 | syndication | not set |
+| MEDIUM_TOKEN, MEDIUM_USER_ID, MEDIUM_PUBLISH=1 | syndication | Medium no longer issues new API tokens (unverified for this account) |
+| CUELINKS_API_KEY, CUELINKS_API_BASE, CUELINKS_DEALS_PATH (+ CUELINKS_FIELD_*) | cuelinks_sync | login blocked |
+| ENABLE_AGENTS=1, AUTO_DEPLOY=1, AUTO_COMMIT=1, VERIFY_BATCH | daily_run switches | OFF |
+
+### launchd jobs
+| Label | When (IST) | Installed? |
+|---|---|---|
+| com.goingsocial.telegram-post | 08, 11, 14, 17, 20, 23:00 | **yes, running** |
+| com.goingsocial.discovery | 08:30 | proposed template (`daily_run --only catalog,merge,verify,research`) |
+| com.goingsocial.daily | 09:00 | proposed template (`daily_run --only content,build,deploy`) |
+| com.goingsocial.price-watcher | 09:00, 21:00 | proposed template (NOT_CONFIGURED until PA-API) |
+| com.goingsocial.feed-check | 09:30 | proposed template (RSS local + live) |
+| com.goingsocial.pinterest | — | **blocked** (API trial denied); do not install |
+| com.goingsocial.video-shorts | 10:00 | proposed template (`shorts_review.py --limit 2`, no upload) |
+| com.goingsocial.youtube-upload | 11:00, 18:00 (1 branded Short each, private) | **yes, installed 29 Nov**; uploads paused by YOUTUBE_UPLOAD=0 (wrong channel) |
+| com.goingsocial.syndicate | 12:00 | template only |
+| com.goingsocial.cuelinks | 13:00 | template only; don't install until API confirmed |
+| com.goingsocial.summary | 22:30 | proposed template (`daily_run --only telegram_queue,summary`) |
+
+Install one: `cp ops/<label>.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/<label>.plist`
+Run now: `launchctl kickstart -k gui/$(id -u)/<label>` · Inspect: `launchctl print gui/$(id -u)/<label>` and `logs/job-<name>.log` · Remove: `launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/<label>.plist`
+Mac reliability: laptop sleeps with the lid closed; launchd runs a missed calendar job once on wake. Always-on options (not done, need approval): fix GitHub Actions billing (free minutes for the Python jobs; headless Claude agents would then need a paid API key), or a small VPS (paid).
+
+### Monitoring and recovery
+- Logs: `logs/daily-YYYY-MM-DD.log`, `logs/job-<name>.log`, `logs/telegram-post.log`, per-script logs (`logs/<script>.log`).
+- Daily report: `reports/daily/YYYY-MM-DD.md`; notification via Telegram DM once the owner sends `/start` to @goingsocialdeals_bot (else macOS notification).
+- Retries: HTTP 429/5xx with exponential backoff; daily_run retries each step once; Amazon captchas stop verification and requeue items.
+- Idempotency: `data/posted.json`, `data/history/<channel>.json`, `data/videos/manifest.json`, `data/state.json` (merged files, last deploy hash), lock files.
+
+### Checklist (implemented / locally tested / API validated / live)
+| Feature | Code | Local tests | API validated | Live |
+|---|---|---|---|---|
+| Site build, checks, Popular picks, favicon, tracking snippet | ✅ | ✅ | n/a | ✅ deployed 29 Nov |
+| Telegram posting (verified, rotation) | ✅ | ✅ dry run | ✅ | ✅ |
+| Daily orchestrator | ✅ | ✅ dry run | n/a | ❌ not scheduled |
+| Verification + rejection reasons + scoring | ✅ | ✅ | n/a (page check) | runs locally |
+| Shorts render | ✅ | ✅ real FFmpeg render 1080×1920 15 s | n/a | ❌ no licensed product images yet |
+| YouTube upload | ✅ | ✅ mocked | ✅ real upload endpoint (1 private upload) | private only; paused (wrong channel) |
+| Pinterest API pins | ✅ | ✅ mocked + dry run | ❌ trial denied | ❌ (RSS feed is the route) |
+| Price watcher + badge + alerts | ✅ | ✅ mocked | ❌ (no PA-API) | ❌ |
+| Syndication (Blogger) | ✅ | ✅ mocked + dry run | ❌ | ❌ |
+| Cuelinks | adapter | ✅ | ❌ | ❌ |
+| Outbound click tracking | ✅ | ✅ headless Chrome | ❌ (no Umami ID) | snippet live, inert |
+| Pinterest site claim meta tag | ✅ | — | — | ✅ deployed 29 Nov |
+| Pinterest RSS feed (44 products, branded pins) | ✅ | ✅ | ✅ live feed valid, images 200 | ✅ deployed 29 Nov (owner connects it in Pinterest) |
+
+Tests: `python3 -m unittest discover -s tests -v` (20 tests, all external APIs mocked).
+
+---
+
+## Daily operating system (29 Nov 2026, ~02:00) — local, uncommitted
+
+| Piece | File | What it does | Tested |
+|---|---|---|---|
+| Lifecycle states | `scripts/catalog.py` → `data/catalog.json` | discovered / pending_verification / verified / approved / published / expired / rejected with `status_at`, `source`, history, channels; idempotent `sync` (2nd run = 0 changes). Current: 44 published (site; 6 also on Telegram), 131 pending verification (**131 of the Telegram posts were sent before verification**, flagged `published_unverified`), 30 discovered (EarnKaro, awaiting conversion), 8 rejected | ✅ |
+| Telegram drafts | `scripts/telegram_queue.py` → `data/queues/telegram-YYYY-MM-DD.json` | the next 12 posts the approved poster will send (same rotation/format), warning on possible 0%-commission items; nothing sent | ✅ |
+| Shorts review | `scripts/shorts_review.py` → `data/videos/review/` | branded render + validation (1080×1920, 14.5–15.5 s, H.264 + audio, >100 KB); skips uploaded/reviewed items; never uploads | ✅ (2 ready; rendered before the latest safe-zone template change, re-render to refresh) |
+| Feed check | `scripts/feed_check.py` | RSS 2.0 validity, domain, duplicates; live GET of our feed + 3 images; result in `data/state.json` | ✅ live: 200, 44 items, images 3/3 |
+| Daily summary | `scripts/daily_summary.py` → `reports/daily/summary-YYYY-MM-DD.md` | Local / Tested / API verified / Deployed / Published matrix, EarnKaro awaiting-conversion list, next posts, errors, approvals | ✅ |
+| Orchestrator | `scripts/daily_run.py` | new steps: catalog, feed_check, telegram_queue, shorts_review, summary; one lock per `--only` subset | ✅ dry run |
+| Schedule proposal | `docs/schedule-proposal.md`, `ops/*.plist` | 08:30 discovery+verify, 09:00 site+RSS, 09:00/21:00 price, 09:30 feed check, 10:00 shorts review, 22:30 summary — **not loaded** | plutil ✅ |
+| Env template | `.env.example` (names only) | every variable used; `.env`, `.secrets/`, `data/videos/`, logs git-ignored | ✅ |
+
+Tests: `python3 -m unittest discover -s tests -v` → 27 tests, OK (all externals mocked; one real local FFmpeg render).
+Secrets to rotate (were pasted in chat): Telegram bot token, YouTube OAuth client secret, Cuelinks password (and Gmail if shared).

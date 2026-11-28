@@ -82,6 +82,33 @@ for loc in re.findall(r"<loc>([^<]+)</loc>", sitemap):
     if not target.exists():
         errors.append(f"sitemap: {loc} has no file")
 
+feed = SITE / "feed.xml"
+if feed.exists():
+    import xml.dom.minidom
+    try:
+        doc = xml.dom.minidom.parse(str(feed))
+        guids, n = set(), 0
+        for item in doc.getElementsByTagName("item"):
+            n += 1
+            link = item.getElementsByTagName("link")[0].firstChild.data
+            guid = item.getElementsByTagName("guid")[0].firstChild.data
+            enc = item.getElementsByTagName("enclosure")[0].getAttribute("url")
+            u = urlparse(link)
+            if u.netloc != "goingsocial-deals.netlify.app":
+                errors.append(f"feed: item link not on the claimed domain: {link}")
+            page = SITE / u.path.lstrip("/")
+            if not page.exists() or (u.fragment and f'id="{u.fragment}"' not in page.read_text(encoding="utf-8")):
+                errors.append(f"feed: link target missing: {link}")
+            img = SITE / urlparse(enc).path.lstrip("/")
+            if urlparse(enc).netloc != "goingsocial-deals.netlify.app" or not img.exists():
+                errors.append(f"feed: image missing or off-domain: {enc}")
+            if guid in guids:
+                errors.append(f"feed: duplicate item {guid}")
+            guids.add(guid)
+        print(f"feed.xml: valid XML, {n} items")
+    except Exception as ex:
+        errors.append(f"feed.xml invalid: {ex}")
+
 print(f"checked {len(pages)} html pages")
 for w in warnings:
     print("WARN ", w)

@@ -18,6 +18,9 @@ records its outcome in data/state.json. Steps:
   8. backup     git commit + push of data/, deals-site/, content/, reports/
   9. report     reports/daily/YYYY-MM-DD.md + notification (Telegram DM to owner if known,
                 else macOS notification)
+  Also: catalog (lifecycle sync), feed_check (local + live RSS), telegram_queue (drafts, not sent),
+  shorts_review (render + validate into data/videos/review/, never uploads), summary
+  (reports/daily/summary-YYYY-MM-DD.md: Local / Tested / API verified / Deployed / Published).
 
 Telegram posting stays on its own schedule (scripts/run_scheduled_post.sh, verified products only).
 Flags: --dry-run (no deploy/push/agents), --skip-agents, --only STEP[,STEP]
@@ -47,7 +50,7 @@ VERIFY_BATCH = int(os.environ.get("VERIFY_BATCH", "50"))  # ~6 s each; Amazon ra
 # checked Nov 2026; devotional assumed "All other" 5%, LOW confidence). Used only for scoring.
 COMMISSION = {"Shiva Paintings": 5.0, "Deity Paintings": 5.0, "Car Dashboard Idols": 5.0, "Keychains": 5.0,
               "Devotional": 5.0, "Home Decor": 3.61, "Gifts & Decor": 3.61, "Home & Kitchen": 3.2,
-              "Car Accessories": 5.0, "Fashion": 5.63, "Beauty": 6.4, "Personal Care": 5.0, "Electronics": 2.24}
+              "Car Accessories": 3.78, "Fashion": 5.63, "Beauty": 6.4, "Personal Care": 5.0, "Electronics": 2.24}
 # Audience fit with our strongest traffic (Formless Realm devotional audience, home decor demand).
 AUDIENCE = {"Shiva Paintings": 1.0, "Deity Paintings": 0.9, "Car Dashboard Idols": 0.9, "Keychains": 0.8,
             "Devotional": 0.9, "Home Decor": 0.8, "Gifts & Decor": 0.7, "Home & Kitchen": 0.6,
@@ -208,6 +211,8 @@ def step_content(state, ctx):
     new = sorted(after - before)
     if new:
         state["last_guide_date"] = TODAY
+        q = load(DATA / "syndication-queue.json", [])
+        save(DATA / "syndication-queue.json", q + [f"deals-site/guides/{n}" for n in new if f"deals-site/guides/{n}" not in q])
     ctx["pages_created"] = new
     return f"new guides: {new or 'none'}"
 
@@ -234,6 +239,7 @@ def site_hash():
 
 def step_build(state, ctx):
     run([PY, "scripts/build_site.py"])
+    run([PY, "scripts/build_feed.py"], check=False)
     out = run([PY, "scripts/check_site.py"], check=False)
     ctx["checks_ok"] = out.strip().endswith("OK")
     if not ctx["checks_ok"]:
@@ -340,7 +346,34 @@ def step_report(state, ctx, results):
     return str(path.relative_to(ROOT))
 
 
-STEPS = ["merge", "verify", "research", "content", "social", "build", "deploy", "backup"]
+def step_catalog(state, ctx):
+    out = run([PY, "scripts/catalog.py", "sync"])
+    return out.strip().splitlines()[0] if out.strip() else "synced"
+
+
+def step_feed_check(state, ctx):
+    out = run([PY, "scripts/feed_check.py"] + ([] if ctx.get("deployed") or state.get("last_deploy") else ["--no-live"]), check=False)
+    return "feed valid" if "'valid': True" in out and "'valid': False" not in out else "feed problems (see log)"
+
+
+def step_telegram_queue(state, ctx):
+    out = run([PY, "scripts/telegram_queue.py"])
+    return out.strip().splitlines()[0]
+
+
+def step_shorts_review(state, ctx):
+    out = run([PY, "scripts/shorts_review.py", "--limit", os.environ.get("SHORTS_REVIEW_LIMIT", "2")], timeout=900, check=False)
+    lines = [l for l in out.splitlines() if l.startswith("review queue")]
+    return lines[-1] if lines else "no output"
+
+
+def step_summary(state, ctx):
+    run([PY, "scripts/catalog.py", "sync"], check=False)
+    return run([PY, "scripts/daily_summary.py"]).strip()
+
+
+STEPS = ["catalog", "merge", "verify", "research", "content", "social", "build", "deploy", "feed_check",
+         "telegram_queue", "shorts_review", "backup", "summary"]
 AGENT_STEPS = {"research", "content", "social"}
 
 
@@ -350,7 +383,7 @@ def main():
     ap.add_argument("--skip-agents", action="store_true")
     ap.add_argument("--only")
     a = ap.parse_args()
-    lock = DATA / ".daily.lock"
+    lock = DATA / (f".daily-{a.only.replace(',', '-')}.lock" if a.only else ".daily.lock")  # one lock per step subset
     if lock.exists() and time.time() - lock.stat().st_mtime < 3 * 3600:
         print("another run is in progress; exiting")
         return
@@ -376,7 +409,7 @@ def main():
             if name == "backup" and env("AUTO_COMMIT") != "1":
                 results[name] = "skipped (AUTO_COMMIT is off; changes stay local)"
                 continue
-            if a.dry_run and name in {"deploy", "backup", "verify"}:
+            if a.dry_run and name in {"deploy", "backup", "verify", "shorts_review"}:
                 results[name] = "skipped (dry run)"
                 continue
             for attempt in (1, 2):

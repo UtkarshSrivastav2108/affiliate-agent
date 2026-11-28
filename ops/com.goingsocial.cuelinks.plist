@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Daily. Do not install until Cuelinks API access and documented endpoint are confirmed.
+     NOT loaded. Install:   cp ops/com.goingsocial.cuelinks.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.cuelinks.plist
+     Run now:   launchctl kickstart -k gui/$(id -u)/com.goingsocial.cuelinks
+     Inspect:   launchctl print gui/$(id -u)/com.goingsocial.cuelinks ; tail -f logs/job-cuelinks.log
+     Uninstall: launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.cuelinks.plist
+     If the Mac is asleep at the scheduled time, launchd runs the job once on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.cuelinks</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>cuelinks</string>
+    <string>scripts/cuelinks_sync.py</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>13</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-cuelinks.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-cuelinks.log</string>
+</dict>
+</plist>

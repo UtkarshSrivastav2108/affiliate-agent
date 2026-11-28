@@ -1,0 +1,250 @@
+"""Shared helpers for Going Social automation scripts (standard library only).
+
+Every publishing script uses these so behaviour is consistent:
+  env / require_env      .env first, then process environment; never print values
+  integration_status     CONFIGURED / NOT_CONFIGURED with the missing variable names
+  http_json              JSON HTTP with retries, exponential backoff and 429/5xx handling
+  FileLock               prevents overlapping runs (launchd + manual)
+  History                append-only publish history keyed by an idempotency key
+  eligible_products      verified products only, with reasons for exclusions
+  affiliate_link / is_our_link   link building and validation (our tag / our network links only)
+  log                    timestamped logging to logs/<name>.log and stdout
+"""
+import datetime as dt
+import json
+import os
+import random
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+LOGS = ROOT / "logs"
+SITE_URL = "https://goingsocial-deals.netlify.app"
+NETWORK_HOSTS = ("wishlink.com", "ekaro.in", "fktr.in", "myntr.it", "linkredirect.in", "linksredirect.com")
+NOT_CONFIGURED = "NOT_CONFIGURED"
+CONFIGURED = "CONFIGURED"
+
+
+# ------------------------------------------------------------------ env & config
+
+def env(key, default=""):
+    p = ROOT / ".env"
+    if p.exists():
+        for line in p.read_text().splitlines():
+            if line.startswith(key + "="):
+                v = line.split("=", 1)[1].strip()
+                if v:
+                    return v
+    return os.environ.get(key, default)
+
+
+def integration_status(*keys):
+    missing = [k for k in keys if not env(k)]
+    return (NOT_CONFIGURED, missing) if missing else (CONFIGURED, [])
+
+
+def production_enabled(flag):
+    """Live publishing needs an explicit flag in .env, e.g. PINTEREST_PUBLISH=1."""
+    return env(flag) == "1"
+
+
+# ------------------------------------------------------------------ logging
+
+def log(name, msg):
+    LOGS.mkdir(exist_ok=True)
+    line = f"{dt.datetime.now().isoformat(timespec='seconds')} [{name}] {msg}"
+    print(line, flush=True)
+    with (LOGS / f"{name}.log").open("a") as f:
+        f.write(line + "\n")
+
+
+# ------------------------------------------------------------------ JSON files
+
+def load_json(path, default):
+    try:
+        return json.loads(Path(path).read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def save_json(path, obj):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n")
+    tmp.replace(path)
+
+
+# ------------------------------------------------------------------ HTTP with retries
+
+class HttpError(Exception):
+    def __init__(self, status, body):
+        super().__init__(f"HTTP {status}: {body[:300]}")
+        self.status, self.body = status, body
+
+
+def http_json(method, url, headers=None, body=None, retries=4, timeout=30, opener=None, sleep=time.sleep):
+    """JSON request with exponential backoff on 429/5xx/network errors. Returns parsed JSON (or {})."""
+    data = None
+    headers = dict(headers or {})
+    if body is not None:
+        if isinstance(body, (bytes, bytearray)):
+            data = bytes(body)
+        elif isinstance(body, dict) and headers.get("Content-Type") == "application/x-www-form-urlencoded":
+            data = urllib.parse.urlencode(body).encode()
+        else:
+            data = json.dumps(body).encode()
+            headers.setdefault("Content-Type", "application/json")
+    open_fn = opener or urllib.request.urlopen
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(url, data=data, headers=headers, method=method)
+        try:
+            with open_fn(req, timeout=timeout) as r:
+                raw = r.read().decode("utf-8", "replace")
+                return json.loads(raw) if raw.strip() else {}
+        except urllib.error.HTTPError as e:
+            text = e.read().decode("utf-8", "replace") if hasattr(e, "read") else ""
+            if e.code == 429 or 500 <= e.code < 600:
+                if attempt < retries:
+                    retry_after = e.headers.get("Retry-After") if getattr(e, "headers", None) else None
+                    wait = float(retry_after) if retry_after and str(retry_after).isdigit() else (2 ** attempt) + random.random()
+                    sleep(min(wait, 120))
+                    continue
+            raise HttpError(e.code, text)
+        except urllib.error.URLError as e:
+            if attempt < retries:
+                sleep((2 ** attempt) + random.random())
+                continue
+            raise HttpError(0, str(e))
+    raise HttpError(0, "retries exhausted")
+
+
+# ------------------------------------------------------------------ locking
+
+class FileLock:
+    """Exclusive lock file; a lock older than max_age seconds is treated as stale."""
+
+    def __init__(self, name, max_age=3 * 3600):
+        self.path = DATA / f".{name}.lock"
+        self.max_age = max_age
+
+    def __enter__(self):
+        if self.path.exists() and time.time() - self.path.stat().st_mtime < self.max_age:
+            raise RuntimeError(f"another '{self.path.name}' run is in progress")
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_text(str(os.getpid()))
+        return self
+
+    def __exit__(self, *exc):
+        self.path.unlink(missing_ok=True)
+        return False
+
+
+# ------------------------------------------------------------------ publish history (idempotency)
+
+class History:
+    """data/history/<channel>.json: {key: {"at": iso, ...result}}. A key is published at most once."""
+
+    def __init__(self, channel):
+        self.path = DATA / "history" / f"{channel}.json"
+        self.items = load_json(self.path, {})
+
+    def done(self, key):
+        return key in self.items and self.items[key].get("status") == "published"
+
+    def record(self, key, **info):
+        self.items[key] = {"at": dt.datetime.now().isoformat(timespec="seconds"), **info}
+        save_json(self.path, self.items)
+
+
+# ------------------------------------------------------------------ products & links
+
+def amazon_tag(channel=None):
+    specific = {"web": "AMAZON_TAG_WEB", "telegram": "AMAZON_TAG_TELEGRAM",
+                "pinterest": "AMAZON_TAG_PINTEREST", "youtube": "AMAZON_TAG_YOUTUBE"}.get(channel or "")
+    return (env(specific) if specific else "") or env("AMAZON_TRACKING_ID")
+
+
+def affiliate_link(p, channel=None):
+    if p.get("store", "amazon") == "amazon":
+        tag = amazon_tag(channel)
+        if not tag or not p.get("asin"):
+            return None
+        return f"https://www.amazon.in/dp/{p['asin']}?tag={urllib.parse.quote(tag)}"
+    return p.get("url")
+
+
+def is_our_link(url, channel=None):
+    """True only for amazon.in links carrying one of our tags, or our network share links."""
+    if not url:
+        return False
+    host = urllib.parse.urlparse(url).netloc.lower()
+    if "amazon." in host:
+        tags = {t for t in (env("AMAZON_TRACKING_ID"), amazon_tag(channel), env("AMAZON_TAG_WEB"),
+                            env("AMAZON_TAG_TELEGRAM")) if t}
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+        return bool(tags & set(q.get("tag", [])))
+    return any(host == h or host.endswith("." + h) for h in NETWORK_HOSTS)
+
+
+def product_key(p):
+    return p.get("asin") or p.get("url")
+
+
+def eligible_products(products, need_image=False, need_price=False, min_stars=3.5):
+    """Return (eligible, rejected[(product, reason)]). Verified data only, nothing inferred."""
+    ok, rejected, seen = [], [], set()
+    for p in products:
+        k = product_key(p)
+        reason = None
+        if not k:
+            reason = "no product id"
+        elif k in seen:
+            reason = "duplicate"
+        elif not p.get("title") or not p.get("category"):
+            reason = "missing title/category"
+        elif p.get("store", "amazon") == "amazon" and (p.get("_stars") or 0) < min_stars:
+            reason = f"rating below {min_stars} or unverified"
+        elif p.get("_available") is False:
+            reason = "unavailable"
+        elif p.get("_commission_note"):
+            reason = p["_commission_note"]
+        elif not is_our_link(affiliate_link(p)):
+            reason = "no valid affiliate link"
+        elif need_image and not (p.get("image_url") and p.get("image_source") in ("pa-api", "network-feed", "owner")):
+            reason = "no licensed image (Amazon images only via PA-API)"
+        elif need_price and not (isinstance(p.get("price_inr"), (int, float)) and p.get("price_inr") > 0
+                                 and p.get("price_source") in ("pa-api", "network-feed")):
+            reason = "no verified price from an authorized source"
+        if reason:
+            rejected.append((p, reason))
+        else:
+            seen.add(k)
+            ok.append(p)
+    return ok, rejected
+
+
+def page_exists(path, site_dir=None):
+    """Check a site page exists locally (deals-site/), mirroring Netlify pretty URLs."""
+    site = Path(site_dir) if site_dir else ROOT / "deals-site"
+    path = path.split("?")[0].lstrip("/") or "index.html"
+    f = site / path
+    return f.exists() or f.with_suffix(".html").exists()
+
+
+CATEGORY_PAGE = {"Shiva Paintings": "devotional.html", "Deity Paintings": "devotional.html",
+                 "Car Dashboard Idols": "car.html", "Keychains": "devotional.html", "Devotional": "devotional.html",
+                 "Home Decor": "home-decor.html", "Gifts & Decor": "home-decor.html", "Home & Kitchen": "home-kitchen.html",
+                 "Electronics": "electronics.html", "Personal Care": "grooming.html", "Beauty": "grooming.html",
+                 "Car Accessories": "car.html", "Fashion": "fashion.html"}
+
+
+def destination_for(p, source, campaign):
+    page = CATEGORY_PAGE.get(p.get("category"), "picks.html")
+    if not page_exists(page):
+        page = "picks.html"
+    return f"{SITE_URL}/{page}?utm_source={source}&utm_medium=social&utm_campaign={urllib.parse.quote(campaign)}"

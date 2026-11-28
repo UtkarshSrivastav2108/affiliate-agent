@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- 09:00 site + RSS build and checks; deploy only if AUTO_DEPLOY=1.
+     PROPOSED, NOT loaded (owner approval required). See docs/schedule-proposal.md.
+     Install:   cp ops/com.goingsocial.daily.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.daily.plist
+     Run now:   launchctl kickstart -k gui/$(id -u)/com.goingsocial.daily
+     Inspect:   launchctl print gui/$(id -u)/com.goingsocial.daily ; tail -f logs/job-site.log
+     Uninstall: launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.daily.plist
+     Asleep at the scheduled time? launchd runs it once on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.daily</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>site</string>
+    <string>scripts/daily_run.py</string>
+    <string>--only</string>
+    <string>content,build,deploy</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-site.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-site.log</string>
+</dict>
+</plist>

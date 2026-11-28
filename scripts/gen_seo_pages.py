@@ -3,7 +3,7 @@
 import json, html, sys
 from pathlib import Path
 
-ROOT = Path("/Users/utkarshsrivastav/Downloads/Personal/Apps/affiliate-agent")
+ROOT = Path("/Users/utkarshsrivastav/GoingSocial/affiliate-agent")
 SITE = ROOT / "deals-site"
 BASE = "https://goingsocial-deals.netlify.app"
 TAG = "formlessrealm-21"

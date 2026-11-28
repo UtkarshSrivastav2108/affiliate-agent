@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- 22:30 end-of-day summary + next Telegram drafts.
+     PROPOSED, NOT loaded (owner approval required). See docs/schedule-proposal.md.
+     Install:   cp ops/com.goingsocial.summary.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.summary.plist
+     Run now:   launchctl kickstart -k gui/$(id -u)/com.goingsocial.summary
+     Inspect:   launchctl print gui/$(id -u)/com.goingsocial.summary ; tail -f logs/job-summary.log
+     Uninstall: launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.summary.plist
+     Asleep at the scheduled time? launchd runs it once on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.summary</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>summary</string>
+    <string>scripts/daily_run.py</string>
+    <string>--only</string>
+    <string>telegram_queue,summary</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>22</integer><key>Minute</key><integer>30</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-summary.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-summary.log</string>
+</dict>
+</plist>

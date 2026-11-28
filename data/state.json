@@ -1,0 +1,26 @@
+{
+ "merged_files": [],
+ "last_run": "2026-11-29",
+ "last_results": {
+  "telegram_queue": "prepared 12 drafts; 38 verified products not yet posted",
+  "summary": "written reports/daily/summary-2026-11-29.md",
+  "report": "skipped (dry run)"
+ },
+ "feed": {
+  "checked_at": "2026-11-29T02:14:51",
+  "local": {
+   "valid": true,
+   "items": 41,
+   "problems": []
+  },
+  "live": {
+   "url": "https://goingsocial-deals.netlify.app/feed.xml",
+   "status": 200,
+   "content_type": "application/xml",
+   "valid": true,
+   "items": 44,
+   "sample_images_ok": "3/3",
+   "problems": []
+  }
+ }
+}

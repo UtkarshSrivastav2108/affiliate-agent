@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Daily queue run. Live only with BLOGGER_* vars + BLOGGER_PUBLISH=1.
+     NOT loaded. Install:   cp ops/com.goingsocial.syndicate.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.syndicate.plist
+     Run now:   launchctl kickstart -k gui/$(id -u)/com.goingsocial.syndicate
+     Inspect:   launchctl print gui/$(id -u)/com.goingsocial.syndicate ; tail -f logs/job-syndicate.log
+     Uninstall: launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.syndicate.plist
+     If the Mac is asleep at the scheduled time, launchd runs the job once on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.syndicate</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>syndicate</string>
+    <string>scripts/auto_syndicate.py</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-syndicate.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-syndicate.log</string>
+</dict>
+</plist>

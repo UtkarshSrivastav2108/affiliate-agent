@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- 10:00 Shorts review queue: render + validate, never uploads.
+     PROPOSED, NOT loaded (owner approval required). See docs/schedule-proposal.md.
+     Install:   cp ops/com.goingsocial.video-shorts.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.video-shorts.plist
+     Run now:   launchctl kickstart -k gui/$(id -u)/com.goingsocial.video-shorts
+     Inspect:   launchctl print gui/$(id -u)/com.goingsocial.video-shorts ; tail -f logs/job-shorts-review.log
+     Uninstall: launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.video-shorts.plist
+     Asleep at the scheduled time? launchd runs it once on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.video-shorts</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>shorts-review</string>
+    <string>scripts/shorts_review.py</string>
+    <string>--limit</string>
+    <string>2</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>10</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-shorts-review.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-shorts-review.log</string>
+</dict>
+</plist>

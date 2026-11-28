@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- BLOCKED: Pinterest API trial access was denied; use the RSS feed route. Do not install.
+     Daily, 3 pins. Live only with PINTEREST_ACCESS_TOKEN + PINTEREST_BOARD_ID + PINTEREST_PUBLISH=1.
+     NOT loaded. Install:   cp ops/com.goingsocial.pinterest.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.pinterest.plist
+     Run now:   launchctl kickstart -k gui/$(id -u)/com.goingsocial.pinterest
+     Inspect:   launchctl print gui/$(id -u)/com.goingsocial.pinterest ; tail -f logs/job-pinterest.log
+     Uninstall: launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.pinterest.plist
+     If the Mac is asleep at the scheduled time, launchd runs the job once on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.pinterest</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>pinterest</string>
+    <string>scripts/auto_pinterest.py</string>
+    <string>--limit</string>
+    <string>3</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>10</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-pinterest.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-pinterest.log</string>
+</dict>
+</plist>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Twice daily (11:00, 18:00 IST), 1 branded Short each = 2/day. Renders + uploads; private while YT_PRIVACY=private.
+     NOT loaded. Install:   cp ops/com.goingsocial.youtube-upload.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.youtube-upload.plist
+     Run now:   launchctl kickstart -k gui/$(id -u)/com.goingsocial.youtube-upload
+     Inspect:   launchctl print gui/$(id -u)/com.goingsocial.youtube-upload ; tail -f logs/job-youtube-upload.log
+     Uninstall: launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.youtube-upload.plist
+     If the Mac is asleep at the scheduled time, launchd runs the job once on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.youtube-upload</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>youtube-upload</string>
+    <string>scripts/auto_video_shorts.py</string>
+    <string>--mode</string>
+    <string>branded</string>
+    <string>--limit</string>
+    <string>1</string>
+    <string>--upload</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>11</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>18</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-youtube-upload.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-youtube-upload.log</string>
+</dict>
+</plist>

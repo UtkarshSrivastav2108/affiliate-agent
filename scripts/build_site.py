@@ -59,7 +59,7 @@ def card(p, tag):
     s = p.get("store", "amazon")
     store = p.get("store_name") or STORE_LABEL.get(s) or s.title()
     return f"""
-      <article class="card" data-cat="{e(slug(p['category']))}">
+      <article class="card" id="{e(p.get('asin') or slug(p['title'])[:40])}" data-cat="{e(slug(p['category']))}">
         <div class="card-top"><span class="ico">{ICONS.get(p['category'], '🏷️')}</span><span class="tag">{e(p['category'])}</span></div>
         <h3>{e(p['title'])}</h3>
         <p>{e(p.get('blurb', ''))}</p>
@@ -232,12 +232,11 @@ def main():
     ]
     pages = ["", "picks.html", "devotional.html", "privacy.html"]
     # Hand-written SEO pages (made by scripts/gen_seo_pages.py); listed only if the file exists.
-    for extra in ["bank-offer-calculator.html", "fake-discount-guide.html",
-                  "guides/shiva-paintings-for-home.html",
-                  "guides/budget-earbuds-smartwatches-power-banks.html",
-                  "guides/kitchen-essentials-for-new-homes.html"]:
+    for extra in ["bank-offer-calculator.html", "fake-discount-guide.html"]:
         if (SITE / extra).exists():
             pages.append(extra)
+    # every guide in deals-site/guides/ (including ones the content agent adds) goes in the sitemap
+    pages += sorted(f"guides/{g.name}" for g in (SITE / "guides").glob("*.html"))
     for fname, cats, title, desc, h1, lede in groups:
         items = [p for p in products if p["category"] in cats]
         target = SITE / fname
@@ -263,9 +262,16 @@ def main():
         if len(featured) == 6:
             break
     e = html.escape
+    # "🔥 Price Drop" badge: only for drops detected by price_drop_watcher.py from PA-API prices.
+    drops = json.loads((ROOT / "data" / "price-drops.json").read_text()) if (ROOT / "data" / "price-drops.json").exists() else {}
+    drop_keys = {k for k, d in drops.items() if d.get("new") and d.get("old")}
+    featured = sorted(featured, key=lambda p: p.get("asin") not in drop_keys)  # drops first
+    def badge(p):
+        d = drops.get(p.get("asin")) if p.get("asin") in drop_keys and p.get("price_source") == "pa-api" else None
+        return f'<span class="badge">🔥 Price Drop · {d["pct"]}% lower</span>' if d else ""
     cards = "".join(
         f'\n        <article class="pick"><div class="pick-top"><span class="ico">{ICONS.get(p["category"], "🏷️")}</span>'
-        f'<span>{e(p["category"])}</span></div><h3>{e(p["title"])}</h3><p>{e(p.get("blurb", ""))}</p>'
+        f'<span>{e(p["category"])}</span></div>{badge(p)}<h3>{e(p["title"])}</h3><p>{e(p.get("blurb", ""))}</p>'
         f'<a class="btn btn-primary" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener">'
         f'Check price on {e(STORE_LABEL.get(p.get("store", "amazon")) or p.get("store", "store").title())}</a></article>'
         for p in featured)
@@ -292,6 +298,8 @@ def main():
             continue
         text = re.sub(r"<!-- ANALYTICS:START -->.*?<!-- ANALYTICS:END -->\n?", "", text, flags=re.S)
         page_file.write_text(text.replace("</body>", snippet + "</body>", 1), encoding="utf-8")
+
+    # Pinterest RSS feed is built by scripts/build_feed.py (needs Pillow for the pin images).
 
     base = "https://goingsocial-deals.netlify.app/"
     urls = "".join(f"  <url><loc>{base}{p}</loc></url>\n" for p in pages)

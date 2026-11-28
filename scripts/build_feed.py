@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""Pinterest-compatible RSS 2.0 feed: deals-site/feed.xml (run after build_site.py).
+
+One <item> per currently verified and published product (gs_common.eligible_products: 3.5★+,
+available, not 0% commission, valid affiliate link, no duplicates). Each item has:
+  title, description (the product's own one-line blurb + disclosure), link to the product's card on
+  its category page on the claimed domain (https://goingsocial-deals.netlify.app/<page>#<ASIN> + UTM),
+  and an absolute image URL to a unique branded 1000x1500 pin image generated here
+  (deals-site/pins/p/<id>.png). Amazon product images are NOT used (allowed only via PA-API).
+Items whose category page or card anchor is missing are skipped. Feed is validated as XML.
+Usage: python3 scripts/build_feed.py
+"""
+import datetime as dt
+import hashlib
+import html
+import sys
+import xml.dom.minidom
+from email.utils import format_datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gs_common as gs  # noqa: E402
+
+SITE = gs.ROOT / "deals-site"
+PINS = SITE / "pins" / "p"
+BASE = gs.SITE_URL  # claimed domain
+W, H = 1000, 1500
+FONT = "/System/Library/Fonts/Helvetica.ttc"  # has ₹ and full Latin; index 1 = Bold
+STOPS = [(233, 0, 138), (168, 59, 168), (36, 170, 224)]
+
+
+def gradient():
+    from PIL import Image
+    g = Image.new("RGB", (1, H))
+    for y in range(H):
+        t = y / (H - 1)
+        a, b, u = (STOPS[0], STOPS[1], t * 2) if t < .5 else (STOPS[1], STOPS[2], (t - .5) * 2)
+        g.putpixel((0, y), tuple(int(a[i] + (b[i] - a[i]) * u) for i in range(3)))
+    return g.resize((W, H))
+
+
+def wrap(draw, text, font, maxw, max_lines):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if draw.textlength(t, font=font) <= maxw:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = w
+    lines.append(cur)
+    if len(lines) > max_lines:
+        lines = lines[:max_lines]
+        lines[-1] = lines[-1].rstrip(" ,.-") + "…"
+    return lines
+
+
+def make_pin(p, path, base_img, logo):
+    from PIL import Image, ImageDraw, ImageFont
+    f = lambda size, bold=True: ImageFont.truetype(FONT, size, index=1 if bold else 0)
+    im = base_img.copy()
+    card = Image.new("RGBA", (W - 120, H - 260), (255, 255, 255, 240))
+    im.paste(card, (60, 130), card)
+    d = ImageDraw.Draw(im)
+    d.text((110, 200), p["category"].upper(), font=f(40), fill=(194, 0, 115))
+    y = 290
+    for ln in wrap(d, p["title"], f(72), W - 220, 5):
+        d.text((110, y), ln, font=f(72), fill=(23, 19, 28))
+        y += 88
+    y += 30
+    for ln in wrap(d, p.get("blurb", ""), f(42, False), W - 220, 4):
+        d.text((110, y), ln, font=f(42, False), fill=(93, 88, 102))
+        y += 56
+    d.rounded_rectangle((110, H - 420, W - 110, H - 300), radius=60, fill=(23, 19, 28))
+    cta = "Check today’s price"
+    d.text(((W - d.textlength(cta, font=f(46))) / 2, H - 392), cta, font=f(46), fill="white")
+    if logo:
+        im.paste(logo, (110, H - 250), logo)
+    d.text((250, H - 215), "goingsocial-deals.netlify.app", font=f(38), fill=(60, 56, 70))
+    im.save(path, optimize=True)
+
+
+def main():
+    try:
+        from PIL import Image
+    except ImportError:
+        print("Pillow missing: python3 -m pip install Pillow; feed not built")
+        return 1
+    products = gs.load_json(gs.DATA / "products.json", [])
+    ok, rejected = gs.eligible_products(products)
+    PINS.mkdir(parents=True, exist_ok=True)
+    base_img = gradient()
+    logo_path = gs.ROOT / "brand" / "gs-square-transparent.png"
+    logo = Image.open(logo_path).convert("RGBA").resize((120, 120)) if logo_path.exists() else None
+    now = format_datetime(dt.datetime.now(dt.timezone.utc))
+    items, skipped, wanted = [], [], set()
+    for p in ok:
+        key = gs.product_key(p)
+        pid = p.get("asin") or hashlib.sha1(key.encode()).hexdigest()[:12]
+        page = gs.CATEGORY_PAGE.get(p["category"], "picks.html")
+        page_file = SITE / page
+        if not page_file.exists() or f'id="{pid}"' not in page_file.read_text(encoding="utf-8"):
+            page, page_file = "picks.html", SITE / "picks.html"
+            if f'id="{pid}"' not in page_file.read_text(encoding="utf-8"):
+                skipped.append((key, "product card not on the site"))
+                continue
+        img = PINS / f"{pid}.png"
+        sig = hashlib.sha1((p["title"] + p.get("blurb", "") + p["category"]).encode()).hexdigest()[:8]
+        stamp = PINS / f".{pid}.{sig}"
+        if not (img.exists() and stamp.exists()):
+            for old in PINS.glob(f".{pid}.*"):
+                old.unlink()
+            make_pin(p, img, base_img, logo)
+            stamp.touch()
+        wanted.add(img.name)
+        link = f"{BASE}/{page}?utm_source=pinterest&utm_medium=rss&utm_campaign={pid}#{pid}"
+        img_url = f"{BASE}/pins/p/{img.name}"
+        desc = f"{p.get('blurb', '').strip()} Well-rated pick; see today's price on the store. Affiliate link."
+        items.append(
+            f"  <item>\n    <title>{html.escape(p['title'][:100])}</title>\n    <link>{html.escape(link)}</link>\n"
+            f"    <guid isPermaLink=\"false\">gs-product-{pid}</guid>\n    <description>{html.escape(desc)}</description>\n"
+            f"    <category>{html.escape(p['category'])}</category>\n    <pubDate>{now}</pubDate>\n"
+            f"    <enclosure url=\"{img_url}\" length=\"{img.stat().st_size}\" type=\"image/png\"/>\n"
+            f"    <media:content url=\"{img_url}\" medium=\"image\" type=\"image/png\" width=\"{W}\" height=\"{H}\"/>\n  </item>")
+    for stale in PINS.glob("*.png"):  # products no longer eligible: remove their images
+        if stale.name not in wanted:
+            stale.unlink()
+    xml_text = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+                f'<channel>\n  <title>Going Social Deals</title>\n  <link>{BASE}/</link>\n'
+                f'  <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>\n'
+                '  <description>Hand-picked, well-rated finds from Amazon India. Links are affiliate links.</description>\n'
+                f'  <language>en-in</language>\n  <lastBuildDate>{now}</lastBuildDate>\n'
+                + "\n".join(items) + "\n</channel>\n</rss>\n")
+    xml.dom.minidom.parseString(xml_text.encode())  # raises if invalid
+    (SITE / "feed.xml").write_text(xml_text)
+    print(f"feed.xml: {len(items)} items (eligible {len(ok)}, rejected {len(rejected)}, skipped {len(skipped)})")
+    for k, why in skipped:
+        print(f"  skipped {k}: {why}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- 09:00 and 21:00. NOT_CONFIGURED until PA-API keys exist; alerts only with PRICE_ALERTS=1.
+     PROPOSED, NOT loaded (owner approval required). See docs/schedule-proposal.md.
+     Install:   cp ops/com.goingsocial.price-watcher.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.price-watcher.plist
+     Run now:   launchctl kickstart -k gui/$(id -u)/com.goingsocial.price-watcher
+     Inspect:   launchctl print gui/$(id -u)/com.goingsocial.price-watcher ; tail -f logs/job-price-watcher.log
+     Uninstall: launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.price-watcher.plist
+     Asleep at the scheduled time? launchd runs it once on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.price-watcher</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>price-watcher</string>
+    <string>scripts/price_drop_watcher.py</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-price-watcher.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-price-watcher.log</string>
+</dict>
+</plist>
