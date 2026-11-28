@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="/icon.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon.png?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <title>Going Social Deals | Today's best price drops in India</title>
 <meta name="description" content="Handpicked daily price drops from Amazon, Flipkart and Meesho. Real discounts only, posted instantly on our Telegram channel.">
 <meta property="og:title" content="Going Social Deals">
@@ -73,6 +75,16 @@
   h2 { font-size:clamp(1.5rem,3.5vw,2rem); letter-spacing:-.02em; margin:0 0 8px; line-height:1.2; }
   .sub { color:var(--muted); margin:0 0 28px; max-width:60ch; }
 
+  .picks { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:14px; }
+  .pick { background:var(--surface); border-radius:16px; padding:18px; box-shadow:0 0 0 1px var(--line); display:flex; flex-direction:column; gap:8px; }
+  .pick-top { display:flex; align-items:center; gap:8px; font-size:12px; font-weight:600; color:var(--muted); }
+  .pick-top .ico { font-size:20px; }
+  .pick-top span:last-child { background:var(--chip); padding:3px 10px; border-radius:999px; }
+  .pick h3 { font-size:15px; line-height:1.4; margin:2px 0 0; }
+  .pick p { font-size:14px; color:var(--muted); margin:0; flex:1; }
+  .pick .btn { margin-top:6px; justify-content:center; }
+  .more { margin:20px 0 0; font-weight:700; }
+  .more a { text-decoration:none; }
   .cats { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:12px; }
   .cat { background:var(--surface); border-radius:16px; padding:20px 18px; box-shadow:0 0 0 1px var(--line);
     text-decoration:none; color:var(--text); display:flex; flex-direction:column; gap:10px; transition:box-shadow .15s ease, transform .15s ease; }
@@ -137,6 +149,24 @@
     <div class="stores">Picks from <span class="store">Amazon</span> · Flipkart and Meesho coming soon</div>
   </div>
 
+  <section id="popular">
+    <div class="wrap">
+      <h2>Popular picks</h2>
+      <p class="sub">Well-rated favourites from our list. Tap to see today’s price on the store.</p>
+      <div class="picks">
+<!-- FEATURED:START -->
+        <article class="pick"><div class="pick-top"><span class="ico">🚗</span><span>Car Dashboard Idols</span></div><h3>Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev Murti, 12.7 cm</h3><p>A 12.7 cm Lord Shiva (Mahadev) statue for car dashboard or home decor.</p><a class="btn btn-primary" href="https://www.amazon.in/dp/B0D9KB25P5?tag=formlessrealm-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></article>
+        <article class="pick"><div class="pick-top"><span class="ico">🚗</span><span>Car Dashboard Idols</span></div><h3>Hanuman Ji &amp; Ganesha Idol for Car Dashboard Blessing Showpiece</h3><p>A combined Hanuman and Ganesha idol showpiece for car dashboard.</p><a class="btn btn-primary" href="https://www.amazon.in/dp/B0F2SJKH5J?tag=formlessrealm-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></article>
+        <article class="pick"><div class="pick-top"><span class="ico">🏷️</span><span>Home Decor</span></div><h3>Global Grabbers Meditating Sitting Buddha Idol Statue Showpiece</h3><p>A meditating sitting Buddha idol statue sold as a decorative showpiece.</p><a class="btn btn-primary" href="https://www.amazon.in/dp/B07LF3PQYF?tag=formlessrealm-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></article>
+        <article class="pick"><div class="pick-top"><span class="ico">🔱</span><span>Shiva Paintings</span></div><h3>SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273</h3><p>A wooden-framed Lord Shiva canvas wall painting, 24x24 inches, by SAF (CR-273 design).</p><a class="btn btn-primary" href="https://www.amazon.in/dp/B0CHWFS59C?tag=formlessrealm-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></article>
+        <article class="pick"><div class="pick-top"><span class="ico">🔑</span><span>Keychains</span></div><h3>Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain</h3><p>A multicolor metal keychain with trishul, Om and swastika Shiva motifs.</p><a class="btn btn-primary" href="https://www.amazon.in/dp/B09MMFCCX2?tag=formlessrealm-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></article>
+        <article class="pick"><div class="pick-top"><span class="ico">🔱</span><span>Shiva Paintings</span></div><h3>SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272</h3><p>A wooden-framed Lord Shiva canvas wall painting, 24x24 inches, by SAF (CR-272 design).</p><a class="btn btn-primary" href="https://www.amazon.in/dp/B0CHWD6M18?tag=formlessrealm-21" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></article>
+<!-- FEATURED:END -->
+      </div>
+      <p class="more"><a href="/picks.html">See all picks →</a></p>
+    </div>
+  </section>
+
   <section id="categories">
     <div class="wrap">
       <h2>What we cover</h2>
@@ -197,5 +227,8 @@
     <p>© 2026 Going Social · <a href="/" aria-current="page">Home</a> · <a href="/privacy.html">Privacy policy</a></p>
   </div>
 </footer>
+<!-- ANALYTICS:START -->
+<script defer src="/track.js"></script>
+<!-- ANALYTICS:END -->
 </body>
 </html>

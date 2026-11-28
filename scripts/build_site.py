@@ -56,7 +56,8 @@ def slug(s):
 
 def card(p, tag):
     e = html.escape
-    store = STORE_LABEL.get(p.get("store", "amazon"), "store")
+    s = p.get("store", "amazon")
+    store = p.get("store_name") or STORE_LABEL.get(s) or s.title()
     return f"""
       <article class="card" data-cat="{e(slug(p['category']))}">
         <div class="card-top"><span class="ico">{ICONS.get(p['category'], '🏷️')}</span><span class="tag">{e(p['category'])}</span></div>
@@ -71,8 +72,10 @@ PAGE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="/icon.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon.png?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -179,7 +182,9 @@ def render(products, tag, title, desc, h1, lede):
 
 
 def main():
-    tag = env("AMAZON_TRACKING_ID")
+    # Website-specific tracking ID if the owner created one (Associates report then splits
+    # website vs Telegram vs Instagram); otherwise the main tag.
+    tag = env("AMAZON_TAG_WEB") or env("AMAZON_TRACKING_ID")
     if not tag:
         raise SystemExit("AMAZON_TRACKING_ID missing in .env")
     products = json.loads(DATA.read_text())
@@ -243,6 +248,50 @@ def main():
         target.write_text(render(items, tag, title, desc, h1, lede))
         pages.append(fname)
         print(f"{fname}: {len(items)} products")
+
+    # Homepage "Popular picks": 6 well-rated products from higher-commission categories,
+    # max 2 per category. Electronics is skipped (Amazon India pays ~0% on many items).
+    priority = DEVOTIONAL + ["Home Decor", "Gifts & Decor", "Beauty", "Fashion", "Car Accessories",
+                             "Home & Kitchen", "Personal Care"]
+    ranked = sorted((p for p in products if p["category"] in priority),
+                    key=lambda p: (-(p.get("_stars") or 0), priority.index(p["category"])))
+    featured, per_cat = [], {}
+    for p in ranked:
+        if per_cat.get(p["category"], 0) < 2:
+            featured.append(p)
+            per_cat[p["category"]] = per_cat.get(p["category"], 0) + 1
+        if len(featured) == 6:
+            break
+    e = html.escape
+    cards = "".join(
+        f'\n        <article class="pick"><div class="pick-top"><span class="ico">{ICONS.get(p["category"], "🏷️")}</span>'
+        f'<span>{e(p["category"])}</span></div><h3>{e(p["title"])}</h3><p>{e(p.get("blurb", ""))}</p>'
+        f'<a class="btn btn-primary" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener">'
+        f'Check price on {e(STORE_LABEL.get(p.get("store", "amazon")) or p.get("store", "store").title())}</a></article>'
+        for p in featured)
+    index_path = SITE / "index.html"
+    page = index_path.read_text()
+    start, end = "<!-- FEATURED:START -->", "<!-- FEATURED:END -->"
+    if start in page and end in page:
+        head, rest = page.split(start, 1)
+        _, tail = rest.split(end, 1)
+        index_path.write_text(head + start + cards + "\n" + end + tail)
+        print(f"index.html: {len(featured)} featured picks")
+
+    # Measurement: every page loads /track.js (outbound-click events). If an Umami Cloud
+    # website ID is configured (free Hobby plan), its script is added too; without it,
+    # track.js is inert. Injected between markers so re-running is idempotent.
+    umami = env("ANALYTICS_UMAMI_WEBSITE_ID")
+    snippet = "<!-- ANALYTICS:START -->\n"
+    if umami:
+        snippet += f'<script defer src="https://cloud.umami.is/script.js" data-website-id="{html.escape(umami)}"></script>\n'
+    snippet += '<script defer src="/track.js"></script>\n<!-- ANALYTICS:END -->\n'
+    for page_file in SITE.rglob("*.html"):
+        text = page_file.read_text(encoding="utf-8")
+        if "</body>" not in text or page_file.name.startswith("google"):
+            continue
+        text = re.sub(r"<!-- ANALYTICS:START -->.*?<!-- ANALYTICS:END -->\n?", "", text, flags=re.S)
+        page_file.write_text(text.replace("</body>", snippet + "</body>", 1), encoding="utf-8")
 
     base = "https://goingsocial-deals.netlify.app/"
     urls = "".join(f"  <url><loc>{base}{p}</loc></url>\n" for p in pages)

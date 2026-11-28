@@ -14,6 +14,16 @@ import time
 import urllib.request
 
 RATINGS = {}  # asin -> (stars, review_count); used only for filtering, never displayed
+EXTRA = {}    # asin -> {_price_inr, _available}; internal decisions only, never displayed
+ZERO_COMMISSION = re.compile(r"earbud|earphone|neckband|headphone|airdopes|\btws\b", re.I)
+
+
+def commission_note(item, price):
+    """Amazon India pays 0% on earphones under ₹3,000 (fee schedule, Nov 2026)."""
+    if item.get("category") == "Electronics" and ZERO_COMMISSION.search(item.get("title", "")) \
+            and price is not None and price < 3000:
+        return "0% (Amazon: earphones under ₹3,000)"
+    return None
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 
 
@@ -27,6 +37,12 @@ def page_title(asin):
     r = re.search(r'([0-5](?:\.[0-9])?) out of 5 stars', body)
     n = re.search(r'id="acrCustomerReviewText"[^>]*>\s*\(?([\d,]+)', body)
     RATINGS[asin] = (float(r.group(1)) if r else None, int(n.group(1).replace(",", "")) if n else None)
+    # Internal-only signals (never published): current price and availability.
+    pm = re.search(r'class="a-price-whole">\s*([\d,]+)', body)
+    EXTRA[asin] = {
+        "_price_inr": int(pm.group(1).replace(",", "")) if pm else None,
+        "_available": not re.search(r"Currently unavailable|We don't know when or if this item will be back", body),
+    }
     m = re.search(r'id="productTitle"[^>]*>\s*(.*?)\s*</span>', body, re.S)
     if m:
         return html.unescape(re.sub(r"\s+", " ", m.group(1))).strip(), "ok"
@@ -43,6 +59,7 @@ def page_title(asin):
 def main(src, dst, min_rating=None):
     items = json.load(open(src))
     good, seen, pending, streak = [], set(), [], 0
+    rejected = []
     for idx, it in enumerate(items):
         if streak >= 3:  # Amazon is rate-limiting us: stop and keep the rest for later
             pending.extend(items[idx:])
@@ -64,16 +81,27 @@ def main(src, dst, min_rating=None):
         stars, reviews = RATINGS.get(asin, (None, None))
         if title and min_rating is not None and (stars is None or stars < min_rating):
             print(f"LOW   {asin}  rating={stars} reviews={reviews}  {title[:50]}")
+            rejected.append({"asin": asin, "title": title[:80], "reason": f"rating {stars} (min {min_rating})"})
         elif title:
             it["asin"] = asin
             it["amazon_title"] = title[:160]
             it["_stars"], it["_reviews"] = stars, reviews
+            it.update(EXTRA.get(asin, {}))
+            note = commission_note(it, it.get("_price_inr"))
+            if note:
+                it["_commission_note"] = note
+            if it.get("_available") is False:
+                print(f"UNAV  {asin}  currently unavailable  {title[:50]}")
+                rejected.append({"asin": asin, "title": title[:80], "reason": "currently unavailable"})
+                continue
             good.append(it)
             print(f"ok    {asin}  {stars}★ ({reviews})  {title[:60]}")
         else:
             print(f"FAIL  {asin}  {status}  ({it.get('title', '')[:50]})")
+            rejected.append({"asin": asin, "title": it.get("title", "")[:80], "reason": status})
         time.sleep(6)
     json.dump(good, open(dst, "w"), indent=1, ensure_ascii=False)
+    json.dump(rejected, open(dst.replace(".json", "") + "-rejected.json", "w"), indent=1, ensure_ascii=False)
     if pending:
         json.dump(pending, open(dst.replace(".json", "") + "-pending.json", "w"), indent=1, ensure_ascii=False)
     print(f"\n{len(good)}/{len(items)} verified -> {dst}  |  pending retry: {len(pending)}")

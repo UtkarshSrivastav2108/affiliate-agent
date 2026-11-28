@@ -50,6 +50,13 @@ def env(key):
     raise SystemExit(f"{key} missing in .env and environment")
 
 
+def env_optional(key_name):
+    try:
+        return env(key_name)
+    except SystemExit:
+        return ""
+
+
 def key(p):
     return p.get("asin") or p.get("url")
 
@@ -85,12 +92,13 @@ def esc(s):
 
 
 def message(p, tag):
-    store = {"amazon": "Amazon", "wishlink": "Amazon", "flipkart": "Flipkart", "meesho": "Meesho"}.get(p.get("store", "amazon"))
+    s = p.get("store", "amazon")
+    store = p.get("store_name") or {"amazon": "Amazon", "wishlink": "Amazon", "flipkart": "Flipkart", "meesho": "Meesho"}.get(s) or s.title()
     return (
         f"{ICONS.get(p['category'], '🏷️')} <b>{esc(p['title'])}</b>\n\n"
         f"{esc(p.get('blurb', ''))}\n\n"
         f"🛒 <a href=\"{link(p, tag)}\">Check today's price on {store}</a>\n"
-        f"🗂 More picks: {SITE}/picks.html\n\n"
+        f"🗂 More picks: {SITE}/picks.html?utm_source=telegram&utm_medium=post\n\n"
         f"<i>#ad · affiliate link</i>"
     )
 
@@ -113,7 +121,10 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
-    token, chat, tag = env("TELEGRAM_BOT_TOKEN"), env("TELEGRAM_CHANNEL"), env("AMAZON_TRACKING_ID")
+    # Channel-specific Amazon tracking ID (e.g. a "-21" ID made just for Telegram) if configured,
+    # so the Associates report shows Telegram clicks/orders separately. Falls back to the main tag.
+    token, chat = env("TELEGRAM_BOT_TOKEN"), env("TELEGRAM_CHANNEL")
+    tag = env_optional("AMAZON_TAG_TELEGRAM") or env("AMAZON_TRACKING_ID")
     products = json.loads(DATA.read_text())
     history = json.loads(POSTED.read_text()) if POSTED.exists() else []  # oldest first
     unposted = [p for p in products if key(p) not in set(history)]
