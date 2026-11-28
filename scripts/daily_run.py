@@ -43,7 +43,12 @@ DATA = ROOT / "data"
 STATE = DATA / "state.json"
 LOGS = ROOT / "logs"
 PY = sys.executable
-CLAUDE = "/opt/homebrew/bin/claude"
+def gs_tool(name):
+    import shutil
+    return shutil.which(name) or (f"/opt/homebrew/bin/{name}" if Path(f"/opt/homebrew/bin/{name}").exists() else name)
+
+
+CLAUDE = gs_tool("claude")
 VERIFY_BATCH = int(os.environ.get("VERIFY_BATCH", "50"))  # ~6 s each; Amazon rate-limits bursts
 
 # Expected commission by category (research/affiliate-market-2026.md, Amazon India fee schedule
@@ -256,7 +261,7 @@ def step_deploy(state, ctx):
     site_id = env("NETLIFY_SITE_ID")
     if not site_id:
         raise RuntimeError("NETLIFY_SITE_ID missing")
-    out = run(["/opt/homebrew/bin/netlify", "deploy", "--prod", "--dir", "deals-site", "--site", site_id,
+    out = run([gs_tool("netlify"), "deploy", "--prod", "--dir", "deals-site", "--site", site_id,
                "--message", f"daily run {TODAY}"], timeout=600)
     if "Deploy is live" not in out:
         raise RuntimeError("deploy did not report live")
@@ -304,6 +309,9 @@ def notify(state, text):
             return
         except Exception:
             pass
+    if sys.platform != "darwin":
+        print(f"NOTIFY: {text}")
+        return
     subprocess.run(["osascript", "-e", f'display notification "{text[:180]}" with title "Going Social daily run"'],
                    capture_output=True)
 
@@ -348,7 +356,8 @@ def step_report(state, ctx, results):
 
 def step_catalog(state, ctx):
     out = run([PY, "scripts/catalog.py", "sync"])
-    return out.strip().splitlines()[0] if out.strip() else "synced"
+    ann = run([PY, "scripts/campaigns.py", "annotate"], check=False)  # offer DB + campaign membership
+    return (out.strip().splitlines()[0] if out.strip() else "synced") + "; " + (ann.strip().splitlines()[0] if ann.strip() else "")
 
 
 def step_feed_check(state, ctx):
@@ -358,7 +367,8 @@ def step_feed_check(state, ctx):
 
 def step_telegram_queue(state, ctx):
     out = run([PY, "scripts/telegram_queue.py"])
-    return out.strip().splitlines()[0]
+    camp = run([PY, "scripts/campaigns.py", "queue", "--channel", "telegram"], check=False)  # prepare-only
+    return out.strip().splitlines()[0] + "; " + (camp.strip().splitlines()[0] if camp.strip() else "")
 
 
 def step_shorts_review(state, ctx):
@@ -372,7 +382,24 @@ def step_summary(state, ctx):
     return run([PY, "scripts/daily_summary.py"]).strip()
 
 
-STEPS = ["catalog", "merge", "verify", "research", "content", "social", "build", "deploy", "feed_check",
+def step_trending(state, ctx):
+    """Daily trend discovery with the isolated web-only agent (scripts/discover_trending.py).
+    Separate switch ENABLE_TRENDING=1; ENABLE_AGENTS stays off. Python validates everything."""
+    if env("ENABLE_TRENDING") != "1":
+        return "skipped (ENABLE_TRENDING is off)"
+    out = run([PY, "scripts/discover_trending.py", "--limit", "50"], timeout=2400, check=False)
+    tail = [l for l in out.strip().splitlines() if "[trending]" in l][-1:] or ["no output"]
+    return tail[0].split("] ", 1)[-1]
+
+
+def step_pool(state, ctx):
+    """Balanced 10–20 product pool for today's channels (scripts/daily_pool.py)."""
+    out = run([PY, "scripts/daily_pool.py"], check=False)
+    tail = [l for l in out.strip().splitlines() if "[daily-pool]" in l][-1:] or ["no output"]
+    return tail[0].split("] ", 1)[-1]
+
+
+STEPS = ["catalog", "trending", "merge", "verify", "pool", "research", "content", "social", "build", "deploy", "feed_check",
          "telegram_queue", "shorts_review", "backup", "summary"]
 AGENT_STEPS = {"research", "content", "social"}
 

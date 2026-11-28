@@ -68,7 +68,7 @@ def make_overlay(path, title, price, blurb, cta=CTA, cta_y=None):
         raise RuntimeError("Pillow is required for text overlays: python3 -m pip install Pillow") from e
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    f = lambda spec, size: ImageFont.truetype(spec[0], size, index=spec[1])
+    f = lambda spec, size: gs.font(size, bold=(spec is FONT_BOLD))
     bold, reg = f(FONT_BOLD, 64), f(FONT, 46)
 
     def block(text, font, y, fill, bg, pad=28, spacing=12):

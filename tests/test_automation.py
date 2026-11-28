@@ -282,6 +282,7 @@ class TestSyndicationAndCuelinks(TempData):
 
 
 class TestLaunchd(unittest.TestCase):
+    @unittest.skipUnless(sys.platform == "darwin", "plutil exists only on macOS")
     def test_plists_valid_and_secret_free(self):
         plists = sorted((ROOT / "ops").glob("*.plist"))
         self.assertGreaterEqual(len(plists), 7)

@@ -22,6 +22,17 @@ for r in rows:
           f"{num(r,'commission_pending_inr'):8.0f} {num(r,'commission_approved_inr'):8.0f} {num(r,'commission_paid_inr'):7.0f} {epc:6.2f}")
     for k in ("clicks", "orders", "commission_pending_inr", "commission_approved_inr", "commission_paid_inr"):
         tot[r["month"]][k] += num(r, k)
+camp = defaultdict(lambda: defaultdict(float))
+for r in rows:
+    if (r.get("campaign") or "").strip():
+        for k in ("clicks", "orders", "commission_pending_inr", "commission_approved_inr", "commission_paid_inr"):
+            camp[r["campaign"].strip()][k] += num(r, k)
+if camp:
+    print("\nby campaign (only rows that carry a campaign, from real reports):")
+    for c, t in sorted(camp.items()):
+        earned = t["commission_pending_inr"] + t["commission_approved_inr"] + t["commission_paid_inr"]
+        print(f"  {c}: clicks {t['clicks']:.0f}, orders {t['orders']:.0f}, conversion "
+              f"{(t['orders'] / t['clicks'] * 100) if t['clicks'] else 0:.2f}%, EPC ₹{(earned / t['clicks']) if t['clicks'] else 0:.2f}")
 print("\nmonth totals (paid = cash received):")
 for m, t in sorted(tot.items()):
     print(f"  {m}: clicks {t['clicks']:.0f}, orders {t['orders']:.0f}, pending ₹{t['commission_pending_inr']:.0f}, "

@@ -84,6 +84,11 @@ def build(today=TODAY):
           "- Loading proposed launchd jobs (docs/schedule-proposal.md)",
           "- Deleting Telegram posts of products that fail verification",
           "- Connecting the RSS feed / Instagram auto-publish in Pinterest", ""]
+    try:  # festival & sale intelligence + campaigns (scripts/campaigns.py)
+        import campaigns as campaign_engine
+        L += campaign_engine.report_lines(dt.date.fromisoformat(today))
+    except Exception as ex:
+        L += ["## Goingsocial Opportunity Report", "", f"- not available: {ex}", ""]
     out = gs.ROOT / "reports" / "daily" / f"summary-{today}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(L))

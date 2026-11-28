@@ -1,3 +1,3 @@
-month,network,channel_tag,clicks,orders,gross_sales_inr,commission_pending_inr,commission_approved_inr,commission_paid_inr,notes
-2026-11,amazon,formlessrealm-21,16,0,0,0,0,0,baseline from Associates dashboard 28 Nov (all channels combined)
-2026-11,earnkaro,5819537,0,0,0,30,0,0,"₹30 'Total Profit' shown on profile, likely signup bonus (unverified)"
+month,network,channel_tag,clicks,orders,gross_sales_inr,commission_pending_inr,commission_approved_inr,commission_paid_inr,notes,campaign
+2026-11,amazon,formlessrealm-21,16,0,0,0,0,0,baseline from Associates dashboard 28 Nov (all channels combined),
+2026-11,earnkaro,5819537,0,0,0,30,0,0,"₹30 'Total Profit' shown on profile, likely signup bonus (unverified)",

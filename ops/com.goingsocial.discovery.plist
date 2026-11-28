@@ -18,7 +18,7 @@
     <string>discovery</string>
     <string>scripts/daily_run.py</string>
     <string>--only</string>
-    <string>catalog,merge,verify,research</string>
+    <string>catalog,trending,merge,verify,pool</string>
   </array>
   <key>StartCalendarInterval</key>
   <array>

@@ -144,7 +144,7 @@ PAGE = """<!doctype html>
 <footer>
   <div class="wrap">
     <p>Links on this page are affiliate links. We may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases.</p>
-    <p>© 2026 Going Social · <a href="/">Home</a> · <a href="/picks.html">All picks</a> · <a href="/devotional.html">Devotional</a> · <a href="/home-decor.html">Home decor</a> · <a href="/electronics.html">Electronics</a> · <a href="/home-kitchen.html">Home &amp; kitchen</a> · <a href="/privacy.html">Privacy policy</a></p>
+    <p>© 2026 Going Social · <a href="/">Home</a> · <a href="/picks.html">All picks</a> · <a href="/trending.html">Trending</a> · <a href="/devotional.html">Devotional</a> · <a href="/home-decor.html">Home decor</a> · <a href="/electronics.html">Electronics</a> · <a href="/home-kitchen.html">Home &amp; kitchen</a> · <a href="/privacy.html">Privacy policy</a></p>
   </div>
 </footer>
 <script>
@@ -300,6 +300,61 @@ def main():
         page_file.write_text(text.replace("</body>", snippet + "</body>", 1), encoding="utf-8")
 
     # Pinterest RSS feed is built by scripts/build_feed.py (needs Pillow for the pin images).
+
+    # Campaign landing pages (campaign engine): one page per ACTIVE campaign that has a page slug and
+    # >= min_products verified products. No prices/discounts (none verified). Pages of campaigns that are
+    # no longer active are removed so expired sales stop being promoted.
+    try:
+        import campaigns as campaign_engine
+        all_camps = campaign_engine.campaigns()
+    except Exception as ex:  # never break the site build because of campaign data
+        print("campaign pages skipped:", ex)
+        all_camps = []
+    for c in all_camps:
+        if not c.get("page"):
+            continue
+        target = SITE / c["page"]
+        items = campaign_engine.products_for(c, products)
+        if c["status"] != "active" or len(items) < c.get("min_products", 4):
+            if target.exists():
+                target.unlink()
+            continue
+        items = sorted(items, key=lambda p: -campaign_engine.score_offer(p, c))
+        sale, ev = c.get("sale") or {}, c.get("event") or {}
+        if sale:
+            how = {"confirmed": "as announced", "reported": "dates as reported in the news"}.get(sale["confidence"], sale["confidence"])
+            when = (f"The {sale['name']} is on (from {sale.get('start')}"
+                    + (f" to {sale['end']}" if sale.get("end") else ", end date not announced") + f"; {how}). ")
+        elif ev:
+            when = f"{ev['name']} is on {ev['date']}. "
+        else:
+            when = ""
+        lede = (when + "These are our well-rated picks for it. Prices and any sale offers are shown on the store page; "
+                "tap to check today's price.")
+        target.write_text(render(items, campaign_engine.campaign_tag(c), f"{c['name']} | Going Social Deals",
+                                 f"{c['name']}: hand-picked, well-rated products from Amazon India.",
+                                 html.escape(c["name"]), lede))
+        pages.append(c["page"])
+        print(f"{c['page']}: {len(items)} products (campaign {c['id']})")
+
+    # Stable /trending.html from today's daily pool (scripts/daily_pool.py); one page, updated daily.
+    import datetime as _dt2
+    pool = {}
+    for back in range(0, 3):  # today's pool, or the latest one from the last 2 days
+        pf = ROOT / "data" / "pool" / f"{_dt2.date.today() - _dt2.timedelta(days=back)}.json"
+        if pf.exists():
+            pool = json.loads(pf.read_text()); break
+    by_key = {(p.get("asin") or p.get("url")): p for p in products}
+    pool_products = [by_key[i["key"]] for i in pool.get("items", []) if i.get("key") in by_key]
+    if pool_products:
+        (SITE / "trending.html").write_text(render(
+            pool_products, tag,
+            "Trending today on Amazon India: hand-picked finds | Going Social Deals",
+            "Today's hand-picked list of well-rated products people are shopping for in India, refreshed daily.",
+            'Trending <span class="grad-text">today</span>',
+            f"Today's picks (updated {pool.get('date', '')}): trending, seasonal and evergreen favourites. Tap to see today's price on the store."))
+        pages.append("trending.html")
+        print(f"trending.html: {len(pool_products)} products")
 
     base = "https://goingsocial-deals.netlify.app/"
     urls = "".join(f"  <url><loc>{base}{p}</loc></url>\n" for p in pages)

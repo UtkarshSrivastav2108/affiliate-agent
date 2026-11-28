@@ -57,7 +57,7 @@ def wrap(draw, text, font, maxw, max_lines):
 
 def make_pin(p, path, base_img, logo):
     from PIL import Image, ImageDraw, ImageFont
-    f = lambda size, bold=True: ImageFont.truetype(FONT, size, index=1 if bold else 0)
+    f = lambda size, bold=True: gs.font(size, bold)
     im = base_img.copy()
     card = Image.new("RGBA", (W - 120, H - 260), (255, 255, 255, 240))
     im.paste(card, (60, 130), card)

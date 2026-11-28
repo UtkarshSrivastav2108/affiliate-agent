@@ -228,6 +228,25 @@ def eligible_products(products, need_image=False, need_price=False, min_stars=3.
     return ok, rejected
 
 
+def font(size, bold=True):
+    """Pillow font with the rupee glyph on macOS (Helvetica) and Linux/CI (DejaVu Sans)."""
+    from PIL import ImageFont
+    mac = Path("/System/Library/Fonts/Helvetica.ttc")
+    if mac.exists():
+        return ImageFont.truetype(str(mac), size, index=1 if bold else 0)
+    for f in (["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"] if bold else []) + \
+             ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "/usr/share/fonts/dejavu/DejaVuSans.ttf"]:
+        if Path(f).exists():
+            return ImageFont.truetype(f, size)
+    return ImageFont.load_default()
+
+
+def tool_path(name):
+    """Absolute path of a CLI tool on macOS (Homebrew) or Linux (PATH)."""
+    import shutil
+    return shutil.which(name) or (f"/opt/homebrew/bin/{name}" if Path(f"/opt/homebrew/bin/{name}").exists() else name)
+
+
 def page_exists(path, site_dir=None):
     """Check a site page exists locally (deals-site/), mirroring Netlify pretty URLs."""
     site = Path(site_dir) if site_dir else ROOT / "deals-site"

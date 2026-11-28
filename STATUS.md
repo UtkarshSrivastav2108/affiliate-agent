@@ -159,3 +159,16 @@ Tests: `python3 -m unittest discover -s tests -v` (20 tests, all external APIs m
 
 Tests: `python3 -m unittest discover -s tests -v` → 27 tests, OK (all externals mocked; one real local FFmpeg render).
 Secrets to rotate (were pasted in chat): Telegram bot token, YouTube OAuth client secret, Cuelinks password (and Gmail if shared).
+
+
+---
+
+## Campaign engine + festival/sale intelligence (29 Nov 2026, local, not deployed)
+Details: `docs/campaign-engine.md`. Approval phrase to publish the pages: **"Deploy the campaign pages."**
+- New: `scripts/campaigns.py`, `data/campaigns.json` (11 campaigns), `data/festivals.json` (12 fixed + 7 rule-based + 26 dated 2027 entries + 3 seasons), `data/retailer-sales.json` (21 events), `tests/test_campaign_engine.py` (17 tests), `docs/campaign-engine.md`.
+- Changed: `build_site.py` (campaign landing pages + sitemap), `daily_run.py` (catalog step annotates offers; telegram_queue step writes a campaign queue), `daily_summary.py` (Opportunity Report section), `earnings_report.py` + `data/earnings-log.csv` (campaign column).
+- Active today: amazon-black-friday-2026 (sale reported from 27 Nov, end not announced → auto-expires after 30 Nov), 4 evergreen campaigns. Upcoming: Christmas gifting (window opens 4 Dec), Amazon Republic Day (historical pattern only), Maha Shivratri 2027 (6 Mar, verified; window opens 4 Feb), Diwali 2027 (29 Oct, verified). Paused: under-₹499 (needs verified prices). Tracking only: Cyber Monday.
+- Local page built: `deals-site/sale-amazon-black-friday.html` (41 products). Not deployed (AUTO_DEPLOY=0).
+- Prices/discounts: none shown anywhere (no authorized price source until PA-API).
+- Switches at handover: AUTO_DEPLOY=0, AUTO_COMMIT=0, ENABLE_AGENTS=0; YouTube set by main session (YOUTUBE_UPLOAD=0, YT_PRIVACY=private).
+- Tests: 44/44 pass (`python3 -m unittest discover -s tests`), `daily_run.py --dry-run` OK, `check_site.py` OK.

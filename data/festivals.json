@@ -1,0 +1,64 @@
+{
+ "_about": "India festival + shopping-occasion calendar. 'fixed' and 'rules' are computed for any year. 'dated' entries are stored per year with a cited source; status: verified (official/authoritative source), reported (several secondary calendars agree), predicted (unconfirmed or conflicting). Never copy last year's lunar date as verified. Categories map occasions to our catalogue for campaign selection.",
+ "sources": {
+  "dopt2027": {"title": "DoPT O.M. F.No.12/2/2023-JCA dated 16.07.2026: holidays 2027 (as reproduced)", "url": "https://www.staffnews.in/2026/07/list-of-holidays-2027-to-be-observed-in-central-government-offices.html", "alt": "https://www.govtstaff.com/2026/07/gazetted-restricted-holidays-2027-for-central-government-offices.html", "checked": "2026-11-29"},
+  "drik_shivratri2027": {"title": "Drikpanchang: Maha Shivaratri 2027", "url": "https://www.drikpanchang.com/hindu-festivals/maha-shivaratri/maha-shivaratri.html?year=2027", "checked": "2026-11-29"},
+  "calendars2027": {"title": "Secondary 2027 festival calendars (agreeing): freepanchang, panchangdarshan, divinehindu, scribpal, happydiwali", "url": "https://freepanchang.org/festivals/2027/", "alt": "https://www.scribpal.com/blogs/guides/2027-festival-list-india", "checked": "2026-11-29"}
+ },
+ "fixed": [
+  {"id": "new-year", "name": "New Year's Day", "month": 1, "day": 1, "type": "global", "categories": ["Gifts & Decor", "Home Decor"], "gifting": true},
+  {"id": "republic-day", "name": "Republic Day", "month": 1, "day": 26, "type": "national", "categories": ["Electronics", "Home & Kitchen"], "shopping": true},
+  {"id": "valentines", "name": "Valentine's Day", "month": 2, "day": 14, "type": "global", "categories": ["Gifts & Decor", "Fashion", "Beauty", "Home Decor"], "gifting": true},
+  {"id": "womens-day", "name": "International Women's Day", "month": 3, "day": 8, "type": "global", "categories": ["Beauty", "Fashion", "Gifts & Decor"], "gifting": true},
+  {"id": "independence-day", "name": "Independence Day", "month": 8, "day": 15, "type": "national", "categories": ["Electronics", "Home & Kitchen"], "shopping": true},
+  {"id": "teachers-day", "name": "Teachers' Day", "month": 9, "day": 5, "type": "national", "categories": ["Gifts & Decor"], "gifting": true},
+  {"id": "gandhi-jayanti", "name": "Gandhi Jayanti", "month": 10, "day": 2, "type": "national", "categories": []},
+  {"id": "singles-day", "name": "11.11 Sale Day", "month": 11, "day": 11, "type": "shopping", "categories": ["Electronics", "Fashion", "Beauty", "Home Decor"], "shopping": true},
+  {"id": "childrens-day", "name": "Children's Day", "month": 11, "day": 14, "type": "national", "categories": ["Gifts & Decor"], "gifting": true},
+  {"id": "double-twelve", "name": "12.12 Sale Day", "month": 12, "day": 12, "type": "shopping", "categories": ["Electronics", "Fashion", "Beauty", "Home Decor"], "shopping": true},
+  {"id": "christmas", "name": "Christmas", "month": 12, "day": 25, "type": "religious", "religion": "Christian", "categories": ["Home Decor", "Gifts & Decor", "Home & Kitchen"], "gifting": true},
+  {"id": "boxing-day", "name": "Boxing Day sales", "month": 12, "day": 26, "type": "shopping", "categories": ["Electronics", "Fashion", "Home Decor"], "shopping": true}
+ ],
+ "rules": [
+  {"id": "mothers-day", "name": "Mother's Day", "rule": "nth_weekday", "month": 5, "weekday": 6, "n": 2, "type": "global", "categories": ["Gifts & Decor", "Home Decor", "Beauty", "Devotional"], "gifting": true},
+  {"id": "fathers-day", "name": "Father's Day", "rule": "nth_weekday", "month": 6, "weekday": 6, "n": 3, "type": "global", "categories": ["Fashion", "Personal Care", "Car Accessories", "Electronics"], "gifting": true},
+  {"id": "friendship-day", "name": "Friendship Day (India)", "rule": "nth_weekday", "month": 8, "weekday": 6, "n": 1, "type": "global", "categories": ["Gifts & Decor", "Fashion"], "gifting": true},
+  {"id": "black-friday", "name": "Black Friday", "rule": "day_after_nth_weekday", "month": 11, "weekday": 3, "n": 4, "offset": 1, "type": "shopping", "categories": ["Electronics", "Fashion", "Beauty", "Home Decor", "Home & Kitchen"], "shopping": true, "major": true},
+  {"id": "cyber-monday", "name": "Cyber Monday", "rule": "day_after_nth_weekday", "month": 11, "weekday": 3, "n": 4, "offset": 4, "type": "shopping", "categories": ["Electronics", "Fashion", "Beauty"], "shopping": true, "major": true},
+  {"id": "good-friday", "name": "Good Friday", "rule": "easter", "offset": -2, "type": "religious", "religion": "Christian", "categories": []},
+  {"id": "easter", "name": "Easter", "rule": "easter", "offset": 0, "type": "religious", "religion": "Christian", "categories": ["Gifts & Decor", "Home Decor"], "gifting": true}
+ ],
+ "seasons": [
+  {"id": "wedding-season-winter", "name": "Wedding season (Nov–Feb)", "start_md": "11-15", "end_md": "02-28", "status": "predicted", "note": "approximate; muhurat dates vary by year", "categories": ["Fashion", "Gifts & Decor", "Home Decor", "Home & Kitchen", "Devotional"]},
+  {"id": "wedding-season-summer", "name": "Wedding season (Apr–Jun)", "start_md": "04-15", "end_md": "06-30", "status": "predicted", "note": "approximate", "categories": ["Fashion", "Gifts & Decor", "Home & Kitchen"]},
+  {"id": "back-to-school", "name": "Back to school / college", "start_md": "05-20", "end_md": "07-15", "status": "predicted", "note": "approximate", "categories": ["Electronics", "Fashion"]}
+ ],
+ "dated": [
+  {"id": "lohri", "name": "Lohri", "date": "2027-01-13", "status": "predicted", "source": "calendars2027", "note": "sources differ (13 or 14 Jan)", "religion": "Sikh/Punjabi", "region": "Punjab", "categories": ["Gifts & Decor", "Home & Kitchen"]},
+  {"id": "makar-sankranti", "name": "Makar Sankranti / Pongal", "date": "2027-01-15", "status": "reported", "source": "calendars2027", "religion": "Hindu", "region": "pan-India / Tamil Nadu (Pongal)", "categories": ["Home & Kitchen", "Devotional", "Home Decor"]},
+  {"id": "maha-shivratri", "name": "Maha Shivratri", "date": "2027-03-06", "status": "verified", "source": "drik_shivratri2027", "religion": "Hindu", "categories": ["Shiva Paintings", "Deity Paintings", "Car Dashboard Idols", "Keychains", "Devotional"], "major": true},
+  {"id": "id-ul-fitr", "name": "Id-ul-Fitr", "date": "2027-03-10", "status": "verified", "source": "dopt2027", "note": "may shift by moon sighting", "religion": "Muslim", "categories": ["Fashion", "Gifts & Decor", "Home & Kitchen"], "gifting": true},
+  {"id": "holi", "name": "Holi", "date": "2027-03-23", "status": "verified", "source": "dopt2027", "religion": "Hindu", "categories": ["Home & Kitchen", "Gifts & Decor", "Beauty"], "major": true},
+  {"id": "ugadi-gudi-padwa", "name": "Ugadi / Gudi Padwa (Chaitra Navratri begins)", "date": "2027-04-07", "status": "reported", "source": "calendars2027", "religion": "Hindu", "region": "Karnataka/Andhra/Telangana/Maharashtra", "categories": ["Devotional", "Home Decor", "Home & Kitchen"]},
+  {"id": "baisakhi-vishu-bihu", "name": "Baisakhi / Vishu / Bohag Bihu", "date": "2027-04-14", "status": "predicted", "source": null, "note": "solar new year, usually 13–15 Apr; not yet checked against an official list", "religion": "Sikh/Hindu", "region": "Punjab/Kerala/Assam", "categories": ["Home Decor", "Devotional", "Gifts & Decor"]},
+  {"id": "ram-navami", "name": "Ram Navami", "date": "2027-04-15", "status": "verified", "source": "dopt2027", "religion": "Hindu", "categories": ["Deity Paintings", "Devotional"]},
+  {"id": "mahavir-jayanti", "name": "Mahavir Jayanti", "date": "2027-04-19", "status": "verified", "source": "dopt2027", "religion": "Jain", "categories": ["Devotional"]},
+  {"id": "id-ul-zuha", "name": "Id-ul-Zuha (Bakrid)", "date": "2027-05-17", "status": "verified", "source": "dopt2027", "note": "may shift by moon sighting", "religion": "Muslim", "categories": ["Home & Kitchen", "Fashion"]},
+  {"id": "buddha-purnima", "name": "Buddha Purnima", "date": "2027-05-20", "status": "verified", "source": "dopt2027", "religion": "Buddhist", "categories": ["Home Decor", "Devotional"]},
+  {"id": "muharram", "name": "Muharram", "date": "2027-06-16", "status": "verified", "source": "dopt2027", "note": "may shift by moon sighting", "religion": "Muslim", "categories": []},
+  {"id": "hariyali-teej", "name": "Hariyali Teej", "date": null, "status": "predicted", "source": null, "note": "2027 date not yet checked", "religion": "Hindu", "region": "North India", "categories": ["Fashion", "Beauty", "Devotional"]},
+  {"id": "raksha-bandhan", "name": "Raksha Bandhan", "date": "2027-08-17", "status": "reported", "source": "calendars2027", "religion": "Hindu", "categories": ["Gifts & Decor", "Fashion", "Beauty", "Personal Care", "Keychains"], "gifting": true, "major": true},
+  {"id": "janmashtami", "name": "Janmashtami", "date": "2027-08-25", "status": "predicted", "source": "calendars2027", "note": "sources differ (24 or 25 Aug)", "religion": "Hindu", "categories": ["Deity Paintings", "Devotional", "Home Decor"]},
+  {"id": "ganesh-chaturthi", "name": "Ganesh Chaturthi", "date": "2027-09-04", "status": "reported", "source": "calendars2027", "religion": "Hindu", "categories": ["Deity Paintings", "Car Dashboard Idols", "Devotional", "Home Decor"], "major": true},
+  {"id": "onam", "name": "Onam (Thiruvonam)", "date": "2027-09-12", "status": "reported", "source": "calendars2027", "religion": "Hindu", "region": "Kerala", "categories": ["Home & Kitchen", "Home Decor", "Fashion"]},
+  {"id": "sharad-navratri", "name": "Sharad Navratri begins", "date": "2027-09-30", "status": "reported", "source": "calendars2027", "religion": "Hindu", "categories": ["Devotional", "Deity Paintings", "Fashion", "Home Decor"], "major": true},
+  {"id": "durga-puja", "name": "Durga Puja (Saptami–Navami)", "date": "2027-10-06", "end": "2027-10-08", "status": "reported", "source": "calendars2027", "religion": "Hindu", "region": "West Bengal/East India", "categories": ["Fashion", "Devotional", "Home Decor"]},
+  {"id": "dussehra", "name": "Dussehra", "date": "2027-10-09", "status": "verified", "source": "dopt2027", "religion": "Hindu", "categories": ["Devotional", "Electronics", "Home & Kitchen"], "major": true},
+  {"id": "karwa-chauth", "name": "Karwa Chauth", "date": "2027-10-18", "status": "reported", "source": "calendars2027", "religion": "Hindu", "categories": ["Beauty", "Fashion", "Gifts & Decor"], "gifting": true},
+  {"id": "dhanteras", "name": "Dhanteras", "date": "2027-10-27", "status": "reported", "source": "calendars2027", "religion": "Hindu", "categories": ["Home & Kitchen", "Electronics", "Devotional"], "shopping": true},
+  {"id": "diwali", "name": "Diwali", "date": "2027-10-29", "status": "verified", "source": "dopt2027", "note": "Drikpanchang's US calendar shows 28 Oct; Indian govt list 29 Oct", "religion": "Hindu", "categories": ["Home Decor", "Gifts & Decor", "Home & Kitchen", "Devotional", "Deity Paintings", "Electronics"], "gifting": true, "major": true},
+  {"id": "bhai-dooj", "name": "Bhai Dooj", "date": "2027-10-31", "status": "reported", "source": "calendars2027", "religion": "Hindu", "categories": ["Gifts & Decor", "Fashion", "Personal Care"], "gifting": true},
+  {"id": "chhath", "name": "Chhath Puja", "date": "2027-11-04", "status": "reported", "source": "calendars2027", "religion": "Hindu", "region": "Bihar/UP/Jharkhand", "categories": ["Devotional", "Home & Kitchen"]},
+  {"id": "guru-nanak-jayanti", "name": "Guru Nanak Jayanti", "date": "2027-11-14", "status": "verified", "source": "dopt2027", "religion": "Sikh", "categories": ["Devotional"]}
+ ]
+}

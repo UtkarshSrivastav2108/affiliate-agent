@@ -8,11 +8,13 @@ The single reference for this project. Detailed status lives in `STATUS.md`; thi
 ├── deals-site/        the website that Netlify serves (goingsocial-deals.netlify.app)
 │   ├── index.html, picks.html, devotional.html, home-decor.html, electronics.html, home-kitchen.html,
 │   │   grooming.html, car.html, privacy.html          (category pages are generated)
+│   ├── sale-*.html    campaign landing pages (only while a campaign is active; local until approved)
 │   ├── guides/        buyer guides            bank-offer-calculator.html, fake-discount-guide.html
 │   ├── feed.xml       Pinterest RSS feed      pins/p/   branded pin images (one per product)
 │   ├── sitemap.xml, robots.txt, llms.txt, track.js (click events), favicon/icon files
 │   └── google…html    Search Console verification (never delete)
-├── data/              products.json (verified, live) · catalog.json (lifecycle states) · posted.json (Telegram)
+├── data/              products.json (verified, live) · catalog.json (offer DB + lifecycle) · posted.json (Telegram)
+│                      campaigns.json · festivals.json · retailer-sales.json (campaign engine) · performance.json (real numbers, optional)
 │                      candidates/ (to verify, EarnKaro batches) · history/ (YouTube, Pinterest, deletions)
 │                      archived-products.json · earnings-log.csv · state.json · videos/ (Shorts, git-ignored)
 ├── scripts/           everything that runs (see table below)
@@ -53,7 +55,8 @@ Logs: `logs/job-<name>.log`, `logs/telegram-post.log`. Commands: `launchctl list
 | `youtube_channel_setup.py --check/--apply` | channel banner/description via API (needs manage scope) |
 | `catalog.py sync/report`, `telegram_queue.py`, `daily_summary.py`, `feed_check.py` | status layers and reports |
 | `cleanup_unverified_posts.py [--apply]` | remove Telegram posts of products that failed verification |
-| `earnings_report.py` | EPC/conversion from data/earnings-log.csv |
+| `earnings_report.py` | EPC/conversion from data/earnings-log.csv (incl. per campaign) |
+| `campaigns.py status/report/annotate/queue/timeline/upcoming` | campaign engine, festival & sale intelligence, Opportunity Report (see docs/campaign-engine.md) |
 
 ## Accounts
 Amazon tag `formlessrealm-21` · EarnKaro user 5819537 · Netlify project goingsocial-deals · Search Console + Pinterest site claim done · YouTube channel "Going Social Deals" (@goingsocialdeals, Google project 745154371431) · Telegram @goingsocial via @goingsocialdeals_bot · Pinterest API denied (RSS route) · Cuelinks login blocked.

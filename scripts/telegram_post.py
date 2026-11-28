@@ -13,6 +13,7 @@ Credentials come from .env, or from environment variables (GitHub Actions).
 Run:  python3 scripts/telegram_post.py --count 3
 """
 import argparse
+import datetime
 import json
 import os
 import time
@@ -112,6 +113,33 @@ def send(token, chat, text):
         return json.load(r)
 
 
+REPOST_DAYS = 14
+TIMES = ROOT / "data" / "history" / "telegram-times.json"  # key -> {"at": last post, "message_ids": [...]}
+
+
+def pool_queue(products, history, times, n, today=None):
+    """Up to n products from today's data/pool/<date>.json, in pool order: never-posted first, then
+    products whose last post is at least REPOST_DAYS old. Pool items are verified already; we re-check
+    that each is still in products.json (eligible) before posting."""
+    today = today or datetime.date.today()
+    pool = json.loads((ROOT / "data" / "pool" / f"{today}.json").read_text()) if \
+        (ROOT / "data" / "pool" / f"{today}.json").exists() else {}
+    by_key = {key(p): p for p in products}
+    posted = set(history)
+    fresh, repost = [], []
+    for item in pool.get("items", []):
+        p = by_key.get(item.get("key"))
+        if not p:
+            continue
+        if key(p) not in posted:
+            fresh.append(p)
+            continue
+        last = (times.get(key(p)) or {}).get("at") or "2026-11-29"  # posts before timestamps existed
+        if (today - datetime.date.fromisoformat(last[:10])).days >= REPOST_DAYS:
+            repost.append(p)
+    return (fresh + repost)[:n]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=1)
@@ -126,12 +154,16 @@ def main():
     token, chat = env("TELEGRAM_BOT_TOKEN"), env("TELEGRAM_CHANNEL")
     tag = env_optional("AMAZON_TAG_TELEGRAM") or env("AMAZON_TRACKING_ID")
     products = json.loads(DATA.read_text())
-    history = json.loads(POSTED.read_text()) if POSTED.exists() else []  # oldest first
+    history = json.loads(POSTED.read_text()) if POSTED.exists() else []  # oldest first, one entry per message
+    times = json.loads(TIMES.read_text()) if TIMES.exists() else {}
     unposted = [p for p in products if key(p) not in set(history)]
-    if a.order == "mix":
-        queue = pick_mixed(unposted, products, history, a.count)
-    else:
-        queue = unposted[: a.count]
+    queue = pool_queue(products, history, times, a.count)  # today's daily pool first (new, then 14-day reposts)
+    if len(queue) < a.count:
+        rest = [p for p in unposted if p not in queue]
+        if a.order == "mix":
+            queue += pick_mixed(rest, products, history, a.count - len(queue))
+        else:
+            queue += rest[: a.count - len(queue)]
     if not queue:
         print("Nothing new to post.")
         return
@@ -145,6 +177,10 @@ def main():
             raise SystemExit(f"Telegram error: {res.get('description')}")
         history.append(key(p))
         POSTED.write_text(json.dumps(history, indent=1) + "\n")
+        t = times.setdefault(key(p), {"message_ids": []})
+        t["at"] = datetime.datetime.now().isoformat(timespec="minutes")
+        t["message_ids"].append(res.get("result", {}).get("message_id"))
+        TIMES.write_text(json.dumps(times, indent=1) + "\n")
         print(f"posted: {p['title'][:60]}")
         if i < len(queue) - 1:
             time.sleep(a.gap)
