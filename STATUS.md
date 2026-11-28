@@ -45,7 +45,9 @@ Fully automated Amazon affiliate engine on channels we own. First target: 3 qual
 ## Status (29 Nov)
 - Website live with 9 pages, 44 verified products, honest copy, sitemap and robots.
 - Google Search Console: goingsocial-deals.netlify.app verified (HTML file `deals-site/google9b631e36eabcc5b6.html`, never delete it), sitemap.xml submitted 29 Nov, Success, 9 pages discovered. GSC account: business email (private).
-- Telegram: welcome post pinned; first product posts being published; GitHub Actions cron (every 3 h) being set up.
+- Telegram: welcome post pinned + 6 product posts (29 Nov). Scheduled posting runs from this Mac via launchd (`~/Library/LaunchAgents/com.goingsocial.telegram-post.plist` → `scripts/run_scheduled_post.sh`, 2 posts at 08/11/14/17/20/23 IST, syncs `posted.json` with GitHub; log in `logs/telegram-post.log`). Only runs while the Mac is awake. GitHub Actions workflow exists but is blocked by a failed payment on the GitHub account; once billing is fixed, unload the Mac job (`launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.goingsocial.telegram-post.plist`) to avoid doubling the cadence.
+- Formless Realm Instagram bio now links to /devotional.html (29 Nov).
+- Repo: https://github.com/UtkarshSrivastav2108/affiliate-agent (private).
 - SEO extras being built (not yet deployed): llms.txt, bank-offer calculator, fake-discount guide, 3 buying guides.
 - 130 candidate products waiting for verification (Amazon rate-limited us on 29 Nov night).
 
