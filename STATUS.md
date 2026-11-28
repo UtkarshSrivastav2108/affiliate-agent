@@ -44,6 +44,7 @@ Fully automated Amazon affiliate engine on channels we own. First target: 3 qual
 
 ## Status (29 Nov)
 - Website live with 9 pages, 44 verified products, honest copy, sitemap and robots.
+- Google Search Console: goingsocial-deals.netlify.app verified (HTML file `deals-site/google9b631e36eabcc5b6.html`, never delete it), sitemap.xml submitted 29 Nov, Success, 9 pages discovered. GSC account: business email (private).
 - Telegram: welcome post pinned; first product posts being published; GitHub Actions cron (every 3 h) being set up.
 - SEO extras being built (not yet deployed): llms.txt, bank-offer calculator, fake-discount guide, 3 buying guides.
 - 130 candidate products waiting for verification (Amazon rate-limited us on 29 Nov night).

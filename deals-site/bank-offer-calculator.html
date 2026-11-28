@@ -118,6 +118,7 @@
     .band { padding:28px 20px; }
     .band .btn { flex:1 1 100%; }
     .qa-table, .qa-table tbody, .qa-table tr, .qa-table th, .qa-table td { display:block; width:auto; }
+    .qa-table caption { display:block; padding:12px 14px 4px; border-bottom:1px solid var(--line); }
     .qa-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
     .qa-table tbody tr { padding:12px 14px; border-bottom:1px solid var(--line); }
     .qa-table tbody tr:last-child { border-bottom:0; }
@@ -140,8 +141,9 @@
   .input:focus-within { box-shadow:inset 0 0 0 2px var(--purple); }
   .input span { padding:0 0 0 12px; color:var(--muted); font-weight:600; }
   .input span.suf { padding:0 12px 0 0; }
-  .input input { flex:1; min-width:0; border:0; background:transparent; color:var(--text); font:inherit; font-size:16px; padding:12px; outline:none; }
-  .two { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .input input { flex:1; min-width:0; width:100%; border:0; background:transparent; color:var(--text); font:inherit; font-size:16px; padding:12px; outline:none; }
+  .two { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; }
+  .field { min-width:0; }
   .radios { display:flex; flex-wrap:wrap; gap:8px; }
   .radios label { display:inline-flex; align-items:center; gap:6px; background:var(--chip); padding:8px 12px; border-radius:999px; font-size:14px; font-weight:600; cursor:pointer; }
   .radios input { accent-color:var(--purple); }
@@ -284,7 +286,7 @@
       </fieldset>
       <fieldset>
         <legend>How you'll pay</legend>
-        <div class="radios" role="radiogroup">
+        <div class="radios" role="radiogroup" aria-label="Payment method">
           <label><input type="radio" name="mode" value="full" checked> Full payment</label>
           <label><input type="radio" name="mode" value="nocost"> No-cost EMI</label>
           <label><input type="radio" name="mode" value="emi"> Regular EMI</label>
@@ -379,8 +381,8 @@
     var notes = [];
 
     var raw = P * pct / 100, inst = raw;
-    if (has('cap') && cap >= 0 && raw > cap) { inst = cap; notes.push('Cap reached: ' + pct + '% would be ' + rs(raw) + ', but the offer stops at ' + rs(cap) + '.'); }
     if (min && P < min && raw > 0) { inst = 0; notes.push('This price is below the offer’s minimum order of ' + rs(min) + ', so the instant discount won’t apply.'); }
+    else if (has('cap') && raw > cap) { inst = cap; notes.push('Cap reached: ' + pct + '% would be ' + rs(raw) + ', but the offer stops at ' + rs(cap) + '.'); }
 
     var emi = 0;
     if (mode === 'nocost') emi = fee + gst * (I + fee);

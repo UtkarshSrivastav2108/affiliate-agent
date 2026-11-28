@@ -226,6 +226,13 @@ def main():
          'Fashion <span class="grad-text">accessories</span>', "Wallets, backpacks, belts and watches."),
     ]
     pages = ["", "picks.html", "devotional.html", "privacy.html"]
+    # Hand-written SEO pages (made by scripts/gen_seo_pages.py); listed only if the file exists.
+    for extra in ["bank-offer-calculator.html", "fake-discount-guide.html",
+                  "guides/shiva-paintings-for-home.html",
+                  "guides/budget-earbuds-smartwatches-power-banks.html",
+                  "guides/kitchen-essentials-for-new-homes.html"]:
+        if (SITE / extra).exists():
+            pages.append(extra)
     for fname, cats, title, desc, h1, lede in groups:
         items = [p for p in products if p["category"] in cats]
         target = SITE / fname
