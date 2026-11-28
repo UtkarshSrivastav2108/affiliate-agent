@@ -8,7 +8,6 @@ __pycache__/
 *.pyc
 logs/
 .secrets/
-data/videos/
 !.env.example
 data/.*.lock
 data/.job-*.lockdir/

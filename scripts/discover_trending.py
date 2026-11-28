@@ -79,6 +79,11 @@ def known_asins():
                 seen.add(p["asin"])
     for f in (gs.DATA / "candidates").glob("verified-*-rejected.json"):
         seen |= {r.get("asin") for r in gs.load_json(f, [])}
+    try:  # ASINs already found dead / low-rated in earlier rounds
+        import daily_run
+        seen |= set(daily_run.KNOWN_BAD)
+    except Exception:
+        pass
     return {a for a in seen if a}
 
 
