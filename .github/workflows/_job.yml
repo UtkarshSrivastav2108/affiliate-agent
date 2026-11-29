@@ -71,13 +71,13 @@ jobs:
           node-version: "22"
       - name: Netlify CLI
         if: ${{ inputs.node }}
-        run: npm install -g --silent netlify-cli
+        run: for i in 1 2 3; do npm install -g --silent netlify-cli && exit 0; echo "npm retry $i"; sleep 20; done; exit 1
       - name: Lighthouse (pinned)
         if: ${{ inputs.lighthouse }}
-        run: npm ci --silent --prefix tools/lighthouse
+        run: for i in 1 2 3; do npm ci --silent --prefix tools/lighthouse && exit 0; echo "npm retry $i"; sleep 20; done; exit 1
       - name: Claude CLI (isolated agents)
         if: ${{ inputs.claude && env.HAS_CLAUDE == '1' }}
-        run: npm install -g --silent @anthropic-ai/claude-code
+        run: for i in 1 2 3; do npm install -g --silent @anthropic-ai/claude-code && exit 0; echo "npm retry $i"; sleep 20; done; exit 1
       - name: ${{ inputs.name }}
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
