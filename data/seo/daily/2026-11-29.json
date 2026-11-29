@@ -67,6 +67,8 @@
  "content": {
   "value": {
    "commits": [
+    "0cc0fb0 2026-11-29 Fix trust box layout (note on its own row); product-specific labelled illustrations + image statuses + brand-photo source + honest no-image state; discovery: clear auth/empty/invalid statuses, Amazon page scraping disabled, manual candidate review",
+    "38465cd 2026-11-29 Morning run (29 Nov 13:12 IST, cloud)",
     "a0e253b 2026-11-29 SEO: lowercase product URLs (no redirect hop), CLS/LCP fixes, titles <=60, heading order, homepage/category copy, ItemList schema, 404 page, SEO rule checks in build/gate/agent (OpenSEO audit 2026-11-29)",
     "63aaa0e 2026-11-29 Evening run (29 Nov 13:05 IST, cloud)",
     "5fc22c6 2026-11-29 Morning run (29 Nov 12:54 IST, cloud)",

@@ -1,1 +1,431 @@
-{}
+{
+ "grabonindiaofficial": {
+  "username": "grabonindiaofficial",
+  "link": "https://t.me/grabonindiaofficial",
+  "title": "GrabOn India Official - Offers & Loot Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T13:51:08",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T13:51:09",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 26863,
+   "fetched_at": "2026-11-29T13:51:09",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, loot, myntra, offer",
+    "India audience: india",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/GrabOnIndiaOfficial",
+  "topic": "Amazon, Myntra, Swiggy, UPI and bank offers",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_grabonindiaofficial",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T13:51:08",
+  "source": "discovery-agent",
+  "description": "⚡️ India's fastest verified savings desk. Price-errors, loot & proof attached, links tested. Amazon · Myntra · Swiggy · UPI & bank offers. 🔔\n\nExclusive Deals: \nhttps://www.grabon.in/deals/\n\nDisclaimer: Please do your research before purchasing.",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T13:51:09"
+ },
+ "powerloot": {
+  "username": "powerloot",
+  "link": "https://t.me/powerloot",
+  "title": "PowerLoot - Loot Deals & Offers",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T13:51:08",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T13:51:11",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 67656,
+   "fetched_at": "2026-11-29T13:51:11",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: deal, flipkart, loot, myntra, offer, price drop",
+    "India audience: flipkart, india",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/powerloot",
+  "topic": "Price-drop and loot deals (Flipkart, Ajio, Myntra)",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_powerloot",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T13:51:08",
+  "source": "discovery-agent",
+  "description": "We are India's biggest & most accurate online Price Drop & Loot Deals channel. \n\nGet info on offers, price drop deals & loot on  sites like Flipkart, Ajio, Myntra etc. \n\nContact : @powerlootsupportbot_bot\n\nKeep notifications ON for best deals & never pay",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T13:51:11"
+ },
+ "magixdeals": {
+  "username": "magixdeals",
+  "link": "https://t.me/magixdeals",
+  "title": "Magixdeals 3.0",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T13:51:08",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T13:51:13",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 117341,
+   "fetched_at": "2026-11-29T13:51:13",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 68,
+   "reasons": [
+    "topic: amazon, deal, flipkart, myntra",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/magiXdeals",
+  "topic": "All-category deals, Amazon/Myntra/Flipkart affiliate links",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_magixdeals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T13:51:08",
+  "source": "discovery-agent",
+  "description": "Find 24x7 Deals Here (Almost Every Category Deals will be posted)",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T13:51:13"
+ },
+ "dealspoint": {
+  "username": "dealspoint",
+  "link": "https://t.me/dealspoint",
+  "title": "Dealspoint Premium",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T13:51:08",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T13:51:15",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 44977,
+   "fetched_at": "2026-11-29T13:51:15",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, discount, flipkart, myntra, offer",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/dealspoint",
+  "topic": "Amazon, Flipkart, Myntra deals",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_dealspoint",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T13:51:08",
+  "source": "discovery-agent",
+  "description": "Welcome to Deals Point – your trusted place for real, verified online deals and offers\n\nContact Us At @dealsspoint_bot\n\nWe share only genuine discounts from reputable merchant sites so you can shop with confidence.",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T13:51:15"
+ },
+ "realearnkaro": {
+  "username": "realearnkaro",
+  "link": "https://t.me/realearnkaro",
+  "title": "EarnKaro (Loot Deals & Offers)",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T13:51:08",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T13:51:17",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 49219,
+   "fetched_at": "2026-11-29T13:51:17",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: coupon, deal, discount, loot, offer",
+    "India audience: india, indian",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/realearnkaro",
+  "topic": "Coupons and deals from Indian retailers (affiliate links)",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_realearnkaro",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T13:51:08",
+  "source": "discovery-agent",
+  "description": "* Earnkaro Official Telegram Channel\n* Find best loot deals, coupons, offers and discounts\n* Convert deals in your EarnKaro links and share with friends to earn money\n*Automation for auto-posting\n\nJoin - @ekofficialupdates for real time campaign updates!",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T13:51:17"
+ },
+ "bestlootdeals": {
+  "username": "bestlootdeals",
+  "link": "https://t.me/bestlootdeals",
+  "title": "Offer Box Official ( Backup)",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T13:51:08",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T13:51:19",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 12818,
+   "fetched_at": "2026-11-29T13:51:19",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 36,
+   "reasons": [
+    "topic: deal, loot, offer",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/bestlootdeals",
+  "topic": "Loot deals and offers (topic not stated on the page)",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_bestlootdeals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T13:51:08",
+  "source": "discovery-agent",
+  "description": "",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T13:51:19"
+ },
+ "tech24deals": {
+  "username": "tech24deals",
+  "link": "https://t.me/tech24deals",
+  "title": "Tech24 Deals 💥",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T13:51:08",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T13:51:21",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 215666,
+   "fetched_at": "2026-11-29T13:51:21",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 68,
+   "reasons": [
+    "topic: deal, loot, shop, shopping",
+    "India audience: English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "email": "naveencheekatlla@gmail.com",
+   "source_url": "https://t.me/s/tech24deals"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/tech24deals",
+  "topic": "Online shopping deal alerts",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_tech24deals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T13:51:08",
+  "source": "discovery-agent",
+  "description": "FASTEST ONLINE SHOPPING DEAL ALERT Channel 💰🛒\n💥Never Miss Big Loots\n💥 Join Our Channel and get alert for free. \n💥Money Saved Is Money Made 😍\n\nAffiliate Disclosure:  https://bit.ly/3xpJZK6\nFor Business ➡️ naveencheekatlla@gmail.com",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T13:51:21"
+ }
+}

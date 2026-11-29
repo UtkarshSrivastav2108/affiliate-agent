@@ -8,11 +8,11 @@
  ],
  "last_run": "2026-11-29",
  "last_results": {
-  "trending": "skipped (cloud: CLAUDE_CODE_OAUTH_TOKEN secret not set; run `claude setup-token` once)",
+  "trending": "OK: queued 35 new candidates (35 with a trend signal) for manual review",
   "report": "reports/daily/2026-11-29.md"
  },
  "feed": {
-  "checked_at": "2026-11-29T13:12:54",
+  "checked_at": "2026-11-29T13:51:23",
   "local": {
    "valid": true,
    "items": 108,
@@ -28,6 +28,6 @@
    "problems": []
   }
  },
- "last_deploy_hash": "c3a934ea9402bd60f96797bee1ea4f9e202dabf446aede363acd2087b3b73b35",
+ "last_deploy_hash": "fe36f536ed285d58c3ffa5bd64a75e79b2d8d5f9138f81a9a276a9ae5e7f1a6e",
  "last_deploy": "2026-11-29"
 }
