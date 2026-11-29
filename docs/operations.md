@@ -89,26 +89,33 @@ pmset -g sched    # check
    ```
    (`step_deploy` already skips when the build step did not report OK.)
 
-## Cloud scheduler (GitHub Actions, free minutes only)
+## Cloud scheduler (GitHub Actions) — the live scheduler since 29 Nov 2026
 
-Everything can run with the Mac off. GitHub Free gives the account 2,000 Linux minutes a month, shared with
-every other private repo, and the account has no card, so a job that would exceed it is simply not started.
-Going Social is sized to stay well inside that:
+Everything runs on GitHub with the Mac off. The repo is **public**, so GitHub-hosted minutes are free and unlimited
+(owner decision: zero budget). The Mac launchd jobs are unloaded; do not reload them while `SCHEDULER=cloud`.
 
-| Workflow | When (IST) | What | Est. minutes/day |
-|---|---|---|---|
-| `telegram.yml` | 09, 13, 17, 21 | 3 products per run (12/day) + promo slots | ~4 |
-| `morning.yml` | 08:30 | catalog/verify/pool -> full daily run (content, build, gate, deploy, growth, community, SEO report, revenue) -> feed check -> Short #1 -> AI trends (max 15 min) | ~12 |
-| `summary.yml` (Evening run) | 21:30 | SEO agent pass (15 pages) -> Short #2 -> queue, insights, health, daily summary | ~10 |
+| Workflow | When (IST) | What |
+|---|---|---|
+| `telegram.yml` | 09, 13, 17, 21 | 3 products per run (12/day) + Telegram promo slots |
+| `seo-agent.yml` | 08:15, 14:15 | SEO agent runs 1 and 2 |
+| `morning.yml` | 08:30 | catalog/verify/pool -> full daily run (content, build, gate, deploy, growth, community, SEO report, revenue) -> feed check -> Short #1 -> AI trends (max 15 min) |
+| `summary.yml` (Evening run) | 21:30 | SEO agent run 3 + daily summary -> Short #2 -> queue, insights, health, summary |
 
-About 800 minutes a month (budget `ACTIONS_BUDGET_MIN`, default 1000). `scripts/actions_budget.py` counts this
-repo's billed minutes (each job rounded up, as GitHub bills) before every job: optional work (SEO agent, Shorts,
-AI agents) skips when the month is ahead of pace, essential work (posts, deploy) stops at 1.25 x budget.
+Security (public repo):
+- No key is in the repo or its history (gitleaks clean; `.env` and `.secrets/` are git-ignored). The only flagged
+  value is the IndexNow key, which is public by design (served at `deals-site/<key>.txt`).
+- All keys live in one encrypted secret, `DOTENV` (= the whole `.env`). `_job.yml` writes it to `.env`, masks
+  every value with `::add-mask::` so no log line can show a key, and deletes `.env` before committing state.
+- Workflows trigger only on `schedule` / `workflow_dispatch` (no pull_request triggers), so outsiders can't run
+  them; fork PRs need approval; default token permission is read-only.
+- Commits use the GitHub noreply address; the pre-public history is kept privately in
+  `affiliate-agent-private-archive` and `~/GoingSocial/affiliate-agent-prepublic-backup.bundle`.
 
-- Secrets: the whole `.env` is the `DOTENV` secret (`scripts/cutover.sh secrets` after any `.env` change).
-  AI agents need `CLAUDE_CODE_OAUTH_TOKEN` (`claude setup-token`); without it they skip and use 0 minutes.
-- Switch: repo variable `SCHEDULER` (`mac` | `cloud`); workflows run only when it is `cloud`.
-- Automatic hand-over: from 1 Dec 2026 every Mac telegram-post run calls `scripts/auto_cutover.sh`, which starts
-  the no-op `runner-check.yml`; when GitHub runs it, `scripts/cutover.sh cloud` enables the cloud workflows and
-  unloads the Mac jobs. Back to the Mac: `scripts/cutover.sh mac`. Status: `scripts/cutover.sh status`.
-- Other repos on the account share the same 2,000 minutes (in Nov 2026 `nirmitee-seo-app` used ~1,800 of them).
+Operations:
+- After any `.env` change: `scripts/cutover.sh secrets`. Status: `scripts/cutover.sh status`.
+- Before working locally: `git pull` (the cloud commits data/ and reports/ after every job).
+- AI agents (trending, community discovery, Telegram growth, influencers) need the `CLAUDE_CODE_OAUTH_TOKEN`
+  secret (`claude setup-token`); without it they skip.
+- `scripts/actions_budget.py` meters minutes; the repo variable `ACTIONS_BUDGET_MIN` is 100000 while public.
+  If the repo ever goes private again, delete that variable (default 1000 of the free 2,000).
+- Back to the Mac: `scripts/cutover.sh mac`.
