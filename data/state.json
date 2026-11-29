@@ -8,18 +8,14 @@
  ],
  "last_run": "2026-11-29",
  "last_results": {
-  "catalog": "catalog sync: 4 change(s); catalog offers annotated: 4 changed; duplicates: 0",
-  "trending": "agent returned nothing usable: no JSON array in agent output",
-  "merge": "added 0, rejected 0, total verified 109",
-  "verify": "checked 50, passed 21, back in queue 0; added 1, rejected 49, total verified 110",
-  "pool": "2026-11-29: 15 products {'trending': 12, 'deal': 0, 'evergreen': 3}",
+  "trending": "skipped (cloud: CLAUDE_CODE_OAUTH_TOKEN secret not set; run `claude setup-token` once)",
   "report": "reports/daily/2026-11-29.md"
  },
  "feed": {
-  "checked_at": "2026-11-29T02:14:51",
+  "checked_at": "2026-11-29T12:42:26",
   "local": {
    "valid": true,
-   "items": 41,
+   "items": 108,
    "problems": []
   },
   "live": {
@@ -27,7 +23,7 @@
    "status": 200,
    "content_type": "application/xml",
    "valid": true,
-   "items": 44,
+   "items": 108,
    "sample_images_ok": "3/3",
    "problems": []
   }

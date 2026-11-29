@@ -214,8 +214,8 @@
  ],
  "actions": [
   "Download today's Associates **Orders** report (Reports → Orders → Download CSV) into `data/revenue/imports/` — without it no product-level sales data exists.",
-  "Create channel tracking IDs in Associates (Account → Manage Tracking IDs) and set AMAZON_TAG_TELEGRAM / _WEB / _FACEBOOK / _INSTAGRAM in .env so orders can be attributed.",
-  "Push focus #1 everywhere today: THE DECOR COMPANY Metal Analog Wall Clock Floral Design (score 67.0)."
+  "Fix scheduler problems: feed-check: failed (reports/health-*.md).",
+  "Create channel tracking IDs in Associates (Account → Manage Tracking IDs) and set AMAZON_TAG_TELEGRAM / _WEB / _FACEBOOK / _INSTAGRAM in .env so orders can be attributed."
  ],
  "focus": [
   {
@@ -270,7 +270,7 @@
   }
  ],
  "content": {
-  "bundles": 12,
+  "bundles": 28,
   "bundle_dir": "data/content/2026-11-29",
   "calendar": [
    {
@@ -278,7 +278,7 @@
     "format": "reel",
     "category": "pooja-room",
     "products": [
-     "B0CHWFS59C"
+     "B0DDY6MJGR"
     ]
    },
    {
@@ -290,7 +290,7 @@
      "B0BVR7PGQ7",
      "B0CTQ9CZ1N",
      "B0CVRXDBFN",
-     "B07TBFY4VF"
+     "B087FXHB6J"
     ]
    },
    {
@@ -298,7 +298,7 @@
     "format": "story",
     "category": "pooja-room",
     "products": [
-     "B0CHWFS59C"
+     "B0DDY6MJGR"
     ]
    }
   ]
@@ -306,7 +306,9 @@
  "technical": {
   "link_errors": 0,
   "link_warnings": 0,
-  "health_issues": []
+  "health_issues": [
+   "feed-check: failed"
+  ]
  },
  "experiments": [
   {

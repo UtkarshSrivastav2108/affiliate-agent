@@ -15,18 +15,6 @@
  },
  {
   "type": "daily-category",
-  "title": "Devotional: today's picks",
-  "category": "Devotional",
-  "items": [
-   "B0BGM5VH4S",
-   "B0CP9VC4TY",
-   "B0B18R54LD",
-   "B0D7MM7SLT"
-  ],
-  "link": "https://goingsocial-deals.netlify.app/devotional.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-11-29&utm_content=Devotional"
- },
- {
-  "type": "daily-category",
   "title": "Shiva Paintings: today's picks",
   "category": "Shiva Paintings",
   "items": [
@@ -41,41 +29,17 @@
  },
  {
   "type": "daily-category",
-  "title": "Home & Kitchen: today's picks",
-  "category": "Home & Kitchen",
-  "items": [
-   "B0FN6BPW8J",
-   "B0G52HVDWR",
-   "B07WMS7TWB",
-   "B0G1BS4QF4",
-   "B0FDKKLYWV",
-   "B0756K5DYZ"
-  ],
-  "link": "https://goingsocial-deals.netlify.app/home-kitchen.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-11-29&utm_content=Home+%26+Kitchen"
- },
- {
-  "type": "daily-category",
   "title": "Home Decor: today's picks",
   "category": "Home Decor",
   "items": [
-   "B0BFCZTYJH",
-   "B0FWKK76M1",
    "B0CWLPD8VP",
+   "B0BFCZTYJH",
+   "B0CH4Q3M2D",
    "B07LF3PQYF",
    "B09LVJ8C8T",
    "B078YVH3VF"
   ],
   "link": "https://goingsocial-deals.netlify.app/home-decor.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-11-29&utm_content=Home+Decor"
- },
- {
-  "type": "daily-category",
-  "title": "Gifts & Decor: today's picks",
-  "category": "Gifts & Decor",
-  "items": [
-   "B0HLSSVFM1",
-   "B0CR1851X8"
-  ],
-  "link": "https://goingsocial-deals.netlify.app/home-decor.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-11-29&utm_content=Gifts+%26+Decor"
  },
  {
   "type": "daily-category",
@@ -86,6 +50,32 @@
    "B0DH2BX11X"
   ],
   "link": "https://goingsocial-deals.netlify.app/fashion.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-11-29&utm_content=Fashion"
+ },
+ {
+  "type": "daily-category",
+  "title": "Home & Kitchen: today's picks",
+  "category": "Home & Kitchen",
+  "items": [
+   "B0CJTKBMK7",
+   "B0FN6BPW8J",
+   "B0G52HVDWR",
+   "B07WMS7TWB",
+   "B0G1BS4QF4",
+   "B0FDKKLYWV"
+  ],
+  "link": "https://goingsocial-deals.netlify.app/home-kitchen.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-11-29&utm_content=Home+%26+Kitchen"
+ },
+ {
+  "type": "daily-category",
+  "title": "Devotional: today's picks",
+  "category": "Devotional",
+  "items": [
+   "B0BGM5VH4S",
+   "B0CP9VC4TY",
+   "B0B18R54LD",
+   "B0D7MM7SLT"
+  ],
+  "link": "https://goingsocial-deals.netlify.app/devotional.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-11-29&utm_content=Devotional"
  },
  {
   "type": "daily-category",
@@ -126,19 +116,29 @@
   "link": "https://goingsocial-deals.netlify.app/grooming.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-11-29&utm_content=Personal+Care"
  },
  {
+  "type": "daily-category",
+  "title": "Gifts & Decor: today's picks",
+  "category": "Gifts & Decor",
+  "items": [
+   "B0CR1851X8",
+   "B0HLSSVFM1"
+  ],
+  "link": "https://goingsocial-deals.netlify.app/home-decor.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-11-29&utm_content=Gifts+%26+Decor"
+ },
+ {
   "type": "season",
   "title": "Wedding season (Nov–Feb)",
   "date": "2026-11-15",
   "date_status": "predicted",
   "items": [
+   "B0CWLPD8VP",
+   "B0CLHWY2WN",
+   "B0DH2BX11X",
+   "B0CJTKBMK7",
    "B0BGM5VH4S",
    "B0FN6BPW8J",
    "B0CP9VC4TY",
-   "B0G52HVDWR",
-   "B0BFCZTYJH",
-   "B0HLSSVFM1",
-   "B0FWKK76M1",
-   "B0CWLPD8VP"
+   "B0G52HVDWR"
   ],
   "link": "https://goingsocial-deals.netlify.app/picks.html?utm_source=multi&utm_medium=collection&utm_campaign=wedding-season-winter&utm_content=wedding-season-winter"
  },
@@ -148,14 +148,14 @@
   "date": "2026-11-30",
   "date_status": "computed",
   "items": [
-   "B0HBR7B2WZ",
    "B0CLHWY2WN",
+   "B0DH2BX11X",
+   "B0HBR7B2WZ",
    "B0CQRQK8L8",
    "B0BVR7PGQ7",
    "B0CTQ9CZ1N",
    "B0CVRXDBFN",
-   "B087FXHB6J",
-   "B0FMRKSLJY"
+   "B087FXHB6J"
   ],
   "link": "https://goingsocial-deals.netlify.app/picks.html?utm_source=multi&utm_medium=collection&utm_campaign=cyber-monday&utm_content=cyber-monday"
  },
@@ -165,14 +165,14 @@
   "date": "2026-12-12",
   "date_status": "fixed",
   "items": [
-   "B0HBR7B2WZ",
-   "B0BFCZTYJH",
-   "B0FWKK76M1",
    "B0CWLPD8VP",
    "B0CLHWY2WN",
+   "B0DH2BX11X",
+   "B0HBR7B2WZ",
+   "B0BFCZTYJH",
+   "B0CH4Q3M2D",
    "B0CQRQK8L8",
-   "B0BVR7PGQ7",
-   "B0CTQ9CZ1N"
+   "B0BVR7PGQ7"
   ],
   "link": "https://goingsocial-deals.netlify.app/picks.html?utm_source=multi&utm_medium=collection&utm_campaign=double-twelve&utm_content=double-twelve"
  },
@@ -182,12 +182,12 @@
   "date": "2026-12-25",
   "date_status": "fixed",
   "items": [
+   "B0CWLPD8VP",
+   "B0CJTKBMK7",
    "B0FN6BPW8J",
    "B0G52HVDWR",
    "B0BFCZTYJH",
-   "B0HLSSVFM1",
-   "B0FWKK76M1",
-   "B0CWLPD8VP",
+   "B0CH4Q3M2D",
    "B07WMS7TWB",
    "B0G1BS4QF4"
   ],
@@ -199,14 +199,14 @@
   "date": "2026-12-26",
   "date_status": "fixed",
   "items": [
-   "B0BFCZTYJH",
-   "B0FWKK76M1",
    "B0CWLPD8VP",
    "B0CLHWY2WN",
+   "B0DH2BX11X",
+   "B0BFCZTYJH",
+   "B0CH4Q3M2D",
    "B0CQRQK8L8",
    "B0BVR7PGQ7",
-   "B0CTQ9CZ1N",
-   "B0CVRXDBFN"
+   "B0CTQ9CZ1N"
   ],
   "link": "https://goingsocial-deals.netlify.app/picks.html?utm_source=multi&utm_medium=collection&utm_campaign=boxing-day&utm_content=boxing-day"
  }

@@ -6,13 +6,13 @@ Labels: **actual** = Amazon data · **estimate** = computed from internal verifi
 - Clicks: 16 (actual) · Orders: 0 (actual) · Commission: ₹0.00 (actual)
 
 ## What ₹3,00,000 takes
-Average commission per order across 60 priced products: ₹24.59 (estimate) (median ₹18.83 (estimate)).
+Average commission per order across 61 priced products: ₹24.48 (estimate) (median ₹18.01 (estimate)).
 
 | Scenario | per order | orders/day | clicks/day | visitors/day (by 2027-02-28, 91 days) | visitors/day (by 2027-02-01) |
 |---|---|---|---|---|---|
-| conservative | ₹24.59 (estimate) | 134 | 4,469 | 29,791 | 42,359 |
-| base | ₹31.97 (estimate) | 103 | 2,062 | 8,250 | 11,730 |
-| optimistic | ₹39.35 (estimate) | 84 | 1,047 | 2,992 | 4,255 |
+| conservative | ₹24.48 (estimate) | 135 | 4,488 | 29,922 | 42,546 |
+| base | ₹31.83 (estimate) | 104 | 2,072 | 8,286 | 11,782 |
+| optimistic | ₹39.17 (estimate) | 84 | 1,052 | 3,006 | 4,274 |
 
 Required commission per day: ₹3,297 (by 2027-02-28) · ₹4,688 (by 2027-02-01).
 Scenario inputs (assumptions): conservative: click→order 3%, visit→click 15%, basket ×1.0; base: click→order 5%, visit→click 25%, basket ×1.3; optimistic: click→order 8%, visit→click 35%, basket ×1.6

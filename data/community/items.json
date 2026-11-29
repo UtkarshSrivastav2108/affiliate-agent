@@ -2020,9 +2020,9 @@
   "discovered_at": "2026-11-29T12:18:09",
   "source": "web-agent",
   "product_asins": [
-   "B0CLHWY2WN",
    "B0DH2BX11X",
-   "B0CQRQK8L8"
+   "B0CQRQK8L8",
+   "B0CLHWY2WN"
   ],
   "score": 73.0,
   "score_explanation": {

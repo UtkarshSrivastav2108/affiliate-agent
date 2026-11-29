@@ -3899,9 +3899,10 @@
    }
   ],
   "channels": {
-   "telegram": "2026-11-29T01:59:57"
+   "telegram": "2026-11-29T01:59:57",
+   "site": "2026-11-29T12:41:26"
   },
-  "title": "Buy House Of Wemy Lord Hanuman Ji Idol for Car Dashboard, Hanuman Murti for Car,",
+  "title": "House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in",
   "category": "Car Dashboard Idols",
   "store": "amazon",
   "status_at": "2026-11-29T03:35:15",
@@ -3909,34 +3910,43 @@
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0CYHG36QS",
-   "name": "Buy House Of Wemy Lord Hanuman Ji Idol for Car Dashboard, Hanuman Murti for Car,",
+   "name": "House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in",
    "category": "Car Dashboard Idols",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
-   "affiliate_url": null,
-   "source_url": null,
+   "affiliate_url": "https://www.amazon.in/dp/B0CYHG36QS?tag=formlessrealm-21",
+   "source_url": "https://www.amazon.in/dp/B0CYHG36QS",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
    "price_original_source": null,
    "discount_pct": null,
-   "rating": null,
-   "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "rating": 4.6,
+   "review_count": 29,
+   "availability": true,
+   "verified_at": "2026-11-29",
    "expiry": null,
-   "campaign_ids": [],
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "evergreen-car",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
    "content_status": {
-    "telegram": "published"
+    "telegram": "published",
+    "site": "published"
    },
    "last_published_at": {
-    "telegram": "2026-11-29T01:59:57"
+    "telegram": "2026-11-29T01:59:57",
+    "site": "2026-11-29T12:41:26"
    },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 4.6,
+  "verified_at": "2026-11-29"
  },
  "B0D9WMC1Q7": {
   "key": "B0D9WMC1Q7",
@@ -12457,7 +12467,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-11-29T12:41:26"
   },
   "title": "AmazonBasics Compact Portable Room Heater Electric Convection",
   "category": "Home & Kitchen",
@@ -12490,10 +12501,12 @@
     "evergreen-kitchen"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-11-29T12:41:26"
    },
    "clicks": null,
    "orders": null,
@@ -12501,7 +12514,8 @@
    "commission_note": null
   },
   "stars": 4.1,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0DC471DN6": {
   "key": "B0DC471DN6",
@@ -12717,7 +12731,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-11-29T12:41:26"
   },
   "title": "Fully Plain Pashmina Stole Shawl Scarf for Women and Girls Grey",
   "category": "Fashion",
@@ -12744,10 +12759,12 @@
    "expiry": null,
    "campaign_ids": [],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-11-29T12:41:26"
    },
    "clicks": null,
    "orders": null,
@@ -12755,7 +12772,8 @@
    "commission_note": null
   },
   "stars": 3.9,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0CLHWY2WN": {
   "key": "B0CLHWY2WN",
@@ -12781,7 +12799,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-11-29T12:41:26"
   },
   "title": "Fabture Woolen Shawl for Women Winter Wear Warm Shawls Green",
   "category": "Fashion",
@@ -12808,10 +12827,12 @@
    "expiry": null,
    "campaign_ids": [],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-11-29T12:41:26"
    },
    "clicks": null,
    "orders": null,
@@ -12819,7 +12840,8 @@
    "commission_note": null
   },
   "stars": 4.1,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0DJD81H75": {
   "key": "B0DJD81H75",
@@ -13045,7 +13067,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-11-29T12:41:26"
   },
   "title": "999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait",
   "category": "Shiva Paintings",
@@ -13077,10 +13100,12 @@
     "maha-shivratri-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-11-29T12:41:26"
    },
    "clicks": null,
    "orders": null,
@@ -13088,7 +13113,8 @@
    "commission_note": null
   },
   "stars": 4.5,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0D5VRJWR4": {
   "key": "B0D5VRJWR4",
@@ -13677,7 +13703,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-11-29T12:41:26"
   },
   "title": "THE DECOR COMPANY Metal Analog Wall Clock Floral Design",
   "category": "Home Decor",
@@ -13710,10 +13737,12 @@
     "evergreen-home-decor"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-11-29T12:41:26"
    },
    "clicks": null,
    "orders": null,
@@ -13721,7 +13750,8 @@
    "commission_note": null
   },
   "stars": 3.9,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0BGM5VH4S": {
   "key": "B0BGM5VH4S",

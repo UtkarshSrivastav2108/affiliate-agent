@@ -8,7 +8,7 @@ Errors: 0 · Warnings: 0
 | pinterest feed | 0 |
 | telegram (generated) | 108 |
 | telegram queue | 12 |
-| content bundles | 20 |
+| content bundles | 26 |
 | regional calendar | 0 |
 | community drafts | 0 |
 | youtube metadata | 0 |

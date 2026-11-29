@@ -16,15 +16,15 @@
   }
  },
  "catalog": {
-  "eligible_products": 107,
-  "with_price_estimate": 60,
+  "eligible_products": 108,
+  "with_price_estimate": 61,
   "avg_commission_per_order": {
-   "value": 24.59,
+   "value": 24.48,
    "kind": "estimate",
    "note": "mean over products with a price estimate"
   },
   "median_commission_per_order": {
-   "value": 18.83,
+   "value": 18.01,
    "kind": "estimate"
   }
  },
@@ -54,19 +54,19 @@
      }
     },
     "commission_per_order": {
-     "value": 24.59,
+     "value": 24.48,
      "kind": "estimate"
     },
     "orders_per_day": {
-     "value": 134,
+     "value": 135,
      "kind": "estimate"
     },
     "outbound_clicks_per_day": {
-     "value": 4469,
+     "value": 4488,
      "kind": "estimate"
     },
     "visitors_per_day": {
-     "value": 29791,
+     "value": 29922,
      "kind": "estimate"
     }
    },
@@ -86,19 +86,19 @@
      }
     },
     "commission_per_order": {
-     "value": 31.97,
+     "value": 31.83,
      "kind": "estimate"
     },
     "orders_per_day": {
-     "value": 103,
+     "value": 104,
      "kind": "estimate"
     },
     "outbound_clicks_per_day": {
-     "value": 2062,
+     "value": 2072,
      "kind": "estimate"
     },
     "visitors_per_day": {
-     "value": 8250,
+     "value": 8286,
      "kind": "estimate"
     }
    },
@@ -118,7 +118,7 @@
      }
     },
     "commission_per_order": {
-     "value": 39.35,
+     "value": 39.17,
      "kind": "estimate"
     },
     "orders_per_day": {
@@ -126,11 +126,11 @@
      "kind": "estimate"
     },
     "outbound_clicks_per_day": {
-     "value": 1047,
+     "value": 1052,
      "kind": "estimate"
     },
     "visitors_per_day": {
-     "value": 2992,
+     "value": 3006,
      "kind": "estimate"
     }
    }
@@ -159,7 +159,7 @@
      }
     },
     "commission_per_order": {
-     "value": 24.59,
+     "value": 24.48,
      "kind": "estimate"
     },
     "orders_per_day": {
@@ -167,11 +167,11 @@
      "kind": "estimate"
     },
     "outbound_clicks_per_day": {
-     "value": 6354,
+     "value": 6382,
      "kind": "estimate"
     },
     "visitors_per_day": {
-     "value": 42359,
+     "value": 42546,
      "kind": "estimate"
     }
    },
@@ -191,7 +191,7 @@
      }
     },
     "commission_per_order": {
-     "value": 31.97,
+     "value": 31.83,
      "kind": "estimate"
     },
     "orders_per_day": {
@@ -199,11 +199,11 @@
      "kind": "estimate"
     },
     "outbound_clicks_per_day": {
-     "value": 2933,
+     "value": 2945,
      "kind": "estimate"
     },
     "visitors_per_day": {
-     "value": 11730,
+     "value": 11782,
      "kind": "estimate"
     }
    },
@@ -223,19 +223,19 @@
      }
     },
     "commission_per_order": {
-     "value": 39.35,
+     "value": 39.17,
      "kind": "estimate"
     },
     "orders_per_day": {
-     "value": 119,
+     "value": 120,
      "kind": "estimate"
     },
     "outbound_clicks_per_day": {
-     "value": 1489,
+     "value": 1496,
      "kind": "estimate"
     },
     "visitors_per_day": {
-     "value": 4255,
+     "value": 4274,
      "kind": "estimate"
     }
    }
@@ -7207,6 +7207,70 @@
    "reviews": {
     "value": null,
     "kind": "missing"
+   },
+   "available": {
+    "value": true,
+    "kind": "actual",
+    "note": "at verification"
+   },
+   "ordered": {
+    "value": null,
+    "kind": "missing",
+    "note": "no Associates report imported"
+   },
+   "shipped": {
+    "value": null,
+    "kind": "missing"
+   },
+   "commission": {
+    "value": null,
+    "kind": "missing"
+   },
+   "clicks": {
+    "value": null,
+    "kind": "missing",
+    "note": "Amazon reports clicks per tracking ID/day, not per product"
+   },
+   "commission_per_click": {
+    "value": null,
+    "kind": "missing",
+    "note": "needs ≥30 clicks"
+   },
+   "conversion": {
+    "value": null,
+    "kind": "missing",
+    "note": "needs ≥3 orders"
+   }
+  },
+  {
+   "key": "B0CYHG36QS",
+   "title": "House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in",
+   "category": "Car Dashboard Idols",
+   "fee_category": "Home",
+   "fee_confidence": "uncertain",
+   "price_inr": {
+    "value": 499,
+    "kind": "estimate",
+    "note": "selling price seen during verification; internal, not published"
+   },
+   "rate_pct": {
+    "value": 3.61,
+    "kind": "estimate",
+    "note": "Home (uncertain). listed as showpieces (Home); could be Automotive 3.78%"
+   },
+   "est_commission_per_order": {
+    "value": 18.01,
+    "kind": "estimate",
+    "note": "price x rate for this item alone; Amazon pays on the whole basket"
+   },
+   "rating": {
+    "value": 4.6,
+    "kind": "actual",
+    "note": "seen on the store at verification"
+   },
+   "reviews": {
+    "value": 29,
+    "kind": "actual"
    },
    "available": {
     "value": true,
