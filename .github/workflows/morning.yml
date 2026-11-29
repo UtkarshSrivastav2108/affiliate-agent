@@ -27,11 +27,12 @@ jobs:
       claude: true
       run: |
         need essential || exit 0
-        python3 scripts/daily_run.py --only catalog,merge,verify,pool,coupons || echo "warn: discovery had errors"
-        python3 scripts/daily_run.py --only content,revenue_prep,growth_content,build,deploy,growth_publish,newsletter_push,community,telegram_growth,seo_report,revenue_report
+        python3 scripts/daily_run.py --only catalog,merge,wishlink,verify,pool,coupons || echo "warn: discovery had errors"
+        python3 scripts/daily_run.py --only content,revenue_prep,growth_content,images,build,deploy,growth_publish,newsletter_push,community,telegram_growth,seo_report,revenue_report
         python3 scripts/feed_check.py || echo "warn: feed check failed"
-        # Static Shorts are PAUSED (data/automation.json "shorts_paused"; SHORTS_PAUSED=0 resumes): the script exits without rendering/uploading.
-        if [ "${{ inputs.shorts != false }}" = "true" ] && need optional; then python3 scripts/auto_video_shorts.py --mode branded --limit 1 --upload || echo "warn: short failed"; fi
+        # Hindi-first product-visual video (real product visual + Hindi voice + disclosure; cap data/automation.json video_pipeline.daily_cap = 1/day).
+        # Old static-card Shorts stay PAUSED (shorts_paused). Uploads still need YOUTUBE_UPLOAD=1; Instagram = package until Meta is connected.
+        if [ "${{ inputs.shorts != false }}" = "true" ] && need optional; then timeout 900 python3 scripts/video_pipeline.py run || echo "warn: video pipeline failed"; fi
         # slow AI trend discovery last (feeds tomorrow's merge); skips itself without CLAUDE_CODE_OAUTH_TOKEN
         if need optional; then timeout 900 python3 scripts/daily_run.py --only trending || echo "warn: trending stopped"; fi
     secrets: inherit

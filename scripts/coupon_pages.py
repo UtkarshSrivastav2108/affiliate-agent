@@ -4,7 +4,7 @@
   /coupons.html                  always written; noindex + not in the sitemap while no coupon is live (honest empty state)
   /coupons/<category>.html       written when >=1 live coupon; indexable (sitemap) only with >=2 (never thin pages)
   /coupons/<brand-slug>.html     same thresholds
-Get deal -> /go/<coupon-id> (302 rules from coupons_lib.redirect_rules; no user-supplied destinations).
+डील देखें (deal button) -> /go/<coupon-id> (302 rules from coupons_lib.redirect_rules; no user-supplied destinations).
 Events (coupon_view/copy/reveal/get_deal/expired_report) are sent by /assets/coupons.js through the consent-gated gtag.
 """
 import datetime as dt
@@ -68,7 +68,7 @@ def card(c, brand, today):
   {f'<p class="cpn__desc">{e(c["description"])}</p>' if c.get("description") else ''}
   {f'<ul class="cpn__meta">{"".join(f"<li>{e(m)}</li>" for m in meta)}</ul>' if meta else ''}
   {code_html}
-  <div class="cpn__actions"><a class="gs-btn gs-btn--primary" href="/go/{e(c['id'])}" rel="sponsored nofollow noopener" target="_blank" data-go>Get deal</a>
+  <div class="cpn__actions"><a class="gs-btn gs-btn--primary" href="/go/{e(c['id'])}" rel="sponsored nofollow noopener" target="_blank" data-go lang="hi">डील देखें</a>
   <button type="button" class="cpn__report" data-report>Code didn't work?</button></div>
   <p class="cpn__msg" role="status" aria-live="polite"></p>{terms}
 </article>"""
@@ -109,7 +109,7 @@ def page_html(*, path, title, desc, h1, lede, crumbs, coupons, brands, nav, toda
 # Existing buying guides by coupon category (internal links from coupon pages; only linked if the file exists).
 GUIDES = {"electronics": [("Budget earbuds, smartwatches & power banks", "guides/budget-earbuds-smartwatches-power-banks.html")],
           "home-kitchen": [("Kitchen essentials for a new home", "guides/kitchen-essentials-for-new-homes.html")]}
-HOW_TO = ("<ol><li>Click <b>Get deal</b>: the brand's site opens through our affiliate link.</li>"
+HOW_TO = ("<ol><li>Click <b>डील देखें</b>: the brand's site opens through our affiliate link.</li>"
           "<li>Add the products you want to your cart.</li>"
           "<li>If the offer has a code, use <b>Copy code</b> here and paste it in the coupon / promo code box at checkout.</li>"
           "<li>Check the discount is applied before you pay. Offers without a code apply on the brand's site.</li></ol>")

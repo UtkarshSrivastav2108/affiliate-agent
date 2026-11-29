@@ -20,8 +20,10 @@ import gs_common as gs  # noqa: E402
 
 API = "https://analyticsdata.googleapis.com/v1beta/properties/{pid}:runReport"
 SCOPE = "https://www.googleapis.com/auth/analytics.readonly"
-OUR_EVENTS = ("affiliate_outbound_clicked", "coupon_get_deal", "coupon_copy", "product_card_clicked",
-              "ig_landing_view", "ig_category_click")
+# GA4 names since 29 Nov 2026 (track.js maps the site's events) + the earlier names, so old data still counts.
+OUTBOUND_EVENTS = ("affiliate_click", "affiliate_outbound_clicked")
+OUR_EVENTS = OUTBOUND_EVENTS + ("coupon_get_deal", "coupon_copy", "product_card_clicked", "select_item", "view_item",
+                                "view_category", "view_deal", "search", "ig_landing_view", "ig_category_click")
 CHANNELS = ("Google organic", "Instagram", "Telegram", "Pinterest", "YouTube", "Reddit", "Quora", "Direct", "Other referral", "Other")
 
 
@@ -112,7 +114,7 @@ def week_data(start, end, http=gs.http_json, env=gs.env):
     page_ev = {}
     for r in events:
         c = channel_of(r["sessionSource"], r["sessionMedium"])
-        if r["eventName"] == "affiliate_outbound_clicked":
+        if r["eventName"] in OUTBOUND_EVENTS:
             by_ch[c]["outbound"] += r["eventCount"]
         if r["eventName"] == "coupon_get_deal":
             by_ch[c]["deal_clicks"] += r["eventCount"]

@@ -99,6 +99,11 @@ def build(today=TODAY):
           "- Loading proposed launchd jobs (docs/schedule-proposal.md)",
           "- Deleting Telegram posts of products that fail verification",
           "- Connecting the RSS feed / Instagram auto-publish in Pinterest", ""]
+    try:  # Hindi video summary for the owner (scripts/video_pipeline.py)
+        import video_pipeline
+        L += video_pipeline.summary_lines_hi(dt.date.fromisoformat(today))
+    except Exception as ex:  # noqa: BLE001
+        L += ["## वीडियो रिपोर्ट", "", f"- उपलब्ध नहीं: {str(ex)[:120]}", ""]
     try:  # festival & sale intelligence + campaigns (scripts/campaigns.py)
         import campaigns as campaign_engine
         L += campaign_engine.report_lines(dt.date.fromisoformat(today))

@@ -57,6 +57,7 @@ How it works (Google Consent Mode v2, basic mode — India DPDP notice + consent
 4. `check_site.py` fails the build if a Google tag appears without an ID, if consent defaults are missing/late, or if a
    Google script is loaded directly in `<head>`.
 
-Owner setup in GA4 (one-time): Admin → Events → mark **affiliate_outbound_clicked** as a key event. Optionally register
+GA4 receives standard names (track.js GA_NAME map): affiliate_click, view_item, select_item, search, view_category;
+coupons.js sends view_deal. Owner setup in GA4 (one-time): Admin → Events → mark **affiliate_click** as a key event. Optionally register
 custom dimensions for `store`, `category`, `placement`, `source`. In GTM: don't add another GA4 tag for G-W5QDSLC8MR
 while `GA4_VIA=gtm` already loads the stream's Google tag.

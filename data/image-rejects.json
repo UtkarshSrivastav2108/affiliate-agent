@@ -1,0 +1,131 @@
+{
+ "_about": "Openverse photos rejected in the 29 Nov 2026 visual audit (wrong design, other brand, product not shown). image_library never uses them.",
+ "rejected": {
+  "5c76be34-be92-409f-8c66-e84df397aed6": {
+   "reason": "design mismatch: propeller keychain for a Mahadev keychain",
+   "rejected_for": "B0D1R4P5JH",
+   "title": "3D-printed Propeller Keychain",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "629503f4-6863-4221-a6f2-31358a117791": {
+   "reason": "design mismatch: Eiffel-tower keychain for a Shiva Trishul keychain",
+   "rejected_for": "B09WK9BG2J",
+   "title": "keychain",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "6e826f23-d2a7-475b-b7b9-f410bd294e0e": {
+   "reason": "another brand visible (Pebble)",
+   "rejected_for": "B0BVR7PGQ7",
+   "title": "Pebble-Steel-Smartwatch",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "03dd7393-dfec-46ef-b7b9-79a3f2977839": {
+   "reason": "product not prominent (desk scene, keyboard barely visible)",
+   "rejected_for": "B087FXHB6J",
+   "title": "30' and wireless keyboard + mouse",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "a515db48-6241-41ac-afd4-8099b584f538": {
+   "reason": "wrong connector (USB-A) for a Type-C to C cable",
+   "rejected_for": "B0FMRKSLJY",
+   "title": "USB Cable",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "fe994b44-2d5a-48b7-aa94-15241251c11d": {
+   "reason": "product not visible (portrait of a person)",
+   "rejected_for": "B0123G8CZ8",
+   "title": "New hair-dryer, old tricks",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "666395ac-6905-4e5b-aaee-157860cf6049": {
+   "reason": "different product (salon hood dryer)",
+   "rejected_for": "B0B93PRF8G",
+   "title": "Jeri under the hair dryer",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "745800ab-1b8e-4c9b-9030-3eae31bea37a": {
+   "reason": "another brand visible (Unix box)",
+   "rejected_for": "B08BXGNK36",
+   "title": "Unix Hair Dryer",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "5e468226-de06-4b02-9d2e-2d4c1f01174b": {
+   "reason": "not a moon lamp (plant silhouette)",
+   "rejected_for": "B0G5FQJDP2",
+   "title": "Moon Lamp",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "f9310183-5678-479b-8714-256587cf6120": {
+   "reason": "not a moon lamp (city at night)",
+   "rejected_for": "B09NRBHC8C",
+   "title": "Night Photography Nightwalk Cityscapes City Lights Moon Lamps Urban Night Passage Buildings",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "9002af11-ed1a-4310-a05f-60451f5941bb": {
+   "reason": "design mismatch: rows of church tealights for a lotus diya stand",
+   "rejected_for": "B0FWKK76M1",
+   "title": "Lighted tealight candle holders",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "7e2f26fe-3fcc-4141-8c67-f78299b2238b": {
+   "reason": "another brand visible (Westclox dial)",
+   "rejected_for": "B0CWLPD8VP",
+   "title": "Westclox Chrome Wall Clock",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "40338e4e-f812-47ca-a512-5f50bd55c1b1": {
+   "reason": "product not visible (person making incense)",
+   "rejected_for": "B0CP9VC4TY",
+   "title": "Monk Making Incense Sticks",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "78116d67-a00a-4cae-a060-3cf3b0864b59": {
+   "reason": "not a product (grunge frame texture)",
+   "rejected_for": "B0F7LLN5KL",
+   "title": "photo frame",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "eaef97ef-36d0-47bc-b0c0-eefdb84db052": {
+   "reason": "design mismatch: cat memorial figurine for a couple-on-scooter figurine",
+   "rejected_for": "B0965L8WVH",
+   "title": "A decorative figurine of a sleeping cat, crafted from a light-colored material. The cat is nestled against a set of angelic wings that envelop it protectively.",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "388e5e92-9099-4aeb-a104-4b817dcbdbf4": {
+   "reason": "product not prominent (flower shop with a person)",
+   "rejected_for": "B0BT25NYVR",
+   "title": "Artificial flower shop",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "c000f541-87d4-4988-94d2-f154789876fb": {
+   "reason": "material mismatch: white lace for jute cushion covers",
+   "rejected_for": "B07QX71HS8",
+   "title": "lace cushion cover",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "b29013bd-341d-4a37-b61a-f015e9cf149d": {
+   "reason": "material mismatch: white lace for jute cushion covers",
+   "rejected_for": "B07QLF1C82",
+   "title": "lace cushion cover",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "017cc74a-13cd-428e-998d-109b711a9b58": {
+   "reason": "material mismatch: white lace for jute cushion covers",
+   "rejected_for": "B08Y6YKXM2",
+   "title": "lace cushion cover",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "e9b56c23-f422-401d-992d-9edd886c2d8d": {
+   "reason": "material mismatch: white lace for printed jute covers",
+   "rejected_for": "B09175YYK1",
+   "title": "lace cushion cover",
+   "at": "2026-11-29T12:48:54+00:00"
+  },
+  "459de380-3ebc-4bd3-9769-3a62f7d470e7": {
+   "reason": "design mismatch: Christmas runner for a cotton runner",
+   "rejected_for": "B09961Q2KF",
+   "title": "Christmas Table Runners",
+   "at": "2026-11-29T12:48:54+00:00"
+  }
+ }
+}

@@ -89,6 +89,84 @@ CATEGORY_GUIDES = {
     "electronics.html": [("/guides/budget-earbuds-smartwatches-power-banks.html", "Budget earbuds, smartwatches and power banks")],
 }
 ALWAYS_GUIDES = [("/fake-discount-guide.html", "How to spot a fake discount")]
+CAR_GUIDE = ("/guides/car-dashboard-idols.html", "Car dashboard idols: how to choose and fix one")
+CATEGORY_GUIDES["car.html"] = [CAR_GUIDE]
+CATEGORY_GUIDES["devotional.html"] = CATEGORY_GUIDES["devotional.html"] + [CAR_GUIDE]
+# Questions shoppers ask before buying in each category. General, verifiable buying guidance only: no product claims,
+# prices, ratings or medical/legal advice. Rendered visibly on the category page + FAQPage JSON-LD (same text).
+CATEGORY_FAQ = {
+    "devotional.html": [
+        ("How do I pick the right size of painting for my wall?",
+         "A painting usually looks balanced when it covers about half to two-thirds of the width of the furniture below it. Measure the wall first and compare it with the dimensions on the store page."),
+        ("Resin, brass or metal idol: what is the difference?",
+         "Resin (polyresin) idols are light and show fine detail but can chip if dropped. Brass and other metal idols are heavier and last longer; brass slowly darkens unless it is cleaned. The material is listed on the store page."),
+        ("Are these good as gifts?",
+         "Paintings, idols and spiritual keychains are common griha pravesh, Diwali and return gifts. If you need it by a certain day, check the delivery date on the store page before ordering."),
+    ],
+    "home-decor.html": [
+        ("Will I need to drill the wall?",
+         "Heavier frames, shelves and clocks usually need a screw or wall plug. Light pieces can often hang on adhesive hooks; check the weight on the store page against the hook's rated load."),
+        ("How do I choose a size that suits the room?",
+         "Measure the space and mark it with paper or tape before buying. Pieces that look large in photos are often smaller in a real room, so go by the dimensions, not the picture."),
+        ("What if it arrives damaged?",
+         "The store handles returns and replacements. Photograph the box and the item when you open it, and check the return window on the order page."),
+    ],
+    "home-kitchen.html": [
+        ("How much wattage does a mixer grinder need?",
+         "Higher wattage helps with hard jobs such as dry masalas and idli batter. For light daily chutneys a lower-wattage model is enough. Also compare the number of jars and the warranty on the store page."),
+        ("Steel, glass or plastic: which is better for food?",
+         "Stainless steel and glass do not hold smells or stains and suit hot food. Food-grade plastic is lighter and cheaper. Check that anything touching hot food says it is heat-safe."),
+        ("Do I need to register the warranty?",
+         "Some brands ask you to register the product or keep the invoice. Download the invoice from your order page and keep it with the warranty card."),
+    ],
+    "electronics.html": [
+        ("Why does a power bank charge my phone fewer times than its mAh suggests?",
+         "The rated mAh is the battery cell capacity. Some energy is lost converting it to your phone's charging voltage, so real-world output is lower than the number on the box."),
+        ("What does an IP rating on a smartwatch or earbuds mean?",
+         "An IP rating describes protection against dust and water. IP67 or IP68 generally means splash and short immersion resistance, not swimming or showering, unless the brand says so."),
+        ("What should I check before buying a budget gadget?",
+         "Check the charging port (USB-C is now common), the warranty period and how claims are handled, and the return policy on the store page."),
+    ],
+    "grooming.html": [
+        ("Corded or cordless trimmer?",
+         "Cordless trimmers are easier to handle and travel with; corded ones never run out mid-trim. Many trimmers work both ways. Compare the stated runtime and charging time."),
+        ("What wattage hair dryer is right for home use?",
+         "Around 1000 to 1200 W is common for home use and is enough for most hair. Look for more than one heat setting and a cool setting, which is gentler on hair."),
+        ("Any safety tips?",
+         "Keep hair dryers and corded trimmers away from water, unplug them after use and let them cool before storing. Follow the cleaning instructions in the manual."),
+    ],
+    "car.html": [
+        ("Where should I place a dashboard idol?",
+         "Keep it low on the dashboard where it does not block your view of the road, and never on or near the airbag cover, because an airbag can throw objects when it opens."),
+        ("Will the adhesive hold in summer?",
+         "Strong heat in a parked car can soften adhesive tape. Clean the spot first, press the base firmly and let it set before driving, and check it now and then in summer."),
+        ("Acrylic or metal idol for the car?",
+         "Acrylic is light, so it puts less load on the adhesive. Metal and plated idols look richer but are heavier; check the weight and base size on the store page."),
+    ],
+    "fashion.html": [
+        ("Is a pashmina-style stole real pashmina?",
+         "Genuine Pashmina comes from Kashmir and carries a GI tag. Many affordable stoles are pashmina-style blends of wool, viscose or acrylic. The material is listed on the store page."),
+        ("How should I wash a woollen shawl?",
+         "Follow the care label. Most woollen shawls need a gentle hand wash in cold water or dry cleaning, and should dry flat in the shade."),
+        ("How do I get the right size?",
+         "Check the size chart on the store page, and the return or exchange policy in case it does not fit."),
+    ],
+}
+
+
+def faq_block(faqs, heading="Before you buy: common questions"):
+    """(visible HTML, FAQPage JSON-LD) with identical text, or ("", None)."""
+    if not faqs:
+        return "", None
+    items = "".join(f'<details class="gs-faq__item"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faqs)
+    vis = f'<section class="gs-faq" aria-labelledby="faq-h"><h2 id="faq-h" class="gs-display">{e(heading)}</h2>{items}</section>'
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
+    return vis, ld
+
+
+def category_faq(fname):
+    return faq_block(CATEGORY_FAQ.get(fname))
 
 
 def category_extra(fname):
@@ -161,6 +239,14 @@ def image_for(p):
 def store_label(p):
     s = p.get("store", "amazon")
     return p.get("store_name") or STORE_LABEL.get(s) or s.title()
+
+
+BUY_AMAZON, BUY_OTHER, BUY_DEAL = "Amazon पर देखें", "उत्पाद देखें", "डील देखें"
+
+
+def buy_label(p):
+    """Owner rule (29 Nov 2026): Hindi buttons. Amazon products -> "Amazon पर देखें", other stores -> "उत्पाद देखें"."""
+    return BUY_AMAZON if store_label(p) == "Amazon" else BUY_OTHER
 
 
 _BRANDS = None
@@ -245,13 +331,13 @@ def card(p, tag, placement=""):
     price = (f'<p class="pcard__price">₹{vp[0]:,}<small>verified {vp[2]:%-d %b, %H:%M}</small></p>' if vp else "")
     return f"""
       <article class="pcard" id="{e(k)}" data-key="{e(k)}" data-title="{e(p['title'])}" data-brand="{e(brand)}" data-category="{e(p['category'])}" data-type="{e(typ)}" data-store="{e(store_label(p))}" data-rank="{RANK.get(k, 999)}" data-added="{ADDED.get(k, '')}"{price_attr}{f' data-placement="{e(placement)}"' if placement else ''}>
-        <div class="pcard__media">{pi.media_html(img, p['title'])}</div>{badge(p)}
+        <div class="pcard__media">{pi.media_html(img, p['title'], note=pi.store_note(store_label(p)))}</div>{badge(p)}
         <button class="pcard__save" type="button" data-save="{e(k)}" aria-pressed="false" aria-label="Save {e(p['title'])}">{L.I['heart']}</button>
         <div class="pcard__body">
           <div class="pcard__meta">{meta}</div>
           <h3 class="pcard__title"><a href="{ppath(k)}">{e(p['title'])}</a></h3>
           <p class="pcard__blurb">{e(p.get('blurb', ''))}</p>{price}
-          <div class="pcard__foot"><a class="gs-btn gs-btn--primary pcard__buy" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener"><span>Check price<span class="on-store"> on {e(store_label(p))}</span></span></a>
+          <div class="pcard__foot"><a class="gs-btn gs-btn--primary pcard__buy" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener"><span lang="hi">{e(buy_label(p))}</span></a>
             <p class="pcard__fine">Sold by the store · affiliate link</p></div>
         </div>
       </article>"""
@@ -332,14 +418,15 @@ def related_cats(current):
 
 
 def listing_page(items, tag, *, path, title, desc, h1, lede, crumb, nav, active=None, robots=None, kicker="Shop",
-                 placement="listing", related=True, extra=""):
+                 placement="listing", related=True, extra="", faq_html="", faq_ld=None, body_attrs=""):
     items = [p for p in items if image_for(p)]
     crumbs = [("Home", "/"), (crumb, None)]
     body = f"""<div class="gs-container">
   {L.crumbs(crumbs)}
   <div class="gs-pagehead"><p class="gs-kicker">{e(kicker)}</p><h1 class="gs-display">{h1}</h1><p>{e(lede)}</p>{extra}</div>
   {listing(items, tag, placement)}
-  <p class="gs-note">Prices and availability are shown on the store page and change often. Tap “Check price” to see today’s price. We are not the seller.</p>
+  <p class="gs-note">Prices and availability are shown on the store page and change often. Tap “Amazon पर देखें” / “उत्पाद देखें” to see today’s price. We are not the seller.</p>
+  {faq_html}
 </div>
 {related_cats(path.lstrip('/')) if related else ''}"""
     lds = [L.crumbs_ld(crumbs, path),
@@ -350,7 +437,10 @@ def listing_page(items, tag, *, path, title, desc, h1, lede, crumb, nav, active=
                     "numberOfItems": len(items),
                     "itemListElement": [{"@type": "ListItem", "position": i, "url": L.SITE_URL + ppath(pkey(p)), "name": p["title"]}
                                         for i, p in enumerate(items, 1)]})
-    return L.page(title=title, desc=desc, path=path, body=body, nav=nav, active=active or path, robots=robots, lds=lds)
+    if faq_ld:
+        lds.append(faq_ld)
+    return L.page(title=title, desc=desc, path=path, body=body, nav=nav, active=active or path, robots=robots, lds=lds,
+                  body_attrs=body_attrs)
 
 
 def render(products, tag, title, desc, h1, lede):
@@ -368,13 +458,14 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
     if lead:
         img = image_for(lead)
         ed = EDITORIAL.get(lead.get("asin"), {})
-        lead_html = f"""<article class="feature__lead" data-key="{e(pkey(lead))}" data-placement="home-feature">
-          <a href="{ppath(pkey(lead))}" tabindex="-1" aria-hidden="true">{pi.media_html(img, lead['title'], eager=True)}</a>{badge(lead)}
+        lead_cls = " feature__lead--noimg" if img.get("kind") == "tile" else ""
+        lead_html = f"""<article class="feature__lead{lead_cls}" data-key="{e(pkey(lead))}" data-placement="home-feature">
+          <a href="{ppath(pkey(lead))}" tabindex="-1" aria-hidden="true">{pi.media_html(img, lead['title'], eager=True, note=pi.store_note(store_label(lead)))}</a>{badge(lead)}
           <div class="feature__body">
             <p class="gs-kicker">Editor’s pick · {e(type_label(lead))}</p>
             <h3><a href="{ppath(pkey(lead))}">{e(lead['title'])}</a></h3>
             <p>{e(lead.get('blurb', ''))}{(' ' + e(ed['best_for']) + '.') if ed.get('best_for') else ''}</p>
-            <div class="pd__row"><a class="gs-btn gs-btn--primary" href="{e(affiliate_url(lead, tag))}" target="_blank" rel="sponsored nofollow noopener">Check price on {e(store_label(lead))}</a>
+            <div class="pd__row"><a class="gs-btn gs-btn--primary" href="{e(affiliate_url(lead, tag))}" target="_blank" rel="sponsored nofollow noopener" lang="hi">{e(buy_label(lead))}</a>
               <a class="gs-btn gs-btn--outline" href="{ppath(pkey(lead))}">Details</a></div>
             <p class="pd__fine">Sold by the merchant · we may earn a commission</p>
           </div></article>"""
@@ -490,6 +581,34 @@ def cat_page_of(p):
     return "picks.html", "All picks"
 
 
+def credit_html(img):
+    """CC attribution under a representative photo (TASL: title, author, source, licence), with the 'not exact' note."""
+    if (img or {}).get("kind") != "representative":
+        return ""
+    url = img.get("credit_url") or ""
+    src = f' <a href="{e(url)}" rel="nofollow noopener" target="_blank">Source</a>' if url.startswith("https://") else ""
+    return (f'<p class="pd__credit">Similar item shown, not the exact product. {e(img.get("attribution", ""))}{src} · '
+            f'<a href="/image-credits.html">Image credits</a></p>')
+
+
+def image_credits_page(products, nav):
+    """/image-credits.html: every licensed representative photo with its attribution (noindex, not in the sitemap)."""
+    rows = []
+    for p in products:
+        img = image_for(p)
+        if (img or {}).get("kind") == "representative":
+            url = img.get("credit_url") or ""
+            rows.append(f'<li><a href="{ppath(pkey(p))}">{e(p["title"][:80])}</a>: {e(img.get("attribution", ""))}'
+                        + (f' <a href="{e(url)}" rel="nofollow noopener">Source</a>' if url.startswith("https://") else "") + "</li>")
+    inner = ("<p>Some product cards show a <strong>similar item</strong> photo when we don't have a photo of the exact "
+             "product. These photos are openly licensed (CC0, Public Domain or CC BY) and found through Openverse; they are "
+             "resized, and always labelled “Similar item”. The exact product photos are on the store page.</p>"
+             + (f"<ul>{''.join(rows)}</ul>" if rows else "<p>No similar-item photos are in use right now.</p>"))
+    return prose_page("/image-credits.html", f"Image credits | {L.NAME}",
+                      "Credits and licences for the openly licensed similar-item photos shown on Going Social Deals.",
+                      "Image credits", "Credits", inner, nav, robots="noindex, follow")
+
+
 def detail_page(p, tag, related, nav):
     import product_images as pi
     k, img, brand, typ = pkey(p), image_for(p), brand_of(p), type_label(p)
@@ -514,13 +633,13 @@ def detail_page(p, tag, related, nav):
     body = f"""<div class="gs-container">
   {L.crumbs(crumbs)}
   <div class="pd" data-key="{e(k)}">
-    <div class="pd__media">{pi.media_html(img, p['title'], eager=True)}</div>
+    <div class="pd__media">{pi.media_html(img, p['title'], eager=True, note=pi.store_note(store_label(p)))}{credit_html(img)}</div>
     <div class="pd__info">
       <div class="pd__meta">{f'<span class="pd__tag">{e(brand)}</span>' if brand else ''}<span class="pd__tag">{e(typ)}</span><a class="pd__tag" href="/{e(cf)}">{e(p['category'])}</a></div>
       <h1>{e(p['title'])}</h1>
       <p class="pd__lede">{e(p.get('blurb', ''))}</p>{price}
       <div class="pd__box pd__cta">
-        <a class="gs-btn gs-btn--primary gs-btn--block" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener">Check price on {e(store_label(p))}</a>
+        <a class="gs-btn gs-btn--primary gs-btn--block" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener" lang="hi">{e(buy_label(p))}</a>
         <p class="pd__fine">Sold and shipped by the merchant on {e(store_label(p))}, which shows today’s price and delivery. We may earn a commission; it doesn’t change your price. <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
         <div class="pd__row"><button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-save="{e(k)}" aria-pressed="false">{L.I['heart']}Save</button>
           <button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-share="{L.SITE_URL}{ppath(k)}" data-title="{e(p['title'])}">{L.I['share']}Share</button></div>
@@ -528,7 +647,7 @@ def detail_page(p, tag, related, nav):
       <div class="pd__box"><h2>Why it’s on our list</h2>{why}</div>
       {f'<div class="pd__box"><h2>May suit</h2><p>{e(ed["best_for"])}.</p></div>' if ed.get('best_for') else ''}
       <div class="pd__box"><h2>Details</h2><dl class="pd__facts">{''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a, b in facts)}</dl>
-        <p class="pd__fine" style="margin-top:12px">Specifications, photos and reviews are on the store page. Our image is an illustration of the product type.</p></div>
+        <p class="pd__fine" style="margin-top:12px">Specifications, photos and reviews are on the store page.</p></div>
     </div>
   </div>
 </div>
@@ -547,6 +666,95 @@ def detail_page(p, tag, related, nav):
                   robots=None if INDEX_PRODUCT_PAGES else "noindex, follow", og_image=OG.get(k) or abs_img, og_type="product",
                   lds=[L.crumbs_ld(crumbs, ppath(k))],
                   body_attrs=f' data-product="{e(k)}" data-category="{e(p["category"])}"')
+
+
+# ------------------------------------------------------------------ guides built from the live catalogue
+# Car dashboard idols: the "Best for / Why" lines below use only facts in each product's own title/blurb (size,
+# material, deity) plus general fitting and safety advice. A product that leaves the catalogue drops out by itself;
+# with fewer than 3 listed idols the guide is not written (and is removed if it existed).
+CAR_GUIDE_PICKS = [
+    ("B0C5MT21KB", "Neodrift Ganesh idol, 24kt gold & 999 silver plated", "A new car, or a gift for one",
+     "Plated in gold and silver as listed by the brand. Ganesha is traditionally worshipped at new beginnings, which is why many families place one in a new car."),
+    ("B07XJYFM5V", "Gold-plated apple-shaped Ganesha idol", "A rounded Ganesha that is easy to dust",
+     "A compact, gold-plated Ganesha with a rounded shape and no thin parts that snap off. Check the height on the store page."),
+    ("B084FFQK38", "U&U Lord Shiva idol, double-sided acrylic (about 3 in)", "Seeing Mahadev from both front seats",
+     "Double-sided acrylic, about 3 inches tall as listed. Acrylic is light, so it puts less load on the adhesive."),
+    ("B0D9KB25P5", "Shiva The Protector Mahadev statue, 12.7 cm", "A wide dashboard, or a desk later",
+     "12.7 cm (about 5 inches) as listed, so it suits a wide dashboard. It also works as a home or office showpiece."),
+    ("B0CFDWCYLQ", "Panchmukhi Hanuman idol for dashboard, home or office", "Devotees of the Panchmukhi form",
+     "The five-faced Panchmukhi Hanuman, listed for car dashboard, home or office."),
+    ("B0F2SJKH5J", "Hanuman Ji & Ganesha idol for car dashboard", "Families who pray to both",
+     "Hanuman Ji and Ganesha in one showpiece, so the dashboard holds one piece instead of two."),
+    ("B0CYHG36QS", "House of Wemy Hanuman Ji idol, 2.75 in", "Small dashboards",
+     "About 2.75 inches tall and gold plated as listed; small enough for a narrow dashboard or a desk."),
+]
+CAR_GUIDE_FAQ = [
+    ("Where should I place a dashboard idol?",
+     "Keep it low on the dashboard where it does not block your view of the road, and never on or near the airbag cover, because an airbag can throw objects when it opens."),
+    ("How do I fix an idol so it does not fall?",
+     "Most dashboard idols come with double-sided adhesive tape. Wipe the spot clean and dry, press the base firmly for about 30 seconds, and give the tape a few hours to set before driving."),
+    ("Will the adhesive damage my dashboard?",
+     "Tape usually peels off a hard plastic dashboard. Remove it slowly; warming it with a hair dryer on a low setting softens the glue. Textured or soft-touch dashboards can mark, so test a hidden spot first."),
+    ("How do I clean a gold- or silver-plated idol?",
+     "Wipe it with a soft dry cloth. Avoid metal polish, scrubbing and chemical cleaners, which can wear through thin plating."),
+]
+
+
+def car_guide(products, tag, nav, site=None):
+    """Write guides/car-dashboard-idols.html from the listed idols. Returns the page path or None."""
+    site = site or SITE
+    target = site / "guides" / "car-dashboard-idols.html"
+    by_asin = {pkey(x): x for x in products if x.get("category") == "Car Dashboard Idols"}
+    picks = [(by_asin[a], name, best, why) for a, name, best, why in CAR_GUIDE_PICKS if a in by_asin]
+    if len(picks) < 3:
+        if target.exists():
+            target.unlink()
+        return None
+    path = "/guides/car-dashboard-idols.html"
+    title = f"Car dashboard idols: choose & fix one | {L.NAME}"
+    desc = ("Ganesha, Hanuman or Shiva dashboard idol? How to pick the size and material, where to place it safely "
+            "away from the airbag, and how to fix it so it stays put.")
+    crumbs = [("Home", "/"), ("Guides", "/guides.html"), ("Car dashboard idols", None)]
+    rows = "".join(f'<tr><th scope="row"><a href="#p-{e(pkey(x))}">{e(n)}</a></th><td data-label="Best for">{e(b)}</td>'
+                   f'<td data-label="Why it\'s on the list">{e(w)}</td></tr>' for x, n, b, w in picks)
+    cards = "".join(f'<div id="p-{e(pkey(x))}">{card(x, tag, "guide-car-idols")}</div>' for x, *_ in picks)
+    fq_html, fq_ld = faq_block(CAR_GUIDE_FAQ, "Frequently asked questions")
+    body = f"""<div class="gs-container">{L.crumbs(crumbs)}
+  <div class="gs-pagehead"><p class="gs-kicker">Guide</p><h1 class="gs-display">Car dashboard idols: how to choose and fix one</h1>
+    <p>A small idol on the dashboard is one of the first things many families add to a new car. The right one depends less on the design and more on your dashboard: how much flat space it has, where the airbag is, and how hot the car gets when parked.</p>
+    <p class="gs-pagehead__tip">Contains affiliate links. Prices change daily, so we link to the store for today's price.</p></div>
+  <div class="gs-prose" style="max-width:none">
+  <h2 id="quick-answer">Quick answer</h2>
+  <div class="gs-table-wrap"><table class="gs-table qa-table"><caption>Our shortlist, from the idols we currently list</caption>
+    <thead><tr><th scope="col">Idol</th><th scope="col">Best for</th><th scope="col">Why it's on the list</th></tr></thead>
+    <tbody>{rows}</tbody></table></div>
+  <h2>How to choose</h2>
+  <ul>
+    <li><strong>Measure the flat space.</strong> Dashboard idols in our list run from about 2.75 inches (7 cm) to 12.7 cm. Anything that rises into your view of the road is too tall; the store page lists the exact size.</li>
+    <li><strong>Pick the place before the idol.</strong> The centre of the dashboard or the passenger side, kept low, works in most cars. Never put it on the airbag cover (often marked SRS or AIRBAG).</li>
+    <li><strong>Material decides the weight.</strong> Acrylic is light and does not rust. Metal and gold- or silver-plated idols look richer but are heavier, so they need a bigger base and stronger tape. Resin shows fine detail but can chip.</li>
+    <li><strong>Choose the form you pray to.</strong> Ganesha is traditionally worshipped at new beginnings, Hanuman for strength and protection, and Shiva by Mahadev devotees. Combined idols save space if your family prays to more than one.</li>
+  </ul>
+  <h2>How to fix it so it stays put</h2>
+  <ol>
+    <li>Wipe the spot with a dry cloth so it is free of dust and polish.</li>
+    <li>Peel the tape backing and press the base down firmly for about 30 seconds.</li>
+    <li>Give the tape a few hours to set before driving. Strong summer heat can soften adhesive, so check it now and then.</li>
+  </ol>
+  </div>
+  <h2 class="gs-display" style="margin-top:32px">The idols on our shortlist</h2>
+  <div class="pgrid">{cards}</div>
+  {fq_html}
+  <p class="gs-note">Sizes and materials are as listed by the sellers on Amazon India. Prices and availability change often; check the store page before buying. We are not the seller.</p>
+</div>"""
+    org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/"}
+    article = {"@context": "https://schema.org", "@type": "Article", "headline": "Car dashboard idols: how to choose and fix one",
+               "description": desc, "author": org, "publisher": org, "mainEntityOfPage": L.SITE_URL + path,
+               "datePublished": "2026-11-29", "dateModified": dt.date.today().isoformat(), "inLanguage": "en-IN"}
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(L.page(title=title, desc=desc, path=path, body=body, nav=nav, active="/guides.html", og_type="article",
+                             lds=[L.crumbs_ld(crumbs, path), article, fq_ld]))
+    return path
 
 
 # ------------------------------------------------------------------ simple pages
@@ -653,11 +861,11 @@ def disclosure_html():
     return """
 <p class="pd__lede">Going Social Deals earns money through affiliate links. Here is exactly what that means.</p>
 <h2>Amazon Associates</h2>
-<p><strong>As an Amazon Associate we earn from qualifying purchases.</strong> When you tap “Check price on Amazon” and buy something, Amazon may pay us a small commission. Your price is the same.</p>
+<p><strong>As an Amazon Associate we earn from qualifying purchases.</strong> When you tap “Amazon पर देखें” and buy something, Amazon may pay us a small commission. Your price is the same.</p>
 <h2>Other stores and networks</h2>
 <p>Some links (for example to Flipkart or Meesho, when we list them) go through affiliate networks such as EarnKaro, Cuelinks or Wishlink. They work the same way: a possible commission for us, no extra cost for you.</p>
 <h2>How we mark affiliate links</h2>
-<ul><li>Store buttons on this site (“Check price on …”) are affiliate links and are marked <code>rel="sponsored"</code> for search engines.</li>
+<ul><li>Store buttons on this site (“Amazon पर देखें”, “उत्पाद देखें”, “डील देखें”) are affiliate links and are marked <code>rel="sponsored"</code> for search engines.</li>
 <li>Posts on our Telegram channel that contain store links are marked <strong>#ad · affiliate link</strong>.</li>
 <li>Every page repeats this disclosure in the footer.</li></ul>
 <h2>What we don’t do</h2>
@@ -838,7 +1046,8 @@ def search_index(products, tag):
         vp = verified_price(p)
         it = {"key": pkey(p), "title": p["title"], "brand": brand_of(p), "category": p["category"], "type": type_label(p),
               "blurb": p.get("blurb", ""), "url": ppath(pkey(p)), "buy": affiliate_url(p, tag), "store": store_label(p),
-              "img": img["image_url"], "fb": img.get("fallbacks", []), "photo": img.get("kind") in ("photo", "brand"),
+              "img": "" if img.get("kind") == "tile" else img["image_url"], "fb": img.get("fallbacks", []),
+              "photo": img.get("kind") in ("photo", "brand"), "rep": img.get("kind") == "representative",
               "rank": RANK.get(pkey(p), 999), "added": ADDED.get(pkey(p), "")}
         if vp:
             it.update(price=vp[0], price_source=vp[1], price_verified_at=vp[2].isoformat(timespec="minutes"))
@@ -936,6 +1145,9 @@ def main():
     if live_coupons:
         collections_nav.append(("Coupons & deals", "/coupons.html"))
     NAV = build_nav(products, collections_nav)
+    if car_guide(products, tag, NAV):  # written before guides_list()/editorial are read below
+        print("guides/car-dashboard-idols.html: written from the live catalogue")
+    EDITORIAL = load_editorial()
     L.OFFERS[:] = offer_items(products, camp_pages, coupons=live_coupons, coupon_db=coupon_db)
     print(f"offer stripe: {len(L.OFFERS)} items")
 
@@ -963,7 +1175,9 @@ def main():
         dyn = f"{lbl}: {' & '.join(real)}" if real else title
         if len(dyn) > 39 and len(real) > 1:  # keep "<dyn> | Going Social Deals" <= 60 chars
             dyn = f"{lbl}: {real[0]} & more"
+        fq_html, fq_ld = category_faq(fname)
         target.write_text(listing_page(items, tag, path="/" + fname, title=f"{dyn} | {L.NAME}", desc=desc, h1=h1, extra=category_extra(fname),
+                                       faq_html=fq_html, faq_ld=fq_ld, body_attrs=f' data-view-category="{e(fname[:-5])}"',
                                        lede=f"{intro} Most popular here: {type_txt[0].lower() + type_txt[1:]}. {len(items)} {'pick' if len(items) == 1 else 'picks'}, checked on the store.",
                                        crumb=lbl, nav=NAV, kicker="Category", placement="category"))
         pages.append(fname)
@@ -1010,7 +1224,8 @@ def main():
             per_cat[p["category"]] = per_cat.get(p["category"], 0) + 1
         if len(featured) == 6:
             break
-    featured = sorted(featured, key=lambda p: p.get("asin") not in DROPS)[:5]
+    img_rank = {"photo": 0, "brand": 0, "representative": 1}
+    featured = sorted(featured, key=lambda p: (img_rank.get((image_for(p) or {}).get("kind"), 2), p.get("asin") not in DROPS))[:5]
     used = {pkey(p) for p in featured}
     trending = [p for p in pool_products if pkey(p) not in used][:10]
     used |= {pkey(p) for p in trending}
@@ -1101,6 +1316,7 @@ def main():
             print("coupon pages skipped:", ex)
     # Instagram link-in-bio landing page: campaign page (noindex, never in the sitemap).
     (SITE / "ig.html").write_text(ig_page(products, NAV))
+    (SITE / "image-credits.html").write_text(image_credits_page(products, NAV))
     print(f"ig.html: {sum(len(i) for _, _, i in ig_sections(products))} devotional products (tag {gs.amazon_tag('instagram')})")
     pages += ["guides.html", "about.html", "affiliate-disclosure.html", "terms.html", "privacy.html"]
     for extra in ["bank-offer-calculator.html", "fake-discount-guide.html"]:

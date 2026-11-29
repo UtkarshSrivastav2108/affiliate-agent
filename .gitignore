@@ -25,3 +25,8 @@ deals-site/zz-*/
 # Amazon/affiliate report downloads and private revenue files (never commit: public repo)
 data/revenue/imports/
 data/secure/*.tmp
+
+# video pipeline: rendered previews and Instagram packages are local/cloud artifacts (MP4s), never committed
+data/media/previews/
+data/media/instagram/
+deals-site/media/reels/

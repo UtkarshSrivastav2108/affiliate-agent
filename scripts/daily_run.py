@@ -556,9 +556,29 @@ def step_newsletter_push(state, ctx):
             + (b.strip().splitlines() or ["push: no output"])[-1][:150])
 
 
+def step_images(state, ctx):
+    """Product images before the build: Amazon Creators API URLs (24 h cache; no-op until configured), owner photos and
+    licensed similar-item photos (bounded, rate-limited, remembered), then a library check. Never blocks the run."""
+    a = run([PY, "scripts/amazon_creators.py", "refresh"], check=False, timeout=600)
+    b = run([PY, "scripts/image_library.py", "acquire", "--limit", "15"], check=False, timeout=900)
+    c = run([PY, "scripts/image_library.py", "validate"], check=False, timeout=300)
+    last = lambda out: (out.strip().splitlines() or [""])[-1][:140]
+    return f"{last(a)} | {last(b)} | {last(c)}"
+
+
+def step_wishlink(state, ctx):
+    """Owner's Wishlink products (data/wishlink/inbox + pending-seeds) -> products.json (scripts/wishlink_import.py)."""
+    out = run([PY, "scripts/wishlink_import.py", "run"], check=False)
+    tail = [l for l in out.strip().splitlines() if l.startswith("[wishlink]")][-1:] or ["no output"]
+    return tail[0].split("] ", 1)[-1]
+
+
 def step_seo_report(state, ctx):
-    """Daily SEO + affiliate performance report (docs/seo/): every metric tagged actual|estimate|unavailable."""
+    """Daily SEO + affiliate performance report (docs/seo/): every metric tagged actual|estimate|unavailable.
+    First refreshes Google's own index status of every sitemap URL (scripts/seo_health.py inspect, read-only GSC)."""
+    ins = run([PY, "scripts/seo_health.py", "inspect"], check=False, timeout=600)
     out = run([PY, "scripts/seo_daily_report.py"], check=False)
+    out = (ins.strip().splitlines() or [""])[-1][:120] + " | " + out
     return (out.strip().splitlines() or ["seo report written"])[-1][:300]
 
 
@@ -568,7 +588,7 @@ def step_health(state, ctx):
     return f"health check written (reports/health-{TODAY}.md)"
 
 
-STEPS = ["catalog", "trending", "merge", "verify", "pool", "coupons", "research", "content", "social", "revenue_prep", "growth_content", "build", "deploy", "growth_publish", "feed_check",
+STEPS = ["catalog", "trending", "merge", "wishlink", "verify", "pool", "coupons", "research", "content", "social", "revenue_prep", "growth_content", "images", "build", "deploy", "growth_publish", "feed_check",
          "telegram_queue", "newsletter_push", "shorts_review", "community", "telegram_growth", "seo_report", "revenue_report", "growth_insights", "backup", "health", "summary"]
 AGENT_STEPS = {"research", "content", "social"}
 

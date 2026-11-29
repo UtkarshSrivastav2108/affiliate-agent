@@ -60,7 +60,17 @@ def gather(today=None):
     rpt = sorted((gs.ROOT / "reports" / "coupons").glob("*.md"))
     grw = sorted((gs.ROOT / "reports" / "growth").glob("*.md"))
     pubs = gs.load_json(gs.DATA / "coupons" / "publications.json", {}).get("items", [])[-20:]
-    return {"md": md, "live": live, "db": db, "notes": notes, "refresh": rpt[-1].read_text() if rpt else "",
+    try:  # video pipeline section (Hindi labels for the owner)
+        import video_pipeline
+        video = video_pipeline.stats(today, days=7)
+    except Exception as e:  # noqa: BLE001
+        video = {"error": str(e)[:160]}
+    try:  # SEO & analytics health (real numbers or "Not connected" / "No data available")
+        import seo_health
+        seo = seo_health.section_html(seo_health.gather())
+    except Exception as e:  # noqa: BLE001
+        seo = f"<h2>SEO &amp; analytics health</h2><p class=\"m\">No data available ({html.escape(str(e)[:160])})</p>"
+    return {"seo": seo, "video": video, "md": md, "live": live, "db": db, "notes": notes, "refresh": rpt[-1].read_text() if rpt else "",
             "growth": grw[-1].read_text() if grw else "", "pubs": pubs, "today": today.isoformat()}
 
 
@@ -83,7 +93,34 @@ def render(g):
 <h2>Networks</h2><table><tr><th>Network</th><th>API</th><th>Last sync</th><th>Last error</th></tr>{nets_rows}</table>
 <h2>Latest coupon refresh</h2>{pre(g['refresh'])}
 <h2>Distribution (last 20 publications)</h2><table><tr><th>When</th><th>Platform</th><th>Coupon</th><th>Status</th><th>Link / error</th></tr>{pub_rows}</table>
-<h2>Growth report</h2>{pre(g.get('growth', ''))}"""
+{g.get('seo', '')}
+<h2>Growth report</h2>{pre(g.get('growth', ''))}
+{video_section(g.get('video') or {})}"""
+
+
+VIDEO_LABELS = [("considered", "कुल उत्पाद खोजे गए"), ("processed", "प्रोसेस हुए उत्पाद"), ("videos", "वीडियो बने"),
+                ("hindi", "हिंदी वीडियो"), ("english", "अंग्रेज़ी वीडियो"), ("published", "प्रकाशित"), ("skipped", "छोड़े गए"),
+                ("image_failures", "इमेज की समस्या"), ("voice_failures", "आवाज़ की समस्या"), ("publish_failures", "प्रकाशन में विफल")]
+SOURCE_LABELS = {"owner": "आपकी अपनी फोटो/वीडियो", "brand": "ब्रांड की अनुमति वाली इमेज", "openverse": "मिलती-जुलती इमेज (Openverse)"}
+
+
+def video_section(v):
+    """Monitoring only (the pipeline is fully autonomous; nothing here needs an action)."""
+    e = html.escape
+    if not v or v.get("error"):
+        return f'<h2 lang="hi">वीडियो</h2><p class="m">डेटा उपलब्ध नहीं {e(v.get("error", "") if v else "")}</p>'
+    rows = "".join(f"<tr><td>{lab}</td><td>{e(str(v.get(k, 0)))}</td></tr>" for k, lab in VIDEO_LABELS)
+    reasons = "".join(f"<li>{e(k)}: {n}</li>" for k, n in sorted((v.get("reasons") or {}).items(), key=lambda x: -x[1])) or "<li>—</li>"
+    src = ", ".join(f"{e(SOURCE_LABELS.get(k, str(k)))}: {n}" for k, n in (v.get("sources") or {}).items()) or "—"
+    audio = f"औसत आवाज़ {v['mean_volume']} dB" if v.get("mean_volume") is not None else "—"
+    auth = "".join(f"<li>{e(a)}</li>" for a in v.get("auth_problems") or []) or "<li>कोई नहीं</li>"
+    plat = "".join(f"<li>{e(str(k))}: {e(', '.join(f'{a} {b}' for a, b in st.items()))}</li>" for k, st in (v.get("platform") or {}).items()) or "<li>—</li>"
+    money = (f"{v['clicks']:.0f} क्लिक · ₹{v['commission']:.0f} कमीशन" if v.get("clicks") is not None else "डेटा अभी उपलब्ध नहीं")
+    return (f'<section lang="hi"><h2>वीडियो (पिछले 7 दिन: {e(v.get("from", ""))} – {e(v.get("to", ""))}) · सिर्फ़ निगरानी</h2>'
+            f"<table><tr><th>मापदंड</th><th>संख्या</th></tr>{rows}</table>"
+            f"<p><b>छोड़ने के कारण</b></p><ul>{reasons}</ul><p><b>बाहरी अनुमति (auth) की समस्या</b></p><ul>{auth}</ul>"
+            f"<p><b>इमेज स्रोत:</b> {src}</p><p><b>ऑडियो जाँच:</b> {audio}</p>"
+            f"<p><b>प्लेटफ़ॉर्म स्थिति</b></p><ul>{plat}</ul><p><b>क्लिक/कमीशन:</b> {money}</p></section>")
 
 
 SHELL = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

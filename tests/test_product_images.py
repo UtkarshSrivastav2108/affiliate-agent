@@ -79,7 +79,7 @@ class TestResolver(Base):
         p = prod("B0KETTLE01", image_url="https://m.media-amazon.com/images/I/x.jpg", image_source="creators-api")
         e, _ = pi.resolve(p, site=self.site)
         self.assertEqual(e["kind"], "photo")
-        self.assertEqual(e["fallbacks"], ["/img/p/B0KETTLE01.svg", "/pins/p/B0KETTLE01.png"])
+        self.assertEqual(e["fallbacks"], [])  # on a load error the compact "Photo on <store>" panel (HTML) is shown
 
     def test_unauthorized_photo_falls_back_to_tile(self):
         e, tried = pi.resolve(prod("B0KETTLE01", image_url="https://m.media-amazon.com/x.jpg", image_source="scraped"), site=self.site)
@@ -97,19 +97,26 @@ class TestResolver(Base):
 
 
 class TestRendering(Base):
-    def test_card_has_image_with_load_error_fallback(self):
-        (self.site / "pins" / "p" / "B0KETTLE01.png").write_bytes(PNG)
+    def test_card_without_photo_shows_compact_panel_and_keeps_cta(self):
         e, _ = pi.resolve(prod("B0KETTLE01"), site=self.site)
         with mock.patch.dict(build_site.IMAGES, {"B0KETTLE01": e}, clear=True):
             html = build_site.card(prod("B0KETTLE01"), "formlessrealm-21")
-        img = re.search(r'<div class="media"><img ([^>]*)>', html).group(1)
-        self.assertIn('src="/img/p/B0KETTLE01.svg"', img)
-        self.assertIn('data-fb="/pins/p/B0KETTLE01.png"', img)
+        # no photo -> compact theme-aware panel in HTML (no <img>, so never a broken-image icon); title + CTA stay
+        self.assertRegex(html, r'<div class="media noimg" data-note="Photo on Amazon"')
+        self.assertNotIn("<img", html)
+        self.assertIn("amazon.in/dp/B0KETTLE01", html)
+
+    def test_photo_has_lazy_image_with_load_error_fallback(self):
+        e = {"asin": "B0KETTLE01", "image_url": "https://m.media-amazon.com/images/I/x.jpg", "image_source": "creators-api",
+             "kind": "photo", "fallbacks": []}
+        html = pi.media_html(e, "Kettle", note="Photo on Amazon")
+        img = re.search(r'<img ([^>]*)>', html).group(1)
         self.assertIn('loading="lazy"', img)
         self.assertIn("onerror=", img)
-        # all fallbacks failed -> image removed (no broken icon), honest note shown, card title + CTA stay
+        # load error -> image removed (no broken icon), the same "Photo on Amazon" panel is shown
         self.assertIn("classList.add('noimg')", img)
         self.assertIn("this.remove()", img)
+        self.assertIn("Photo on Amazon", img)
         self.assertNotIn("closest('article').hidden", img)
 
     def test_card_not_rendered_without_image(self):

@@ -275,7 +275,7 @@ def cards(heading, items, hid, rows):
       <span class="tag">{E(tag)}</span>
       <h3>{E(names[asin])}</h3>
       <p>{text}</p>
-      <a class="btn btn-primary" href="{link(asin)}" target="_blank" rel="sponsored nofollow noopener" aria-label="Check price of {E(names[asin])} on Amazon">Check price on Amazon</a>
+      <a class="btn btn-primary" href="{link(asin)}" target="_blank" rel="sponsored nofollow noopener" aria-label="{E(names[asin])} — Amazon पर देखें" lang="hi">Amazon पर देखें</a>
     </article>""")
     out.append("  </div>")
     return "\n".join(out)

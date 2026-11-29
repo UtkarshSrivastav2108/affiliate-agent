@@ -139,7 +139,8 @@ if (typeof document !== "undefined") (function () {
   function get(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function del(k) { try { localStorage.removeItem(k); } catch (e) {} }
-  function track(name, data) { try { if (window.gsTrack) window.gsTrack(name, data || {}); } catch (e) {} }
+  // site.js can run before /track.js (both deferred): queue early events; track.js sends them once loaded
+  function track(name, data) { try { if (window.gsTrack) window.gsTrack(name, data || {}); else (window.gsQ = window.gsQ || []).push([name, data || {}]); } catch (e) {} }
   function $(s, r) { return (r || d).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); }
   var toastTimer;
@@ -249,6 +250,8 @@ if (typeof document !== "undefined") (function () {
     return indexP;
   }
   function imgTag(it, cls) {
+    // no photo: the compact theme-aware panel (same box size); representative photos keep their "Similar item" tag
+    if (!it.img) return '';
     return '<img class="' + (cls || "") + '" src="' + GS.esc(it.img) + '" alt="" width="800" height="500" loading="lazy" decoding="async" data-fb="'
       + GS.esc((it.fb || []).join("|")) + '" onerror="var f=(this.dataset.fb||\'\').split(\'|\').filter(Boolean);if(f.length){this.dataset.fb=f.slice(1).join(\'|\');this.src=f[0];}else{this.onerror=null;var m=this.parentNode;m.classList.add(\'noimg\');m.setAttribute(\'data-note\',\'Product photos on the store page\');this.remove();}">';
   }
@@ -256,12 +259,14 @@ if (typeof document !== "undefined") (function () {
     var saved = (get("gs-saved", []) || []).indexOf(it.key) !== -1;
     var meta = [it.brand ? "<b>" + GS.esc(it.brand) + "</b>" : "", GS.esc(it.type || it.category)].filter(Boolean).join("<span aria-hidden='true'>·</span>");
     return '<article class="pcard" data-key="' + GS.esc(it.key) + '" data-placement="' + GS.esc(placement || "") + '">'
-      + '<div class="pcard__media"><div class="media' + (it.photo ? " photo" : "") + '">' + imgTag(it) + '</div></div>'
+      + '<div class="pcard__media"><div class="media' + (it.photo ? " photo" : "") + (it.rep ? " rep" : "") + (it.img ? "" : " noimg")
+      + '"' + (it.img ? "" : ' data-note="Photo on ' + GS.esc(it.store || "the store") + '"') + '>' + imgTag(it)
+      + (it.rep ? '<span class="media__tag">Similar item</span>' : '') + '</div></div>'
       + '<button class="pcard__save" type="button" data-save="' + GS.esc(it.key) + '" aria-pressed="' + saved + '" aria-label="Save ' + GS.esc(it.title) + '">' + IC.heart + '</button>'
       + '<div class="pcard__body"><div class="pcard__meta">' + meta + '</div>'
       + '<h3 class="pcard__title"><a href="' + GS.esc(it.url) + '">' + GS.esc(it.title) + '</a></h3>'
       + '<p class="pcard__blurb">' + GS.esc(it.blurb || "") + '</p>'
-      + '<div class="pcard__foot"><a class="gs-btn gs-btn--primary pcard__buy" href="' + GS.esc(it.buy) + '" target="_blank" rel="sponsored nofollow noopener"><span>Check price<span class="on-store"> on ' + GS.esc(it.store) + '</span></span></a>'
+      + '<div class="pcard__foot"><a class="gs-btn gs-btn--primary pcard__buy" href="' + GS.esc(it.buy) + '" target="_blank" rel="sponsored nofollow noopener"><span lang="hi">' + GS.esc(it.store === 'Amazon' ? 'Amazon पर देखें' : 'उत्पाद देखें') + '</span></a>'
       + '<p class="pcard__fine">Sold by the store · affiliate link</p></div></div></article>';
   }
 

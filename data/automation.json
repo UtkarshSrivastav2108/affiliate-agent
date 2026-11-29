@@ -4,8 +4,19 @@
  "shorts_paused_reason": "29 Nov 2026: static branded-card Shorts paused (no real views); kept for future use with better video content. Nothing deleted.",
  "telegram_daily_cap": 5,
  "video_language": {
-  "_about": "Owner rule 29 Nov: Reels/Shorts mostly Hindi (Devanagari text + Hindi voice); English only occasionally. Applies when videos restart (real product footage only).",
+  "_about": "Owner rule (29 Nov 2026, final): at least 90% Hindi (hindi_share 0.90-1.00, default 0.90) over the last `window` videos, and at most `english_max_per_week` English videos in any 7 days. Hindi text always Devanagari.",
   "primary": "hi",
+  "hindi_share": 0.9,
+  "window": 10,
   "english_max_per_week": 2
- }
+ },
+ "video_pipeline": {
+  "_about": "Hindi-first product-visual videos (scripts/video_pipeline.py run, morning.yml). Real product visuals only (owner assets > brand with permission > Openverse similar image with license+relevance checks); never static text cards. The old static-card Shorts stay paused via shorts_paused. Fully autonomous: no approval step; anything not READY is skipped with its reason.",
+  "enabled": true,
+  "daily_cap": 1,
+  "max_products_per_run": 10
+ },
+ "youtube_profile_link_confirmed": false,
+ "_youtube_profile_link_confirmed_about": "Optional upgrade flag (never blocks publishing). false: YouTube CTA = 'उत्पाद देखने के लिए Telegram पर @goingsocial खोजें' (works today). true: CTA points to the channel profile link; set it after youtube_channel_profile_link is added in YouTube Studio (our upload-only token cannot read or set profile links).",
+ "youtube_channel_profile_link": "https://goingsocial-deals.netlify.app/?utm_source=youtube&utm_medium=social&utm_campaign=channel_profile"
 }

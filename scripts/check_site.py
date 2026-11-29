@@ -143,10 +143,14 @@ for page in pages:
             a = m.group(0)
             if "amazon.in/dp/" not in a and 'class="deal"' not in a and "sponsored" not in a:
                 continue  # not a product card (e.g. an info card)
-            img = re.search(r'<div class="media[^"]*"><img ([^>]*)>', a)
+            if re.search(r'<div class="media[^"]*\bnoimg\b[^"]*" data-note="[^"]+"', a):
+                continue  # no photo: the compact "Photo on <store>" panel (HTML, no <img>, never a broken icon)
+            img = re.search(r'<div class="media[^"]*"[^>]*><img ([^>]*)>', a)
             if not img:
-                errors.append(f"{rel}: product card without an image")
+                errors.append(f"{rel}: product card without an image or photo panel")
                 continue
+            if re.search(r'<div class="media[^"]*\brep\b', a) and '<span class="media__tag">Similar item</span>' not in a:
+                errors.append(f"{rel}: similar-item photo without its 'Similar item' label")
             src = (re.search(r'src="([^"]+)"', img.group(1)) or [None, ""])[1]
             if src.startswith("/"):
                 if not resolve(page, src):

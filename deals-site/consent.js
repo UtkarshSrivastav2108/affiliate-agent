@@ -4,6 +4,7 @@
 (function () {
   var cfg = window.GS_ANALYTICS || {};
   if (!cfg.ga && !cfg.gtm) return;
+  if (cfg.host && location.hostname !== cfg.host) return;  // production only: no tags or bar on previews/localhost
   var KEY = "gs_consent", loaded = false, bar = null;
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function put(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }

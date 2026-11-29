@@ -556,8 +556,21 @@ footer.gs-footer .gs-footer__legal p { max-width: 90ch; margin: 0; }
 @media print { header.gs-header, footer.gs-footer, .gs-top, .filters, .toolbar { display: none !important; } }
 
 /* every image source failed: honest panel, the card's title and CTA stay visible */
-.media.noimg { display: grid; place-items: center; background: var(--c-surface-2); }
-.media.noimg::after { content: attr(data-note); font-size: var(--fs-sm); color: var(--c-muted); padding: var(--sp-4); text-align: center; }
+/* No product photo: compact, theme-aware panel (HTML, not an image); same box as a photo so cards stay aligned */
+.media.noimg { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  background: linear-gradient(135deg, var(--c-surface-2), var(--c-surface)); }
+.media.noimg::before { content: ""; width: 26px; height: 26px; background: var(--c-subtle); opacity: .85;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 7h12l-1 13H7L6 7z'/%3E%3Cpath d='M9 7a3 3 0 0 1 6 0'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 7h12l-1 13H7L6 7z'/%3E%3Cpath d='M9 7a3 3 0 0 1 6 0'/%3E%3C/svg%3E") center / contain no-repeat; }
+.media.noimg::after { content: attr(data-note); font-size: var(--fs-xs, .75rem); color: var(--c-muted); text-align: center; padding: 0 var(--sp-3); }
+.pcard:hover .media.noimg { transform: none; }
+/* Licensed similar-item photo: always tagged, never presented as the exact product */
+.media.rep { position: relative; }
+.media__tag { position: absolute; left: 8px; bottom: 8px; background: rgba(0,0,0,.66); color: #fff; font-size: 11px; font-weight: 600;
+  line-height: 1; padding: 4px 8px; border-radius: var(--r-pill); pointer-events: none; }
+/* Featured card without a photo: a short band instead of a huge empty box */
+.feature__lead--noimg .media { aspect-ratio: 21 / 5; }
+.pd__credit { margin: 0; padding: var(--sp-2) var(--sp-3); font-size: var(--fs-xs, .75rem); color: var(--c-muted); }
+.pd__credit a { color: inherit; }
 
 /* top offer stripe: thin, server-rendered (no layout shift); one offer at a time, gentle fade (site.js) */
 .gs-offerbar { background: linear-gradient(90deg, #b0006a, #5a3aa6); color: #fff; height: 34px; overflow: hidden;
@@ -609,3 +622,25 @@ footer.gs-footer .gs-footer__legal p { max-width: 90ch; margin: 0; }
 .gs-social a { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%;
   border: 1px solid var(--c-border); color: var(--c-text); background: var(--c-surface); }
 .gs-social a:hover, .gs-social a:focus-visible { color: var(--c-accent); border-color: var(--c-accent); }
+
+/* Category FAQs + guide tables (build_site.faq_block / car_guide) */
+.gs-faq { max-width: var(--container-narrow); margin: var(--sp-10) 0 var(--sp-6); }
+.gs-faq h2 { font-size: var(--fs-xl); margin-bottom: var(--sp-3); }
+.gs-faq__item { border-top: 1px solid var(--c-border); padding: var(--sp-3) 0; }
+.gs-faq__item:last-child { border-bottom: 1px solid var(--c-border); }
+.gs-faq__item summary { cursor: pointer; font-weight: 600; color: var(--c-text); min-height: 44px; display: flex; align-items: center; }
+.gs-faq__item p { margin: var(--sp-2) 0 0; color: var(--c-muted); }
+.gs-table-wrap { overflow-x: auto; margin: var(--sp-3) 0 var(--sp-6); }
+.gs-table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
+.gs-table caption { text-align: left; color: var(--c-muted); padding-bottom: var(--sp-2); }
+.gs-table th, .gs-table td { text-align: left; vertical-align: top; padding: var(--sp-3); border-bottom: 1px solid var(--c-border); }
+.gs-table thead th { background: var(--c-surface); color: var(--c-text); }
+.gs-table td { color: var(--c-muted); }
+@media (max-width: 640px) {
+  .gs-table thead { display: none; }
+  .gs-table tr { display: block; border-bottom: 1px solid var(--c-border); padding: var(--sp-2) 0; }
+  .gs-table th, .gs-table td { display: block; border: 0; padding: var(--sp-1) 0; }
+  .gs-table td::before { content: attr(data-label) ": "; font-weight: 600; color: var(--c-text); }
+}
+/* long licence URLs in credits must wrap on phones */
+.pd__credit, .gs-prose li { overflow-wrap: anywhere; }

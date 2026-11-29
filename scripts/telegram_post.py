@@ -92,16 +92,49 @@ def esc(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
+BUTTON_PRODUCT = "उत्पाद देखें"
+CTA_HI = "उत्पाद देखने के लिए नीचे दिए गए बटन पर क्लिक करें"
+DISCLOSURE_HI = "इस लिंक से खरीदने पर हमें कमीशन मिल सकता है।"
+
+
+def lead_hi(p):
+    """Hindi lead line from the product's type only (deterministic, no invented facts)."""
+    try:
+        import video_script
+        f = video_script.facts(p)
+    except Exception:  # noqa: BLE001
+        f = None
+    store = p.get("store", "amazon")
+    store_hi = {"amazon": "अमेज़न", "wishlink": "अमेज़न", "flipkart": "फ्लिपकार्ट", "meesho": "मीशो"}.get(store, "स्टोर")
+    if f:
+        return f"{f['noun_hi']} — आज की कीमत और पूरी जानकारी {store_hi} पर देखें।"
+    return f"आज की कीमत और पूरी जानकारी {store_hi} पर देखें।"
+
+
 def message(p, tag):
+    """Hindi-first post: product name as-is, Hindi lead + CTA + disclosure. The tracked link sits in the
+    inline button "उत्पाद देखें" (send(..., button=...)) and stays in the text as a fallback for old clients."""
     s = p.get("store", "amazon")
     store = p.get("store_name") or {"amazon": "Amazon", "wishlink": "Amazon", "flipkart": "Flipkart", "meesho": "Meesho"}.get(s) or s.title()
     return (
         f"{ICONS.get(p['category'], '🏷️')} <b>{esc(p['title'])}</b>\n\n"
-        f"{esc(p.get('blurb', ''))}\n\n"
-        f"🛒 <a href=\"{link(p, tag)}\">Check today's price on {store}</a>\n"
-        f"🗂 More picks: {SITE}/picks.html?utm_source=telegram&utm_medium=post\n\n"
-        f"<i>#ad · affiliate link</i>"
+        f"{esc(lead_hi(p))}\n\n"
+        f"👇 {CTA_HI}\n"
+        f"🛒 <a href=\"{link(p, tag)}\">{store} पर देखें</a>\n"
+        f"🗂 और प्रोडक्ट: {SITE}/picks.html?utm_source=telegram&utm_medium=post\n\n"
+        f"<i>{DISCLOSURE_HI} #ad · affiliate link</i>"
     )
+
+
+def product_button(p, tag):
+    """("उत्पाद देखें", url) only for a validated affiliate URL that keeps our tracking tag; else None."""
+    import gs_common as gs
+    url = link(p, tag)
+    if not url or not gs.is_our_link(url, "telegram"):
+        return None
+    if p.get("store", "amazon") == "amazon" and f"tag={urllib.parse.quote(tag)}" not in url:
+        return None
+    return (BUTTON_PRODUCT, url)
 
 
 def preview_options(preview_url=None):
@@ -113,22 +146,34 @@ def preview_options(preview_url=None):
     return opts
 
 
-def send(token, chat, text, preview_url=None):
-    data = urllib.parse.urlencode({
-        "chat_id": chat, "text": text, "parse_mode": "HTML",
-        "link_preview_options": json.dumps(preview_options(preview_url)),
-    }).encode()
+def reply_markup(button):
+    """Inline URL button {"inline_keyboard": [[{"text", "url"}]]} for (label, https url), else None."""
+    if not button:
+        return None
+    label, url = button
+    if not (label and str(url).startswith("https://")):
+        raise ValueError("inline button needs a label and an https URL")
+    return {"inline_keyboard": [[{"text": label, "url": url}]]}
+
+
+def send(token, chat, text, preview_url=None, button=None):
+    fields = {"chat_id": chat, "text": text, "parse_mode": "HTML",
+              "link_preview_options": json.dumps(preview_options(preview_url))}
+    markup = reply_markup(button)
+    if markup:
+        fields["reply_markup"] = json.dumps(markup, ensure_ascii=False)
+    data = urllib.parse.urlencode(fields).encode()
     with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30) as r:
         return json.load(r)
 
 
-def guarded_send(token, chat, text, preview_url=None, kind="product", key_="", today=None):
+def guarded_send(token, chat, text, preview_url=None, kind="product", key_="", today=None, button=None):
     """send() behind the shared daily cap for our channel (scripts/telegram_cap.py): claim first, release if the
     API call fails. Raises telegram_cap.CapReached when today's posts are used up."""
     import telegram_cap
     telegram_cap.claim(kind, key_ or text[:40], today=today)
     try:
-        res = send(token, chat, text, preview_url=preview_url)
+        res = send(token, chat, text, preview_url=preview_url, button=button)
     except Exception:
         telegram_cap.release(kind, key_ or text[:40], today=today)
         raise
@@ -197,8 +242,12 @@ def main():
             print(text, "\n---")
             continue
         import telegram_cap
+        button = product_button(p, tag)
+        if not button:
+            print(f"skipped (affiliate link failed validation): {p['title'][:60]}")
+            continue
         try:
-            res = guarded_send(token, chat, text, preview_url=link(p, tag), kind="product", key_=key(p))
+            res = guarded_send(token, chat, text, preview_url=link(p, tag), kind="product", key_=key(p), button=button)
         except telegram_cap.CapReached as e:
             print(f"{e}; {len(queue) - i} product(s) left for another day")
             break

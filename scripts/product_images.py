@@ -2,6 +2,13 @@
 """Product image resolver: one image for every product card on every page.
 
 Order of sources (first valid one wins), recorded per ASIN in data/product-images.json:
+  0. owner   - the owner's own photo of the exact product, stored locally (scripts/image_library.py: drop
+               deals-site/assets/products/owner/<ASIN>.jpg or use video_assets.py add) -> exact
+  1b. creators-api cache - Amazon image URL from the official API, max 24 h old (scripts/amazon_creators.py), served
+               from Amazon's URL, never stored as a file -> exact
+  4. representative - a licensed (CC0/PDM/CC BY) similar-item photo found automatically via Openverse and stored
+               locally with attribution (scripts/image_library.py); always labelled "Similar item" -> NOT exact
+  Every product without any of these gets the compact theme-aware "Photo on <store>" panel (HTML, not an image).
   1. photo   - the product's own image_url from an authorized source (Amazon Creators API / PA-API,
                an affiliate network feed, or the owner's own photo). Amazon photos may ONLY come from
                Amazon's API; we never scrape, download or hot-link Amazon images.
@@ -33,6 +40,7 @@ TILE_DIR = SITE / "img" / "p"
 PIN_DIR = SITE / "pins" / "p"
 TILE_VERSION = 5  # 5: honest "photo not available" panel (no product artwork); 2-4 were type illustrations
 PHOTO_SOURCES = {"pa-api", "creators-api", "network-feed", "owner", "brand_official"}
+REP_LABEL = "Similar item"
 BRAND_IMAGES = ROOT / "data" / "brand-images.json"  # owner-curated: {asin: {image_url, source_page, license_note}}
 TILE_NOTE = "See the actual product photos on Amazon"
 PHOTO_HOSTS = {"m.media-amazon.com", "images-na.ssl-images-amazon.com", "images-eu.ssl-images-amazon.com",
@@ -246,6 +254,8 @@ def validate(entry, asin, site=SITE):
         return "image URL must be https"
     if entry.get("image_source") not in PHOTO_SOURCES:
         return f"photo source not authorized: {entry.get('image_source') or 'none'}"
+    if entry.get("expires_at") and str(entry["expires_at"]) < dt.datetime.now(dt.timezone.utc).isoformat():
+        return "Creators API image URL older than 24 h (must be refreshed)"
     if entry.get("image_source") == "brand_official":
         if "amazon" in u.netloc:
             return "Amazon images only via Amazon's API"
@@ -269,6 +279,44 @@ def source_photo(p):
     if p.get("image_url"):
         return {"image_url": p["image_url"], "image_source": p.get("image_source", ""), "kind": "photo"}
     return None
+
+
+def source_owner(p, site=SITE):
+    import image_library as lib
+    e = lib.entry_for(key(p), site)
+    if e and e.get("source") == "owner":
+        return {"image_url": e["path"], "image_source": "owner", "kind": "photo", "store_local": True, "sha256": e.get("sha256")}
+    return None
+
+
+def source_creators(p):
+    """Fresh (< 24 h) Amazon Creators API image URL for an Amazon product, or None."""
+    if p.get("store", "amazon") != "amazon":
+        return None
+    import amazon_creators as ac
+    c = ac.cached_image(key(p))
+    if not c:
+        return None
+    return {"image_url": c["url"], "image_source": "creators-api", "kind": "photo", "store_local": False,
+            "expires_at": c.get("expires_at"), "width": c.get("width"), "height": c.get("height")}
+
+
+def source_representative(p, site=SITE):
+    import image_library as lib
+    e = lib.entry_for(key(p), site)
+    if e and e.get("source") == "openverse":
+        return {"image_url": e["path"], "image_source": "openverse", "kind": "representative", "store_local": True,
+                "license": e.get("license"), "attribution": e.get("attribution", ""), "credit_url": e.get("foreign_landing_url"),
+                "creator": e.get("creator"), "sha256": e.get("sha256")}
+    return None
+
+
+def has_exact_photo(p, site=SITE):
+    """True when an exact product photo (owner / product feed / Creators API / brand with permission) is available."""
+    for cand in (source_owner(p, site), source_photo(p), source_creators(p), source_brand(p)):
+        if cand and not validate({"asin": key(p), **cand}, key(p), site):
+            return True
+    return False
 
 
 def source_brand(p, path=None):
@@ -313,6 +361,8 @@ def image_status(entry):
     kind, src = entry.get("kind"), entry.get("image_source")
     if kind == "photo" and src in ("creators-api", "pa-api", "owner", "network-feed"):
         st = {"image_status": "verified_exact", "image_product_match": "asin"}
+    elif kind == "representative":
+        st = {"image_status": "representative", "image_product_match": "category", "image_label": REP_LABEL}
     elif kind == "brand":
         st = {"image_status": "verified_exact" if entry.get("match") == "exact" else "verified_variant",
               "image_product_match": entry.get("match"), "image_variant": entry.get("variant_note", "")}
@@ -326,7 +376,7 @@ def resolve(p, mapping=None, site=SITE, write=True):
     k = key(p)
     tried = []
     tile = source_tile(p, site, write)
-    for cand in (source_photo(p), source_brand(p), tile):
+    for cand in (source_owner(p, site), source_photo(p), source_creators(p), source_brand(p), source_representative(p, site), tile):
         if not cand:
             continue
         entry = {"asin": k, **cand}
@@ -334,9 +384,7 @@ def resolve(p, mapping=None, site=SITE, write=True):
         if why:
             tried.append(f"{cand['kind']}: {why}")
             continue
-        fallbacks = [x for x in ((tile or {}).get("image_url"), pin_fallback(p, site)) if x and x != entry["image_url"]]
-        if fallbacks and validate({"asin": k, "image_url": fallbacks[0]}, k, site):
-            fallbacks = fallbacks[1:]
+        fallbacks = []  # on a load error the browser shows the compact "Photo on <store>" panel
         return {**entry, "fallbacks": fallbacks, "verified": True, "matched_by": "asin",
                 **image_status(entry), "image_alt": p.get("title", "")}, tried
     return None, tried
@@ -370,10 +418,23 @@ def write_report(mapping, missing):
         kinds[m["kind"]] = kinds.get(m["kind"], 0) + 1
     total = len(mapping) + len(missing)
     real = kinds.get("photo", 0) + kinds.get("brand", 0)
+    local = sum(1 for m in mapping.values() if m.get("store_local"))
+    remote = sum(1 for m in mapping.values() if m.get("image_url", "").startswith("https://"))
+    temporary = sum(1 for m in mapping.values() if m.get("expires_at"))
+    seen, dups = {}, []
+    for a, m in mapping.items():
+        if m["kind"] in ("photo", "brand", "representative"):
+            ident = m.get("sha256") or m["image_url"]  # same picture under two file names counts too
+            if ident in seen:
+                dups.append(f"{a} = {seen[ident]}")
+            seen.setdefault(ident, a)
     lines = [f"# Product images ({dt.date.today()})", "",
              f"- Products: {total}",
              f"- Real product photos: {real} ({kinds.get('photo', 0)} official API/owner, {kinds.get('brand', 0)} brand-official)",
-             f"- Photo not available (honest panel, title + Amazon button shown): {kinds.get('tile', 0)}",
+             f"- Representative licensed photos (labelled \"{REP_LABEL}\", CC attribution): {kinds.get('representative', 0)}",
+             f"- Photo not available (compact panel, title + store button shown): {kinds.get('tile', 0)}",
+             f"- Stored locally: {local} · served from the source's URL: {remote} · temporary (24 h refresh): {temporary}",
+             f"- Duplicate images across products: {len(dups)}" + (f" ({'; '.join(dups[:5])})" if dups else ""),
              f"- Real-photo coverage: {round(100 * real / total) if total else 0}% (target 80%)",
              f"- Products with a verified image: {len(mapping)} ({', '.join(f'{v} {k}' for k, v in sorted(kinds.items())) or 'none'})",
              f"- Products hidden because no valid image exists: {len(missing)}",
@@ -407,14 +468,27 @@ ONERROR = ("var f=(this.dataset.fb||'').split('|').filter(Boolean);"
            "else{this.onerror=null;var m=this.parentNode;m.classList.add('noimg');m.setAttribute('data-note','Product photos on the store page');this.remove();}")
 
 
-def media_html(entry, alt, cls="media", eager=False):
-    """<div class="media"> with the image; on load error the browser walks the fallbacks, and if every one
-    fails it shows an honest "Product photos on the store page" panel; title and CTA stay (never a broken-image icon)."""
+def store_note(store_label="the store"):
+    return f"Photo on {store_label}"
+
+
+def media_html(entry, alt, cls="media", eager=False, note=None):
+    """<div class="media"> with the image. No photo -> a compact, theme-aware panel ("Photo on Amazon"), rendered in
+    HTML/CSS (not an image), same box size so cards stay aligned. Representative photos carry a "Similar item" tag.
+    On load error the browser walks the fallbacks and finally shows the same panel (never a broken-image icon)."""
     e = html.escape
+    note = note or "Photos on the store page"
+    if entry["kind"] == "tile":
+        return f'<div class="{cls} noimg" data-note="{e(note)}" role="img" aria-label="{e(note)}"></div>'
     photo = entry["kind"] in ("photo", "brand")
-    return (f'<div class="{cls}{" photo" if photo else ""}"><img src="{e(entry["image_url"])}" alt="{e(alt if photo else "Product photo not available here")}" '
+    rep = entry["kind"] == "representative"
+    alt_txt = alt if photo else f"{REP_LABEL} (not the exact product): {alt}"
+    tag = f'<span class="media__tag">{REP_LABEL}</span>' if rep else ""
+    title = f' title="{e(entry.get("attribution", ""))}"' if rep and entry.get("attribution") else ""
+    onerr = ONERROR.replace("Product photos on the store page", note)
+    return (f'<div class="{cls}{" photo" if photo else ""}{" rep" if rep else ""}"{title}><img src="{e(entry["image_url"])}" alt="{e(alt_txt)}" '
             f'width="{W}" height="{H}" {"" if eager else "loading=\"lazy\" "}decoding="async" '
-            f'data-fb="{e("|".join(entry.get("fallbacks", [])))}" onerror="{ONERROR}"></div>')
+            f'data-fb="{e("|".join(entry.get("fallbacks", [])))}" onerror="{onerr}">{tag}</div>')
 
 
 CSS = (".media { aspect-ratio:16/10; border-radius:12px; overflow:hidden; background:var(--chip); margin:-4px -4px 4px; }\n"
@@ -422,7 +496,8 @@ CSS = (".media { aspect-ratio:16/10; border-radius:12px; overflow:hidden; backgr
        "  .media.photo { background:#fff; } .media.photo img { object-fit:contain; padding:8px; }")
 
 
-STATIC_CARD = re.compile(r'(<article class="card" id="p-([A-Z0-9]{10})">)(\s*<div class="media[^"]*"><img [^>]*></div>)?')
+STATIC_CARD = re.compile(r'(<article class="card" id="p-([A-Z0-9]{10})">)'
+                         r'(\s*<div class="media[^"]*"[^>]*>(?:<img [^>]*>)?(?:<span class="media__tag">[^<]*</span>)?</div>)?')
 
 
 def inject_static(site=SITE, images=None, products=None):

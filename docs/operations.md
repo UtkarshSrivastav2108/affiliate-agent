@@ -141,3 +141,17 @@ Operations:
 - Static text-card Shorts stay paused; restart only with real product footage (the owner's own clips). Amazon/network
   product images may not be used in videos.
 - YouTube does not make links in Shorts descriptions clickable: the clickable link lives on the channel profile.
+
+## Product images, Wishlink and SEO health (29 Nov 2026)
+- **Images** (`images` step, morning run, before build): `amazon_creators.py refresh` (official Amazon image URLs,
+  cached ≤ 24 h, never downloaded; NOT_CONFIGURED until the Associates account qualifies for the Creators API and
+  `AMAZON_CREATORS_CLIENT_ID/SECRET` are set), `image_library.py acquire --limit 15` (owner photos from
+  `deals-site/assets/products/owner/<ASIN>.jpg` or `video_assets.py add`; otherwise a CC0/PDM/CC BY "Similar item"
+  photo via the Openverse API — strict relevance: the photo title must name the product type; misses are remembered
+  14 days), `image_library.py validate`. Resolver order (product_images.py): owner → product feed → Creators API →
+  brand with permission → licensed similar item (labelled, credited on the product page + /image-credits.html) →
+  compact "Photo on <store>" panel. Report: reports/missing-images.md.
+- **Wishlink** (`wishlink` step after merge): no Wishlink API/export exists and its terms forbid scraping, so only
+  links the owner supplies are imported: CSV/JSON in `data/wishlink/inbox/` or `store: "wishlink"` seeds. Exact
+  Wishlink links kept; dedupe by ASIN/link; never Wishlink's content-type icons as photos.
+- **SEO health**: `seo_health.py inspect` runs inside the morning `seo_report` step (read-only GSC scope).

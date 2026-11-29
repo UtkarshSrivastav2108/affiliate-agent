@@ -275,8 +275,8 @@ class TestAnalyticsTags(unittest.TestCase):
     def test_track_js_google_bridge_after_consent_without_duplicates(self):
         js = (ROOT / "deals-site" / "track.js").read_text()
         self.assertIn('window.gsConsent !== "granted"', js)
-        self.assertIn('window.gtag("event", name, params)', js)
-        self.assertIn('event: "gs_" + name', js)  # GTM copy can't double-count in GA4
+        self.assertIn('window.gtag("event", gname, params)', js)  # GA4 standard name (GA_NAME map), sent once
+        self.assertIn('event: "gs_" + gname', js)  # GTM copy can't double-count in GA4
         self.assertNotIn("query:", js)
 
 

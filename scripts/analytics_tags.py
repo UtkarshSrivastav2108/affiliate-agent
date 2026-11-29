@@ -50,7 +50,12 @@ def config(env):
 def head_snippet(cfg):
     """Consent defaults first (before any Google tag), then the config object read by /consent.js."""
     import json
-    payload = json.dumps({"via": cfg["via"], "ga": cfg["ga"], "gtm": cfg["gtm"]})
+    # host: Google tags load only on the production site, never on deploy previews (deploy-preview--*.netlify.app)
+    # or localhost, so test traffic never reaches GA4.
+    import urllib.parse
+    import site_layout
+    host = urllib.parse.urlparse(site_layout.SITE_URL).hostname or ""
+    payload = json.dumps({"via": cfg["via"], "ga": cfg["ga"], "gtm": cfg["gtm"], "host": host})
     return (f"{HEAD_START}\n<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
             "gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',"
             "ad_personalization:'denied',wait_for_update:500});"
@@ -74,6 +79,7 @@ CONSENT_JS = r"""/* Going Social Deals: analytics consent (Google Consent Mode v
 (function () {
   var cfg = window.GS_ANALYTICS || {};
   if (!cfg.ga && !cfg.gtm) return;
+  if (cfg.host && location.hostname !== cfg.host) return;  // production only: no tags or bar on previews/localhost
   var KEY = "gs_consent", loaded = false, bar = null;
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function put(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }

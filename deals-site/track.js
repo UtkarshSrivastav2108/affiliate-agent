@@ -4,7 +4,17 @@
  * to GA4 (gtag) and/or Google Tag Manager's dataLayer with the same name and params (GA4_MEASUREMENT_ID /
  * GTM_CONTAINER_ID at build time; scripts/analytics_tags.py). No personal data: only event names, page paths,
  * store/product ids, categories, offer ids, the traffic source, and counts (search sends query LENGTH, never text).
- * GA4 key event to mark in the GA4 UI: affiliate_outbound_clicked.
+ * GA4 key event to mark in the GA4 UI: affiliate_click.
+ *
+ * GA4 receives standard/recommended names (one GA4 event per site event; Umami keeps the site names below):
+ *   affiliate_outbound_clicked -> affiliate_click  (item_id, merchant, affiliate_network, affiliate_tag, link_placement,
+ *                                                   item_category, page_location; /go/<coupon> links included)
+ *   product_detail_viewed      -> view_item        (items[]: item_id, item_category)
+ *   product_card_clicked, search_result_clicked -> select_item (items[], item_list_name)
+ *   search_used                -> search           (search_length + result count; never the search text)
+ *   category_viewed            -> view_category    (category page load: body[data-view-category])
+ *   coupon_view (coupons.js)   -> view_deal        (sent by coupons.js)
+ * Google tags run only on the production host (GS_ANALYTICS.host), never on deploy previews or localhost.
  *
  * Events (exactly one event per store click: affiliate_outbound_clicked, sent here; site.js never sends it):
  *   affiliate_outbound_clicked  any click to a store/affiliate host (store, product, category, placement, source;
@@ -28,7 +38,30 @@
     under299_product_click: 1, under299_share: 1, bank_offer_calculator_use: 1, bank_offer_affiliate_click: 1,
     search_used: 1, search_result_clicked: 1, filter_applied: 1, sort_changed: 1, product_card_clicked: 1,
     product_detail_viewed: 1, wishlist_added: 1, collection_clicked: 1, theme_toggle: 1, ig_landing_view: 1, ig_category_click: 1,
-    newsletter_signup_submit: 1, push_optin_shown: 1, push_optin_dismissed: 1, push_optin_subscribed: 1 };
+    newsletter_signup_submit: 1, push_optin_shown: 1, push_optin_dismissed: 1, push_optin_subscribed: 1, category_viewed: 1 };
+  var GA_NAME = { affiliate_outbound_clicked: "affiliate_click", product_detail_viewed: "view_item",
+    product_card_clicked: "select_item", search_result_clicked: "select_item", search_used: "search",
+    category_viewed: "view_category" };
+  var NETWORK = { amazon: "amazon_associates", earnkaro: "earnkaro", cuelinks: "cuelinks", wishlink: "wishlink",
+    flipkart: "direct", meesho: "direct" };
+  function gaParams(name, p) {
+    var out = {}, k;
+    for (k in p) out[k] = p[k];
+    out.page_location = p.page;
+    if (name === "affiliate_outbound_clicked") {
+      out.item_id = p.product; out.merchant = p.store; out.affiliate_network = p.network || NETWORK[p.store] || "other";
+      out.link_placement = p.placement || ""; out.item_category = p.category || "";
+      if (p.tag) out.affiliate_tag = p.tag;
+    } else if (GA_NAME[name] === "view_item" || GA_NAME[name] === "select_item") {
+      out.items = [{ item_id: p.product || "", item_category: p.category || "",
+        item_list_name: p.placement || (name === "search_result_clicked" ? "search" : "") }];
+      out.item_list_name = out.items[0].item_list_name;
+    } else if (name === "search_used") {
+      out.search_length = p.length;
+    }
+    return out;
+  }
+  function productionHost(g) { return !g.host || location.hostname === g.host; }
   function storeOf(host) {
     for (var k in STORES) { if (host === k || host.slice(-k.length - 1) === "." + k) return STORES[k]; }
     return null;
@@ -55,14 +88,16 @@
   // analytics in the consent bar (window.gsConsent === "granted", set by the <head> snippet / consent.js).
   function toGoogle(name, params) {
     var g = window.GS_ANALYTICS;
-    if (!g || window.gsConsent !== "granted") return;
+    if (!g || window.gsConsent !== "granted" || !productionHost(g)) return;
+    var gname = GA_NAME[name] || name;
+    params = gaParams(name, params);
     try {
       // GA4 receives each event exactly once, via gtag('event') (direct gtag.js or the Google tag container).
-      if (typeof window.gtag === "function") window.gtag("event", name, params);
+      if (typeof window.gtag === "function") window.gtag("event", gname, params);
       // For future GTM triggers: a prefixed copy ("gs_" + name) that GA4 ignores unless a GTM trigger forwards it.
       if (g.gtm) {
         window.dataLayer = window.dataLayer || [];
-        var o = { event: "gs_" + name };
+        var o = { event: "gs_" + gname };
         for (var k in params) o[k] = params[k];
         window.dataLayer.push(o);
       }
@@ -89,14 +124,29 @@
     }
     var url;
     try { url = new URL(a.href); } catch (e) { return; }
-    var store = storeOf(url.hostname);
+    var store = storeOf(url.hostname), network = "", goCard = null;
+    if (!store && url.hostname === location.hostname && /^\/go\/[A-Za-z0-9_-]+$/.test(url.pathname)) {
+      // our coupon redirect (/go/<coupon-id> -> affiliate network): a store click too
+      goCard = a.closest(".cpn");
+      store = (goCard && goCard.getAttribute("data-brand")) || "coupon";
+      network = (goCard && goCard.getAttribute("data-network")) || "admitad";
+    }
     if (!store) return;
     var m = url.pathname.match(/\/dp\/([A-Z0-9]{10})/);
     var card = a.closest("article, section[data-cat], .pd");
     var cat = card ? (card.getAttribute("data-category") || card.getAttribute("data-cat") ||
       ((card.querySelector(".tag, .pick-top span:last-child") || {}).textContent || "")) : (document.body.getAttribute("data-category") || "");
     var place = a.closest("[data-placement]");
-    window.gsTrack("affiliate_outbound_clicked", { store: store, product: m ? m[1] : url.pathname.slice(0, 60), category: cat.trim().slice(0, 40),
-      placement: place ? place.getAttribute("data-placement") : (document.body.getAttribute("data-product") ? "detail" : ""), alias: "outbound" });
+    var tag = url.searchParams ? (url.searchParams.get("tag") || "") : "";
+    window.gsTrack("affiliate_outbound_clicked", { store: store, product: goCard ? ("coupon:" + goCard.getAttribute("data-cpn")) : (m ? m[1] : url.pathname.slice(0, 60)),
+      category: cat.trim().slice(0, 40), network: network, tag: tag,
+      placement: place ? place.getAttribute("data-placement") : (goCard ? "coupon" : (document.body.getAttribute("data-product") ? "detail" : "")), alias: "outbound" });
   }, true);
+  // events site.js queued before this file loaded (e.g. product_detail_viewed on product pages)
+  try { (window.gsQ || []).splice(0).forEach(function (x) { window.gsTrack(x[0], x[1]); }); } catch (e) {}
+  // category page view (body[data-view-category], set by build_site on category pages)
+  try {
+    var vc = document.body && document.body.getAttribute("data-view-category");
+    if (vc) window.gsTrack("category_viewed", { category: vc });
+  } catch (e) {}
 })();

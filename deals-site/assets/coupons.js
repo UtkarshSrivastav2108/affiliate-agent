@@ -1,5 +1,5 @@
 /* Coupon pages: copy / reveal / search + GA4 events (consent-gated gtag; no personal data).
-   Events: coupon_view (once per card per page view), coupon_copy, coupon_reveal, coupon_get_deal, coupon_expired_report.
+   Events: coupon_view (sent to GA4 as view_deal; once per card per page view), coupon_copy, coupon_reveal, coupon_get_deal, coupon_expired_report.
    Pure helpers are exported for the Node unit tests (tests/js/coupons.test.mjs). */
 (function (root) {
   "use strict";
@@ -45,7 +45,9 @@
               campaign_id: card.getAttribute("data-campaign") || undefined, page_location: location.pathname };
     for (var k in utm) p[k] = utm[k];
     for (var x in extra || {}) p[x] = extra[x];
-    if (window.gtag) { try { gtag("event", type, p); } catch (e) {} }
+    // GA4 recommended-style name for a deal impression; the other coupon events keep their names
+    var gname = type === "coupon_view" ? "view_deal" : type;
+    if (window.gtag) { try { gtag("event", gname, p); } catch (e) {} }
   }
   function msg(card, text) {
     var m = card.querySelector(".cpn__msg");

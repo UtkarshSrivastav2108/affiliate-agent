@@ -78,8 +78,9 @@ class TestCardsAndData(unittest.TestCase):
         self.assertIn('href="/p/b0kettle01.html"', h)                        # details
         self.assertIn(f'href="https://www.amazon.in/dp/B0KETTLE01?tag={TAG}"', h)
         self.assertIn('rel="sponsored nofollow noopener"', h)
-        self.assertIn('class="media"', h)
-        self.assertIn("onerror=", h)
+        # no photo for this product -> compact panel (HTML, no broken-image icon possible); photos keep onerror fallbacks
+        self.assertIn('class="media noimg" data-note="Photo on Amazon"', h)
+        self.assertNotIn("<img", h)
         self.assertIn('data-brand="Pigeon"', h)
         self.assertNotRegex(h, r"₹\s?\d")                                   # no price without verified data
         text = re.sub(r"<svg.*?</svg>", "", h, flags=re.S)
@@ -173,9 +174,11 @@ class TestBuiltSite(unittest.TestCase):
     def test_search_index_public_fields_only(self):
         idx = json.loads(self.read("search-index.json"))
         allowed = {"key", "title", "brand", "category", "type", "blurb", "url", "buy", "store", "img", "fb", "photo", "rank", "added",
-                   "price", "price_source", "price_verified_at"}
+                   "price", "price_source", "price_verified_at", "rep"}
         for i in idx["items"]:
             self.assertLessEqual(set(i), allowed, i["key"])
+            if i["buy"].startswith("https://www.wishlink.com/share/"):  # owner's own Wishlink link (store "wishlink")
+                continue
             self.assertIn(f"tag={TAG}", i["buy"])
         shown = set(re.findall(r'<article class="pcard" id="([^"]+)"', self.read("picks.html")))
         self.assertEqual({i["key"] for i in idx["items"]}, shown)

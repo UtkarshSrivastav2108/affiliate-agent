@@ -314,9 +314,15 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=1)
     ap.add_argument("--product-id")
     ap.add_argument("--upload", action="store_true")
-    ap.add_argument("--mode", choices=["product", "branded"], default="product",
-                    help="product: licensed image + verified price; branded: our own pin image, no price")
+    ap.add_argument("--mode", choices=["product", "branded", "hindi"], default="product",
+                    help="product: licensed image + verified price; branded: our own pin image, no price; "
+                         "hindi: the product-visual Hindi-first pipeline (scripts/video_pipeline.py run)")
     a = ap.parse_args(argv)
+
+    if a.mode == "hindi":  # new pipeline: own switch (data/automation.json video_pipeline), own publish gate
+        import video_pipeline
+        video_pipeline.run(dry_run=a.dry_run, upload=a.upload, cap=a.limit)
+        return 0
 
     if gs.shorts_paused():
         gs.log(NAME, "PAUSED: static Shorts are paused (data/automation.json shorts_paused; SHORTS_PAUSED=0 resumes). "

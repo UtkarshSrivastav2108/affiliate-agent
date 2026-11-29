@@ -104,6 +104,14 @@ def choose(db, d, platform, today, day_cap, run_cap):
     return out
 
 
+BUTTON_DEAL = "डील देखें"
+
+
+def coupon_button(url):
+    """Inline button for a coupon post: only our own site's coupon page (it redirects through /go/<id>)."""
+    return (BUTTON_DEAL, url) if str(url).startswith(gs.SITE_URL + "/") else None
+
+
 def telegram_text(c, db, url):
     e = html.escape
     brand = cl.by_id(db, "brands", "slug").get(c["brand"], {}).get("name", c["brand"])
@@ -121,8 +129,8 @@ def telegram_text(c, db, url):
         lines.append("✅ No code needed")
     if c.get("expiry_date"):
         lines.append(f"⏳ Valid till {dt.date.fromisoformat(c['expiry_date']):%d %b %Y}")
-    lines += ["", f"👉 <a href=\"{e(url)}\">See the offer and terms</a>", "",
-              f"<i>#ad · affiliate link · terms set by {e(brand)}</i>"]
+    lines += ["", "👇 डील देखने के लिए नीचे दिए गए बटन पर क्लिक करें", f"👉 <a href=\"{e(url)}\">See the offer and terms</a>", "",
+              f"<i>इस लिंक से खरीदने पर हमें कमीशन मिल सकता है। #ad · affiliate link · terms set by {e(brand)}</i>"]
     return "\n".join(lines)
 
 
@@ -167,7 +175,7 @@ def run_telegram(dry_run=False, today=None, db=None, pubs_path=None, sender=None
             notes.append(f"would post {c['id']}")
             continue
         try:
-            kw = {"kind": "coupon", "key_": c["id"], "today": today} if capped else {}
+            kw = {"kind": "coupon", "key_": c["id"], "today": today, "button": coupon_button(url)} if capped else {}
             r = sender(token, chat, text, preview_url=url.split("#")[0], **kw)
             mid = (r.get("result") or {}).get("message_id")
             post_url = f"https://t.me/{chat.lstrip('@')}/{mid}" if mid and str(chat).startswith("@") else None
