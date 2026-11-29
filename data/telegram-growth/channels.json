@@ -3640,5 +3640,66 @@
   "description": "One Stop Solution for Online Shopping",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T15:29:34"
+ },
+ "dealsindia": {
+  "username": "dealsindia",
+  "link": "https://t.me/dealsindia",
+  "title": "India Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:39:17",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:39:18",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 65,
+   "fetched_at": "2026-11-29T15:39:18",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, electronics, flipkart, gadget",
+    "India audience: flipkart, india",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/dealsindia",
+  "topic": "Amazon & some Flipkart deals (electronics, gadgets)",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_dealsindia",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:39:17",
+  "source": "discovery-agent",
+  "description": "",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:39:18"
  }
 }

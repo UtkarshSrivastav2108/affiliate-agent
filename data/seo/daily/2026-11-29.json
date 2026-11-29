@@ -71,6 +71,7 @@
  "content": {
   "value": {
    "commits": [
+    "b47455d 2026-11-29 Morning run (29 Nov 15:29 IST, cloud)",
     "e431858 2026-11-29 Coupon platform: /coupons pages, copy/reveal, secure /go redirects, GA4 coupon events, Admitad+Cuelinks adapters, India-only trusted sync of approved programs, CSV conversion import, private revenue dashboard; daily coupons step",
     "822b22f 2026-11-29 Morning run (29 Nov 15:03 IST, cloud)",
     "80e47bd 2026-11-29 Morning run (29 Nov 14:51 IST, cloud)",
@@ -510,6 +511,9 @@
     "deals-site/bank-offer-calculator.html",
     "deals-site/car.html",
     "deals-site/consent.js",
+    "deals-site/coupons.html",
+    "deals-site/coupons/acer.html",
+    "deals-site/coupons/electronics.html",
     "deals-site/cta.js",
     "deals-site/devotional.html",
     "deals-site/electronics.html",
