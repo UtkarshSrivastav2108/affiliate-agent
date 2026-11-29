@@ -1,0 +1,87 @@
+name: job (reusable)
+
+# One cloud job = the same command the Mac's launchd job runs (ops/com.goingsocial.*.plist).
+# Secrets: the whole .env lives in the DOTENV secret; CLAUDE_CODE_OAUTH_TOKEN logs in the isolated agents.
+# Runs only while the repository variable SCHEDULER is "cloud" (set by scripts/cutover.sh cloud),
+# so the Mac and the cloud never run the same job.
+on:
+  workflow_call:
+    inputs:
+      name: { type: string, required: true }
+      run: { type: string, required: true }
+      timeout: { type: number, default: 20 }
+      node: { type: boolean, default: false }       # netlify-cli (deploys) + lighthouse
+      claude: { type: boolean, default: false }     # isolated web-only agents
+      ffmpeg: { type: boolean, default: false }     # Shorts rendering
+    secrets:
+      DOTENV: { required: true }
+      CLAUDE_CODE_OAUTH_TOKEN: { required: false }
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  run:
+    if: ${{ vars.SCHEDULER == 'cloud' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ inputs.timeout }}
+    env:
+      TZ: Asia/Kolkata
+      GS_CLOUD: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main          # latest state, including what an earlier job pushed minutes ago
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Secrets -> .env (never printed, never committed)
+        env:
+          DOTENV: ${{ secrets.DOTENV }}
+        run: |
+          umask 077
+          printf '%s\n' "$DOTENV" > .env
+          test -s .env || { echo "DOTENV secret missing"; exit 1; }
+      - name: Python deps
+        run: pip install --quiet Pillow
+      - name: Fonts
+        run: sudo apt-get install -y -qq fonts-dejavu-core >/dev/null
+      - name: ffmpeg
+        if: ${{ inputs.ffmpeg }}
+        run: sudo apt-get install -y -qq ffmpeg >/dev/null
+      - uses: actions/setup-node@v4
+        if: ${{ inputs.node || inputs.claude }}
+        with:
+          node-version: "22"
+      - name: Netlify CLI + Lighthouse
+        if: ${{ inputs.node }}
+        run: npm install -g --silent netlify-cli lighthouse
+      - name: Claude CLI (isolated agents)
+        if: ${{ inputs.claude }}
+        run: npm install -g --silent @anthropic-ai/claude-code
+      - name: ${{ inputs.name }}
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CHROME_PATH: /usr/bin/google-chrome
+          GH_TOKEN: ${{ github.token }}   # health check reads this repo's workflow runs
+        run: |
+          git config user.name "goingsocial-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ${{ inputs.run }}
+      - name: Save state back to the repo
+        if: always()
+        run: |
+          rm -f .env
+          git config user.name "goingsocial-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data deals-site content reports 2>/dev/null || true
+          git reset -q -- .env 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no state changes"; exit 0; fi
+          git commit -qm "${{ inputs.name }} ($(date '+%d %b %H:%M') IST, cloud)"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase -X theirs origin main && git push -q && exit 0
+            sleep $((i * 10))
+          done
+          echo "push failed after retries"; exit 1

@@ -1,0 +1,33 @@
+name: Morning run
+
+# Mac: com.goingsocial.discovery (08:30 IST) then com.goingsocial.daily (09:00) and feed-check (09:30).
+# Here one workflow at 08:30 IST (03:00 UTC): discovery, then the full daily run, then the feed check.
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: gs-morning, cancel-in-progress: false }
+jobs:
+  discovery:
+    uses: ./.github/workflows/_job.yml
+    with:
+      name: Daily discovery
+      timeout: 60
+      claude: true
+      run: python3 scripts/daily_run.py --only catalog,trending,merge,verify,pool
+    secrets: inherit
+  site:
+    needs: discovery
+    if: ${{ always() && vars.SCHEDULER == 'cloud' }}
+    uses: ./.github/workflows/_job.yml
+    with:
+      name: Daily site run
+      timeout: 90
+      node: true
+      claude: true
+      run: |
+        python3 scripts/daily_run.py --only content,revenue_prep,growth_content,build,deploy,growth_publish,newsletter_push,community,telegram_growth,seo_report,revenue_report
+        python3 scripts/feed_check.py || echo "warn: feed check failed"
+    secrets: inherit

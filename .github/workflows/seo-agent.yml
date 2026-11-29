@@ -1,0 +1,19 @@
+name: SEO agent
+
+# Mac: com.goingsocial.seo-agent (08:15, 14:15, 20:15 IST) = 02:45, 08:45, 14:45 UTC.
+on:
+  schedule:
+    - cron: "45 2,8,14 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: gs-seo, cancel-in-progress: false }
+jobs:
+  seo:
+    uses: ./.github/workflows/_job.yml
+    with:
+      name: SEO agent
+      timeout: 30
+      node: true
+      run: python3 scripts/seo_agent.py
+    secrets: inherit

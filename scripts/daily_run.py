@@ -45,8 +45,10 @@ STATE = DATA / "state.json"
 LOGS = ROOT / "logs"
 PY = sys.executable
 def gs_tool(name):
-    import shutil
-    return shutil.which(name) or (f"/opt/homebrew/bin/{name}" if Path(f"/opt/homebrew/bin/{name}").exists() else name)
+    """Same lookup as gs_common.tool_path (PATH, Homebrew, ~/.nvm, npm-global, <NAME>_BIN override)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import gs_common
+    return gs_common.tool_path(name)
 
 
 CLAUDE = gs_tool("claude")
@@ -391,11 +393,20 @@ def step_summary(state, ctx):
     return run([PY, "scripts/daily_summary.py"]).strip()
 
 
+def agent_login_missing():
+    """In the cloud the isolated agents log in with CLAUDE_CODE_OAUTH_TOKEN; without it they skip (no wasted minutes)."""
+    return os.environ.get("GS_CLOUD") == "1" and not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN")
+
+NO_AGENT_LOGIN = "skipped (cloud: CLAUDE_CODE_OAUTH_TOKEN secret not set; run `claude setup-token` once)"
+
+
 def step_trending(state, ctx):
     """Daily trend discovery with the isolated web-only agent (scripts/discover_trending.py).
     Separate switch ENABLE_TRENDING=1; ENABLE_AGENTS stays off. Python validates everything."""
     if env("ENABLE_TRENDING") != "1":
         return "skipped (ENABLE_TRENDING is off)"
+    if agent_login_missing():
+        return NO_AGENT_LOGIN
     out = run([PY, "scripts/discover_trending.py", "--limit", "50"], timeout=2400, check=False)
     tail = [l for l in out.strip().splitlines() if "[trending]" in l][-1:] or ["no output"]
     return tail[0].split("] ", 1)[-1]
@@ -416,7 +427,8 @@ def step_community(state, ctx):
         return "skipped (ENABLE_COMMUNITY is off)"
     extra = ["--dry-run", "--no-agent"] if "--dry-run" in sys.argv else []
     notes = []
-    for cmd in (["scripts/community_discover.py", *extra], ["scripts/community_draft.py", *extra],
+    no_agent = ["--no-agent"] if agent_login_missing() and not extra else []
+    for cmd in (["scripts/community_discover.py", *extra, *no_agent], ["scripts/community_draft.py", *extra],
                 ["scripts/community_publish.py", "report" if extra else "auto"]):
         out = run([PY, *cmd], timeout=2400, check=False)
         tail = [l for l in out.strip().splitlines() if "[community]" in l][-1:] or ["no output"]
@@ -441,6 +453,8 @@ def step_telegram_growth(state, ctx):
     Switch: ENABLE_TELEGRAM_GROWTH=1."""
     if env("ENABLE_TELEGRAM_GROWTH") != "1":
         return "skipped (ENABLE_TELEGRAM_GROWTH is off)"
+    if agent_login_missing():
+        return NO_AGENT_LOGIN
     cmd = [PY, "scripts/telegram_growth.py", "daily"] + (["--dry-run"] if "--dry-run" in sys.argv else [])
     out = run(cmd, timeout=2400, check=False)
     tail = [l for l in out.strip().splitlines() if "[telegram-growth]" in l][-1:] or ["no output"]
@@ -490,7 +504,7 @@ def step_growth_publish(state, ctx):
     for cmd in ([PY, "scripts/indexnow.py", "submit", *dry], [PY, "scripts/meta_publish.py", "publish", "--source", "calendar", *dry]):
         out = run(cmd, check=False)
         notes.append((out.strip().splitlines() or ["no output"])[-1][:140])
-    if dt.date.today().weekday() == 0 and env("ENABLE_INFLUENCER_DISCOVERY") == "1" and not dry:
+    if dt.date.today().weekday() == 0 and env("ENABLE_INFLUENCER_DISCOVERY") == "1" and not dry and not agent_login_missing():
         out = run([PY, "scripts/influencer_discovery.py"], timeout=2400, check=False)
         notes.append((out.strip().splitlines() or ["influencers: no output"])[-1][:140])
     return " | ".join(notes)

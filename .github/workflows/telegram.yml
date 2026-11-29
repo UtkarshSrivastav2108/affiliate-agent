@@ -1,49 +1,20 @@
 name: Telegram posts
 
-# 08:00, 11:00, 14:00, 17:00, 20:00, 23:00 IST = 02:30-17:30 UTC every 3 h; 2 verified products per run (daily pool first).
+# Mac: com.goingsocial.telegram-post (08,11,14,17,20,23 IST) = 02:30-17:30 UTC every 3 h.
 on:
   schedule:
     - cron: "30 2-17/3 * * *"
   workflow_dispatch:
-
 permissions:
   contents: write
-
-# One shared queue so jobs never change data/ at the same time.
-concurrency:
-  group: goingsocial-state
-  cancel-in-progress: false
-
+concurrency: { group: gs-telegram, cancel-in-progress: false }
 jobs:
-  run:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    env:
-      TZ: Asia/Kolkata
-      AMAZON_TRACKING_ID: ${{ secrets.AMAZON_TRACKING_ID }}
-      AMAZON_TAG_WEB: ${{ secrets.AMAZON_TAG_WEB }}
-      AMAZON_TAG_TELEGRAM: ${{ secrets.AMAZON_TAG_TELEGRAM }}
-      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-      TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Install Python deps
-        run: pip install --quiet Pillow
-      - name: Post next products
-        run: python3 scripts/telegram_post.py --count 2
-      - name: Save state back to the repo
-        if: always()
-        run: |
-          git config user.name "goingsocial-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/posted.json data/history/telegram-times.json 2>/dev/null || true
-          if git diff --cached --quiet; then echo "no state changes"; exit 0; fi
-          git commit -m "Telegram post state ($(date -u +%F' '%H:%M) UTC)"
-          for i in 1 2 3 4 5; do
-            git pull --rebase -X theirs origin main && git push && exit 0
-            sleep $((i * 10))
-          done
-          echo "push failed after retries"; exit 1
+  telegram:
+    uses: ./.github/workflows/_job.yml
+    with:
+      name: Telegram post
+      timeout: 10
+      run: |
+        python3 scripts/telegram_post.py --count 2
+        python3 scripts/telegram_growth_publish.py slots || echo "warn: promo slot failed"
+    secrets: inherit

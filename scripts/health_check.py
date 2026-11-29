@@ -20,6 +20,7 @@ Usage: python3 scripts/health_check.py [--alert] [--strict] [--quiet]
 import argparse
 import datetime as dt
 import json
+import os
 import plistlib
 import re
 import shutil
@@ -92,11 +93,11 @@ def load_plists(dirs):
             slots = [(s.get("Hour"), s.get("Minute", 0), s.get("Weekday")) for s in sched if s.get("Hour") is not None]
             if any(str(a).endswith("run_job.sh") for a in args):
                 i = next(i for i, a in enumerate(args) if str(a).endswith("run_job.sh"))
-                job_log, kind = LOGS / f"job-{args[i + 1]}.log", "run_job"
+                job_log, kind, tag = LOGS / f"job-{args[i + 1]}.log", "run_job", args[i + 1]
             else:
-                job_log, kind = Path(p.get("StandardOutPath") or LOGS / f"{name}.log"), "script"
+                job_log, kind, tag = Path(p.get("StandardOutPath") or LOGS / f"{name}.log"), "script", name
             if name not in jobs:  # first dir wins (installed before ops)
-                jobs[name] = {"label": label, "schedule": slots, "log": str(job_log), "kind": kind,
+                jobs[name] = {"label": label, "schedule": slots, "log": str(job_log), "kind": kind, "tag": tag,
                               "path": str(f), "mtime": f.stat().st_mtime,
                               "interval": p.get("StartInterval")}
     return jobs
@@ -166,7 +167,7 @@ def last_expected_slot(schedule, now, lookback_days=8):
 # ------------------------------------------------------------------ evaluation
 
 def evaluate_job(name, job, loaded, now, all_starts):
-    runs = parse_runs(job["log"], job["kind"], name)
+    runs = parse_runs(job["log"], job["kind"], job.get("tag", name))
     last = runs[-1] if runs else None
     slot = last_expected_slot(job["schedule"], now) if job["schedule"] else None
     installed_at = dt.datetime.fromtimestamp(job["mtime"])
@@ -234,13 +235,49 @@ def stale_locks(now_ts=None):
     return out
 
 
+CLOUD_FAIL = {"failure", "timed_out", "startup_failure"}
+
+
+def cloud_job_results(now, run=subprocess.run, hours=26):
+    """In GitHub Actions (GS_CLOUD=1): latest scheduled run of each workflow in the last `hours`,
+    from `gh run list` (GH_TOKEN = the job's own token). Same row shape as evaluate_job."""
+    try:
+        out = run(["gh", "run", "list", "--limit", "80", "--json", "workflowName,conclusion,status,createdAt,event,url"],
+                  capture_output=True, text=True, timeout=60).stdout
+        runs = json.loads(out or "[]")
+    except Exception as e:
+        return [{"job": "github-actions", "label": "gh", "schedule": [], "status": "failed",
+                 "detail": f"could not read workflow runs: {str(e)[:80]}"}]
+    cutoff = now.astimezone(dt.timezone.utc) - dt.timedelta(hours=hours) if now.tzinfo else \
+        dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=hours)
+    latest = {}
+    for r in runs:
+        when = dt.datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00"))
+        if r.get("event") != "schedule" or when < cutoff or r["workflowName"] in latest:
+            continue
+        latest[r["workflowName"]] = (r, when)
+    rows = []
+    for name, (r, when) in sorted(latest.items()):
+        if r["status"] != "completed":
+            status = "running"
+        elif r.get("conclusion") in CLOUD_FAIL:
+            status = "failed"
+        else:
+            status = "ok"
+        rows.append({"job": name, "label": "github", "schedule": [], "status": status,
+                     "detail": f"{r.get('conclusion') or r['status']} at {when.astimezone().strftime('%d %b %H:%M')} {r.get('url', '')}"})
+    return rows
+
+
 def build_report(now=None, plist_dirs=None, run=subprocess.run, env=None, state=None):
     now = now or dt.datetime.now()
-    jobs = load_plists(plist_dirs or [AGENTS_DIR])
-    available = sorted(set(load_plists([OPS])) - set(jobs)) if not plist_dirs else []
-    loaded = launchctl_status(run)
-    all_starts = [r["start"] for n, j in jobs.items() for r in parse_runs(j["log"], j["kind"], n)]
-    results = [evaluate_job(n, j, loaded, now, all_starts) for n, j in sorted(jobs.items())]
+    cloud = os.environ.get("GS_CLOUD") == "1" and not plist_dirs
+    jobs = {} if cloud else load_plists(plist_dirs or [AGENTS_DIR])
+    available = sorted(set(load_plists([OPS])) - set(jobs)) if not plist_dirs and not cloud else []
+    loaded = None if cloud else launchctl_status(run)
+    all_starts = [r["start"] for n, j in jobs.items() for r in parse_runs(j["log"], j["kind"], j.get("tag", n))]
+    results = cloud_job_results(now, run) if cloud else \
+        [evaluate_job(n, j, loaded, now, all_starts) for n, j in sorted(jobs.items())]
     env = env if env is not None else read_env()
     state = state if state is not None else json.loads((DATA / "state.json").read_text()) if (DATA / "state.json").exists() else {}
     free_gb = round(shutil.disk_usage(ROOT).free / 1e9, 1)
@@ -286,7 +323,7 @@ def to_markdown(r):
               "Stale locks: " + (", ".join(f"{l['path']} ({l['age_hours']} h)" for l in r["stale_locks"]) or "none")]
     if r.get("not_installed_from_ops"):
         lines.append("Available in ops/ but not installed (by design): " + ", ".join(r["not_installed_from_ops"]))
-    if any(j["status"] == "missed" for j in r["jobs"]):
+    if any(j["status"] == "missed" for j in r["jobs"]) and os.environ.get("GS_CLOUD") != "1":
         lines += ["", "Missed runs usually mean the Mac was asleep or off at that time. launchd runs a missed "
                   "calendar job once on wake; to wake automatically: `sudo pmset repeat wakeorpoweron MTWRFSU 07:55:00`."]
     return "\n".join(lines) + "\n"
