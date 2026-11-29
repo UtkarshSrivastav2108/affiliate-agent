@@ -19,3 +19,5 @@ deals-site/pins/p/.*
 # coupon platform: revenue/conversion data and the private dashboard must never be published (public repo)
 data/private/
 reports/private/
+# private owner dashboard (encrypted; path kept out of the public repo)
+deals-site/zz-*/

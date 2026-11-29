@@ -1079,6 +1079,11 @@ def main():
     print("sitemap.xml:", len(dict.fromkeys(pages)), "urls")
     print("_redirects:", write_redirects(SITE, extra=COUPON_RULES), "aliases -> .html,", len(COUPON_RULES), "coupon /go/ rules")
     print("web tracking ID on hand-written pages:", web_tag_pages(SITE), "page(s) updated")
+    try:  # private, encrypted owner dashboard (scripts/admin_dashboard.py); never breaks the build
+        import admin_dashboard
+        print(admin_dashboard.write(SITE))
+    except Exception as ex:  # noqa: BLE001
+        print("admin dashboard skipped:", str(ex)[:160])
 
 
 def web_tag_pages(site=SITE, main=None, web=None):

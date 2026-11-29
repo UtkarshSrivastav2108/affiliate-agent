@@ -92,7 +92,7 @@ def resolve(page, href):
     return target.with_suffix(".html").exists()  # Netlify pretty URLs
 
 
-pages = sorted(SITE.rglob("*.html"))
+pages = sorted(p for p in SITE.rglob("*.html") if not p.relative_to(SITE).as_posix().startswith("zz-"))  # zz-*: private owner pages
 HTML_FILES = frozenset(p.relative_to(SITE).as_posix() for p in pages)
 CANONICAL = {}  # page path -> its canonical URL (sitemap consistency below)
 for page in pages:
