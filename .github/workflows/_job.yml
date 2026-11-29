@@ -92,12 +92,12 @@ jobs:
           rm -f .env
           git config user.name "goingsocial-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data deals-site content reports 2>/dev/null || true
+          git add data deals-site content reports docs research 2>/dev/null || true
           git reset -q -- .env 2>/dev/null || true
           if git diff --cached --quiet; then echo "no state changes"; exit 0; fi
           git commit -qm "${{ inputs.name }} ($(date '+%d %b %H:%M') IST, cloud)"
           for i in 1 2 3 4 5; do
-            git pull -q --rebase -X theirs origin main && git push -q && exit 0
+            git pull -q --rebase --autostash -X theirs origin main && git push -q && exit 0
             sleep $((i * 10))
           done
           echo "push failed after retries"; exit 1

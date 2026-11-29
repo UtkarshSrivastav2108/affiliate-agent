@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- SEO agent, 3x daily (IST): 08:15, 14:15, 20:15 (owner asked 08/14/20; +15 min so it doesn't start together with the
+     telegram-post job at 08:00/14:00/20:00). Each run: build -> Lighthouse audit -> safe fixes -> re-audit -> learn -> report
+     (reports/seo/<date>/), deploy only via the pre-deploy gate and when AUTO_DEPLOY=1. docs/seo/seo-agent.md
+     Run now:   launchctl kickstart -k gui/$(id -u)/com.goingsocial.seo-agent
+     Logs:      tail -f logs/job-seo-agent.log -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.goingsocial.seo-agent</string>
+  <key>WorkingDirectory</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/scripts/run_job.sh</string>
+    <string>seo-agent</string>
+    <string>scripts/seo_agent.py</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>8</integer><key>Minute</key><integer>15</integer></dict>
+    <dict><key>Hour</key><integer>14</integer><key>Minute</key><integer>15</integer></dict>
+    <dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>15</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-seo-agent.log</string>
+  <key>StandardErrorPath</key><string>/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/launchd-seo-agent.log</string>
+</dict>
+</plist>
