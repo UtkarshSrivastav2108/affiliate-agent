@@ -3337,5 +3337,308 @@
   "description": "Fk Deals",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T15:03:10"
+ },
+ "fabloots": {
+  "username": "fabloots",
+  "link": "https://t.me/fabloots",
+  "title": "Fab Loots",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:29:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:29:28",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 25103,
+   "fetched_at": "2026-11-29T15:29:28",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 43,
+   "reasons": [
+    "topic: amazon, deal, loot, product",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Fabloots",
+  "topic": "Amazon & Blinkit product deals",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_fabloots",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:29:27",
+  "source": "discovery-agent",
+  "description": "",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:29:28"
+ },
+ "bulkdealsfk": {
+  "username": "bulkdealsfk",
+  "link": "https://t.me/bulkdealsfk",
+  "title": "Flipkart Bulk Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:29:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:29:29",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 633,
+   "fetched_at": "2026-11-29T15:29:29",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, discount, flipkart, loot, myntra",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/bulkdealsfk",
+  "topic": "Shopping loots, price drops (Amazon/Flipkart/Myntra/Ajio)",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_bulkdealsfk",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:29:27",
+  "source": "discovery-agent",
+  "description": "Get Price Drop Shopping Loot Deals Here 🙂\n\nChannel Link : https://t.me/+mjtEp2tdPV9lNWRl\n\nFlipkart Bulk Deals willprovide you the Shopping Loots, Deals & Offers❤️‍🔥.\n\nJoin & Enjoy Best Loots & Get Huge Discount On Products 😉.",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:29:29"
+ },
+ "thedealsmaster": {
+  "username": "thedealsmaster",
+  "link": "https://t.me/thedealsmaster",
+  "title": "The Deals Master 🔥 [ TDM 😎 ]",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:29:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:29:31",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 18262,
+   "fetched_at": "2026-11-29T15:29:31",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: deal, loot, offer, shop, shopping",
+    "India audience: English/Hinglish (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Thedealsmaster",
+  "topic": "Latest loots and online shopping deals",
+  "language": "English/Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_thedealsmaster",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:29:27",
+  "source": "discovery-agent",
+  "description": "The Deals Master is an Exclusive Channel for Latest Loots, Best Online Shopping Deals & Offers 🛒😍\n\nJoin Channel Link : https://t.me/+sGRz3K6wPHM1ZmRl\n\nOnly for Tricks Channel : t.me/TheTricksMaster\n\nContact Us : @TDMShareBot ☺️",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:29:31"
+ },
+ "hotofferme": {
+  "username": "hotofferme",
+  "link": "https://t.me/hotofferme",
+  "title": "HotOffer - Best Shopping Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:29:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:29:32",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 5210,
+   "fetched_at": "2026-11-29T15:29:32",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 50,
+   "reasons": [
+    "topic: amazon, deal, discount, loot, myntra, offer",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/hotofferme",
+  "topic": "Loot deals, daily discounts, price drops (Amazon/Myntra/Ajio)",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_hotofferme",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:29:27",
+  "source": "discovery-agent",
+  "description": "🔥 Best Loot Deals & Online Offers\n\n💰 Daily Loot Deals • Huge Discounts\n⚡ Trending Deals • Price Drops\n\nContact:  @Hotoffer_Support_bot\n\nℹ️ Not affiliated with any brand.\n\n🔗 Affiliate links may earn us a commission at no extra cost to you.",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:29:32"
+ },
+ "bestdealsinind": {
+  "username": "bestdealsinind",
+  "link": "https://t.me/bestdealsinind",
+  "title": "Best Deals in India 2.0",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:29:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:29:34",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 684,
+   "fetched_at": "2026-11-29T15:29:34",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 61,
+   "reasons": [
+    "topic: deal, shop, shopping",
+    "India audience: india",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/BestDealsInIND",
+  "topic": "Online shopping deals",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_bestdealsinind",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:29:27",
+  "source": "discovery-agent",
+  "description": "One Stop Solution for Online Shopping",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:29:34"
  }
 }

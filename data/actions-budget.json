@@ -80,8 +80,12 @@
   "46246708409": {
    "name": "Morning run",
    "minutes": 4
+  },
+  "46247593859": {
+   "name": "Morning run",
+   "minutes": 5
   }
  },
- "used": 78,
- "checked_at": "2026-11-29T15:03"
+ "used": 83,
+ "checked_at": "2026-11-29T15:29"
 }

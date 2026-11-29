@@ -12,7 +12,7 @@
   "report": "reports/daily/2026-11-29.md"
  },
  "feed": {
-  "checked_at": "2026-11-29T15:03:14",
+  "checked_at": "2026-11-29T15:29:37",
   "local": {
    "valid": true,
    "items": 108,
@@ -28,6 +28,6 @@
    "problems": []
   }
  },
- "last_deploy_hash": "c4f69e6950a90d783ef0c77d5f5d4d557d50aa7696e09ea885ca7a084d067204",
+ "last_deploy_hash": "c42d4091dea6fb5d29ee684e5d609fb32a939c0e7b02d4c484f3f4a08a3c649f",
  "last_deploy": "2026-11-29"
 }

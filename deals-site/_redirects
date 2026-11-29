@@ -3,6 +3,7 @@
 /affiliate-disclosure /affiliate-disclosure.html 301!
 /bank-offer-calculator /bank-offer-calculator.html 301!
 /car /car.html 301!
+/coupons /coupons.html 301!
 /devotional /devotional.html 301!
 /electronics /electronics.html 301!
 /fake-discount-guide /fake-discount-guide.html 301!
@@ -129,3 +130,9 @@
 /p/b0hcvpf14l /p/b0hcvpf14l.html 301!
 /p/b0hdxvty9v /p/b0hdxvty9v.html 301!
 /p/b0hlssvfm1 /p/b0hlssvfm1.html 301!
+/coupons/acer /coupons/acer.html 301!
+/coupons/electronics /coupons/electronics.html 301!
+# coupon affiliate redirects (coupons_lib.redirect_rules; destinations only from our data)
+/go/admitad-532223 https://tjzuh.com/g/miev580u8964c48ec25e759e60847d/?i=3 302!
+/go/admitad-532222 https://tjzuh.com/g/9zblsyb5mc64c48ec25e759e60847d/?i=3 302!
+/go/admitad-465664 https://tjzuh.com/g/mfscb8arem64c48ec25e759e60847d/?i=3 302!

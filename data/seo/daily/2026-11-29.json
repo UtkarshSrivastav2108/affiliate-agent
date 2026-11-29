@@ -59,7 +59,11 @@
   "value": {
    "ok": true,
    "errors": [],
-   "warnings": []
+   "warnings": [
+    "WARN  coupons/acer.html: heading order skips (h1->h3)",
+    "WARN  coupons/electronics.html: heading order skips (h1->h3)",
+    "WARN  coupons.html: heading order skips (h1->h3)"
+   ]
   },
   "kind": "actual",
   "source": "check_site.py"
@@ -67,6 +71,8 @@
  "content": {
   "value": {
    "commits": [
+    "e431858 2026-11-29 Coupon platform: /coupons pages, copy/reveal, secure /go redirects, GA4 coupon events, Admitad+Cuelinks adapters, India-only trusted sync of approved programs, CSV conversion import, private revenue dashboard; daily coupons step",
+    "822b22f 2026-11-29 Morning run (29 Nov 15:03 IST, cloud)",
     "80e47bd 2026-11-29 Morning run (29 Nov 14:51 IST, cloud)",
     "cb2d444 2026-11-29 Morning run (29 Nov 14:47 IST, cloud)",
     "2b5fd7f 2026-11-29 Fix: guard offer-stripe JS when site.js runs in the Node unit tests",
@@ -153,6 +159,7 @@
     "deals-site/assets/categories/cat-kitchen-45f82005-360.webp",
     "deals-site/assets/categories/cat-kitchen-45f82005-600.jpg",
     "deals-site/assets/categories/cat-kitchen-45f82005-600.webp",
+    "deals-site/assets/coupons.js",
     "deals-site/assets/hero/hero-desktop-25574754-1200.jpg",
     "deals-site/assets/hero/hero-desktop-25574754-1200.webp",
     "deals-site/assets/hero/hero-desktop-25574754-1920.jpg",
