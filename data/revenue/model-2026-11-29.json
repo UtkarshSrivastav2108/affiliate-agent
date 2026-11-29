@@ -252,8 +252,8 @@
  "channels": [
   {
    "channel": "web",
-   "tracking_id": null,
-   "status": "shares the main Store ID (create a tracking ID to measure it)",
+   "tracking_id": "goingsocialweb-21",
+   "status": "own tracking ID",
    "clicks": {
     "value": null,
     "kind": "missing"
@@ -269,8 +269,8 @@
   },
   {
    "channel": "telegram",
-   "tracking_id": null,
-   "status": "shares the main Store ID (create a tracking ID to measure it)",
+   "tracking_id": "goingsocialtg-21",
+   "status": "own tracking ID",
    "clicks": {
     "value": null,
     "kind": "missing"
@@ -337,8 +337,8 @@
   },
   {
    "channel": "youtube",
-   "tracking_id": null,
-   "status": "shares the main Store ID (create a tracking ID to measure it)",
+   "tracking_id": "goingsocialyt-21",
+   "status": "own tracking ID",
    "clicks": {
     "value": null,
     "kind": "missing"

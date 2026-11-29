@@ -53,7 +53,7 @@
  "channels": [
   {
    "channel": "Website",
-   "tracking_id": null,
+   "tracking_id": "goingsocialweb-21",
    "clicks": {
     "value": null,
     "kind": "missing"
@@ -69,7 +69,7 @@
   },
   {
    "channel": "Telegram",
-   "tracking_id": null,
+   "tracking_id": "goingsocialtg-21",
    "clicks": {
     "value": null,
     "kind": "missing"
@@ -101,7 +101,7 @@
   },
   {
    "channel": "YouTube",
-   "tracking_id": null,
+   "tracking_id": "goingsocialyt-21",
    "clicks": {
     "value": null,
     "kind": "missing"
@@ -214,8 +214,8 @@
  ],
  "actions": [
   "Download today's Associates **Orders** report (Reports → Orders → Download CSV) into `data/revenue/imports/` — without it no product-level sales data exists.",
-  "Create channel tracking IDs in Associates (Account → Manage Tracking IDs) and set AMAZON_TAG_TELEGRAM / _WEB / _FACEBOOK / _INSTAGRAM in .env so orders can be attributed.",
-  "Push focus #1 everywhere today: THE DECOR COMPANY Metal Analog Wall Clock Floral Design (score 67.0)."
+  "Push focus #1 everywhere today: THE DECOR COMPANY Metal Analog Wall Clock Floral Design (score 67.0).",
+  "Post the ready Quora answers from `data/community/reports/` (manual, ~5 min)."
  ],
  "focus": [
   {
@@ -305,7 +305,7 @@
  },
  "technical": {
   "link_errors": 0,
-  "link_warnings": 0,
+  "link_warnings": 28,
   "health_issues": []
  },
  "experiments": [

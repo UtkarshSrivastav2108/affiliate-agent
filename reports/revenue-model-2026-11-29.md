@@ -23,12 +23,12 @@ Scenario inputs (assumptions): conservative: click→order 3%, visit→click 15%
 
 | Channel | Tracking ID | Clicks | Ordered | Commission |
 |---|---|---|---|---|
-| web | — (uses main) | unavailable | unavailable | unavailable |
-| telegram | — (uses main) | unavailable | unavailable | unavailable |
+| web | goingsocialweb-21 | unavailable | unavailable | unavailable |
+| telegram | goingsocialtg-21 | unavailable | unavailable | unavailable |
 | facebook | — (uses main) | unavailable | unavailable | unavailable |
 | instagram | — (uses main) | unavailable | unavailable | unavailable |
 | pinterest | — (uses main) | unavailable | unavailable | unavailable |
-| youtube | — (uses main) | unavailable | unavailable | unavailable |
+| youtube | goingsocialyt-21 | unavailable | unavailable | unavailable |
 | reddit | — (uses main) | unavailable | unavailable | unavailable |
 | quora | — (uses main) | unavailable | unavailable | unavailable |
 | newsletter | — (uses main) | unavailable | unavailable | unavailable |

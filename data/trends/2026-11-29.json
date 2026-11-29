@@ -2,8 +2,16 @@
  "date": "2026-11-29",
  "google_trends_in": [
   {
+   "topic": "sl-a vs pks",
+   "traffic": "5000+"
+  },
+  {
    "topic": "kerala blasters",
    "traffic": "500+"
+  },
+  {
+   "topic": "riley meredith",
+   "traffic": "10000+"
   },
   {
    "topic": "liam dawson",
@@ -16,10 +24,6 @@
   {
    "topic": "rayapati sambasiva rao",
    "traffic": "200+"
-  },
-  {
-   "topic": "joel davies",
-   "traffic": "5000+"
   },
   {
    "topic": "সংবাদ",
@@ -36,10 +40,6 @@
   {
    "topic": "eng बनाम aus",
    "traffic": "500+"
-  },
-  {
-   "topic": "मन की बात कार्यक्रम",
-   "traffic": "1000+"
   }
  ],
  "context": [

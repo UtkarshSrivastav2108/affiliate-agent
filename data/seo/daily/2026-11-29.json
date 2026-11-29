@@ -67,6 +67,7 @@
  "content": {
   "value": {
    "commits": [
+    "80e47bd 2026-11-29 Morning run (29 Nov 14:51 IST, cloud)",
     "cb2d444 2026-11-29 Morning run (29 Nov 14:47 IST, cloud)",
     "2b5fd7f 2026-11-29 Fix: guard offer-stripe JS when site.js runs in the Node unit tests",
     "4168b94 2026-11-29 Offer stripe: one offer at a time with a gentle 6s fade (no ticker), pause on hover/focus, GA4 offer_strip_click",

@@ -2657,5 +2657,685 @@
   "description": "Shopping Deals, Coupons, Free Samples, All Online/Offline Offers.Join & Never Miss Any LooT❤️.\n\nAs an Amazon Associate I earn from qualifying purchases.\n\nDisclosure -",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T14:51:27"
+ },
+ "coolzdeals": {
+  "username": "coolzdeals",
+  "link": "https://t.me/coolzdeals",
+  "title": "Cool Deals (Deals & Offers)",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:02:35",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 14988,
+   "fetched_at": "2026-11-29T15:02:35",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 68,
+   "reasons": [
+    "topic: amazon, deal, offer, sale",
+    "India audience: desi",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Coolzdeals",
+  "topic": "Sales, offers, cashback, Amazon deals",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_coolzdeals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "Sale, Offers, Deals, Cashback, Free PayTM/Recharge\n\nCoolzdeals is a participant in the Amazon Services LLC Associates\nProgram, an affiliate advertising program designed to provide a means for sites to earn advertising fee",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:02:35"
+ },
+ "lootershub_in": {
+  "username": "lootershub_in",
+  "link": "https://t.me/lootershub_in",
+  "title": "Looters Hub",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:02:43",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 3288,
+   "fetched_at": "2026-11-29T15:02:43",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 61,
+   "reasons": [
+    "topic: deal, discount, loot",
+    "India audience: English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/lootershub_in",
+  "topic": "Steep-discount loot deals",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_lootershub_in",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "Looters Hub Provides Various Deals in which most of them are deals which are 85-95% off on the regular price of price.\n(Only Loot Deal)\nWe Don't Spam with Steal Deals\n\nChannel Link : https://t.me/lootershub_in\n\nSteal Deal Channel - https://t.me/LHsteals",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:02:43"
+ },
+ "tricksbystg_03": {
+  "username": "tricksbystg_03",
+  "link": "https://t.me/tricksbystg_03",
+  "title": "Tricks by STG | Official",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:02:45",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 3185,
+   "fetched_at": "2026-11-29T15:02:45",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 68,
+   "reasons": [
+    "topic: coupon, deal, loot, offer",
+    "India audience: English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/TricksBySTG_03",
+  "topic": "Loot deals and offers, coupons",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_tricksbystg_03",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "All Loot Deals And Offers will Post Here Daily.\nPlease share our channel with your friends and family.\n\nAfflilate disclosures - https://t.me/tricksbystg_03/2\n\nTricksbystg_offers\nTricks By STG",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:02:45"
+ },
+ "kooltech007": {
+  "username": "kooltech007",
+  "link": "https://t.me/kooltech007",
+  "title": "Loot Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:02:48",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 874,
+   "fetched_at": "2026-11-29T15:02:48",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: deal, electronics, gadget, loot, price drop",
+    "India audience: English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/kooltech007",
+  "topic": "Daily deals and price-drop alerts",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_kooltech007",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "\"🔥 Loot Deals 🔥\nDaily deals, price drop alerts & exclusive. \nWe track prices so you don't have to.\n\n✅ Verified deals only\n📱 Gadgets | 💻 Electronics | 🎧 Accessories |Groceries 🛍  and many more.\nJoin now and never overpay again!\"",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:02:48"
+ },
+ "pricebefore": {
+  "username": "pricebefore",
+  "link": "https://t.me/pricebefore",
+  "title": "PriceBefore: Deals & Offers",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:02:59",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 32262,
+   "fetched_at": "2026-11-29T15:02:59",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 68,
+   "reasons": [
+    "topic: amazon, deal, flipkart, offer",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/pricebefore",
+  "topic": "Amazon/Flipkart deals using price history (owner reported inactive)",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_pricebefore",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "☀️ Latest Deals and Offers from Amazon, Flipkart & more.\n\n✅ We send only the Lowest Price Deals, that we find by comparing current price with our historic price data.\n\n❤️ Join & Save Money on your next online purchase.\n\n💪🏻 Powered by PriceBefore.com 🇮🇳",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:02:59"
+ },
+ "techindiafirmofficial": {
+  "username": "techindiafirmofficial",
+  "link": "https://t.me/techindiafirmofficial",
+  "title": "Tech India Firm 🛒🛍️",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:03:01",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 18068,
+   "fetched_at": "2026-11-29T15:03:01",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 61,
+   "reasons": [
+    "topic: amazon, deal, myntra",
+    "India audience: hindi, india",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/techindiafirmofficial",
+  "topic": "All eCommerce deals (Amazon, Myntra, Ajio)",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_techindiafirmofficial",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "Support: @Techindiafirmsupportbot\n\nWe Provide All Online eCommerce Deals\n\n#techindiafirm Tech India Firm @techindiafirmofficial\n\nAffiliate Disclosure https://t.me/techindiafirmofficial/13977",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:03:01"
+ },
+ "couponlap": {
+  "username": "couponlap",
+  "link": "https://t.me/couponlap",
+  "title": "Couponlap Deals,Offers🔥",
+  "status": "admin_approval_required",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:03:03",
+    "from": "discovered",
+    "to": "admin_approval_required",
+    "actor": "auto",
+    "note": "public policy: admin_approval"
+   }
+  ],
+  "subscribers": {
+   "count": 45212,
+   "fetched_at": "2026-11-29T15:03:03",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 85,
+   "reasons": [
+    "topic: amazon, coupon, deal, flipkart, loot, myntra",
+    "India audience: flipkart",
+    "activity unknown",
+    "public promo policy: admin_approval"
+   ]
+  },
+  "promo_policy": {
+   "kind": "admin_approval",
+   "quote": "For Promotions & more details DM: @couponlap_admin",
+   "url": "https://t.me/s/couponlap"
+  },
+  "contact": {
+   "telegram": "couponlap_admin",
+   "source_url": "https://t.me/s/couponlap"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/couponlap",
+  "topic": "Deals, loots and promo codes (Amazon, Flipkart, Myntra, Ajio)",
+  "language": "English/Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_couponlap",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "Couponlap explores all Deals, Loots and Valid promo codes from Popualar Apps Like Amazon, Flipkart, Myntra, Ajio, Paytm,Zomato, Swiggy DRIM Etc\nBe Active and Grab. \nWebsite: www.couponlap.in\n\nFor Promotions & more details DM: @couponlap_admin",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:03:03"
+ },
+ "thelootfactory": {
+  "username": "thelootfactory",
+  "link": "https://t.me/thelootfactory",
+  "title": "TLF : Deals Broadcast",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:03:05",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 1387,
+   "fetched_at": "2026-11-29T15:03:05",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, offer, shop",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/TheLootFactory",
+  "topic": "Amazon, Flipkart shopping loot deals",
+  "language": "English/Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_thelootfactory",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "TLF Deal's Broadcast Telegram Channel For Amazon, Flipkart Etc. Shopping Loot Deals.\n\nDeals : http://bit.ly/TLFdeals\nOffers : http://bit.ly/TLFloots\n\nQuery/Feedback : @TheLootFactoryBot\n\n𝗘𝘀𝘁𝗮𝗯𝗹𝗶𝘀𝗵𝗲𝗱 : 27 September 2019 ✌️❤️",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:03:05"
+ },
+ "ttsdeals": {
+  "username": "ttsdeals",
+  "link": "https://t.me/ttsdeals",
+  "title": "TTSDeals 🇮🇳 (Deals & Offers)",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:03:07",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 196764,
+   "fetched_at": "2026-11-29T15:03:07",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, myntra, offer",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/ttsdeals",
+  "topic": "Loot deals for Amazon, Flipkart, Myntra",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_ttsdeals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "Loot Deals for Amazon, Flipkart, Myntra & more.\n\nAffiliate Disclosure: http://bit.ly/40gWQuR\n\nTo Contact: @TTSSupportBot",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:03:07"
+ },
+ "ajio_coupons": {
+  "username": "ajio_coupons",
+  "link": "https://t.me/ajio_coupons",
+  "title": "Ajio Coupons & Offers",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:03:09",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 7788,
+   "fetched_at": "2026-11-29T15:03:09",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 61,
+   "reasons": [
+    "topic: coupon, fashion, offer",
+    "India audience: English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "telegram": "imranimu589",
+   "source_url": "https://t.me/s/ajio_coupons"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/ajio_coupons",
+  "topic": "Ajio coupons and fashion offers",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_ajio_coupons",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "We Share Latest Updated Ajio Coupons & Offers Everyday! 😎 💰💰\n@Ajio_coupons\n📭 Contact  – @imranimu589",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:03:09"
+ },
+ "amazon_flipkart_deal": {
+  "username": "amazon_flipkart_deal",
+  "link": "https://t.me/amazon_flipkart_deal",
+  "title": "Fk deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T15:02:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T15:03:10",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 85,
+   "fetched_at": "2026-11-29T15:03:10",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 68,
+   "reasons": [
+    "topic: amazon, deal, flipkart, product",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Amazon_Flipkart_Deal",
+  "topic": "Amazon & Flipkart product deals (small channel)",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_amazon_flipkart_deal",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T15:02:31",
+  "source": "discovery-agent",
+  "description": "Fk Deals",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T15:03:10"
  }
 }
