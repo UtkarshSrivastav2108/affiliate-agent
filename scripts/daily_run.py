@@ -418,20 +418,15 @@ def step_trending(state, ctx):
 
 
 def step_coupons(state, ctx):
-    """Coupon platform (docs/coupons.md): expire past-dated coupons; import network offers as UNVERIFIED
-    (never published automatically) when API credentials exist. Never fails the daily run."""
-    try:
-        sys.path.insert(0, str(ROOT / "scripts"))
-        import coupons_lib
-        import coupon_sync
-        db = coupons_lib.load()
-        expired = coupons_lib.auto_expire(db)
-        coupons_lib.save(db)
-        notes = coupon_sync.run_offers()
-        live = len(coupons_lib.live_coupons(coupons_lib.load()))
-        return f"{live} live coupon(s); expired today: {len(expired)}; " + "; ".join(notes)
-    except Exception as e:  # noqa: BLE001
-        return f"coupons step error (non-fatal): {str(e)[:200]}"
+    """Coupon refresh agent (docs/coupons.md): expire by real dates, sync approved India programs from the networks,
+    take down offers the network no longer returns, find replacements, write reports/coupons/<date>.md.
+    A network/API failure is an ERROR (visible in the summary + health alert); existing valid coupons stay."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import coupon_sync
+    summary, errors = coupon_sync.refresh()
+    if errors:
+        raise RuntimeError("coupon refresh had failures (existing coupons kept): " + " | ".join(errors) + " || " + summary)
+    return summary
 
 
 def step_pool(state, ctx):

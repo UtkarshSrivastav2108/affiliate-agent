@@ -1,0 +1,25 @@
+name: Coupon refresh
+
+# 06:00 IST (00:30 UTC): coupon refresh agent (expire by real dates, sync approved India programs, take down offers
+# the network no longer returns, replacements, reports/coupons/<date>.md), then rebuild + checks + deploy.
+# A network/API failure makes the coupons step ERROR (visible in the summary + health alert); valid coupons stay.
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency: { group: gs-coupons, cancel-in-progress: false }
+jobs:
+  coupons:
+    uses: ./.github/workflows/_job.yml
+    with:
+      name: Coupon refresh
+      timeout: 20
+      node: true
+      fonts: true
+      run: |
+        need essential || exit 0
+        python3 scripts/daily_run.py --only coupons,build,deploy
+    secrets: inherit

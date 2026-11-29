@@ -297,6 +297,7 @@ def verify(c, by, note, when=None):
         raise ValueError("verify needs who verified and a note (what was checked)")
     c["verified_at"] = when or now_iso()
     c["verified_by"], c["verification_note"] = by.strip(), note.strip()
+    c["verification_type"] = "manual"  # a person checked it (network-trusted imports use "network")
     if c.get("status") in ("draft", "unverified"):
         c["status"] = "active"
     c["updated_at"] = now_iso()

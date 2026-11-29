@@ -454,5 +454,74 @@ class TestNetworkProgramSync(unittest.TestCase):
         self.assertEqual(db["brands"], [])
 
 
+class TestRefreshAgent(TestNetworkProgramSync):
+    """Daily refresh: takedown of offers the network stops returning, history, real-date expiry, replacements,
+    report, and API failures that keep existing coupons."""
+    def setup_db(self):
+        db = self.db()
+        fake = self.Fake([self.prog("1", "Acer [CPS] IN")], [self.offer("a", "1"), self.offer("b", "1", code="TAB500")])
+        coupon_sync.sync_campaigns(db, "admitad", fake)
+        coupon_sync.sync_offers(db, "admitad", fake)
+        return db, fake
+
+    def test_offer_no_longer_returned_is_taken_down_not_deleted(self):
+        db, fake = self.setup_db()
+        fake.offers = [self.offer("a", "1")]
+        st = coupon_sync.sync_offers(db, "admitad", fake)
+        self.assertEqual(st["removed"], 1)
+        b = next(c for c in db["coupons"] if c["external_id"] == "b")
+        self.assertEqual((b["status"], b["published"]), ("paused", False))
+        self.assertEqual(b["history"][-1]["note"], "no longer returned by the network")
+        self.assertEqual({c["external_id"] for c in cl.live_coupons(db)}, {"a"})
+
+    def test_api_failure_keeps_existing_coupons(self):
+        db, fake = self.setup_db()
+        def boom():
+            raise RuntimeError("timeout")
+        fake.get_offers = boom
+        with self.assertRaises(RuntimeError):
+            coupon_sync.sync_offers(db, "admitad", fake)
+        self.assertEqual(len(cl.live_coupons(db)), 2)
+
+    def test_changes_are_recorded_in_history(self):
+        db, fake = self.setup_db()
+        fake.offers = [self.offer("a", "1", code="NEWCODE"), self.offer("b", "1", code="TAB500")]
+        coupon_sync.sync_offers(db, "admitad", fake)
+        a = next(c for c in db["coupons"] if c["external_id"] == "a")
+        self.assertTrue(any(h["field"] == "code" and h["old"] == "SAVE500" and h["new"] == "NEWCODE" for h in a["history"]))
+        self.assertEqual(a["verification_type"], "network")
+
+    def test_expiry_by_real_date_and_no_default_expiry(self):
+        db, fake = self.setup_db()
+        a = next(c for c in db["coupons"] if c["external_id"] == "a")
+        self.assertIsNone(a["expiry_date"])                       # unknown stays unknown (no default 30 days)
+        a["expiry_date"] = "2026-11-01"
+        ids = cl.auto_expire(db, dt.date(2026, 11, 29))
+        self.assertIn(a["id"], ids)
+        self.assertNotIn(a, cl.live_coupons(db, dt.date(2026, 11, 29)))
+
+    def test_refresh_report_replacements_and_errors(self):
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            db, fake = self.setup_db()
+            a = next(c for c in db["coupons"] if c["external_id"] == "a")
+            a["expiry_date"] = "2026-11-01"
+            cl.save(db, tmp)
+            with mock.patch.object(nets, "get", lambda nid: fake), mock.patch.object(nets, "ADAPTERS", {"admitad": object}):
+                summary, errors = coupon_sync.refresh(dt.date(2026, 11, 29), dir_=tmp, report_dir=tmp / "r")
+            self.assertEqual(errors, [])
+            rep = (tmp / "r" / "2026-11-29.md").read_text()
+            self.assertIn("replacement by campaign", rep)            # 'b' replaces the expired 'a'
+            def boom():
+                raise RuntimeError("API down")
+            fake.get_offers = boom
+            with mock.patch.object(nets, "get", lambda nid: fake), mock.patch.object(nets, "ADAPTERS", {"admitad": object}):
+                summary, errors = coupon_sync.refresh(dt.date(2026, 11, 29), dir_=tmp, report_dir=tmp / "r")
+            self.assertTrue(errors and "API down" in errors[0])
+            self.assertEqual(len(cl.live_coupons(cl.load(tmp), dt.date(2026, 11, 29))), 1)   # 'b' still live
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+
+
 if __name__ == "__main__":
     unittest.main()

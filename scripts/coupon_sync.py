@@ -16,10 +16,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import coupons_lib as cl  # noqa: E402
+import gs_common as gs  # noqa: E402
 import affiliate_networks as nets  # noqa: E402
 import conversions_import  # noqa: E402
 
 CHANGE_FIELDS = ("code", "tracking_url")
+HISTORY_FIELDS = ("code", "tracking_url", "expiry_date", "title", "terms", "description")
 
 
 # Admitad category names are Russian; map to our coupon categories (program-id overrides where the network is vague).
@@ -101,12 +103,15 @@ def sync_offers(db, network_id, adapter=None, today=None):
     camps = {(c.get("network"), str(c.get("external_id"))): c for c in db["campaigns"]}
     by = {c["id"]: c for c in db["coupons"]}
     stats = {"seen": 0, "added": 0, "updated": 0, "skipped_no_campaign": 0, "skipped_policy": 0, "invalid": 0}
-    for o in adapter.get_offers():
+    seen = set()
+    offers = adapter.get_offers()  # raises on API failure -> nothing below runs, nothing is removed
+    for o in offers:
         stats["seen"] += 1
         camp = camps.get((network_id, o.get("campaign_external_id")))
         if not camp:
             stats["skipped_no_campaign"] += 1
             continue
+        seen.add(cl.slugify(f"{network_id}-{o['external_id']}"))
         if camp.get("coupon_policy") == "not_allowed":
             stats["skipped_policy"] += 1
             continue
@@ -129,10 +134,16 @@ def sync_offers(db, network_id, adapter=None, today=None):
                 fields["discount_type"], fields["discount_value"] = "percent", int(float(o["percent_off"]))
             except (TypeError, ValueError):
                 pass
+        seen.add(cid)
         if cid in by:
             c = by[cid]
             changed = any(c.get(k) != fields.get(k) for k in CHANGE_FIELDS)
+            for k in HISTORY_FIELDS:  # keep what the network changed (old -> new); records are never deleted
+                if c.get(k) != fields.get(k) and k in fields:
+                    c.setdefault("history", []).append({"at": cl.now_iso(), "field": k, "old": c.get(k), "new": fields.get(k)})
+            c["history"] = c.get("history", [])[-50:]
             c.update(fields)
+            c["last_synced_at"] = cl.now_iso()
             if changed:  # a different code/link must be re-verified by a person
                 c.update({"verified_at": None, "verified_by": None, "verification_note": None,
                           "published": False, "status": "unverified"})
@@ -154,8 +165,13 @@ def sync_offers(db, network_id, adapter=None, today=None):
         # from a program that approved us and allows coupon traffic, count as verified. Changed codes/links are
         # re-verified here because they come from the same API.
         if trusted(db, network_id) and camp.get("status") == "active" and camp.get("coupon_policy") == "allowed":
-            if not c.get("verified_at") or c.get("status") in ("unverified", "draft"):
-                c.update({"verified_at": cl.now_iso(), "verified_by": f"{network_id}-api",
+            fresh_extension = (c.get("status") == "expired" and c.get("expiry_date")
+                               and cl.parse_date(c["expiry_date"]) >= (today or dt.date.today()))
+            if not c.get("verified_at") or c.get("status") in ("unverified", "draft", "paused") or fresh_extension:
+                if fresh_extension:
+                    c.setdefault("history", []).append({"at": cl.now_iso(), "field": "status", "old": "expired",
+                                                        "new": "active", "note": "network reported a new future expiry"})
+                c.update({"verified_at": cl.now_iso(), "verified_by": f"{network_id}-api", "verification_type": "network",
                           "verification_note": f"Supplied by the {network_id} API for our ad space; program approved us and allows coupons.",
                           "status": "active", "published": True})
                 if cl.validate_coupon(c, db, today, for_publish=True):
@@ -164,6 +180,17 @@ def sync_offers(db, network_id, adapter=None, today=None):
                     stats["published"] = stats.get("published", 0) + 1
         elif c.get("verified_by") == f"{network_id}-api" and camp.get("status") != "active":
             c.update({"published": False, "status": "paused"})  # program no longer approved: stop showing
+    # The fetch succeeded: network coupons it no longer returns are taken down (kept for history, not deleted).
+    removed = 0
+    for c in db["coupons"]:
+        if (c.get("network") == network_id and c.get("source") == f"{network_id}-api" and c["id"] not in seen
+                and c.get("status") in ("active", "unverified") ):
+            c.setdefault("history", []).append({"at": cl.now_iso(), "field": "status", "old": c.get("status"), "new": "paused",
+                                                "note": "no longer returned by the network"})
+            c.update({"status": "paused", "published": False, "updated_at": cl.now_iso()})
+            removed += 1
+    stats["removed"] = removed
+    stats["fetched"] = len(offers)
     return stats
 
 
@@ -200,6 +227,63 @@ def run_offers(network_ids=None, dir_=None):
             notes.append(f"{nid}: error {str(e)[:120]}")
     cl.save(db, dir_)
     return notes
+
+
+def replacement_for(db, coupon, live):
+    """Best live replacement for an expired coupon: same campaign, then same merchant, then same category."""
+    for key in ("campaign", "brand", "category"):
+        hits = [x for x in live if x.get(key) and x.get(key) == coupon.get(key) and x["id"] != coupon["id"]]
+        if hits:
+            return key, hits[0]
+    return None, None
+
+
+def refresh(today=None, network_ids=None, dir_=None, report_dir=None):
+    """Daily coupon agent: expire by real dates, sync every configured network, find replacements, write a report.
+    Returns (summary, errors). Errors are network/validation failures the caller must surface."""
+    today = today or dt.date.today()
+    db = cl.load(dir_)
+    expired_ids = cl.auto_expire(db, today)
+    results, errors = {}, []
+    for nid in network_ids or list(nets.ADAPTERS):
+        try:
+            sync_campaigns(db, nid)
+            results[nid] = sync_offers(db, nid, today=today)
+            record(db, nid)
+        except nets.NotConfigured as e:
+            record(db, nid, e)
+            results[nid] = {"status": "awaiting credentials"}
+        except Exception as e:  # noqa: BLE001 - existing coupons stay; last good sync time kept
+            record(db, nid, e)
+            results[nid] = {"status": f"error: {str(e)[:160]}"}
+            errors.append(f"{nid}: {str(e)[:160]}")
+    cl.save(db, dir_)
+    live = cl.live_coupons(db, today)
+    expired = [c for c in db["coupons"] if c["id"] in expired_ids]
+    repl = [(c, *replacement_for(db, c, live)) for c in expired]
+    no_repl = sorted({c.get("brand") for c, how, _ in repl if not how})
+    invalid = [(c["id"], cl.validate_coupon(c, db, today, for_publish=True)) for c in db["coupons"]
+               if c.get("status") == "unverified" and cl.validate_coupon(c, db, today, for_publish=True)]
+    lines = [f"# Coupon refresh — {today}", "",
+             f"- Live coupons: **{len(live)}** · expired today: {len(expired)} · replacements found: {sum(1 for _, h, _ in repl if h)}",
+             f"- Networks: " + "; ".join(f"{k}: {v.get('status') or 'ok'}" for k, v in results.items()), ""]
+    for k, v in results.items():
+        if "fetched" in v:
+            lines.append(f"- **{k}**: fetched {v['fetched']}, new {v['added']}, updated {v['updated']}, published {v.get('published', 0)}, "
+                         f"taken down (no longer offered) {v.get('removed', 0)}, rejected: not for India {v.get('skipped_market', 0)}, "
+                         f"coupons not allowed {v['skipped_policy']}, invalid {v['invalid']}, no approved program {v['skipped_no_campaign']}")
+    lines += ["", "## Expired today"] + ([f"- {c['id']} ({c.get('brand')}): " + (f"replacement by {h}: {r['id']}" if h else "no replacement")
+                                         for c, h, r in repl] or ["- none"])
+    lines += ["", "## Merchants with no replacement offer"] + ([f"- {b}" for b in no_repl] or ["- none"])
+    lines += ["", "## Validation problems (kept unpublished)"] + ([f"- {i}: {'; '.join(e)[:160]}" for i, e in invalid[:30]] or ["- none"])
+    lines += ["", "## Failures"] + ([f"- {e}" for e in errors] or ["- none"])
+    rd = report_dir or (gs.ROOT / "reports" / "coupons")
+    rd.mkdir(parents=True, exist_ok=True)
+    (rd / f"{today}.md").write_text("\n".join(lines) + "\n")
+    summary = (f"{len(live)} live coupon(s); expired today {len(expired)}; " +
+               "; ".join(f"{k}: " + (v.get("status") or f"{v['fetched']} fetched, {v['added']} new, {v.get('published', 0)} published, {v.get('removed', 0)} taken down")
+                         for k, v in results.items()))
+    return summary, errors
 
 
 def main(argv=None):
