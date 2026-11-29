@@ -1,20 +1,23 @@
 name: Telegram posts
 
-# Mac: com.goingsocial.telegram-post (08,11,14,17,20,23 IST) = 02:30-17:30 UTC every 3 h.
+# 4 runs x 3 products = 12 posts a day (same as the Mac's 6 x 2) at 09, 13, 17, 21 IST = 03:30, 07:30, 11:30, 15:30 UTC.
+# Fewer, fuller runs = fewer billed minutes (GitHub rounds every job up to a whole minute).
 on:
   schedule:
-    - cron: "30 2-17/3 * * *"
+    - cron: "30 3,7,11,15 * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency: { group: gs-telegram, cancel-in-progress: false }
 jobs:
   telegram:
     uses: ./.github/workflows/_job.yml
     with:
       name: Telegram post
-      timeout: 10
+      timeout: 8
       run: |
-        python3 scripts/telegram_post.py --count 2
+        need essential || exit 0
+        python3 scripts/telegram_post.py --count 3
         python3 scripts/telegram_growth_publish.py slots || echo "warn: promo slot failed"
     secrets: inherit

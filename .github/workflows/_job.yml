@@ -10,7 +10,9 @@ on:
       name: { type: string, required: true }
       run: { type: string, required: true }
       timeout: { type: number, default: 20 }
-      node: { type: boolean, default: false }       # netlify-cli (deploys) + lighthouse
+      node: { type: boolean, default: false }       # netlify-cli (deploys)
+      lighthouse: { type: boolean, default: false } # pinned Lighthouse for the SEO agent
+      fonts: { type: boolean, default: false }      # share/pin image cards
       claude: { type: boolean, default: false }     # isolated web-only agents
       ffmpeg: { type: boolean, default: false }     # Shorts rendering
     secrets:
@@ -29,6 +31,7 @@ jobs:
     env:
       TZ: Asia/Kolkata
       GS_CLOUD: "1"
+      HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,19 +50,23 @@ jobs:
       - name: Python deps
         run: pip install --quiet Pillow
       - name: Fonts
+        if: ${{ inputs.fonts }}
         run: sudo apt-get install -y -qq fonts-dejavu-core >/dev/null
       - name: ffmpeg
         if: ${{ inputs.ffmpeg }}
         run: sudo apt-get install -y -qq ffmpeg >/dev/null
       - uses: actions/setup-node@v4
-        if: ${{ inputs.node || inputs.claude }}
+        if: ${{ inputs.node || inputs.claude || inputs.lighthouse }}
         with:
           node-version: "22"
-      - name: Netlify CLI + Lighthouse
+      - name: Netlify CLI
         if: ${{ inputs.node }}
-        run: npm install -g --silent netlify-cli lighthouse
+        run: npm install -g --silent netlify-cli
+      - name: Lighthouse (pinned)
+        if: ${{ inputs.lighthouse }}
+        run: npm ci --silent --prefix tools/lighthouse
       - name: Claude CLI (isolated agents)
-        if: ${{ inputs.claude }}
+        if: ${{ inputs.claude && env.HAS_CLAUDE == '1' }}
         run: npm install -g --silent @anthropic-ai/claude-code
       - name: ${{ inputs.name }}
         env:
@@ -69,6 +76,8 @@ jobs:
         run: |
           git config user.name "goingsocial-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # free-minutes guard (scripts/actions_budget.py): `need essential || exit 0`, `need optional && ...`
+          need() { python3 scripts/actions_budget.py --need "$1"; }
           ${{ inputs.run }}
       - name: Save state back to the repo
         if: always()

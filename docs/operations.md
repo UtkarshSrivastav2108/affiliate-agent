@@ -88,3 +88,27 @@ pmset -g sched    # check
        raise RuntimeError("pre-deploy gate failed; deploy blocked:\n" + gate[-800:])
    ```
    (`step_deploy` already skips when the build step did not report OK.)
+
+## Cloud scheduler (GitHub Actions, free minutes only)
+
+Everything can run with the Mac off. GitHub Free gives the account 2,000 Linux minutes a month, shared with
+every other private repo, and the account has no card, so a job that would exceed it is simply not started.
+Going Social is sized to stay well inside that:
+
+| Workflow | When (IST) | What | Est. minutes/day |
+|---|---|---|---|
+| `telegram.yml` | 09, 13, 17, 21 | 3 products per run (12/day) + promo slots | ~4 |
+| `morning.yml` | 08:30 | catalog/verify/pool -> full daily run (content, build, gate, deploy, growth, community, SEO report, revenue) -> feed check -> Short #1 -> AI trends (max 15 min) | ~12 |
+| `summary.yml` (Evening run) | 21:30 | SEO agent pass (15 pages) -> Short #2 -> queue, insights, health, daily summary | ~10 |
+
+About 800 minutes a month (budget `ACTIONS_BUDGET_MIN`, default 1000). `scripts/actions_budget.py` counts this
+repo's billed minutes (each job rounded up, as GitHub bills) before every job: optional work (SEO agent, Shorts,
+AI agents) skips when the month is ahead of pace, essential work (posts, deploy) stops at 1.25 x budget.
+
+- Secrets: the whole `.env` is the `DOTENV` secret (`scripts/cutover.sh secrets` after any `.env` change).
+  AI agents need `CLAUDE_CODE_OAUTH_TOKEN` (`claude setup-token`); without it they skip and use 0 minutes.
+- Switch: repo variable `SCHEDULER` (`mac` | `cloud`); workflows run only when it is `cloud`.
+- Automatic hand-over: from 1 Dec 2026 every Mac telegram-post run calls `scripts/auto_cutover.sh`, which starts
+  the no-op `runner-check.yml`; when GitHub runs it, `scripts/cutover.sh cloud` enables the cloud workflows and
+  unloads the Mac jobs. Back to the Mac: `scripts/cutover.sh mac`. Status: `scripts/cutover.sh status`.
+- Other repos on the account share the same 2,000 minutes (in Nov 2026 `nirmitee-seo-app` used ~1,800 of them).

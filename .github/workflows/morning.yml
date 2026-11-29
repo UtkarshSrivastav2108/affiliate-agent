@@ -1,33 +1,31 @@
 name: Morning run
 
-# Mac: com.goingsocial.discovery (08:30 IST) then com.goingsocial.daily (09:00) and feed-check (09:30).
-# Here one workflow at 08:30 IST (03:00 UTC): discovery, then the full daily run, then the feed check.
+# 08:30 IST (03:00 UTC), ONE job so setup is paid once: catalog/verify/pool -> full daily run (content, build, gate, deploy,
+# growth, community, SEO report, revenue) -> feed check -> YouTube Short #1 -> AI trend discovery (max 15 min).
 on:
   schedule:
     - cron: "0 3 * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency: { group: gs-morning, cancel-in-progress: false }
 jobs:
-  discovery:
+  morning:
     uses: ./.github/workflows/_job.yml
     with:
-      name: Daily discovery
+      name: Morning run
       timeout: 60
-      claude: true
-      run: python3 scripts/daily_run.py --only catalog,trending,merge,verify,pool
-    secrets: inherit
-  site:
-    needs: discovery
-    if: ${{ always() && vars.SCHEDULER == 'cloud' }}
-    uses: ./.github/workflows/_job.yml
-    with:
-      name: Daily site run
-      timeout: 90
       node: true
+      fonts: true
+      ffmpeg: true
       claude: true
       run: |
+        need essential || exit 0
+        python3 scripts/daily_run.py --only catalog,merge,verify,pool || echo "warn: discovery had errors"
         python3 scripts/daily_run.py --only content,revenue_prep,growth_content,build,deploy,growth_publish,newsletter_push,community,telegram_growth,seo_report,revenue_report
         python3 scripts/feed_check.py || echo "warn: feed check failed"
+        if need optional; then python3 scripts/auto_video_shorts.py --mode branded --limit 1 --upload || echo "warn: short failed"; fi
+        # slow AI trend discovery last (feeds tomorrow's merge); skips itself without CLAUDE_CODE_OAUTH_TOKEN
+        if need optional; then timeout 900 python3 scripts/daily_run.py --only trending || echo "warn: trending stopped"; fi
     secrets: inherit

@@ -1,18 +1,30 @@
-name: Daily summary
+name: Evening run
 
-# Mac: com.goingsocial.summary (22:30 IST) = 17:00 UTC.
+# 21:30 IST (16:00 UTC), ONE job: SEO agent pass (Lighthouse, fixes, deploy if gate passes) -> YouTube Short #2 ->
+# Telegram queue, insights, health check and the daily summary. SEO + Short are optional: skipped when the
+# month's free minutes are ahead of pace (scripts/actions_budget.py).
 on:
   schedule:
-    - cron: "0 17 * * *"
+    - cron: "0 16 * * *"
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: { group: gs-summary, cancel-in-progress: false }
+  actions: read
+concurrency: { group: gs-evening, cancel-in-progress: false }
 jobs:
-  summary:
+  evening:
     uses: ./.github/workflows/_job.yml
     with:
-      name: Daily summary
-      timeout: 15
-      run: python3 scripts/daily_run.py --only telegram_queue,growth_insights,health,summary
+      name: Evening run
+      timeout: 40
+      node: true
+      lighthouse: true
+      fonts: true
+      ffmpeg: true
+      run: |
+        need essential || exit 0
+        if need optional; then python3 scripts/seo_agent.py --run 3 --pages 15 || echo "warn: seo agent failed"; fi
+        if need optional; then python3 scripts/auto_video_shorts.py --mode branded --limit 1 --upload || echo "warn: short failed"; fi
+        python3 scripts/daily_run.py --only telegram_queue,growth_insights,health,summary
+        python3 scripts/actions_budget.py --report
     secrets: inherit

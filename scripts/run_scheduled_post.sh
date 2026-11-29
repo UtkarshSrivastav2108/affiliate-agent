@@ -32,3 +32,6 @@ elif ! git diff --quiet -- data/posted.json; then
   git commit -qm "Scheduled post from Mac ($(date '+%d %b %H:%M'))"
   git push -q || echo "warn: git push failed; will sync next run"
 fi
+
+# From 1 Dec: hand everything over to GitHub Actions automatically once GitHub runs jobs again (free minutes reset).
+bash scripts/auto_cutover.sh || true

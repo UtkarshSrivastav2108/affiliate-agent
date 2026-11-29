@@ -9,8 +9,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 REPO=UtkarshSrivastav2108/affiliate-agent
-WORKFLOWS=(telegram.yml morning.yml youtube.yml seo-agent.yml summary.yml)
-MAC_JOBS=(telegram-post discovery daily feed-check summary youtube-upload seo-agent)
+WORKFLOWS=(telegram.yml morning.yml summary.yml)  # runner-check.yml stays enabled (manual only)
+MAC_JOBS=(discovery daily feed-check summary youtube-upload seo-agent telegram-post)  # telegram-post last: auto_cutover.sh runs inside it
 UID_=$(id -u)
 
 status() {
@@ -35,17 +35,18 @@ case "${1:-status}" in
   secrets) secrets ;;
   cloud)
     secrets
-    for j in "${MAC_JOBS[@]}"; do launchctl bootout "gui/$UID_/com.goingsocial.$j" 2>/dev/null && echo "Mac job stopped: $j" || true; done
     git add data reports deals-site content 2>/dev/null || true
     git diff --cached --quiet || git commit -qm "Sync state before cloud cutover"
     git pull -q --rebase --autostash && git push -q
     gh variable set SCHEDULER --repo "$REPO" --body cloud
     for w in "${WORKFLOWS[@]}"; do gh workflow enable "$w" --repo "$REPO" && echo "cloud workflow enabled: $w"; done
-    echo "Cloud is now the scheduler (runs with the Mac off). Check: scripts/cutover.sh test, then scripts/cutover.sh status"
+    echo "Cloud is now the scheduler (runs with the Mac off). Mac jobs are being unloaded."
+    command -v osascript >/dev/null && osascript -e 'display notification "All Going Social jobs now run on GitHub (cloud)" with title "Going Social"' 2>/dev/null || true
+    for j in "${MAC_JOBS[@]}"; do launchctl bootout "gui/$UID_/com.goingsocial.$j" 2>/dev/null && echo "Mac job stopped: $j" || true; done
     ;;
   test)
-    for w in telegram.yml summary.yml; do gh workflow run "$w" --repo "$REPO" && echo "started: $w"; done
-    echo "morning/youtube/seo-agent run on their schedule (or: gh workflow run morning.yml --repo $REPO)"
+    for w in runner-check.yml telegram.yml; do gh workflow run "$w" --repo "$REPO" && echo "started: $w"; done
+    echo "morning.yml / summary.yml run on their schedule (or start by hand: gh workflow run morning.yml --repo $REPO)"
     ;;
   mac)
     gh variable set SCHEDULER --repo "$REPO" --body mac
