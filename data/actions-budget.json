@@ -8,8 +8,16 @@
   "46182239880": {
    "name": "Telegram posts",
    "minutes": 0
+  },
+  "46236267665": {
+   "name": "Morning run",
+   "minutes": 1
+  },
+  "46236200184": {
+   "name": "Runner check",
+   "minutes": 1
   }
  },
- "used": 0,
- "checked_at": "2026-11-29T12:25"
+ "used": 2,
+ "checked_at": "2026-11-29T12:35"
 }
