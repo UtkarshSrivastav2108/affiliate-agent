@@ -236,6 +236,8 @@ def stale_locks(now_ts=None):
 
 
 CLOUD_FAIL = {"failure", "timed_out", "startup_failure"}
+# Workflows that must run on their own schedule every day (names as in .github/workflows/*.yml "name:")
+EXPECTED_SCHEDULED = ("Telegram posts", "Morning run", "SEO agent", "Evening run", "Coupon refresh")
 
 
 def cloud_job_results(now, run=subprocess.run, hours=26):
@@ -257,6 +259,13 @@ def cloud_job_results(now, run=subprocess.run, hours=26):
             continue
         latest[r["workflowName"]] = (r, when)
     rows = []
+    # A scheduled workflow with NO scheduled run in the window is a problem too (29 Nov 2026: GitHub never registered
+    # the crons of the new repo and this report still said "all good"). Workflows run by hand don't count.
+    for name in EXPECTED_SCHEDULED:
+        if name not in latest:
+            rows.append({"job": name, "label": "github", "schedule": [], "status": "missed",
+                         "detail": f"no scheduled run in the last {hours} h (cron not firing? re-enable the workflow: "
+                                   f"gh workflow disable/enable)"})
     for name, (r, when) in sorted(latest.items()):
         if r["status"] != "completed":
             status = "running"

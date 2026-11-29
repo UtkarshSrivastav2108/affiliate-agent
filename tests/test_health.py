@@ -210,3 +210,26 @@ class TestGate(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestMissedSchedules(unittest.TestCase):
+    def runs(self, items):
+        out = json.dumps(items)
+        return lambda *a, **k: mock.Mock(stdout=out)
+
+    def test_manual_runs_only_means_every_schedule_missed(self):
+        now = dt.datetime(2026, 11, 29, 19, 0, tzinfo=dt.timezone.utc)
+        manual = [{"workflowName": "Morning run", "conclusion": "success", "status": "completed",
+                   "createdAt": "2026-11-29T11:27:00Z", "event": "workflow_dispatch", "url": "u"}]
+        rows = hc.cloud_job_results(now, run=self.runs(manual))
+        missed = sorted(r["job"] for r in rows if r["status"] == "missed")
+        self.assertEqual(missed, sorted(hc.EXPECTED_SCHEDULED))
+        rep = {"jobs": rows, "steps": {"failed": []}, "stale_locks": [], "low_disk": False}
+        self.assertIn("Telegram posts:missed", hc.issues(rep))
+
+    def test_scheduled_runs_are_ok(self):
+        now = dt.datetime(2026, 11, 30, 19, 0, tzinfo=dt.timezone.utc)
+        sched = [{"workflowName": n, "conclusion": "success", "status": "completed",
+                  "createdAt": "2026-11-30T15:30:00Z", "event": "schedule", "url": "u"} for n in hc.EXPECTED_SCHEDULED]
+        rows = hc.cloud_job_results(now, run=self.runs(sched))
+        self.assertEqual({r["status"] for r in rows}, {"ok"})
