@@ -31,6 +31,7 @@ jobs:
     env:
       TZ: Asia/Kolkata
       GS_CLOUD: "1"
+      ACTIONS_BUDGET_MIN: ${{ vars.ACTIONS_BUDGET_MIN || '1000' }}   # public repo: minutes are free (variable set high)
       HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
@@ -47,6 +48,12 @@ jobs:
           umask 077
           printf '%s\n' "$DOTENV" > .env
           test -s .env || { echo "DOTENV secret missing"; exit 1; }
+          # Public repo: mask EVERY value from .env in all later log lines (not only the whole secret).
+          while IFS= read -r line; do
+            case "$line" in ''|\#*) continue ;; esac
+            v="${line#*=}"; v="${v%\"}"; v="${v#\"}"
+            if [ ${#v} -ge 4 ]; then echo "::add-mask::$v"; fi
+          done < .env
       - name: Python deps
         run: pip install --quiet Pillow
       - name: Fonts
