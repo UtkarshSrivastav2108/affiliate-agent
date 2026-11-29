@@ -214,8 +214,8 @@
  ],
  "actions": [
   "Download today's Associates **Orders** report (Reports → Orders → Download CSV) into `data/revenue/imports/` — without it no product-level sales data exists.",
-  "Fix scheduler problems: feed-check: failed (reports/health-*.md).",
-  "Create channel tracking IDs in Associates (Account → Manage Tracking IDs) and set AMAZON_TAG_TELEGRAM / _WEB / _FACEBOOK / _INSTAGRAM in .env so orders can be attributed."
+  "Create channel tracking IDs in Associates (Account → Manage Tracking IDs) and set AMAZON_TAG_TELEGRAM / _WEB / _FACEBOOK / _INSTAGRAM in .env so orders can be attributed.",
+  "Push focus #1 everywhere today: THE DECOR COMPANY Metal Analog Wall Clock Floral Design (score 67.0)."
  ],
  "focus": [
   {
@@ -306,9 +306,7 @@
  "technical": {
   "link_errors": 0,
   "link_warnings": 0,
-  "health_issues": [
-   "feed-check: failed"
-  ]
+  "health_issues": []
  },
  "experiments": [
   {
