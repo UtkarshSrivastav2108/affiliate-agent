@@ -262,9 +262,20 @@ def font(size, bold=True):
 
 
 def tool_path(name):
-    """Absolute path of a CLI tool on macOS (Homebrew) or Linux (PATH)."""
+    """Absolute path of a CLI tool: <NAME>_BIN env override, PATH, Homebrew, then nvm/npm-global installs
+    (launchd jobs have a minimal PATH, so e.g. the Netlify CLI under ~/.nvm is not on it)."""
+    import os as _os
     import shutil
-    return shutil.which(name) or (f"/opt/homebrew/bin/{name}" if Path(f"/opt/homebrew/bin/{name}").exists() else name)
+    override = _os.environ.get(name.upper().replace("-", "_") + "_BIN")
+    if override and Path(override).exists():
+        return override
+    found = shutil.which(name)
+    if found:
+        return found
+    home = Path.home()
+    candidates = [Path(f"/opt/homebrew/bin/{name}"), Path(f"/usr/local/bin/{name}"), home / ".npm-global" / "bin" / name]
+    candidates += sorted((home / ".nvm" / "versions" / "node").glob(f"*/bin/{name}"), reverse=True)
+    return next((str(c) for c in candidates if c.exists()), name)
 
 
 def page_exists(path, site_dir=None):

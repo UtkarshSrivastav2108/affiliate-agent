@@ -1,14 +1,19 @@
 {
  "merged_files": [
+  "verified-2026-11-29-rejected.json",
+  "verified-2026-11-29.json",
   "verified-batch1-pending.json",
   "verified-batch1-rejected.json",
   "verified-batch1.json"
  ],
  "last_run": "2026-11-29",
  "last_results": {
-  "revenue_prep": "2026-11-29T04:00:10 [associates-import] imported 0 new file(s); totals: 0 order rows, 0 earnings rows, 0 click rows | 2026-11-29T04:00:10 [focus] focus campaign: 10 products (excluded 0) -> data/revenue/focus-2026-11-29.json",
-  "revenue_report": "2026-11-29T04:00:11 [revenue-report] revenue report -> reports/revenue/2026-11-29.md (₹3,297/day needed)",
-  "report": "skipped (dry run)"
+  "catalog": "catalog sync: 4 change(s); catalog offers annotated: 4 changed; duplicates: 0",
+  "trending": "agent returned nothing usable: no JSON array in agent output",
+  "merge": "added 0, rejected 0, total verified 109",
+  "verify": "checked 50, passed 21, back in queue 0; added 1, rejected 49, total verified 110",
+  "pool": "2026-11-29: 15 products {'trending': 12, 'deal': 0, 'evergreen': 3}",
+  "report": "reports/daily/2026-11-29.md"
  },
  "feed": {
   "checked_at": "2026-11-29T02:14:51",
@@ -26,5 +31,7 @@
    "sample_images_ok": "3/3",
    "problems": []
   }
- }
+ },
+ "last_deploy_hash": "a9e4aeac0208a45df027461f985540fa5a0c4729fffd7c0d330dcf4defc7396a",
+ "last_deploy": "2026-11-29"
 }

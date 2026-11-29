@@ -38,6 +38,9 @@ def _env(k):
 
 
 TAGS = {t for t in (_env("AMAZON_TRACKING_ID") or "formlessrealm-21", _env("AMAZON_TAG_WEB")) if t}
+sys.path.insert(0, str(ROOT / "scripts"))
+import analytics_tags  # noqa: E402
+G_CFG = analytics_tags.config(_env)
 DISCLOSURE = "As an Amazon Associate we earn from qualifying purchases"
 PRICE_SOURCES = {"pa-api", "network-feed", "earnkaro"}
 CTA_EXCLUDE = {"privacy.html"}
@@ -195,6 +198,19 @@ for page in pages:
         errors.append(f"{rel}: indexable page without max-image-preview:large")
     if str(rel) in CTA_EXCLUDE and "/cta.js" in text:
         errors.append(f"{rel}: Telegram CTA on an excluded page")
+    # Google tags (scripts/analytics_tags.py): none without an id; with an id, consent default before any Google tag,
+    # and no Google script loaded directly by the page (consent.js loads it after Accept).
+    if not G_CFG and ("googletagmanager.com" in text or "GTAG:START" in text):
+        errors.append(f"{rel}: Google tag present but GA4_MEASUREMENT_ID/GTM_CONTAINER_ID are not set")
+    if G_CFG and not str(rel).startswith("google"):
+        head = text.split("</head>", 1)[0]
+        cd = head.find("gtag('consent','default'")
+        if "GTAG:START" not in head or cd < 0:
+            errors.append(f"{rel}: Google tags configured but consent default missing in <head>")
+        elif re.search(r'<script[^>]+src="https://www\.googletagmanager\.com/', head):
+            errors.append(f"{rel}: Google script loaded before consent (must load from /consent.js after Accept)")
+        if re.search(r"(email|phone|mobile|query_text|search_term)\s*[:=]", head, re.I):
+            errors.append(f"{rel}: possible PII in analytics config")
     if str(rel) == "bank-offer-calculator.html":
         import datetime as _dt, json as _json
         m = re.search(r'<script type="application/json" id="bank-offers-data">(.*?)</script>', text, re.S)

@@ -1,0 +1,15 @@
+{
+ "_about": "SEO agent settings (scripts/seo_agent.py). target = Lighthouse SEO score every indexable audited page must reach.",
+ "target": 95,
+ "product_sample": 10,
+ "desktop_pages": ["index.html"],
+ "cooldown_days": 7,
+ "failed_fix_block_days": 14,
+ "page_timeout_s": 150,
+ "run_budget_s": 1500,
+ "retries": 2,
+ "title_max": 60,
+ "desc_min": 70,
+ "desc_max": 155,
+ "stale_hours": 9
+}

@@ -1,0 +1,15 @@
+{
+ "month": "2026-11",
+ "runs": {
+  "46235186575": {
+   "name": "Runner check",
+   "minutes": 0
+  },
+  "46182239880": {
+   "name": "Telegram posts",
+   "minutes": 0
+  }
+ },
+ "used": 0,
+ "checked_at": "2026-11-29T12:25"
+}

@@ -961,10 +961,7 @@
    "availability": true,
    "verified_at": null,
    "expiry": null,
-   "campaign_ids": [
-    "amazon-black-friday-2026",
-    "amazon-republic-day-2027"
-   ],
+   "campaign_ids": [],
    "content_status": {
     "site": "published"
    },
@@ -974,7 +971,7 @@
    "clicks": null,
    "orders": null,
    "commission": null,
-   "commission_note": null
+   "commission_note": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)"
   }
  },
  "B09V2W1PRB": {
@@ -1021,10 +1018,7 @@
    "availability": true,
    "verified_at": null,
    "expiry": null,
-   "campaign_ids": [
-    "amazon-black-friday-2026",
-    "amazon-republic-day-2027"
-   ],
+   "campaign_ids": [],
    "content_status": {
     "site": "published"
    },
@@ -1034,7 +1028,7 @@
    "clicks": null,
    "orders": null,
    "commission": null,
-   "commission_note": null
+   "commission_note": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)"
   }
  },
  "B087FXHB6J": {
@@ -13220,7 +13214,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-11-29T08:33:14"
   },
   "title": "Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated",
   "category": "Car Dashboard Idols",
@@ -13252,10 +13247,12 @@
     "maha-shivratri-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-11-29T08:33:14"
    },
    "clicks": null,
    "orders": null,
@@ -13263,7 +13260,8 @@
    "commission_note": null
   },
   "stars": 3.9,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0D383G567": {
   "key": "B0D383G567",
@@ -13749,7 +13747,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-11-29T08:33:14"
   },
   "title": "Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chandan",
   "category": "Devotional",
@@ -13782,10 +13781,12 @@
     "maha-shivratri-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-11-29T08:33:14"
    },
    "clicks": null,
    "orders": null,
@@ -13793,7 +13794,8 @@
    "commission_note": null
   },
   "stars": 5.0,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0CP9VC4TY": {
   "key": "B0CP9VC4TY",

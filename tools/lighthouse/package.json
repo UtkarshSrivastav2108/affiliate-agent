@@ -1,0 +1,8 @@
+{
+  "name": "gsd-lighthouse",
+  "private": true,
+  "description": "Pinned Lighthouse CLI for the SEO agent (scripts/seo_agent.py). Install: npm ci --prefix tools/lighthouse",
+  "dependencies": {
+    "lighthouse": "12.8.2"
+  }
+}

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T03:32",
+ "checked_at": "2026-11-29T12:13",
  "jobs": [
   {
    "job": "daily",
@@ -8,12 +8,12 @@
     "09:00"
    ],
    "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/job-site.log",
-   "runs_logged": 0,
-   "expected_last_slot": "2026-11-28T09:00:00",
-   "last_start": null,
+   "runs_logged": 1,
+   "expected_last_slot": "2026-11-29T09:00:00",
+   "last_start": "2026-11-29T09:08:47",
    "last_exit": null,
-   "status": "never_ran",
-   "detail": "no scheduled slot has come due since it was installed"
+   "status": "running",
+   "detail": "started 29 Nov 09:08"
   },
   {
    "job": "discovery",
@@ -22,12 +22,12 @@
     "08:30"
    ],
    "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/job-discovery.log",
-   "runs_logged": 0,
-   "expected_last_slot": "2026-11-28T08:30:00",
-   "last_start": null,
+   "runs_logged": 1,
+   "expected_last_slot": "2026-11-29T08:30:00",
+   "last_start": "2026-11-29T08:33:13",
    "last_exit": null,
-   "status": "never_ran",
-   "detail": "no scheduled slot has come due since it was installed"
+   "status": "running",
+   "detail": "started 29 Nov 08:33"
   },
   {
    "job": "feed-check",
@@ -36,12 +36,28 @@
     "09:30"
    ],
    "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/job-feed-check.log",
-   "runs_logged": 1,
-   "expected_last_slot": "2026-11-28T09:30:00",
-   "last_start": "2026-11-29T02:14:51",
-   "last_exit": 0,
-   "status": "ok",
-   "detail": "last run 29 Nov 02:14"
+   "runs_logged": 2,
+   "expected_last_slot": "2026-11-29T09:30:00",
+   "last_start": "2026-11-29T09:36:52",
+   "last_exit": 1,
+   "status": "failed",
+   "detail": "last run 29 Nov 09:36 exit 1"
+  },
+  {
+   "job": "seo-agent",
+   "label": "com.goingsocial.seo-agent",
+   "schedule": [
+    "08:15",
+    "14:15",
+    "20:15"
+   ],
+   "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/job-seo-agent.log",
+   "runs_logged": 0,
+   "expected_last_slot": "2026-11-29T08:15:00",
+   "last_start": null,
+   "last_exit": null,
+   "status": "never_ran",
+   "detail": "no scheduled slot has come due since it was installed"
   },
   {
    "job": "summary",
@@ -69,12 +85,12 @@
     "23:00"
    ],
    "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/telegram-post.log",
-   "runs_logged": 0,
-   "expected_last_slot": "2026-11-28T23:00:00",
-   "last_start": null,
+   "runs_logged": 2,
+   "expected_last_slot": "2026-11-29T11:00:00",
+   "last_start": "2026-11-29T11:08:41",
    "last_exit": null,
-   "status": "never_ran",
-   "detail": "no scheduled slot has come due since it was installed"
+   "status": "ok",
+   "detail": "last run 29 Nov 11:08"
   },
   {
    "job": "youtube-upload",
@@ -84,12 +100,12 @@
     "18:00"
    ],
    "log": "/Users/utkarshsrivastav/GoingSocial/affiliate-agent/logs/job-youtube-upload.log",
-   "runs_logged": 0,
-   "expected_last_slot": "2026-11-28T18:00:00",
-   "last_start": null,
-   "last_exit": null,
-   "status": "never_ran",
-   "detail": "no scheduled slot has come due since it was installed"
+   "runs_logged": 1,
+   "expected_last_slot": "2026-11-29T11:00:00",
+   "last_start": "2026-11-29T11:08:41",
+   "last_exit": 0,
+   "status": "ok",
+   "detail": "last run 29 Nov 11:08"
   }
  ],
  "not_installed_from_ops": [
@@ -103,21 +119,27 @@
  "steps": {
   "failed": {},
   "off_by_flag": {},
-  "skipped": {},
+  "skipped": {
+   "report": "skipped (dry run)"
+  },
   "ok": {
-   "merge": "added 68, rejected 92, total verified 109",
-   "build": "build + checks OK",
-   "report": "reports/daily/2026-11-29.md"
+   "revenue_prep": "2026-11-29T04:00:10 [associates-import] imported 0 new file(s); totals: 0 order rows, 0 earnings rows, 0 click rows | 20",
+   "revenue_report": "2026-11-29T04:00:11 [revenue-report] revenue report -> reports/revenue/2026-11-29.md (\u20b93,297/day needed)"
   }
  },
  "last_daily_run": "2026-11-29",
  "flags": {
-  "AUTO_COMMIT": "0",
-  "AUTO_DEPLOY": "0",
+  "AUTO_COMMIT": "1",
+  "AUTO_DEPLOY": "1",
   "ENABLE_AGENTS": "0",
+  "ENABLE_COMMUNITY": "1",
+  "ENABLE_INDEXNOW": "1",
+  "ENABLE_INFLUENCER_DISCOVERY": "1",
+  "ENABLE_TELEGRAM_GROWTH": "1",
+  "ENABLE_TELEGRAM_PROMOTION": "1",
   "ENABLE_TRENDING": "1",
-  "YOUTUBE_UPLOAD": "0",
-  "YT_PRIVACY": "private"
+  "YOUTUBE_UPLOAD": "1",
+  "YT_PRIVACY": "public"
  },
  "credentials": {
   "AMAZON_TRACKING_ID": "set",
@@ -139,9 +161,32 @@
   "AMAZON_TAG_WEB": "missing",
   "AMAZON_TAG_TELEGRAM": "missing"
  },
- "disk_free_gb": 31.3,
+ "disk_free_gb": 29.3,
  "low_disk": false,
- "stale_locks": [],
+ "stale_locks": [
+  {
+   "path": "data/.job-discovery.lockdir",
+   "age_hours": 3.7
+  },
+  {
+   "path": "data/.job-site.lockdir",
+   "age_hours": 3.1
+  },
+  {
+   "path": "data/.daily-content-revenue_prep-growth_content-build-deploy-growth_publish-newsletter_push-community-telegram_growth-seo_report-revenue_report.lock",
+   "age_hours": 3.1
+  },
+  {
+   "path": "data/.daily-catalog-trending-merge-verify-pool.lock",
+   "age_hours": 3.7
+  }
+ ],
  "launchctl_available": true,
- "issues": []
+ "issues": [
+  "feed-check:failed",
+  "lock:data/.job-discovery.lockdir",
+  "lock:data/.job-site.lockdir",
+  "lock:data/.daily-content-revenue_prep-growth_content-build-deploy-growth_publish-newsletter_push-community-telegram_growth-seo_report-revenue_report.lock",
+  "lock:data/.daily-catalog-trending-merge-verify-pool.lock"
+ ]
 }

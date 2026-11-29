@@ -1,7 +1,10 @@
 /* Going Social Deals: privacy-friendly events.
  * window.gsTrack(name, data) sends a named event to Umami if its script is on the page (configured via
- * ANALYTICS_UMAMI_WEBSITE_ID at build time). Without Umami nothing is sent. No cookies, no personal data:
- * only event names, page paths, store/product ids, categories, offer ids and the traffic source.
+ * ANALYTICS_UMAMI_WEBSITE_ID at build time), and — only after the visitor accepts analytics in the consent bar —
+ * to GA4 (gtag) and/or Google Tag Manager's dataLayer with the same name and params (GA4_MEASUREMENT_ID /
+ * GTM_CONTAINER_ID at build time; scripts/analytics_tags.py). No personal data: only event names, page paths,
+ * store/product ids, categories, offer ids, the traffic source, and counts (search sends query LENGTH, never text).
+ * GA4 key event to mark in the GA4 UI: affiliate_outbound_clicked.
  *
  * Events (exactly one event per store click: affiliate_outbound_clicked, sent here; site.js never sends it):
  *   affiliate_outbound_clicked  any click to a store/affiliate host (store, product, category, placement, source;
@@ -48,11 +51,30 @@
     }
     return out;
   }
+  // Google (GA4 via gtag and/or GTM): same event names and the same cleaned params, ONLY after the visitor accepted
+  // analytics in the consent bar (window.gsConsent === "granted", set by the <head> snippet / consent.js).
+  function toGoogle(name, params) {
+    var g = window.GS_ANALYTICS;
+    if (!g || window.gsConsent !== "granted") return;
+    try {
+      // GA4 receives each event exactly once, via gtag('event') (direct gtag.js or the Google tag container).
+      if (typeof window.gtag === "function") window.gtag("event", name, params);
+      // For future GTM triggers: a prefixed copy ("gs_" + name) that GA4 ignores unless a GTM trigger forwards it.
+      if (g.gtm) {
+        window.dataLayer = window.dataLayer || [];
+        var o = { event: "gs_" + name };
+        for (var k in params) o[k] = params[k];
+        window.dataLayer.push(o);
+      }
+    } catch (e) {}
+  }
   window.gsTrack = function (name, data) {
     if (!ALLOWED[name]) return;
+    var params = clean(data);
     if (window.umami && typeof window.umami.track === "function") {
-      try { window.umami.track(name, clean(data)); } catch (e) {}
+      try { window.umami.track(name, params); } catch (e) {}
     }
+    toGoogle(name, params);
   };
   document.addEventListener("click", function (ev) {
     var a = ev.target.closest ? ev.target.closest("a[href]") : null;

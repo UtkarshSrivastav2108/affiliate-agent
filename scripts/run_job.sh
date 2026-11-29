@@ -6,7 +6,8 @@ set -u
 JOB="$1"; shift
 ROOT="/Users/utkarshsrivastav/GoingSocial/affiliate-agent"
 cd "$ROOT" || exit 1
-export PATH="/opt/homebrew/bin:/usr/bin:/bin"
+NODE_BIN=$(ls -d "$HOME"/.nvm/versions/node/*/bin 2>/dev/null | sort -V | tail -1)  # Netlify CLI + node live under nvm
+export PATH="/opt/homebrew/bin:${NODE_BIN:+$NODE_BIN:}/usr/bin:/bin"
 PY=/opt/homebrew/opt/python@3.14/libexec/bin/python3
 mkdir -p logs
 LOCK="$ROOT/data/.job-$JOB.lockdir"

@@ -952,6 +952,17 @@ def main():
     # Measurement + the sticky Telegram CTA, between markers (idempotent); CTA skipped on CTA_EXCLUDE pages.
     cta_pages = inject_snippets(SITE, env("ANALYTICS_UMAMI_WEBSITE_ID"))
     print(f"telegram CTA on {len(cta_pages)} pages (excluded: {', '.join(sorted(CTA_EXCLUDE))})")
+    # Google Analytics 4 / Tag Manager with Consent Mode v2 — only when GA4_MEASUREMENT_ID / GTM_CONTAINER_ID are set.
+    import analytics_tags
+    gcfg = analytics_tags.config(env)
+    n_g = analytics_tags.inject(SITE, gcfg)
+    print("google tags:", f"{n_g} pages ({'GA4 ' + gcfg['ga'] if gcfg['ga'] else ''}{' GTM ' + gcfg['gtm'] if gcfg['gtm'] else ''},"
+          f" consent default denied)" if gcfg else "off (no GA4/GTM id)")
+    # SEO agent overrides (data/seo/overrides.json): titles/descriptions/alt text, applied last and idempotently.
+    import seo_overrides
+    ov = seo_overrides.apply(SITE)
+    if ov:
+        print(f"seo overrides: {len(ov)} pages")
 
     if u_index:
         pages.append("under-299.html")

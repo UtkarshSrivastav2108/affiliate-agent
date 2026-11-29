@@ -9,6 +9,7 @@ import argparse
 import datetime as dt
 import sys
 import urllib.parse
+import urllib.error
 import urllib.request
 import xml.dom.minidom
 from pathlib import Path
@@ -41,10 +42,22 @@ def parse(xml_bytes):
     return items, problems
 
 
-def fetch(url, opener=None):
+def fetch(url, opener=None, attempts=3, sleep=None):
+    """GET with retries: a transient network error (e.g. 'connection reset' right after the Mac wakes)
+    must not fail the job; a real HTTP error still surfaces after the last attempt."""
+    import time as _time
+    sleep = sleep or _time.sleep
     req = urllib.request.Request(url, headers={"User-Agent": "GoingSocial-feed-check/1.0"})
-    with (opener or urllib.request.urlopen)(req, timeout=30) as r:
-        return r.status, r.headers.get("Content-Type", ""), r.read()
+    for i in range(attempts):
+        try:
+            with (opener or urllib.request.urlopen)(req, timeout=30) as r:
+                return r.status, r.headers.get("Content-Type", ""), r.read()
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, OSError):
+            if i == attempts - 1:
+                raise
+            sleep(10 * (i + 1))
 
 
 def main(argv=None, opener=None):

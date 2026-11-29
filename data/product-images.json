@@ -1282,5 +1282,15 @@
   "verified": true,
   "matched_by": "asin",
   "verified_at": "2026-11-29T03:30"
+ },
+ "B0CYHG36QS": {
+  "asin": "B0CYHG36QS",
+  "image_url": "/img/p/B0CYHG36QS.svg",
+  "image_source": "goingsocial-tile",
+  "kind": "tile",
+  "fallbacks": [],
+  "verified": true,
+  "matched_by": "asin",
+  "verified_at": "2026-11-29T12:21"
  }
 }
