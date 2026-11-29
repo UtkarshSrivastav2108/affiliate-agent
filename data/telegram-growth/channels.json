@@ -1656,5 +1656,509 @@
   "description": "",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T14:22:30"
+ },
+ "desidimehot": {
+  "username": "desidimehot",
+  "link": "https://t.me/desidimehot",
+  "title": "DesiDime - Handpicked Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:27:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:27:01",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 18308,
+   "fetched_at": "2026-11-29T14:27:01",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 54,
+   "reasons": [
+    "topic: deal, offer",
+    "India audience: desi, india, indian",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/desidimehot",
+  "topic": "Curated deals across Indian stores",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_desidimehot",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:27:00",
+  "source": "discovery-agent",
+  "description": "Curated and handpicked best offers everyday ...\n\nYou can join @desidime for instant and automatic alerts",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:27:01"
+ },
+ "desidime": {
+  "username": "desidime",
+  "link": "https://t.me/desidime",
+  "title": "DesiDime - Deals and Offers",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:27:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:27:03",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 105879,
+   "fetched_at": "2026-11-29T14:27:03",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 61,
+   "reasons": [
+    "topic: deal, loot, offer",
+    "India audience: desi",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/desidime",
+  "topic": "Instant deal alerts, loot deals",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_desidime",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:27:00",
+  "source": "discovery-agent",
+  "description": "Official Desidime Channel for all the dimers\n\nIf you want only currated deals please join @desidimehot",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:27:03"
+ },
+ "lootunboxing": {
+  "username": "lootunboxing",
+  "link": "https://t.me/lootunboxing",
+  "title": "Loot Unboxing",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:27:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:27:05",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 88289,
+   "fetched_at": "2026-11-29T14:27:05",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, discount, loot, product",
+    "India audience: English/Hinglish (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "telegram": "lootunboxing_bot",
+   "source_url": "https://t.me/s/Lootunboxing"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Lootunboxing",
+  "topic": "Deals, discounts & product recommendations (Amazon)",
+  "language": "English/Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_lootunboxing",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:27:00",
+  "source": "discovery-agent",
+  "description": "We share genuine deals,discounts & product recommendations .We follow TOS \n\nShare Proof & Help : @lootunboxing_bot\n\n⚠️ Affiliate Disclosure:\nhttps://t.me/Lootunboxing/100791\n\nAmazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:27:05"
+ },
+ "techofferstoday": {
+  "username": "techofferstoday",
+  "link": "https://t.me/techofferstoday",
+  "title": "Tech Offers Today",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:27:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:27:06",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 69624,
+   "fetched_at": "2026-11-29T14:27:06",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, offer",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "email": "shahzarkairanvi@gmail.com",
+   "source_url": "https://t.me/s/Techofferstoday"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Techofferstoday",
+  "topic": "Amazon/Flipkart loot deals",
+  "language": "Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_techofferstoday",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:27:00",
+  "source": "discovery-agent",
+  "description": "🔥Yaha Hoga Aap Ka Fayda Daily Milenge Offers Or Deals \n\nAmazon Affiliate Disclosure\nhttps://t.me/Techofferstoday/32736\n\n\nLoot Deals 🔥 👉 @totdeals\n\n\nContact Gmail Id...👉 shahzarkairanvi@gmail.com\n\n\n\nYouTube Channel 👉 Youtube.com/@techofferstoday",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:27:06"
+ },
+ "takedealsofficialloots": {
+  "username": "takedealsofficialloots",
+  "link": "https://t.me/takedealsofficialloots",
+  "title": "Take deals official",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:27:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:27:08",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 29739,
+   "fetched_at": "2026-11-29T14:27:08",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, coupon, deal, flipkart, loot, offer",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "telegram": "takedeals_bot",
+   "source_url": "https://t.me/s/takedealsofficialloots"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/takedealsofficialloots",
+  "topic": "Amazon, Flipkart deals and coupons",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_takedealsofficialloots",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:27:00",
+  "source": "discovery-agent",
+  "description": "Enjoy best deals,coupons and exciting offers in amazon, flipkart and many E-commerce site. \n❣️❣️ And maximise your savings 😜😜❤\n\nFor any query\n\ncontact :-  @Takedeals_bot\n\nAffiliate disclosure :- https://bit.ly/3r0WN5Z",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:27:08"
+ },
+ "lootalerts": {
+  "username": "lootalerts",
+  "link": "https://t.me/lootalerts",
+  "title": "LootAlerts",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:27:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:27:09",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 20915,
+   "fetched_at": "2026-11-29T14:27:09",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 36,
+   "reasons": [
+    "topic: coupon, deal, loot",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "telegram": "dealbabajibot",
+   "source_url": "https://t.me/s/lootalerts"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/lootalerts",
+  "topic": "Daily deals and coupons",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_lootalerts",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:27:00",
+  "source": "discovery-agent",
+  "description": "Making your wallet happy since 2017🙂\n\nThis week’s top deals: https://lootalerts.com\n\nJoin Whatsapp Channel - https://whatsapp.com/channel/0029VaZCLWlCBtxOMXYHDG2A\n\n💌 Contact us: @Dealbabajibot\n\nChannel Link: https://t.me/+8Vxt-HXSLZpjZmI1",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:27:09"
+ },
+ "turbotechplus1": {
+  "username": "turbotechplus1",
+  "link": "https://t.me/turbotechplus1",
+  "title": "Turbo Tech Plus",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:27:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:27:11",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 73375,
+   "fetched_at": "2026-11-29T14:27:11",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, gadget, loot",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "email": "Turbotechplus@gmail.com",
+   "source_url": "https://t.me/s/turbotechplus1"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/turbotechplus1",
+  "topic": "Amazon/Flipkart loot deals, gadgets",
+  "language": "English/Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_turbotechplus1",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:27:00",
+  "source": "discovery-agent",
+  "description": "THIS CHANNEL IS FOR YOU \nFor Contact Email On Turbotechplus@gmail.com\nLOOT DEALS\nEARN MONEY\nGET VOUCHERS\n\nAffiliate Disclosure (Disclaimer)\n“Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.”",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:27:11"
+ },
+ "telugutechtvdeals": {
+  "username": "telugutechtvdeals",
+  "link": "https://t.me/telugutechtvdeals",
+  "title": "Telugu Tech TV Deals 🔥🔥",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:27:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:27:13",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 147785,
+   "fetched_at": "2026-11-29T14:27:13",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 43,
+   "reasons": [
+    "topic: amazon, deal, price drop, product",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "email": "business.telugutechtv@gmail.com",
+   "source_url": "https://t.me/s/telugutechtvdeals"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/telugutechtvdeals",
+  "topic": "Product suggestions and Amazon deals",
+  "language": "English (Telugu audience)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_telugutechtvdeals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:27:00",
+  "source": "discovery-agent",
+  "description": "No.1 Quality Deals Channel\n\nOur Mission✌️\n1️⃣Providing best product suggestions.\n2️⃣Sharing best deals with huge price drops.\n3️⃣Saving time, effort & money of our fam\n\nAffiliate Disclosure : https://bit.ly/3BGuiki\n✉️ business.telugutechtv@gmail.com",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:27:13"
  }
 }

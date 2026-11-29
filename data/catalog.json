@@ -16700,5 +16700,137 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B085ZMF3JM": {
+  "key": "B085ZMF3JM",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-29T14:25:17",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "eCraftIndia Decorative Lord Ganesha Idol for Car Dashboard, Home Temple and Office Desks",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "status_at": "2026-11-29T14:25:17",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B085ZMF3JM",
+   "name": "eCraftIndia Decorative Lord Ganesha Idol for Car Dashboard, Home Temple and Office Desks",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0BRY2RDJ2": {
+  "key": "B0BRY2RDJ2",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-29T14:25:17",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Lord Ganesha Idols for Home Decor, Car Dashboard",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "status_at": "2026-11-29T14:25:17",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0BRY2RDJ2",
+   "name": "Lord Ganesha Idols for Home Decor, Car Dashboard",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0H7X7ZH5Y": {
+  "key": "B0H7X7ZH5Y",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-29T14:25:17",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Handpainted Shiv Parivar Car Dashboard God Idol",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "status_at": "2026-11-29T14:25:17",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0H7X7ZH5Y",
+   "name": "Handpainted Shiv Parivar Car Dashboard God Idol",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }
