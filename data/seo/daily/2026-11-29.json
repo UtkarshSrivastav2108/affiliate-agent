@@ -59,11 +59,7 @@
   "value": {
    "ok": true,
    "errors": [],
-   "warnings": [
-    "WARN  coupons/acer.html: heading order skips (h1->h3)",
-    "WARN  coupons/electronics.html: heading order skips (h1->h3)",
-    "WARN  coupons.html: heading order skips (h1->h3)"
-   ]
+   "warnings": []
   },
   "kind": "actual",
   "source": "check_site.py"
@@ -71,6 +67,8 @@
  "content": {
   "value": {
    "commits": [
+    "ac7b6b9 2026-11-29 Growth system: /ig.html (Instagram tag goingsocialig-21, GA4 events), GA4 Data API client + OAuth setup, central Telegram cap 5/day, Shorts paused, coupon distribution (Telegram 1/day, Pinterest 2/day, drafts), richer coupon pages + SEO checks, growth report, revenue data moved private",
+    "3aa5b36 2026-11-29 Morning run (29 Nov 15:39 IST, cloud)",
     "b47455d 2026-11-29 Morning run (29 Nov 15:29 IST, cloud)",
     "e431858 2026-11-29 Coupon platform: /coupons pages, copy/reveal, secure /go redirects, GA4 coupon events, Admitad+Cuelinks adapters, India-only trusted sync of approved programs, CSV conversion import, private revenue dashboard; daily coupons step",
     "822b22f 2026-11-29 Morning run (29 Nov 15:03 IST, cloud)",

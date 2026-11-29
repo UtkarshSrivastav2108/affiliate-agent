@@ -4,7 +4,7 @@ Errors: 0 · Warnings: 28
 
 | Source | Affiliate links checked |
 |---|---|
-| website | 1328 |
+| website | 1357 |
 | pinterest feed | 0 |
 | telegram (generated) | 108 |
 | telegram queue | 12 |
@@ -15,7 +15,7 @@ Errors: 0 · Warnings: 28
 | newsletter | 0 |
 | whatsapp | 0 |
 
-Expected tracking IDs: web=goingsocialweb-21, telegram=goingsocialtg-21, pinterest=formlessrealm-21, youtube=goingsocialyt-21, facebook=formlessrealm-21, instagram=formlessrealm-21, reddit=formlessrealm-21, quora=formlessrealm-21, newsletter=formlessrealm-21, whatsapp=formlessrealm-21
+Expected tracking IDs: web=goingsocialweb-21, telegram=goingsocialtg-21, pinterest=formlessrealm-21, youtube=goingsocialyt-21, facebook=formlessrealm-21, instagram=goingsocialig-21, reddit=formlessrealm-21, quora=formlessrealm-21, newsletter=formlessrealm-21, whatsapp=formlessrealm-21
 
 ## Warnings
 

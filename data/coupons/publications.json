@@ -1,0 +1,17 @@
+{
+ "_about": "Coupon publications log (scripts/coupon_distribute.py). One row per coupon x platform x offer version.",
+ "items": [
+  {
+   "coupon_id": "admitad-532223",
+   "platform": "pinterest",
+   "signature": "dede88df53",
+   "content_id": "gs-coupon-admitad-532223",
+   "url": "https://goingsocial-deals.netlify.app/coupons/acer.html?utm_source=pinterest&utm_medium=coupon&utm_campaign=admitad-532223#c-admitad-532223",
+   "published_at": "2026-11-29T16:46:41",
+   "tracking_source": "pinterest",
+   "status": "published",
+   "error": null
+  }
+ ],
+ "daily": {}
+}

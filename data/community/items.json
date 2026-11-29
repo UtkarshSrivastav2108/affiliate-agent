@@ -2759,5 +2759,159 @@
    }
   ],
   "posted_at": ""
+ },
+ "q-2fec5afcde": {
+  "id": "q-2fec5afcde",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-type-of-painting-should-we-hang-on-the-south-wall-of-a-drawing-room",
+  "url": "https://www.quora.com/Which-type-of-painting-should-we-hang-on-the-south-wall-of-a-drawing-room",
+  "community": "",
+  "title": "Which type of painting should we hang on the south wall of a drawing room?",
+  "excerpt": "Asker wants to know what kind of painting or wall art suits the south wall of a drawing room.",
+  "discovered_at": "2026-11-29T16:47:46",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CH4Q3M2D",
+   "B0CPYHZLV5",
+   "B0DDY6MJGR"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CH4Q3M2D: art, room, wall"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "In Vastu, the south wall is linked with the fire element and with stability, strength and recognition. Paintings here work best when they feel grounded and warm instead of watery or restless.\n\nGood choices are mountains, hills, sunrise or sunset scenes, and warm landscapes in red, orange, maroon, yellow or earthy brown. Mountains suit this wall especially well because they suggest support and steadiness. Images of achievers, such as a rising sun, galloping horses or a lotus in warm tones, also fit, as do classical or traditional art with rich colours.\n\nTry to avoid these on the south wall:\n- Water themes such as waterfalls, rivers, oceans or fountains. Water is the opposing element, and Vastu advises keeping it to the north or north-east.\n- Violent, sad or war scenes, and images of wild animals in attack poses.\n- Very dark or heavy black and blue artwork.\n- Anything cluttered or gloomy, since this wall is also meant to be calm and strong.\n\nPractical tips: hang the painting at eye level, with its centre about 57 to 60 inches from the floor. Pick a size proportionate to the wall so that it doesn't look lost or crowded. Don't hang it too close to the ceiling or directly above a sofa with no gap. Dust it regularly and use good lighting so the room feels bright.\n\nIf the south wall has a sofa or seating below it, one large statement piece usually looks better than several small frames. Also check that the colours match your curtains and sofa so the room looks balanced. If Vastu is only one of your considerations, go with what you genuinely enjoy looking at every day, because a calm and positive feeling matters most.",
+  "mentions_product": false,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-11-29T16:47:46",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T16:48:04",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T16:48:04",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-2581c40759": {
+  "id": "q-2581c40759",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Are-there-any-Vastu-paintings-that-can-promote-peace-and-tranquility-in-the-living-room-environment",
+  "url": "https://www.quora.com/Are-there-any-Vastu-paintings-that-can-promote-peace-and-tranquility-in-the-living-room-environment",
+  "community": "",
+  "title": "Are there any Vastu paintings that can promote peace and tranquility in the living room environment?",
+  "excerpt": "Asker is looking for calming paintings for the living room. Meditative Shiva canvas art is one option that fits.",
+  "discovered_at": "2026-11-29T16:47:46",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CPYHZLV5",
+   "B0DDY6MJGR",
+   "B07PNJGH6Q"
+  ],
+  "score": 63.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CPYHZLV5: art, canva, painting, room, shiva"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 5,
+    "max": 15,
+    "why": "buyer-intent cues: ?"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "Yes. Vastu has fairly clear guidance on paintings for a living room that is meant to feel peaceful.\n\nThe most commonly recommended themes are calm natural landscapes, such as green hills, meadows, forests, a sunrise, or a still lake with gentle colours. Other options include blooming flowers or a lotus, white or soft-toned birds, a serene Buddha, or a smiling, peaceful depiction of a deity. Soft greens, blues, creams and light earthy shades support the tranquil feeling. Warmer colours and uplifting images work better on the south side of the room.\n\nPlacement matters too. Flowing water scenes are usually advised on the north or north-east wall. Mountain imagery suits the south or west for a sense of stability. Spiritual or calming art is often placed on the east or north-east, since those are associated with positive energy.\n\nAvoid:\n- Violent, war or aggressive animal images.\n- Sad, lonely or crying figures.\n- Dark, gloomy or chaotic abstracts.\n- Sinking ships or stormy seas.\n- Anything broken, cracked or faded.\n\nA few practical points: hang the artwork at eye level, keep it clean and well lit, and avoid putting too many pieces on one wall. A single large painting often feels calmer than a cluttered gallery. Also let the colours match your sofa and walls so the room doesn't feel busy. Whatever Vastu suggests, choose something that you personally find relaxing, because that is what really makes a living room feel peaceful.",
+  "mentions_product": false,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-11-29T16:47:46",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T16:47:46",
+    "from": "discovered",
+    "to": "discovered",
+    "actor": "auto",
+    "note": "sensitive topic (religious-practice): answer-only, no products or links"
+   },
+   {
+    "at": "2026-11-29T16:48:04",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T16:48:04",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": "",
+  "answer_only": true
  }
 }

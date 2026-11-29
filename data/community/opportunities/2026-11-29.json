@@ -1,8 +1,13 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T15:38:43",
+ "generated_at": "2026-11-29T16:47:46",
  "notes": [
   "reddit api NOT_CONFIGURED (missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME); web agent used for Reddit threads"
  ],
- "ids": []
+ "ids": [
+  "q-a71d15e0c7",
+  "q-8a742b6c2f",
+  "q-2fec5afcde",
+  "q-2581c40759"
+ ]
 }

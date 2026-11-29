@@ -18416,5 +18416,49 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B0DBLT6QZ6": {
+  "key": "B0DBLT6QZ6",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-29T16:46:16",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Gesto Copper Serial String Lights, 14 LED Diwali Diya, 10 Feet Warm White Fairy Lights",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-11-29T16:46:16",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DBLT6QZ6",
+   "name": "Gesto Copper Serial String Lights, 14 LED Diwali Diya, 10 Feet Warm White Fairy Lights",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }

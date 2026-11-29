@@ -3701,5 +3701,127 @@
   "description": "",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T15:39:18"
+ },
+ "deals_seekers": {
+  "username": "deals_seekers",
+  "link": "https://t.me/deals_seekers",
+  "title": "Deals Seekers",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T16:48:48",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T16:48:49",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 25,
+   "fetched_at": "2026-11-29T16:48:49",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, offer, shop",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/deals_seekers",
+  "topic": "Amazon & Flipkart shopping offers, loot deals, giveaways",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_deals_seekers",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T16:48:48",
+  "source": "discovery-agent",
+  "description": "",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T16:48:49"
+ },
+ "electronic_offers_deals_loot": {
+  "username": "electronic_offers_deals_loot",
+  "link": "https://t.me/electronic_offers_deals_loot",
+  "title": "Electronic Offers | Offers | Deals | Loots",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T16:48:48",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T16:48:51",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 3833,
+   "fetched_at": "2026-11-29T16:48:51",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, beauty, deal, electronics, flipkart, loot",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Electronic_Offers_Deals_Loot",
+  "topic": "Electronics, beauty and grocery deals from Amazon/Flipkart",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_electronic_offers_deals_loot",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T16:48:48",
+  "source": "discovery-agent",
+  "description": "Join @great_online_offers for all the offers channels\n\nBiggest loot deals at one place. Online offers from Amazon, Flipkart and other official websites\n\nBest deals on Boat, Oneplus, Realme, Apple and Electronics, Beauty care, grocery and many more",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T16:48:51"
  }
 }
