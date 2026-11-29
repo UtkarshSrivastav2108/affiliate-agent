@@ -1,0 +1,26 @@
+name: SEO agent
+
+# Runs 1 and 2 of the SEO agent at 08:15 and 14:15 IST (02:45, 08:45 UTC); run 3 is in the Evening run (21:30).
+on:
+  schedule:
+    - cron: "45 2 * * *"
+    - cron: "45 8 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency: { group: gs-seo, cancel-in-progress: false }
+jobs:
+  seo:
+    uses: ./.github/workflows/_job.yml
+    with:
+      name: SEO agent
+      timeout: 30
+      node: true
+      lighthouse: true
+      fonts: true
+      run: |
+        need optional || exit 0
+        RUN=1; [ "$(date +%H)" -ge 12 ] && RUN=2
+        python3 scripts/seo_agent.py --run $RUN
+    secrets: inherit
