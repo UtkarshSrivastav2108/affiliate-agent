@@ -101,6 +101,26 @@ def hero_picture(site=SITE, day=None):
             f'{_img(d, alt=alt, sizes="100vw", eager=True)}</picture>')
 
 
+def hero_preload(site=SITE, day=None):
+    """<link rel=preload> for today's hero (the homepage LCP image), one per breakpoint, matching hero_picture's
+    WebP sources so the browser fetches exactly the file it will paint, before CSS is parsed. "" without a hero."""
+    m = manifest(site)
+    dn, mn = hero_choice(site, day)
+    if not dn:
+        return ""
+    d, mob = m.get(dn), m.get(mn)
+    out = ""
+    if _exists(mob, site):
+        out += (f'\n<link rel="preload" as="image" type="image/webp" media="(max-width: 760px)" '
+                f'imagesrcset="{srcset(mob, "webp")}" imagesizes="100vw" fetchpriority="high">')
+        media = ' media="(min-width: 761px)"'
+    else:
+        media = ""
+    out += (f'\n<link rel="preload" as="image" type="image/webp"{media} '
+            f'imagesrcset="{srcset(d, "webp")}" imagesizes="100vw" fetchpriority="high">')
+    return out
+
+
 def cat_picture(page_file, site=SITE):
     """<picture> for a category tile when the owner supplied cat-<name>, else None."""
     entry = manifest(site).get(CAT_BANNER.get(page_file, ""))

@@ -40,6 +40,7 @@ def _env(k):
 TAGS = {t for t in (_env("AMAZON_TRACKING_ID") or "formlessrealm-21", _env("AMAZON_TAG_WEB")) if t}
 sys.path.insert(0, str(ROOT / "scripts"))
 import analytics_tags  # noqa: E402
+import seo_rules  # noqa: E402
 G_CFG = analytics_tags.config(_env)
 DISCLOSURE = "As an Amazon Associate we earn from qualifying purchases"
 PRICE_SOURCES = {"pa-api", "network-feed", "earnkaro"}
@@ -71,11 +72,20 @@ def resolve(page, href):
 
 
 pages = sorted(SITE.rglob("*.html"))
+HTML_FILES = frozenset(p.relative_to(SITE).as_posix() for p in pages)
+CANONICAL = {}  # page path -> its canonical URL (sitemap consistency below)
 for page in pages:
     rel = page.relative_to(SITE)
     if page.name.startswith("google") and page.stat().st_size < 200:
         continue  # Search Console verification file
     text = page.read_text(encoding="utf-8")
+    if "/pins/" not in str(rel) and not str(rel).startswith("assets/"):
+        _e, _w = seo_rules.page_issues(rel.as_posix(), text, HTML_FILES)  # canonical / links / titles / headings / images
+        errors += _e
+        warnings += _w
+        _c = re.search(r'<link rel="canonical" href="([^"]+)"', text)
+        if _c:
+            CANONICAL[rel.as_posix()] = _c.group(1)
     if "<title>" not in text:
         errors.append(f"{rel}: missing <title>")
     if 'name="description"' not in text:
@@ -259,6 +269,8 @@ if push.exists():
         errors.append("assets/push.js: not configured, missing worker, or prompts without the engagement delay")
 
 sitemap = (SITE / "sitemap.xml").read_text()
+errors += seo_rules.sitemap_issues(re.findall(r"<loc>([^<]+)</loc>", sitemap),
+                                   lambda path: CANONICAL.get(path.lstrip("/") or "index.html"))
 for loc in re.findall(r"<loc>([^<]+)</loc>", sitemap):
     path = urlparse(loc).path
     if path.endswith("under-299.html") and (SITE / "under-299.html").exists() and \

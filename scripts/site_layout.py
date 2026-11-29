@@ -14,12 +14,30 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "deals-site"
 SITE_URL = "https://goingsocial-deals.netlify.app"
 TELEGRAM = "https://t.me/goingsocial"
+BRAND_PROFILES = ROOT / "data" / "brand-profiles.json"  # owner-confirmed brand profile URLs for Organization.sameAs
+
+
+def same_as(path=None):
+    """Organization sameAs: Telegram plus every owner-confirmed brand profile URL in data/brand-profiles.json
+    ({"youtube": "https://www.youtube.com/@...", ...}; empty values are ignored). Never other brands' accounts."""
+    out = [TELEGRAM]
+    try:
+        prof = json.loads(Path(path or BRAND_PROFILES).read_text())
+    except (OSError, ValueError):
+        prof = {}
+    for k, v in prof.items():
+        if not k.startswith("_") and isinstance(v, str) and v.startswith("https://") and v not in out:
+            out.append(v)
+    return out
 NAME = "Going Social Deals"
 DISCLOSURE = ("Links to stores are affiliate links: we may earn a commission at no extra cost to you. "
               "As an Amazon Associate we earn from qualifying purchases. We are not the seller; prices and "
               "availability are set by the store and change often.")
+# Google Fonts with display=optional: no late font swap, so text never reflows after first paint (fixed the desktop
+# homepage CLS 0.14 -> 0). Measured 29 Nov 2026 (docs/seo/openseo-audit-2026-11-29.md): same LCP as display=swap;
+# self-hosting with preloads measured ~0.9 s worse mobile LCP in the local lab, so it was not adopted.
 FONTS = ("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600"
-         "&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap")
+         "&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=optional")
 THEME_JS = ("(function(){try{var t=localStorage.getItem('gs-theme');if(t==='light'||t==='dark')"
             "document.documentElement.setAttribute('data-theme',t)}catch(e){}})();")
 e = html.escape
@@ -91,7 +109,7 @@ def header(nav, active=""):
 <a class="skip" href="#main">Skip to content</a>
 <header class="gs-header">
   <div class="gs-container gs-header__row">
-    <a class="gs-brand" href="/" aria-label="{NAME} home"><img src="/logo.png" alt="" width="34" height="27"><span>{NAME}</span></a>
+    <a class="gs-brand" href="/" aria-label="{NAME} home"><img src="/logo-68.png" alt="" width="34" height="27"><span>{NAME}</span></a>
     <div class="gs-header__search">{search_form("header")}</div>
     <nav class="gs-nav" aria-label="Main">
       <div class="gs-dd"><button class="gs-nav__link{' is-active' if active.startswith('cat:') or active in [h for _, h, _ in nav['cats']] else ''}" type="button" data-dd-btn aria-expanded="false" aria-controls="gs-dd-shop">Shop {I["chev"]}</button>
@@ -109,12 +127,12 @@ def header(nav, active=""):
   </div>
 </header>
 <div class="gs-drawer" id="gs-menu" hidden aria-label="Menu">
-  <div class="gs-drawer__head"><a class="gs-brand" href="/"><img src="/logo.png" alt="" width="30" height="24"><span>{NAME}</span></a>
+  <div class="gs-drawer__head"><a class="gs-brand" href="/"><img src="/logo-68.png" alt="" width="30" height="24"><span>{NAME}</span></a>
     <button class="gs-icon-btn" type="button" data-menu-close aria-label="Close menu">{I["x"]}</button></div>
   <div class="gs-drawer__body">
-    <h3>Shop</h3><a href="/picks.html"{cur("/picks.html")}>All picks <span aria-hidden="true">{nav["total"]}</span></a>{drawer_cats}
-    <h3>Discover</h3><a href="/trending.html"{cur("/trending.html")}>Trending today</a>{colls}<a href="/saved.html"{cur("/saved.html")}>Saved products</a>
-    <h3>Help</h3><a href="/guides.html"{cur("/guides.html")}>Guides &amp; tools</a><a href="/about.html"{cur("/about.html")}>About &amp; how we pick</a>
+    <p class="gs-drawer__label">Shop</p><a href="/picks.html"{cur("/picks.html")}>All picks <span aria-hidden="true">{nav["total"]}</span></a>{drawer_cats}
+    <p class="gs-drawer__label">Discover</p><a href="/trending.html"{cur("/trending.html")}>Trending today</a>{colls}<a href="/saved.html"{cur("/saved.html")}>Saved products</a>
+    <p class="gs-drawer__label">Help</p><a href="/guides.html"{cur("/guides.html")}>Guides &amp; tools</a><a href="/about.html"{cur("/about.html")}>About &amp; how we pick</a>
     <p style="margin-top:20px"><a class="gs-btn gs-btn--primary gs-btn--block" href="{TELEGRAM}" target="_blank" rel="noopener" style="justify-content:center">{I["tg"]}Join Telegram</a></p>
   </div>
 </div>
@@ -128,7 +146,7 @@ def footer(nav):
   <div class="gs-container">{GROWTH.get("newsletter", "")}
     <div class="gs-footer__grid">
       <div class="gs-footer__about">
-        <a class="gs-brand" href="/"><img src="/logo.png" alt="" width="30" height="24" loading="lazy"><span>{NAME}</span></a>
+        <a class="gs-brand" href="/"><img src="/logo-68.png" alt="" width="30" height="24" loading="lazy"><span>{NAME}</span></a>
         <p style="margin-top:12px">Hand-checked product picks from Indian stores. We list live, well-rated products and send you to the store for today’s price.</p>
         <p><a href="{TELEGRAM}" target="_blank" rel="noopener">Telegram: @goingsocial</a></p>
       </div>

@@ -71,6 +71,34 @@ CATEGORY_PAGES = [
      "Fashion", "Fashion", "Clothing and accessories."),
 ]
 PLURAL = {"Keyboard & mouse": "keyboard & mouse sets", "Product": "other finds"}
+# What to compare before buying (general buying guidance, never product claims) and our related guides, per page.
+CATEGORY_COMPARE = {
+    "devotional.html": "Before you buy, compare the size with your wall or dashboard space, framed versus unframed canvas, and the material (resin, brass or metal). Exact dimensions are on the store page.",
+    "home-decor.html": "Before you buy, compare the dimensions with your space, the material and finish, and whether wall pieces need drilling. Exact sizes are on the store page.",
+    "home-kitchen.html": "Before you buy, compare capacity, wattage, the material that touches food (steel, glass or plastic) and the warranty on the store page.",
+    "electronics.html": "Before you buy, compare battery life, the charging port, warranty and the return policy on the store page.",
+    "grooming.html": "Before you buy, compare corded versus cordless use, battery runtime, the attachments included and the warranty.",
+    "car.html": "Before you buy, check how it fixes to the dashboard (adhesive or magnetic base), its size and the material.",
+    "fashion.html": "Before you buy, compare the material, the size chart and the return policy on the store page.",
+}
+CATEGORY_GUIDES = {
+    "devotional.html": [("/guides/shiva-paintings-for-home.html", "Shiva paintings for home: size and framing guide")],
+    "home-decor.html": [("/guides/shiva-paintings-for-home.html", "Shiva paintings for home: size and framing guide")],
+    "home-kitchen.html": [("/guides/kitchen-essentials-for-new-homes.html", "Kitchen essentials for a new home")],
+    "electronics.html": [("/guides/budget-earbuds-smartwatches-power-banks.html", "Budget earbuds, smartwatches and power banks")],
+}
+ALWAYS_GUIDES = [("/fake-discount-guide.html", "How to spot a fake discount")]
+
+
+def category_extra(fname):
+    """Buying guidance + links to our guides for a category page header ("" when there is nothing specific)."""
+    tip = CATEGORY_COMPARE.get(fname, "")
+    links = [(h, l) for h, l in CATEGORY_GUIDES.get(fname, []) + ALWAYS_GUIDES if (SITE / h.lstrip("/")).exists()]
+    out = f'<p class="gs-pagehead__tip">{e(tip)}</p>' if tip else ""
+    if links:
+        out += ('<p class="gs-pagehead__guides">Read first: '
+                + " · ".join(f'<a href="{e(h)}">{e(l)}</a>' for h, l in links) + "</p>")
+    return out
 
 
 def env(key, default=""):
@@ -98,6 +126,11 @@ def pkey(p):
     return p.get("asin") or slug(p["title"])[:40]
 
 
+def ppath(k):
+    """Site path of a product detail page. Lowercase: Netlify 301s capitalised paths (see gs_common.product_page_name)."""
+    return f"/p/{str(k).lower()}.html"
+
+
 IMAGES = {}  # product key -> resolved image entry (scripts/product_images.py), filled in main()
 RANK = {}    # product key -> recommended position (trend + buyer signals; see about.html)
 ADDED = {}   # product key -> ISO date first verified (data/catalog.json)
@@ -106,7 +139,7 @@ EDITORIAL = {}  # ASIN -> {"best_for", "why", "guide", "guide_title"} from our o
 PAGE_TITLES = {}  # product key -> unique short name for its detail page <title>
 
 
-def unique_short_titles(products, n=44):
+def unique_short_titles(products, n=38):  # 38 + "…" + " | Going Social Deals" <= 60
     """Short names for <title>; when two products cut to the same text, keep their distinguishing last word (e.g. CR-273)."""
     out, seen = {}, {}
     for p in products:
@@ -215,7 +248,7 @@ def card(p, tag, placement=""):
         <button class="pcard__save" type="button" data-save="{e(k)}" aria-pressed="false" aria-label="Save {e(p['title'])}">{L.I['heart']}</button>
         <div class="pcard__body">
           <div class="pcard__meta">{meta}</div>
-          <h3 class="pcard__title"><a href="/p/{e(k)}.html">{e(p['title'])}</a></h3>
+          <h3 class="pcard__title"><a href="{ppath(k)}">{e(p['title'])}</a></h3>
           <p class="pcard__blurb">{e(p.get('blurb', ''))}</p>{price}
           <div class="pcard__foot"><a class="gs-btn gs-btn--primary pcard__buy" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener"><span>Check price<span class="on-store"> on {e(store_label(p))}</span></span></a>
             <p class="pcard__fine">Sold by the store · affiliate link</p></div>
@@ -280,6 +313,7 @@ def listing(items, tag, placement="listing", search_placeholder="Search within t
           <label class="gs-select"><span class="vh">Sort by</span><select data-sort aria-label="Sort products">{sort_opts}</select></label>
         </div>
         <div class="chips-active" data-chips hidden></div>
+        <h2 class="vh">Products</h2>
         <div class="pgrid">{cards}
         </div>
         <div class="empty" data-empty hidden>{L.I['empty']}<h2>No products match</h2><p>Try removing a filter or searching for a shorter word.</p>
@@ -297,12 +331,12 @@ def related_cats(current):
 
 
 def listing_page(items, tag, *, path, title, desc, h1, lede, crumb, nav, active=None, robots=None, kicker="Shop",
-                 placement="listing", related=True):
+                 placement="listing", related=True, extra=""):
     items = [p for p in items if image_for(p)]
     crumbs = [("Home", "/"), (crumb, None)]
     body = f"""<div class="gs-container">
   {L.crumbs(crumbs)}
-  <div class="gs-pagehead"><p class="gs-kicker">{e(kicker)}</p><h1 class="gs-display">{h1}</h1><p>{e(lede)}</p></div>
+  <div class="gs-pagehead"><p class="gs-kicker">{e(kicker)}</p><h1 class="gs-display">{h1}</h1><p>{e(lede)}</p>{extra}</div>
   {listing(items, tag, placement)}
   <p class="gs-note">Prices and availability are shown on the store page and change often. Tap “Check price” to see today’s price. We are not the seller.</p>
 </div>
@@ -310,6 +344,11 @@ def listing_page(items, tag, *, path, title, desc, h1, lede, crumb, nav, active=
     lds = [L.crumbs_ld(crumbs, path),
            {"@context": "https://schema.org", "@type": "CollectionPage", "name": re.sub("<[^>]+>", "", h1).replace("&amp;", "&"),
             "description": desc, "url": L.SITE_URL + path, "inLanguage": "en-IN"}]
+    if not robots and items:  # the visible product list, in page order (names + our detail pages; no offers/ratings)
+        lds.append({"@context": "https://schema.org", "@type": "ItemList", "name": re.sub("<[^>]+>", "", h1).replace("&amp;", "&"),
+                    "numberOfItems": len(items),
+                    "itemListElement": [{"@type": "ListItem", "position": i, "url": L.SITE_URL + ppath(pkey(p)), "name": p["title"]}
+                                        for i, p in enumerate(items, 1)]})
     return L.page(title=title, desc=desc, path=path, body=body, nav=nav, active=active or path, robots=robots, lds=lds)
 
 
@@ -329,13 +368,13 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
         img = image_for(lead)
         ed = EDITORIAL.get(lead.get("asin"), {})
         lead_html = f"""<article class="feature__lead" data-key="{e(pkey(lead))}" data-placement="home-feature">
-          <a href="/p/{e(pkey(lead))}.html" tabindex="-1" aria-hidden="true">{pi.media_html(img, lead['title'], eager=True)}</a>{badge(lead)}
+          <a href="{ppath(pkey(lead))}" tabindex="-1" aria-hidden="true">{pi.media_html(img, lead['title'], eager=True)}</a>{badge(lead)}
           <div class="feature__body">
             <p class="gs-kicker">Editor’s pick · {e(type_label(lead))}</p>
-            <h3><a href="/p/{e(pkey(lead))}.html">{e(lead['title'])}</a></h3>
+            <h3><a href="{ppath(pkey(lead))}">{e(lead['title'])}</a></h3>
             <p>{e(lead.get('blurb', ''))}{(' ' + e(ed['best_for']) + '.') if ed.get('best_for') else ''}</p>
             <div class="pd__row"><a class="gs-btn gs-btn--primary" href="{e(affiliate_url(lead, tag))}" target="_blank" rel="sponsored nofollow noopener">Check price on {e(store_label(lead))}</a>
-              <a class="gs-btn gs-btn--outline" href="/p/{e(pkey(lead))}.html">Details</a></div>
+              <a class="gs-btn gs-btn--outline" href="{ppath(pkey(lead))}">Details</a></div>
             <p class="pd__fine">Sold by the merchant · we may earn a commission</p>
           </div></article>"""
     side_html = "".join(card(p, tag, "home-feature") for p in side)
@@ -362,6 +401,7 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
     {L.search_form("hero", "Search products or brands", prefill=False)}
     <div class="gs-quick" aria-label="Popular categories">{quick}<a href="/trending.html">Trending today</a></div>"""
     trust_box = f"""<aside class="gs-trust" aria-label="How we pick"><h2>Why trust these picks</h2><ul>{trust}</ul>
+    <p class="gs-trust__about">Going Social Deals is an independent site that picks useful home, kitchen, devotional and lifestyle products from Amazon India. We are not the seller: every link opens the store, and we may earn a commission. <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
     <a class="gs-link-more" href="/about.html#how-we-pick">How we pick {L.I['arrow']}</a></aside>"""
     if hero_pic:  # owner's banner: image hero (text on the calm left side; on phones the image sits above the text)
         hero_html = f"""<section class="gs-hero gs-hero--image">{hero_pic}
@@ -427,14 +467,14 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
   <a class="gs-btn" href="{L.TELEGRAM}" target="_blank" rel="noopener">{L.I['tg']}Join @goingsocial</a>
 </div></div></section>"""
     lds = [{"@context": "https://schema.org", "@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/",
-            "logo": L.SITE_URL + "/icon.png", "sameAs": [L.TELEGRAM]},
+            "logo": L.SITE_URL + "/icon.png", "sameAs": L.same_as()},
            {"@context": "https://schema.org", "@type": "WebSite", "name": L.NAME, "url": L.SITE_URL + "/", "inLanguage": "en-IN",
             "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": L.SITE_URL + "/search.html?q={search_term_string}"},
                                 "query-input": "required name=search_term_string"}}]
-    return L.page(title="Going Social Deals: hand-checked product picks from Indian stores",
-                  desc=f"{total} well-rated products for home, kitchen, car and daily life, hand-checked on Amazon India. Search, compare and see today’s price on the store.",
+    return L.page(title="Handpicked Home & Lifestyle Finds | Going Social Deals",
+                  desc="Handpicked home, kitchen, devotional and lifestyle finds from Amazon India, checked before we list them. Compare picks and see today’s price on the store.",
                   path="/", body=body, nav=nav, active="/", lds=lds,
-                  head_more='\n<meta name="p:domain_verify" content="473f9920ff0e4c8be7f17c556f524c86"/>')
+                  head_more='\n<meta name="p:domain_verify" content="473f9920ff0e4c8be7f17c556f524c86"/>' + banners.hero_preload())
 
 
 # ------------------------------------------------------------------ product detail
@@ -480,9 +520,9 @@ def detail_page(p, tag, related, nav):
       <p class="pd__lede">{e(p.get('blurb', ''))}</p>{price}
       <div class="pd__box pd__cta">
         <a class="gs-btn gs-btn--primary gs-btn--block" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener">Check price on {e(store_label(p))}</a>
-        <p class="pd__fine">Sold and shipped by the merchant on {e(store_label(p))}, which shows today’s price and delivery. We may earn a commission; it doesn’t change your price.</p>
+        <p class="pd__fine">Sold and shipped by the merchant on {e(store_label(p))}, which shows today’s price and delivery. We may earn a commission; it doesn’t change your price. <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
         <div class="pd__row"><button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-save="{e(k)}" aria-pressed="false">{L.I['heart']}Save</button>
-          <button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-share="{L.SITE_URL}/p/{e(k)}.html" data-title="{e(p['title'])}">{L.I['share']}Share</button></div>
+          <button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-share="{L.SITE_URL}{ppath(k)}" data-title="{e(p['title'])}">{L.I['share']}Share</button></div>
       </div>
       <div class="pd__box"><h2>Why it’s on our list</h2>{why}</div>
       {f'<div class="pd__box"><h2>May suit</h2><p>{e(ed["best_for"])}.</p></div>' if ed.get('best_for') else ''}
@@ -498,15 +538,13 @@ def detail_page(p, tag, related, nav):
   <div class="gs-section__head"><div><h2 class="gs-display">Recently viewed</h2><p>Saved only on this device.</p></div>
     <button class="gs-btn gs-btn--ghost gs-btn--sm" type="button" data-recent-clear>Clear</button></div>
   <div class="rail"><div class="rail__track"></div></div></div></section>"""
-    prod_ld = {"@context": "https://schema.org", "@type": "Product", "name": p["title"], "image": [OG.get(k) or abs_img],
-               "description": p.get("blurb", ""), "category": p["category"], "url": f"{L.SITE_URL}/p/{k}.html"}
-    if brand:
-        prod_ld["brand"] = {"@type": "Brand", "name": brand}
-    title = f"{PAGE_TITLES.get(k) or short_title(p['title'], 44)} | {L.NAME}"
+    # No Product JSON-LD: Google requires offers, review or aggregateRating for a valid Product item, and we have
+    # none we may show (Amazon prices/ratings only via PA-API). BreadcrumbList only. (OpenSEO audit, 29 Nov 2026)
+    title = f"{PAGE_TITLES.get(k) or short_title(p['title'], 38)} | {L.NAME}"  # <= 60 chars with the brand
     desc = clip(f"{short_title(p['title'], 60)}: {p.get('blurb', '')} Hand-checked on {store_label(p)}; see today’s price on the store.", 160)
-    return L.page(title=title, desc=desc, path=f"/p/{k}.html", body=body, nav=nav, active="/" + cf,
+    return L.page(title=title, desc=desc, path=ppath(k), body=body, nav=nav, active="/" + cf,
                   robots=None if INDEX_PRODUCT_PAGES else "noindex, follow", og_image=OG.get(k) or abs_img, og_type="product",
-                  lds=[L.crumbs_ld(crumbs, f"/p/{k}.html"), prod_ld],
+                  lds=[L.crumbs_ld(crumbs, ppath(k))],
                   body_attrs=f' data-product="{e(k)}" data-category="{e(p["category"])}"')
 
 
@@ -701,7 +739,7 @@ def search_index(products, tag):
             continue
         vp = verified_price(p)
         it = {"key": pkey(p), "title": p["title"], "brand": brand_of(p), "category": p["category"], "type": type_label(p),
-              "blurb": p.get("blurb", ""), "url": f"/p/{pkey(p)}.html", "buy": affiliate_url(p, tag), "store": store_label(p),
+              "blurb": p.get("blurb", ""), "url": ppath(pkey(p)), "buy": affiliate_url(p, tag), "store": store_label(p),
               "img": img["image_url"], "fb": img.get("fallbacks", []), "photo": img.get("kind") == "photo",
               "rank": RANK.get(pkey(p), 999), "added": ADDED.get(pkey(p), "")}
         if vp:
@@ -793,7 +831,7 @@ def main():
     pages = ["", "picks.html"]
     total = len(products)
     (SITE / "picks.html").write_text(listing_page(
-        products, tag, path="/picks.html", title=f"All picks: hand-checked Amazon India finds | {L.NAME}",
+        products, tag, path="/picks.html", title=f"Hand-checked Amazon India picks | {L.NAME}",
         desc=f"Browse all {total} hand-checked picks for home, kitchen, gadgets, grooming, car and devotion. Filter by category, type and brand.",
         h1='All <em>picks</em>', lede="Every product we currently list. Filter by category, type or brand, or search within the list.",
         crumb="All picks", nav=NAV, kicker="Shop", placement="picks"))
@@ -812,9 +850,9 @@ def main():
         desc = f"{type_txt}: {len(items)} hand-checked {'pick' if len(items) == 1 else 'picks'} from Amazon India. Compare and see today’s price on the store."
         real = [plural(x) for x in types if x != "Product"][:2]
         dyn = f"{lbl}: {' & '.join(real)}" if real else title
-        if len(dyn) > 44 and len(real) > 1:
+        if len(dyn) > 39 and len(real) > 1:  # keep "<dyn> | Going Social Deals" <= 60 chars
             dyn = f"{lbl}: {real[0]} & more"
-        target.write_text(listing_page(items, tag, path="/" + fname, title=f"{dyn} | {L.NAME}", desc=desc, h1=h1,
+        target.write_text(listing_page(items, tag, path="/" + fname, title=f"{dyn} | {L.NAME}", desc=desc, h1=h1, extra=category_extra(fname),
                                        lede=f"{intro} Most popular here: {type_txt[0].lower() + type_txt[1:]}. {len(items)} {'pick' if len(items) == 1 else 'picks'}, checked on the store.",
                                        crumb=lbl, nav=NAV, kicker="Category", placement="category"))
         pages.append(fname)
@@ -890,8 +928,12 @@ def main():
         same_type = [r for r in products if r is not p and type_label(r) == type_label(p)]
         same_cat = [r for r in products if r is not p and r["category"] == p["category"] and r not in same_type]
         related = sorted(same_type, key=lambda r: RANK.get(pkey(r), 999)) + sorted(same_cat, key=lambda r: RANK.get(pkey(r), 999))
-        (pdir / f"{pkey(p)}.html").write_text(detail_page(p, tag, related[:8], NAV))
-        keep.add(f"{pkey(p)}.html")
+        name = ppath(pkey(p)).rsplit("/", 1)[1]
+        keep.add(name)
+        old = [f for f in pdir.glob("*.html") if f.name.lower() == name and f.name != name]
+        for f in old:  # pre-lowercase page (B0XXXX.html): remove first so case-insensitive disks really rename it
+            f.unlink()
+        (pdir / name).write_text(detail_page(p, tag, related[:8], NAV))
     for f in pdir.glob("*.html"):
         if f.name not in keep:
             f.unlink()
@@ -929,6 +971,15 @@ def main():
     (SITE / "terms.html").write_text(prose_page("/terms.html", f"Terms of use | {L.NAME}",
                                                 "Terms for using Going Social Deals: we link to stores and do not sell products; prices and availability are set by the store.",
                                                 "Terms of use", "Legal", terms_html(), NAV))
+    # 404 page: Netlify serves /404.html with HTTP status 404 for any missing path (verified: live returns 404).
+    # noindex and never in the sitemap; it points visitors back to search, categories and guides.
+    nf_links = "".join(f'<a class="gs-quick-a" href="/{f}">{e(lbl)}</a>' for f, cats, _, _, lbl, _ in CATEGORY_PAGES if (SITE / f).exists())
+    (SITE / "404.html").write_text(prose_page(
+        "/404.html", f"Page not found | {L.NAME}", "This page does not exist or has moved. Search our picks or browse a category.",
+        "Page not found", "404",
+        f'<p>This page does not exist or has moved. Try a search, or browse a category.</p>{L.search_form("listing", "Search products or brands", prefill=False)}'
+        f'<div class="gs-quick" style="margin-top:16px">{nf_links}<a class="gs-quick-a" href="/picks.html">All picks</a><a class="gs-quick-a" href="/guides.html">Guides</a></div>',
+        NAV, robots="noindex, follow"))
     pages += ["guides.html", "about.html", "affiliate-disclosure.html", "terms.html", "privacy.html"]
     for extra in ["bank-offer-calculator.html", "fake-discount-guide.html"]:
         if (SITE / extra).exists():

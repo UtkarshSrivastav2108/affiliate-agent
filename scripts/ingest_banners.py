@@ -29,8 +29,8 @@ SRC = Path.home() / "Downloads" / "gsd-banners"
 # name -> (folder, target width, target height, output widths)
 SPEC = {
     "hero-desktop": ("hero", 2400, 1000, [1200, 2400, 3200]),
-    "hero-mobile": ("hero", 1080, 1350, [540, 1080]),
-    **{f"cat-{c}": ("categories", 1200, 900, [600, 1200]) for c in
+    "hero-mobile": ("hero", 1080, 1350, [540, 720, 1080]),  # 720: 412px phones at DPR 1.75
+    **{f"cat-{c}": ("categories", 1200, 900, [360, 600, 1200]) for c in
        ("devotional", "home-decor", "kitchen", "electronics", "grooming", "car", "fashion", "gifts")},
     "og-default": ("og", 1200, 630, [1200]),
 }

@@ -249,8 +249,8 @@ class TestRulesAndLinks(Temp):
         self.assertTrue(url.startswith(gs.SITE_URL + "/picks.html?"))
         self.assertEqual((q["utm_source"], q["utm_medium"], q["utm_campaign"]), (["quora"], ["answer"], ["q-123"]))
         (self.tmp / "deals-site" / "p").mkdir(parents=True)
-        (self.tmp / "deals-site" / "p" / "B0SHIVA001.html").write_text("x")
-        self.assertTrue(cc.product_link(it, p).startswith(gs.SITE_URL + "/p/B0SHIVA001.html?utm_source=quora"))
+        (self.tmp / "deals-site" / "p" / "b0shiva001.html").write_text("x")  # product pages are lowercase
+        self.assertTrue(cc.product_link(it, p).startswith(gs.SITE_URL + "/p/b0shiva001.html?utm_source=quora"))
 
 
 # ------------------------------------------------------------------ quality gates

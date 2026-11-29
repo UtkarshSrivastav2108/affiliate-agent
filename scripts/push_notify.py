@@ -45,8 +45,8 @@ def utm(url, kind, day, content):
 
 def product_url(p, site=None):
     site = site or (gs.ROOT / "deals-site")
-    if p.get("asin") and (Path(site) / "p" / f"{p['asin']}.html").exists():
-        return f"{gs.SITE_URL}/p/{p['asin']}.html"
+    if p.get("asin") and gs.product_page_file(p["asin"], site).exists():
+        return gs.product_page_url(p["asin"])
     return f"{gs.SITE_URL}/picks.html#{urllib.parse.quote(str(gs.product_key(p)))}"
 
 

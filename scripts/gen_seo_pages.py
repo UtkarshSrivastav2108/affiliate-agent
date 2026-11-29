@@ -724,7 +724,7 @@ outputs = {
     "guides/budget-earbuds-smartwatches-power-banks.html": guide(
         "guides/budget-earbuds-smartwatches-power-banks.html",
         "Budget earbuds, smartwatches & power banks (boAt, Noise)",
-        "Which boAt earbuds or neckband, Noise calling smartwatch and Ambrane 10000mAh power bank suits you, with what to check before buying. Prices live on Amazon India.",
+        "Which boAt earbuds or neckband, Noise calling smartwatch and Ambrane 10000mAh power bank suits you, and what to check before buying.",
         "Earbuds, smartwatches & power banks",
         'Budget <span class="grad-text">earbuds</span>, smartwatches &amp; power banks',
         "Eight everyday gadgets from boAt, Noise and Ambrane that we list from Amazon India, sorted by what each one is best for.",

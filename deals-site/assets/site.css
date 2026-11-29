@@ -212,6 +212,9 @@ header.gs-header { position: sticky; top: 0; z-index: 40; background: var(--c-su
 .gs-pagehead { padding: var(--sp-4) 0 var(--sp-6); }
 .gs-pagehead h1 { font-size: var(--fs-3xl); line-height: var(--lh-tight); margin: var(--sp-2) 0 var(--sp-2); }
 .gs-pagehead p { color: var(--c-muted); margin: 0; max-width: 64ch; }
+.gs-pagehead p.gs-pagehead__tip, .gs-pagehead p.gs-pagehead__guides { margin-top: var(--sp-2); font-size: var(--fs-sm); }
+.gs-pagehead__guides a { color: var(--c-accent); }
+.gs-trust__about { font-size: var(--fs-sm); color: var(--c-muted); margin: var(--sp-3) 0; max-width: 80ch; }
 .gs-note { font-size: var(--fs-xs); color: var(--c-subtle); margin: var(--sp-8) 0 0; max-width: 80ch; }
 
 /* ---------------------------------------------------------------- hero */
@@ -406,7 +409,7 @@ header.gs-header { position: sticky; top: 0; z-index: 40; background: var(--c-su
   display: flex; flex-direction: column; animation: gs-slide var(--dur-3) var(--ease); }
 .gs-drawer__head { display: flex; align-items: center; justify-content: space-between; padding: var(--sp-3) var(--sp-4); border-bottom: 1px solid var(--c-border); }
 .gs-drawer__body { overflow-y: auto; padding: var(--sp-4); flex: 1; }
-.gs-drawer__body h3 { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; color: var(--c-subtle); margin: var(--sp-4) 0 var(--sp-2); }
+.gs-drawer__body h3, .gs-drawer__label { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; color: var(--c-subtle); margin: var(--sp-4) 0 var(--sp-2); }
 .gs-drawer__body a { display: flex; justify-content: space-between; align-items: center; min-height: 48px; padding: 0 var(--sp-3); border-radius: var(--r-md);
   text-decoration: none; color: var(--c-text); font-weight: var(--fw-semibold); }
 .gs-drawer__body a:hover, .gs-drawer__body a[aria-current="page"] { background: var(--c-surface-2); color: var(--c-text); }

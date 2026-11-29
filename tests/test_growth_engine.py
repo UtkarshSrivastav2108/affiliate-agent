@@ -55,11 +55,11 @@ class Temp(unittest.TestCase):
 
 class TestBundles(Temp):
     def test_bundle_complete_with_utm_disclosure_and_own_page(self):
-        (self.site / "p" / "B0KETTLE01.html").write_text("x")
+        (self.site / "p" / "b0kettle01.html").write_text("x")  # product pages are lowercase
         (self.site / "pins" / "p" / "B0KETTLE01.png").write_bytes(b"png")
         b = ce.bundle(prod(), DAY, site=self.site)
         self.assertEqual(ce.check_bundle(b), [])
-        self.assertTrue(b["landing"].endswith("/p/B0KETTLE01.html"))
+        self.assertTrue(b["landing"].endswith("/p/b0kettle01.html"))
         self.assertIn("utm_source=facebook&utm_medium=post&utm_campaign=2026-11-29&utm_content=B0KETTLE01", b["facebook"]["link"])
         self.assertIn("Link in bio", b["instagram"]["reel_caption"])
         self.assertNotIn("http", b["instagram"]["reel_caption"])  # IG captions don't hyperlink

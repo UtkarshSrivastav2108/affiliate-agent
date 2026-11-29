@@ -60,8 +60,8 @@ def landing(p, site=None):
     """Our product page if it exists (/p/<ASIN>.html), else the picks anchor."""
     site = site or (gs.ROOT / "deals-site")
     k = gs.product_key(p)
-    if p.get("asin") and (Path(site) / "p" / f"{p['asin']}.html").exists():
-        return f"{gs.SITE_URL}/p/{p['asin']}.html"
+    if p.get("asin") and gs.product_page_file(p["asin"], site).exists():
+        return gs.product_page_url(p["asin"])
     return f"{gs.SITE_URL}/picks.html#{urllib.parse.quote(str(k))}"
 
 

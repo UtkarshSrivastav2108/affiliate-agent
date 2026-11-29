@@ -213,6 +213,20 @@ def product_key(p):
     return p.get("asin") or p.get("url")
 
 
+def product_page_name(key):
+    """File name of a product detail page: lowercase key + .html. Netlify 301-redirects any path with capital
+    letters to its lowercase pretty URL, so pages, links and canonicals are all lowercase (canonical = /p/<key>.html)."""
+    return f"{str(key).lower()}.html"
+
+
+def product_page_file(key, site=None):
+    return Path(site or ROOT / "deals-site") / "p" / product_page_name(key)
+
+
+def product_page_url(key):
+    return f"{SITE_URL}/p/{product_page_name(key)}"
+
+
 def eligible_products(products, need_image=False, need_price=False, min_stars=3.5):
     """Return (eligible, rejected[(product, reason)]). Verified data only, nothing inferred."""
     ok, rejected, seen = [], [], set()

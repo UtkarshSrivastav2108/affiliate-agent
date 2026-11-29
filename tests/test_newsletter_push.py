@@ -105,8 +105,8 @@ class TestIssue(Base):
 
     def test_product_page_link_preferred_when_present(self):
         (self.tmp / "site" / "p").mkdir()
-        (self.tmp / "site" / "p" / "B0GOOD0001.html").write_text("x")
-        self.assertTrue(nl.landing(prod("B0GOOD0001"), self.tmp / "site").endswith("/p/B0GOOD0001.html"))
+        (self.tmp / "site" / "p" / "b0good0001.html").write_text("x")
+        self.assertTrue(nl.landing(prod("B0GOOD0001"), self.tmp / "site").endswith("/p/b0good0001.html"))
         self.assertIn("picks.html#B0OTHER001", nl.landing(prod("B0OTHER001"), self.tmp / "site"))
 
     def test_due_weekly_and_daily(self):

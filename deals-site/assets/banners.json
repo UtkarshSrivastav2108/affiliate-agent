@@ -8,7 +8,7 @@
   "w": 1942,
   "h": 809,
   "source": "hero-desktop-alt.png",
-  "added": "2026-11-29T03:58:29",
+  "added": "2026-11-29T12:39:47",
   "alt": "A warm, well-decorated Indian home"
  },
  "hero-desktop-alt2": {
@@ -21,7 +21,7 @@
   "w": 3200,
   "h": 1800,
   "source": "hero-desktop-alt2.jpg",
-  "added": "2026-11-29T03:58:30",
+  "added": "2026-11-29T12:39:47",
   "alt": "A warm, well-decorated Indian home"
  },
  "hero-desktop": {
@@ -33,19 +33,20 @@
   "w": 1920,
   "h": 819,
   "source": "hero-desktop.png",
-  "added": "2026-11-29T03:58:30",
+  "added": "2026-11-29T12:39:48",
   "alt": "A warm, well-decorated Indian home"
  },
  "hero-mobile": {
   "base": "/assets/hero/hero-mobile-2a154435",
   "widths": [
    540,
+   720,
    1080
   ],
   "w": 1080,
   "h": 1620,
   "source": "hero-mobile.jpg",
-  "added": "2026-11-29T03:58:31",
+  "added": "2026-11-29T12:39:48",
   "alt": "A warm, well-decorated Indian home"
  },
  "hero_order": [
@@ -62,97 +63,105 @@
  "cat-car": {
   "base": "/assets/categories/cat-car-d32d5aae",
   "widths": [
+   360,
    600,
    1200
   ],
   "w": 1200,
   "h": 785,
   "source": "cat-car.jpg",
-  "added": "2026-11-29T03:58:27",
+  "added": "2026-11-29T12:39:44",
   "alt": ""
  },
  "cat-devotional": {
   "base": "/assets/categories/cat-devotional-14c3141f",
   "widths": [
+   360,
    600,
    1200
   ],
   "w": 1200,
   "h": 906,
   "source": "cat-devotional.jpg",
-  "added": "2026-11-29T03:58:28",
+  "added": "2026-11-29T12:39:45",
   "alt": ""
  },
  "cat-electronics": {
   "base": "/assets/categories/cat-electronics-010b5821",
   "widths": [
+   360,
    600,
    1200
   ],
   "w": 1200,
   "h": 773,
   "source": "cat-electronics.jpg",
-  "added": "2026-11-29T03:58:28",
+  "added": "2026-11-29T12:39:45",
   "alt": ""
  },
  "cat-fashion": {
   "base": "/assets/categories/cat-fashion-ceb3b6f6",
   "widths": [
+   360,
    600,
    1200
   ],
   "w": 1200,
   "h": 729,
   "source": "cat-fashion.jpg",
-  "added": "2026-11-29T03:58:28",
+  "added": "2026-11-29T12:39:45",
   "alt": ""
  },
  "cat-gifts": {
   "base": "/assets/categories/cat-gifts-5611a854",
   "widths": [
+   360,
    600,
    1200
   ],
   "w": 1200,
   "h": 737,
   "source": "cat-gifts.jpg",
-  "added": "2026-11-29T03:58:28",
+  "added": "2026-11-29T12:39:45",
   "alt": ""
  },
  "cat-grooming": {
   "base": "/assets/categories/cat-grooming-5fe07cfa",
   "widths": [
+   360,
    600,
    1200
   ],
   "w": 1200,
   "h": 771,
   "source": "cat-grooming.jpg",
-  "added": "2026-11-29T03:58:29",
+  "added": "2026-11-29T12:39:46",
   "alt": ""
  },
  "cat-home-decor": {
   "base": "/assets/categories/cat-home-decor-b98a428b",
   "widths": [
+   360,
    600,
    1200
   ],
   "w": 1200,
   "h": 921,
   "source": "cat-home-decor.jpg",
-  "added": "2026-11-29T03:58:29",
+  "added": "2026-11-29T12:39:46",
   "alt": ""
  },
  "cat-kitchen": {
   "base": "/assets/categories/cat-kitchen-45f82005",
   "widths": [
+   360,
    600,
    1200
   ],
   "w": 1200,
   "h": 767,
   "source": "cat-kitchen.jpg",
-  "added": "2026-11-29T03:58:29",
+  "added": "2026-11-29T12:39:46",
   "alt": ""
  },
  "og-default": "/assets/og/og-default-74c752e6-1200.jpg"

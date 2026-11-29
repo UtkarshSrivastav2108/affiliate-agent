@@ -423,8 +423,8 @@ def is_tagged_affiliate(url):
 def product_page_url(p, source, medium, campaign):
     key = gs.product_key(p)
     utm = urllib.parse.urlencode({"utm_source": source, "utm_medium": medium, "utm_campaign": campaign})
-    if (gs.ROOT / "deals-site" / "p" / f"{key}.html").exists():
-        return f"{gs.SITE_URL}/p/{key}.html?{utm}"
+    if gs.product_page_file(key).exists():
+        return f"{gs.product_page_url(key)}?{utm}"
     return f"{gs.SITE_URL}/picks.html?{utm}#{key}"
 
 

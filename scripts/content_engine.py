@@ -67,8 +67,8 @@ def landing(p, site=None):
     """Our page for the product: /p/<ASIN>.html when it exists, else its category page anchored to the card."""
     site = Path(site or gs.ROOT / "deals-site")
     k = gs.product_key(p)
-    if p.get("asin") and (site / "p" / f"{p['asin']}.html").exists():
-        return f"{gs.SITE_URL}/p/{p['asin']}.html"
+    if p.get("asin") and gs.product_page_file(p["asin"], site).exists():
+        return gs.product_page_url(p["asin"])
     page = gs.CATEGORY_PAGE.get(p.get("category"), "picks.html")
     if not (site / page).exists():
         page = "picks.html"

@@ -75,7 +75,7 @@ class TestCardsAndData(unittest.TestCase):
         build_site.IMAGES["B0KETTLE01"] = self.entry("B0KETTLE01")
         h = build_site.card(prod("B0KETTLE01"), TAG, "test")
         self.assertIn('id="B0KETTLE01"', h)                                  # old #ASIN anchors keep working
-        self.assertIn('href="/p/B0KETTLE01.html"', h)                        # details
+        self.assertIn('href="/p/b0kettle01.html"', h)                        # details
         self.assertIn(f'href="https://www.amazon.in/dp/B0KETTLE01?tag={TAG}"', h)
         self.assertIn('rel="sponsored nofollow noopener"', h)
         self.assertIn('class="media"', h)
@@ -158,17 +158,17 @@ class TestBuiltSite(unittest.TestCase):
         site = next(o for o in ld if o["@type"] == "WebSite")
         self.assertIn("/search.html?q={search_term_string}", site["potentialAction"]["target"]["urlTemplate"])
 
-    def test_detail_pages_noindex_with_product_schema_but_no_offers(self):
+    def test_detail_pages_noindex_breadcrumbs_and_no_product_schema(self):
         pages = list((self.site / "p").glob("*.html"))
         self.assertEqual(len(pages), len(json.loads(self.read("search-index.json"))["items"]))
         t = pages[0].read_text(encoding="utf-8")
         self.assertIn('name="robots" content="noindex, follow"', t)
         self.assertIn("Sold and shipped by the merchant", t)
         ld = [json.loads(b) for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)]
-        product = next(o for o in ld if o["@type"] == "Product")
-        for k in ("offers", "aggregateRating", "review"):
-            self.assertNotIn(k, product)
+        # no Product item: without offers/review/rating it would be an invalid Product for Google
+        self.assertFalse(any(o["@type"] == "Product" for o in ld))
         self.assertTrue(any(o["@type"] == "BreadcrumbList" for o in ld))
+        self.assertIn('/affiliate-disclosure.html', t)
 
     def test_search_index_public_fields_only(self):
         idx = json.loads(self.read("search-index.json"))
