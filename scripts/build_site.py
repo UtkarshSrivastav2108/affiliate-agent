@@ -692,6 +692,35 @@ def newsletter_block(action, lists):
     </section>"""
 
 
+def offer_items(products, camp_pages, now=None):
+    """Items for the top offer stripe. Never invents a price or a discount:
+    - a price appears only for products whose price came from Amazon's API (price_source pa-api/creators-api)
+      and was checked in the last 24 h, shown with the check time (Amazon's price-display rule);
+    - campaigns only while active (campaigns.py) and with their page built;
+    - otherwise evergreen links (trending, Telegram)."""
+    now = now or dt.datetime.now()
+    out = []
+    priced = []
+    for p in products:
+        if p.get("price_source") not in ("pa-api", "creators-api") or not p.get("price_inr"):
+            continue
+        try:
+            checked = dt.datetime.fromisoformat(str(p.get("price_checked_at") or p.get("price_verified_at")))
+        except (TypeError, ValueError):
+            continue
+        if now - checked <= dt.timedelta(hours=24):
+            priced.append((p["price_inr"], p, checked))
+    for price, p, checked in sorted(priced, key=lambda x: x[0])[:3]:
+        short = re.split(r"[,|(]", p["title"])[0][:48]
+        out.append({"tag": f"₹{price:,}", "text": f"{short} (price at {checked:%d %b %H:%M} IST)",
+                    "href": f"/p/{p['asin'].lower()}.html"})
+    for c, items in camp_pages[:2]:
+        out.append({"tag": "Sale picks", "text": f"{c['name']}: {len(items)} products, prices on Amazon", "href": "/" + c["page"]})
+    out.append({"tag": "Trending", "text": "Today's 15 trending picks, updated daily", "href": "/trending.html"})
+    out.append({"tag": "Telegram", "text": "Get genuine price drops on @goingsocial", "href": "https://t.me/goingsocial"})
+    return out
+
+
 def configure_growth():
     """Newsletter form and web push are rendered only when configured (.env / environment)."""
     action = env("NEWSLETTER_FORM_URL") or env("BREVO_FORM_ACTION_URL")
@@ -827,6 +856,8 @@ def main():
         camp_pages.append((c, sorted(items, key=lambda p: -campaign_engine.score_offer(p, c))))
     collections_nav = [(c["name"], "/" + c["page"]) for c, _ in camp_pages] + [("Devotional picks", "/devotional.html")]
     NAV = build_nav(products, collections_nav)
+    L.OFFERS[:] = offer_items(products, camp_pages)
+    print(f"offer stripe: {len(L.OFFERS)} items")
 
     pages = ["", "picks.html"]
     total = len(products)

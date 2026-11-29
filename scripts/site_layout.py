@@ -43,6 +43,22 @@ THEME_JS = ("(function(){try{var t=localStorage.getItem('gs-theme');if(t==='ligh
 e = html.escape
 # Newsletter / push (docs/growth): set by build_site.configure_growth(); empty = feature not configured -> not rendered.
 GROWTH = {"newsletter": "", "push": False}
+# Offer stripe at the very top of every page; set by build_site.configure_offers(). [] = not rendered.
+OFFERS = []
+
+
+def offer_bar():
+    """Thin scrolling stripe of live offers (server-rendered: no layout shift). Only real, active items: running
+    campaign pages, today's trending list, and prices ONLY when Amazon's API verified them (with the time)."""
+    if not OFFERS:
+        return ""
+    def items(hidden=False):
+        attrs = ' tabindex="-1"' if hidden else ""
+        return "".join(f'<a class="gs-offer" href="{e(o["href"])}"{attrs}><b>{e(o["tag"])}</b> {e(o["text"])}</a>'
+                       for o in OFFERS)
+    return (f'<div class="gs-offerbar" role="region" aria-label="Latest offers"><div class="gs-offerbar__track">'
+            f'<div class="gs-offerbar__set">{items()}</div>'
+            f'<div class="gs-offerbar__set" aria-hidden="true">{items(True)}</div></div></div>')
 # 1200x630 social card (scripts/banners.ensure_og); build_site sets it. Fallback: the small app icon.
 DEFAULT_OG = f"{SITE_URL}/apple-touch-icon.png"
 SMALL_OG = (f"{SITE_URL}/apple-touch-icon.png", f"{SITE_URL}/icon.png")
@@ -108,6 +124,7 @@ def header(nav, active=""):
     colls = "".join(f'<a href="{e(h)}"{cur(h)}>{e(l)}</a>' for l, h in nav.get("collections", []))
     return f"""<!-- GSHEADER:START -->
 <a class="skip" href="#main">Skip to content</a>
+{offer_bar()}
 <header class="gs-header">
   <div class="gs-container gs-header__row">
     <a class="gs-brand" href="/" aria-label="{NAME} home"><img src="/logo-68.png" alt="" width="34" height="27"><span>{NAME}</span></a>
