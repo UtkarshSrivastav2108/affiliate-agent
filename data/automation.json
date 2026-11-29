@@ -1,0 +1,6 @@
+{
+ "_about": "Owner switches for automation (committed config, not secrets). Env vars override: SHORTS_PAUSED=0 resumes Shorts.",
+ "shorts_paused": true,
+ "shorts_paused_reason": "29 Nov 2026: static branded-card Shorts paused (no real views); kept for future use with better video content. Nothing deleted.",
+ "telegram_daily_cap": 5
+}

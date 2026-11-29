@@ -318,6 +318,11 @@ def main(argv=None):
                     help="product: licensed image + verified price; branded: our own pin image, no price")
     a = ap.parse_args(argv)
 
+    if gs.shorts_paused():
+        gs.log(NAME, "PAUSED: static Shorts are paused (data/automation.json shorts_paused; SHORTS_PAUSED=0 resumes). "
+                     "Nothing rendered or uploaded.")
+        return 0
+
     ff = ffmpeg_path()
     if not ff:
         gs.log(NAME, "FFmpeg not found. Install with: brew install ffmpeg  (not installed automatically)")

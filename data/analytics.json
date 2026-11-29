@@ -1,0 +1,6 @@
+{
+ "_about": "Public analytics identifiers (not secrets). The GA4 read token lives in .env as GA4_REFRESH_TOKEN (scripts/ga4_oauth_setup.py).",
+ "ga4_property_id": "566100170",
+ "ga4_measurement_id": "G-W5QDSLC8MR",
+ "gtm_container_id": "GTM-W64LKZMV"
+}

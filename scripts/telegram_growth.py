@@ -556,7 +556,7 @@ def clicks_by_channel(reg, start, end):
 def commissions_by_channel(reg):
     """Rows of data/earnings-log.csv attributed to a channel: campaign == telegram_<u> or channel_tag == its
     partner Amazon tracking ID. Actual reported numbers only."""
-    path = gs.DATA / "earnings-log.csv"
+    path = gs.earnings_log_path()
     out = {}
     if not path.exists():
         return out

@@ -27,7 +27,7 @@
   var ALLOWED = { affiliate_outbound_clicked: 1, telegram_cta_impression: 1, telegram_cta_click: 1, telegram_cta_dismiss: 1,
     under299_product_click: 1, under299_share: 1, bank_offer_calculator_use: 1, bank_offer_affiliate_click: 1,
     search_used: 1, search_result_clicked: 1, filter_applied: 1, sort_changed: 1, product_card_clicked: 1,
-    product_detail_viewed: 1, wishlist_added: 1, collection_clicked: 1, theme_toggle: 1,
+    product_detail_viewed: 1, wishlist_added: 1, collection_clicked: 1, theme_toggle: 1, ig_landing_view: 1, ig_category_click: 1,
     newsletter_signup_submit: 1, push_optin_shown: 1, push_optin_dismissed: 1, push_optin_subscribed: 1 };
   function storeOf(host) {
     for (var k in STORES) { if (host === k || host.slice(-k.length - 1) === "." + k) return STORES[k]; }

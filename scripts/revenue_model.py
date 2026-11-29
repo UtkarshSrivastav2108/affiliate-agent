@@ -160,8 +160,8 @@ def render(m):
 
 def main():
     m = build()
-    gs.save_json(gs.DATA / "revenue" / f"model-{m['date']}.json", m)
-    out = gs.ROOT / "reports" / f"revenue-model-{m['date']}.md"
+    gs.save_json(gs.private_path(f"revenue/model-{m['date']}.json"), m)
+    out = gs.ROOT / "reports" / "private" / f"revenue-model-{m['date']}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(render(m))
     t = m["target"]["primary"]["base"]

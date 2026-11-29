@@ -58,8 +58,10 @@ def gather(today=None):
     md = cr.render_md(rep, db, start, end, "")
     live = cl.live_coupons(db, today)
     rpt = sorted((gs.ROOT / "reports" / "coupons").glob("*.md"))
+    grw = sorted((gs.ROOT / "reports" / "growth").glob("*.md"))
+    pubs = gs.load_json(gs.DATA / "coupons" / "publications.json", {}).get("items", [])[-20:]
     return {"md": md, "live": live, "db": db, "notes": notes, "refresh": rpt[-1].read_text() if rpt else "",
-            "today": today.isoformat()}
+            "growth": grw[-1].read_text() if grw else "", "pubs": pubs, "today": today.isoformat()}
 
 
 def render(g):
@@ -69,6 +71,9 @@ def render(g):
     nets_rows = "".join(f"<tr><td>{e(n['name'])}</td><td>{e(n.get('api_status') or '')}</td><td>{e(str(n.get('last_sync') or '—'))}</td>"
                         f"<td>{e(str(n.get('last_error') or ''))[:120]}</td></tr>" for n in g["db"]["networks"])
     camps = g["db"]["campaigns"]
+    pub_rows = "".join(f"<tr><td>{e(str(p.get('published_at',''))[:16])}</td><td>{e(p.get('platform',''))}</td><td>{e(p.get('coupon_id',''))}</td>"
+                       f"<td>{e(p.get('status',''))}</td><td>{e(str(p.get('url') or p.get('error') or ''))[:120]}</td></tr>"
+                       for p in reversed(g.get("pubs", [])))
     pre = lambda t: f"<pre>{e(t)}</pre>"
     return f"""<h1>Going Social Deals — admin</h1><p class="m">Built {e(g['today'])} · private, encrypted page</p>
 <h2>Revenue (last 30 days)</h2>{pre(g['md'])}<p class="m">{e(' '.join(g['notes']))}</p>
@@ -76,7 +81,9 @@ def render(g):
 <h2>Live coupons ({len(g['live'])})</h2><table><tr><th>Brand</th><th>Offer</th><th>Code</th><th>Expires</th><th>Network</th></tr>{rows}</table>
 <h2>Programs</h2><p>{sum(1 for c in camps if c.get('status')=='active')} approved · {sum(1 for c in camps if c.get('status')=='pending')} pending · {sum(1 for c in camps if c.get('status')=='excluded')} excluded (not India)</p>
 <h2>Networks</h2><table><tr><th>Network</th><th>API</th><th>Last sync</th><th>Last error</th></tr>{nets_rows}</table>
-<h2>Latest coupon refresh</h2>{pre(g['refresh'])}"""
+<h2>Latest coupon refresh</h2>{pre(g['refresh'])}
+<h2>Distribution (last 20 publications)</h2><table><tr><th>When</th><th>Platform</th><th>Coupon</th><th>Status</th><th>Link / error</th></tr>{pub_rows}</table>
+<h2>Growth report</h2>{pre(g.get('growth', ''))}"""
 
 
 SHELL = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

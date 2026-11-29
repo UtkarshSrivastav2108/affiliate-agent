@@ -102,7 +102,7 @@ def outbound_clicks(start, end, http=gs.http_json):
 
 def commissions(month, path=None):
     """Month-to-date totals per network from the owner-maintained earnings log."""
-    path = Path(path or gs.DATA / "earnings-log.csv")
+    path = Path(path or gs.earnings_log_path())
     if not path.exists():
         return unavailable("earnings-log", "data/earnings-log.csv missing")
     tot, rows = {}, 0

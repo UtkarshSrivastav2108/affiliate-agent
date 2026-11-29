@@ -9,7 +9,9 @@ import csv
 from collections import defaultdict
 from pathlib import Path
 
-rows = list(csv.DictReader(open(Path(__file__).resolve().parent.parent / "data" / "earnings-log.csv")))
+_root = Path(__file__).resolve().parent.parent
+_p = _root / "data" / "private" / "earnings-log.csv"
+rows = list(csv.DictReader(open(_p if _p.exists() else _root / "data" / "earnings-log.csv")))
 num = lambda r, k: float(r.get(k) or 0)
 tot = defaultdict(lambda: defaultdict(float))
 print(f"{'month':8} {'network':9} {'tag':18} {'clicks':>7} {'orders':>6} {'conv%':>6} {'pending':>8} {'approved':>8} {'paid':>7} {'EPC':>6}")

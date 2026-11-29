@@ -110,7 +110,8 @@ def audit(root=None):
         text = f.read_text(encoding="utf-8", errors="ignore")
         hrefs = " ".join(re.findall(r'href="([^"]+)"', text))
         extra = camp if rel.startswith("sale-") else ()
-        c = audit_text(hrefs, "web", rel, findings, extra, need_disclosure=False)
+        page_channel = "instagram" if rel == "ig.html" else "web"  # Instagram link-in-bio page uses the Instagram ID
+        c = audit_text(hrefs, page_channel, rel, findings, extra, need_disclosure=False)
         if c and not DISCLOSURE_RE.search(text):
             findings.append(("error", rel, "affiliate links without a disclosure"))
         n += c

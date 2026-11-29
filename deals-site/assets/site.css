@@ -598,3 +598,7 @@ footer.gs-footer .gs-footer__legal p { max-width: 90ch; margin: 0; }
 .cpn-emptystate { background: var(--c-surface); border: 1px dashed var(--c-border-strong); border-radius: var(--r-lg); padding: var(--sp-8); max-width: 680px; }
 .cpn-emptystate h2 { margin-top: 0; }
 .cpn-disclosure { font-size: var(--fs-xs); color: var(--c-muted); margin-top: var(--sp-8); max-width: 80ch; }
+
+.cpn-section { margin: var(--sp-6) 0; } .cpn-section h2 { font-size: var(--fs-lg); margin: 0 0 var(--sp-3); }
+.cpn-section ol, .cpn-section ul { padding-left: 1.2em; color: var(--c-muted); } .cpn-section details { margin: var(--sp-2) 0; }
+.cpn-links { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-4); }

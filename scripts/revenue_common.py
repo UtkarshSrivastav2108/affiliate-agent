@@ -108,7 +108,7 @@ def economics(p, fs=None, medians=None):
 
 
 def associates():
-    return gs.load_json(gs.DATA / "revenue" / "associates.json", {"imports": [], "orders": [], "earnings": [], "clicks": []})
+    return gs.load_json(gs.private_path("associates.json"), {"imports": [], "orders": [], "earnings": [], "clicks": []})
 
 
 def actuals_by_asin(data=None):
@@ -148,7 +148,7 @@ def actuals_by_tag(data=None):
 def earnings_log_totals(month=None):
     """Latest Amazon totals from data/earnings-log.csv (actual, as copied from the dashboard or imports)."""
     import csv
-    path = gs.DATA / "earnings-log.csv"
+    path = gs.earnings_log_path()
     rows = []
     if path.exists():
         with path.open(newline="") as f:

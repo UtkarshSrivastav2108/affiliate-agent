@@ -114,8 +114,41 @@ def previous_drafts(items, exclude_id=None):
             and i.get("status") in ("ready", "approved", "published")]
 
 
+def coupon_note(it, text, db=None, today=None):
+    """If the question names a merchant that has a LIVE coupon (coupons_lib.is_live), add one line pointing to OUR
+    coupon page for that merchant, with the link disclosure. Only where links are allowed, never on answer-only
+    items, never when the draft already has two links. No discount amounts (they would read as price claims).
+    Returns (text, coupon_id or None)."""
+    if cc.is_answer_only(it) or not cc.link_allowed(it) or len(cc.links_in(text or "")) >= cc.MAX_LINKS:
+        return text, None
+    try:
+        import coupons_lib as cl
+        db = db if db is not None else cl.load()
+        live = cl.live_coupons(db, today)
+    except Exception:  # noqa: BLE001 - coupons are optional for drafts
+        return text, None
+    q = f" {it.get('title', '')} {it.get('excerpt', '')} ".lower()
+    brands = cl.by_id(db, "brands", "slug")
+    for c in live:
+        name = brands.get(c["brand"], {}).get("name", "")
+        if len(name) >= 3 and re.search(rf"(?<![a-z0-9]){re.escape(name.lower())}(?![a-z0-9])", q):
+            url = f"{gs.SITE_URL}/coupons/{c['brand']}.html?utm_source={it.get('platform', 'community')}&utm_medium=community"
+            note = (f"If you're buying from {name} anyway, the offers its affiliate programme currently supplies are listed "
+                    f"here (terms are set by {name}): {url}")
+            body = (text or "").replace(cc.DISCLOSURE, "").rstrip()
+            if cc.DISCLOSURE_LINK not in body:
+                body = f"{body}\n\n{note}\n\n{cc.DISCLOSURE_LINK}"
+            else:
+                body = body.replace(cc.DISCLOSURE_LINK, f"{note}\n\n{cc.DISCLOSURE_LINK}")
+            return body, c["id"]
+    return text, None
+
+
 def apply_draft(it, text, mentions_product, items, actor="auto"):
     """Store a (fully composed) draft and run the checks. Returns (ok, reason)."""
+    text, cid = coupon_note(it, text)
+    if cid:
+        it["coupon_id"] = cid
     it.update(draft=text or "", mentions_product=bool(mentions_product))
     if it["status"] == "discovered":
         cc.transition(it, "draft_generated", actor, "draft written")

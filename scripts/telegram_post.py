@@ -122,6 +122,21 @@ def send(token, chat, text, preview_url=None):
         return json.load(r)
 
 
+def guarded_send(token, chat, text, preview_url=None, kind="product", key_="", today=None):
+    """send() behind the shared daily cap for our channel (scripts/telegram_cap.py): claim first, release if the
+    API call fails. Raises telegram_cap.CapReached when today's posts are used up."""
+    import telegram_cap
+    telegram_cap.claim(kind, key_ or text[:40], today=today)
+    try:
+        res = send(token, chat, text, preview_url=preview_url)
+    except Exception:
+        telegram_cap.release(kind, key_ or text[:40], today=today)
+        raise
+    if not res.get("ok"):
+        telegram_cap.release(kind, key_ or text[:40], today=today)
+    return res
+
+
 REPOST_DAYS = 14
 TIMES = ROOT / "data" / "history" / "telegram-times.json"  # key -> {"at": last post, "message_ids": [...]}
 
@@ -181,7 +196,12 @@ def main():
         if a.dry_run:
             print(text, "\n---")
             continue
-        res = send(token, chat, text, preview_url=link(p, tag))
+        import telegram_cap
+        try:
+            res = guarded_send(token, chat, text, preview_url=link(p, tag), kind="product", key_=key(p))
+        except telegram_cap.CapReached as e:
+            print(f"{e}; {len(queue) - i} product(s) left for another day")
+            break
         if not res.get("ok"):
             raise SystemExit(f"Telegram error: {res.get('description')}")
         history.append(key(p))

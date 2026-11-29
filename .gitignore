@@ -21,3 +21,7 @@ data/private/
 reports/private/
 # private owner dashboard (encrypted; path kept out of the public repo)
 deals-site/zz-*/
+
+# Amazon/affiliate report downloads and private revenue files (never commit: public repo)
+data/revenue/imports/
+data/secure/*.tmp

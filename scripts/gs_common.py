@@ -170,6 +170,35 @@ CHANNEL_TAG_ENV = {"web": "AMAZON_TAG_WEB", "telegram": "AMAZON_TAG_TELEGRAM", "
                    "whatsapp": "AMAZON_TAG_WHATSAPP"}
 
 
+def private_path(name):
+    """data/private/<name>: business data that must never be committed (the repo is public)."""
+    return DATA / "private" / name
+
+
+def earnings_log_path(write=False):
+    """Earnings log: data/private/earnings-log.csv (legacy public data/earnings-log.csv is read only as a fallback)."""
+    p = private_path("earnings-log.csv")
+    if write or p.exists():
+        return p
+    return DATA / "earnings-log.csv"
+
+
+def automation(key, default=None):
+    """Owner switch from data/automation.json (committed config)."""
+    try:
+        return json.loads((DATA / "automation.json").read_text()).get(key, default)
+    except (OSError, ValueError):
+        return default
+
+
+def shorts_paused(env_fn=None):
+    """Static YouTube Shorts are paused unless SHORTS_PAUSED=0 (env) or data/automation.json says otherwise."""
+    v = (env_fn or env)("SHORTS_PAUSED")
+    if v in ("0", "1"):
+        return v == "1"
+    return bool(automation("shorts_paused", False))
+
+
 def tag_file():
     """data/tracking-ids.json: our own tracking IDs (not secret) so checks and cloud runs know them without .env."""
     try:

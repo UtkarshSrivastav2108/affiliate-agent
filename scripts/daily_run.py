@@ -325,7 +325,6 @@ def step_report(state, ctx, results):
     products = load(DATA / "products.json", [])
     queue = load(DATA / "candidates" / "to-verify.json", [])
     posted = load(DATA / "posted.json", [])
-    earnings = run([PY, "scripts/earnings_report.py"], check=False)
     lines = [f"# Daily report {TODAY}", "",
              "| Metric | Value |", "|---|---|",
              f"| Products discovered | {ctx.get('discovered', 0)} |",
@@ -343,7 +342,8 @@ def step_report(state, ctx, results):
     rej = load(DATA / "candidates" / f"verified-{TODAY}-rejected.json", [])
     rej_lines = [f"- {r['asin']} {r['title'][:50]} — {r['reason']}" for r in rej] + [f"- {r}" for r in ctx.get("rejections", [])]
     lines += ["", f"## Rejected today ({len(rej_lines)})", ""] + (rej_lines[:60] or ["- none"])
-    lines += ["", "## Earnings (from data/earnings-log.csv)", "```", earnings.strip(), "```", "",
+    lines += ["", "## Earnings", "Private: revenue and commission are shown only in the encrypted owner dashboard "
+              "(the repository is public).", "",
               "## Blocked integrations",
               "- Pinterest: app trial pending; Standard access needed for public pins",
               "- Instagram/Facebook/YouTube: no API credentials connected",
@@ -385,7 +385,15 @@ def step_shorts_review(state, ctx):
 
 def step_summary(state, ctx):
     run([PY, "scripts/catalog.py", "sync"], check=False)
-    return run([PY, "scripts/daily_summary.py"]).strip()
+    out = run([PY, "scripts/daily_summary.py"]).strip()
+    try:  # public-safe growth report (no revenue): reports/growth/<date>.md
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import growth_daily_report
+        path, _ = growth_daily_report.write(TODAY)
+        out += f" | growth report: {path.relative_to(ROOT)}"
+    except Exception as e:  # noqa: BLE001 - the summary itself must still be sent
+        out += f" | growth report failed: {str(e)[:120]}"
+    return out
 
 
 def agent_login_missing():
@@ -578,6 +586,12 @@ def main():
     lock.write_text(str(os.getpid()))
     state = load(STATE, {})
     ctx, results = {}, {}
+    try:  # private business data: decrypt the committed bundle into data/private/ (cloud runs start empty)
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import private_store
+        log(private_store.restore())
+    except Exception as e:  # noqa: BLE001
+        log(f"private bundle restore skipped: {str(e)[:120]}")
     only = set(a.only.split(",")) if a.only else None
     log(f"=== daily run {TODAY} (dry_run={a.dry_run}) ===")
     try:
@@ -616,6 +630,11 @@ def main():
         save(STATE, state)
     finally:
         lock.unlink(missing_ok=True)
+        try:  # re-encrypt private business data into data/secure/ (committed; unreadable without the key)
+            import private_store
+            log(private_store.sync())
+        except Exception as e:  # noqa: BLE001
+            log(f"private bundle sync skipped: {str(e)[:120]}")
     log("=== done ===")
 
 

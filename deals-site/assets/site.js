@@ -557,3 +557,17 @@ if (typeof document !== "undefined") (function () {
     }, 400);
   }, 6000);
 })();
+
+/* Instagram landing page (/ig.html): one ig_landing_view per page view and ig_category_click on section chips.
+   Sent through track.js (gsTrack: consent-gated, cleaned params incl. utm source). Outbound clicks stay
+   affiliate_outbound_clicked (track.js) and card clicks product_card_clicked (above) — no duplicates. */
+(function () {
+  if (typeof document === 'undefined' || !document.body || document.body.getAttribute('data-ig-landing') !== '1') return;
+  var sent = false;
+  function view() { if (!sent && window.gsTrack) { sent = true; window.gsTrack('ig_landing_view', { placement: 'ig' }); } }
+  if (document.readyState === 'complete') view(); else window.addEventListener('load', view);
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('[data-ig-cat]');
+    if (a && window.gsTrack) window.gsTrack('ig_category_click', { category: a.getAttribute('data-ig-cat'), placement: 'ig' });
+  });
+})();

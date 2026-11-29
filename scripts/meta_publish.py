@@ -406,7 +406,7 @@ def regional_report(day, opener=None):
         c = "unavailable" if clicks is None else clicks.get(e.get("utm_campaign"), 0)
         lines.append(f"| {e['slot']} | {e['cluster']} | {e['category']} | {e['format']} | {h.get('status', 'not published')} "
                      f"| {ins.get('reach', 'unavailable')} | {ins.get('views', 'unavailable')} | {c} |")
-    earn = gs.ROOT / "data" / "earnings-log.csv"
+    earn = gs.earnings_log_path()
     lines += ["", f"Commissions (actual, all channels): see {earn.relative_to(gs.ROOT)}" if earn.exists() else "", ""]
     out = gs.DATA / "regional" / f"report-{day}.md"
     out.parent.mkdir(parents=True, exist_ok=True)

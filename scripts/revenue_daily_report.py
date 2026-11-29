@@ -142,8 +142,8 @@ def render(r):
 
 def main():
     r = build()
-    gs.save_json(gs.DATA / "revenue" / f"daily-{r['date']}.json", r)
-    out = gs.ROOT / "reports" / "revenue" / f"{r['date']}.md"
+    gs.save_json(gs.private_path(f"revenue/daily-{r['date']}.json"), r)  # revenue stays private (public repo)
+    out = gs.ROOT / "reports" / "private" / "revenue" / f"{r['date']}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(render(r))
     gs.log(NAME, f"revenue report -> {out.relative_to(gs.ROOT)} (₹{r['target']['per_day']:,}/day needed)")

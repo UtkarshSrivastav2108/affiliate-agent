@@ -34,6 +34,7 @@ DATA = ROOT / "data" / "products.json"
 SITE = ROOT / "deals-site"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import site_layout as L  # noqa: E402
+import gs_common as gs  # noqa: E402
 
 DEVOTIONAL = ["Shiva Paintings", "Deity Paintings", "Car Dashboard Idols", "Keychains", "Devotional"]
 ORDER = DEVOTIONAL + ["Electronics", "Home & Kitchen", "Personal Care", "Car Accessories",
@@ -558,6 +559,68 @@ def prose_page(path, title, desc, h1, kicker, inner, nav, robots=None):
     return L.page(title=title, desc=desc, path=path, body=body, nav=nav, active=path, robots=robots, lds=[L.crumbs_ld(crumbs, path)])
 
 
+# ------------------------------------------------------------------ /ig.html (Instagram link-in-bio landing page)
+
+DEITY_RE = re.compile(r"shiva|mahadev|shankar|krishna|radha|ganesh|ganesha|ganpati|hanuman|lakshmi|laxmi|durga|buddha|"
+                      r"ram\b|sai\b|om\b|trishul|nataraja|bal gopal|kanha|murti|idol", re.I)
+POOJA_RE = re.compile(r"pooja|puja|agarbatti|incense|dhoop|diya|deepak|mala|rudraksha|camphor|kapur|aarti", re.I)
+IG_SECTIONS = [  # first match wins, so each product appears once
+    ("shiva", "Shiva paintings", lambda p, t: p["category"] == "Shiva Paintings" or t == "shiva-painting"),
+    ("wall-art", "Devotional wall art", lambda p, t: p["category"] == "Deity Paintings"
+     or (t in ("painting", "wallart", "frame") and DEITY_RE.search(p["title"]))),
+    ("car-idols", "Car dashboard idols", lambda p, t: p["category"] == "Car Dashboard Idols"),
+    ("idols", "Idols & statues for home", lambda p, t: t in ("idol", "buddha") or (t == "showpiece" and DEITY_RE.search(p["title"]))),
+    ("pooja", "Pooja & spiritual items", lambda p, t: p["category"] == "Devotional" or t in ("incense", "mala", "candle")
+     or POOJA_RE.search(p["title"])),
+    ("keychains", "Spiritual keychains & small gifts", lambda p, t: p["category"] == "Keychains"),
+]
+IG_QS = "utm_source=instagram&utm_medium=social&utm_campaign=devotional_products"
+
+
+def ig_sections(products):
+    import product_images as pi
+    out, used = [], set()
+    for sid, label, match in IG_SECTIONS:
+        items = []
+        for p in products:
+            k = pkey(p)
+            if k in used or not image_for(p):
+                continue
+            if match(p, pi.product_type(p)):
+                items.append(p)
+                used.add(k)
+        if items:
+            out.append((sid, label, sorted(items, key=lambda p: RANK.get(pkey(p), 999))))
+    return out
+
+
+def ig_page(products, nav):
+    """Link-in-bio page for @formless.realm_ (Instagram). Real catalogue products only; Amazon links carry the
+    Instagram tracking ID; campaign page: noindex and not in the sitemap. GA4 (after consent): ig_landing_view,
+    ig_category_click, product_card_clicked; outbound clicks = the existing affiliate_outbound_clicked."""
+    tag = gs.amazon_tag("instagram")
+    secs = ig_sections(products)
+    chips = "".join(f'<a class="gs-quick-a" href="#{sid}" data-ig-cat="{sid}">{e(label)} <span aria-hidden="true">{len(items)}</span></a>'
+                    for sid, label, items in secs)
+    blocks = "".join(f"""
+  <section class="gs-section ig-sec" id="{sid}" aria-labelledby="h-{sid}"><h2 id="h-{sid}">{e(label)}</h2>
+    <div class="pgrid">{"".join(card(p, tag, placement=f"ig-{sid}") for p in items)}</div></section>""" for sid, label, items in secs)
+    if not secs:
+        blocks = '<p class="gs-empty">No devotional products are listed right now. Please check back soon.</p>'
+    body = f"""<div class="gs-container ig">
+  <div class="gs-pagehead"><p class="gs-kicker">From @formless.realm_</p><h1 class="gs-display">Devotional finds for your home &amp; car</h1>
+    <p class="gs-pagehead__lede">Shiva paintings, idols and pooja essentials we picked from Amazon India. Tap a product to see photos and today’s price on the store.</p></div>
+  <nav class="gs-quick" aria-label="Sections">{chips}</nav>
+  {blocks}
+  <p class="gs-fine ig-disclosure">Links on this page are affiliate links: we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Images are illustrations; real photos are on the store page.</p>
+  <p><a class="gs-link-more" href="/">Browse everything on Going Social Deals {L.I['arrow']}</a></p>
+</div>"""
+    return L.page(title="Devotional finds from @formless.realm_ | Going Social Deals",
+                  desc="Shiva paintings, car dashboard idols and pooja essentials picked from Amazon India: the link-in-bio page for @formless.realm_.",
+                  path="/ig.html", body=body, nav=nav, active="/devotional.html", robots="noindex, follow",
+                  body_attrs=' data-ig-landing="1"')
+
+
 def about_html():
     return f"""
 <p class="pd__lede">Going Social Deals is a small, independent shortlist of useful products from Indian stores, mainly Amazon India. We point you to well-rated, available products and send you to the store to check today’s price. We don’t sell anything ourselves.</p>
@@ -1034,6 +1097,9 @@ def main():
             print(f"coupons: {len(live_coupons)} live; {len(cp)} indexable coupon page(s)")
         except Exception as ex:  # noqa: BLE001
             print("coupon pages skipped:", ex)
+    # Instagram link-in-bio landing page: campaign page (noindex, never in the sitemap).
+    (SITE / "ig.html").write_text(ig_page(products, NAV))
+    print(f"ig.html: {sum(len(i) for _, _, i in ig_sections(products))} devotional products (tag {gs.amazon_tag('instagram')})")
     pages += ["guides.html", "about.html", "affiliate-disclosure.html", "terms.html", "privacy.html"]
     for extra in ["bank-offer-calculator.html", "fake-discount-guide.html"]:
         if (SITE / extra).exists():

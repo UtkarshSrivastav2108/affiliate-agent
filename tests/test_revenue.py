@@ -158,15 +158,15 @@ class TestImport(unittest.TestCase):
         added, skipped = ai.run()
         self.assertEqual(added, 3)
         self.assertTrue(any("save as CSV" in s for s in skipped))
-        data = json.loads((self.tmp / "revenue" / "associates.json").read_text())
+        data = json.loads((self.tmp / "private" / "associates.json").read_text())  # private: public repo
         self.assertEqual(sorted(r["asin"] for r in data["orders"]), ["B0756K5DYZ", "B0CHWFS59C"])  # total row skipped
         self.assertEqual(data["orders"][0]["date"], "2026-11-20")
         self.assertEqual(data["earnings"][0]["ad_fees"], 79.97)
         self.assertEqual(data["earnings"][0]["date"], "2026-11-22")
         self.assertEqual(sum(r["clicks"] for r in data["clicks"]), 65)
         self.assertEqual(ai.run()[0], 0)  # same files: nothing re-imported
-        rows = list(csv.DictReader(open(self.tmp / "earnings-log.csv")))
-        self.assertTrue(any(r["notes"] == "baseline" for r in rows))  # manual rows kept
+        rows = list(csv.DictReader(open(self.tmp / "private" / "earnings-log.csv")))
+        self.assertTrue(any(r["notes"] == "baseline" for r in rows))  # manual rows kept (moved from the legacy log)
         imported = [r for r in rows if r["notes"].startswith("import:")]
         self.assertTrue(imported)
         by_asin = rc.actuals_by_asin(data)

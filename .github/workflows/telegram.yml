@@ -1,6 +1,6 @@
 name: Telegram posts
 
-# 4 runs x 3 products = 12 posts a day (same as the Mac's 6 x 2) at 09, 13, 17, 21 IST = 03:30, 07:30, 11:30, 15:30 UTC.
+# 4 runs a day at 09, 13, 17, 21 IST = 03:30, 07:30, 11:30, 15:30 UTC; at most 5 curated posts/day in total (central cap).
 # Fewer, fuller runs = fewer billed minutes (GitHub rounds every job up to a whole minute).
 on:
   schedule:
@@ -18,6 +18,9 @@ jobs:
       timeout: 8
       run: |
         need essential || exit 0
-        python3 scripts/telegram_post.py --count 3
+        # ONE channel-wide cap (TELEGRAM_DAILY_CAP, default 5/day) across coupon, product and own-promo posts
+        # (scripts/telegram_cap.py). Order = priority: a live coupon (max 1/day), then 1 curated product per run.
+        python3 scripts/coupon_distribute.py telegram || echo "warn: coupon posts failed"
+        python3 scripts/telegram_post.py --count 1
         python3 scripts/telegram_growth_publish.py slots || echo "warn: promo slot failed"
     secrets: inherit

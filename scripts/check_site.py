@@ -290,6 +290,15 @@ if push.exists():
         errors.append("assets/push.js: not configured, missing worker, or prompts without the engagement delay")
 
 sitemap = (SITE / "sitemap.xml").read_text()
+try:  # coupon pages: no expired coupons in active lists, sitemap iff indexable, unique titles, no orphans
+    import coupons_lib as _cl
+    _live = {c["id"] for c in _cl.live_coupons(_cl.load())}
+    _sm = {urlparse(loc).path.lstrip("/") for loc in re.findall(r"<loc>([^<]+)</loc>", sitemap)}
+    _e, _w = seo_rules.coupon_page_issues(SITE, _sm, _live)
+    errors += _e
+    warnings += _w
+except ImportError:
+    pass
 errors += seo_rules.sitemap_issues(re.findall(r"<loc>([^<]+)</loc>", sitemap),
                                    lambda path: CANONICAL.get(path.lstrip("/") or "index.html"))
 for loc in re.findall(r"<loc>([^<]+)</loc>", sitemap):

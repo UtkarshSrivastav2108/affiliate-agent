@@ -135,6 +135,13 @@ def publish(dry_run=False, only=None, at=None, slot=None, call=tg.tg_call):
         if dry_run:
             results.append({"username": u, "result": "dry-run", "draft_id": did, "text": text})
             continue
+        if is_own:  # our channel: shares the channel-wide daily cap with product and coupon posts
+            import telegram_cap
+            try:
+                telegram_cap.claim("promo", did, today=at.date())
+            except telegram_cap.CapReached as e:
+                record(u, "blocked", reason=str(e))
+                continue
         try:
             res = call("sendMessage", {"chat_id": f"@{u}", "text": text, "parse_mode": "HTML",
                                        "link_preview_options": {"is_disabled": False, "prefer_large_media": True,
@@ -145,6 +152,8 @@ def publish(dry_run=False, only=None, at=None, slot=None, call=tg.tg_call):
                 raise tg.TgError("NO_ID", "Telegram response had no message_id")
             record(u, "published", message_id=mid, link=f"https://t.me/{uname}/{mid}", draft_id=did)
         except tg.TgError as e:
+            if is_own:
+                telegram_cap.release("promo", did, today=at.date())
             record(u, "failed", reason=str(e)[:200], draft_id=did)
     tg.save_registry(reg)
     return results

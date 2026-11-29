@@ -119,3 +119,16 @@ Operations:
 - `scripts/actions_budget.py` meters minutes; the repo variable `ACTIONS_BUDGET_MIN` is 100000 while public.
   If the repo ever goes private again, delete that variable (default 1000 of the free 2,000).
 - Back to the Mac: `scripts/cutover.sh mac`.
+
+
+## Posting limits and pauses (29 Nov 2026)
+- **Telegram (@goingsocial): max 5 posts/day in total** across product, coupon and own-promo posts — one shared
+  ledger `data/history/telegram-daily.json` (`scripts/telegram_cap.py`), claimed inside the send path. Order per
+  run: a live coupon (max 1/day) → 1 curated product → promo slot. Fewer good items = fewer posts.
+  Change with `TELEGRAM_DAILY_CAP` (env) or `data/automation.json` `telegram_daily_cap`. Partner-channel promo posts
+  are other channels with their own caps.
+- **Static YouTube Shorts: PAUSED** (`data/automation.json` `"shorts_paused": true`). `auto_video_shorts.py` exits
+  without rendering or uploading; workflows keep the step. Resume: set it to false (or env `SHORTS_PAUSED=0`).
+  Nothing was deleted.
+- Pinterest coupon items: max 2 new/day. Reddit/Quora: drafts only (human review).
+- Analytics + private data: see `docs/analytics.md`.

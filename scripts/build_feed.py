@@ -80,6 +80,65 @@ def make_pin(p, path, base_img, logo):
     im.save(path, optimize=True)
 
 
+def make_coupon_pin(c, brand_name, path, base_img, logo):
+    """Our own coupon card (no brand logos or store images): brand name, the network's offer title, code/deal note."""
+    from PIL import Image, ImageDraw
+    f = lambda size, bold=True: gs.font(size, bold)
+    im = base_img.copy()
+    card = Image.new("RGBA", (W - 120, H - 260), (255, 255, 255, 240))
+    im.paste(card, (60, 130), card)
+    d = ImageDraw.Draw(im)
+    d.text((110, 200), "COUPON", font=f(40), fill=(194, 0, 115))
+    y = 290
+    for ln in wrap(d, brand_name, f(84), W - 220, 2):
+        d.text((110, y), ln, font=f(84), fill=(23, 19, 28))
+        y += 100
+    y += 20
+    for ln in wrap(d, c.get("title", ""), f(56), W - 220, 5):
+        d.text((110, y), ln, font=f(56), fill=(60, 56, 70))
+        y += 72
+    y += 30
+    note = "Code available" if c.get("code") else "No code needed"
+    d.text((110, y), note, font=f(44, False), fill=(93, 88, 102))
+    d.rounded_rectangle((110, H - 420, W - 110, H - 300), radius=60, fill=(23, 19, 28))
+    cta = "See the offer & terms"
+    d.text(((W - d.textlength(cta, font=f(46))) / 2, H - 392), cta, font=f(46), fill="white")
+    if logo:
+        im.paste(logo, (110, H - 250), logo)
+    d.text((250, H - 215), "goingsocial-deals.netlify.app", font=f(38), fill=(60, 56, 70))
+    im.save(path, optimize=True)
+
+
+def coupon_items(base_img, logo, now, wanted):
+    """Feed items for coupons selected for Pinterest (scripts/coupon_distribute.py: caps, no duplicates, live only)."""
+    import coupon_distribute as cd
+    import coupons_lib as cl
+    db = cl.load()
+    cd.select_pinterest(db=db)
+    brands = cl.by_id(db, "brands", "slug")
+    out = []
+    for c in cd.pinterest_feed_coupons(db=db):
+        name = brands.get(c["brand"], {}).get("name", c["brand"])
+        img = PINS / f"coupon-{c['id']}.png"
+        stamp = PINS / f".coupon-{c['id']}.{cd.signature(c)}"
+        if not (img.exists() and stamp.exists()):
+            for old in PINS.glob(f".coupon-{c['id']}.*"):
+                old.unlink()
+            make_coupon_pin(c, name, img, base_img, logo)
+            stamp.touch()
+        wanted.add(img.name)
+        link = cd.coupon_url(c, SITE, source="pinterest")
+        img_url = f"{BASE}/pins/p/{img.name}"
+        desc = f"{name} offer: {c['title']}. Code and terms on Going Social Deals; terms set by {name}. Affiliate link."
+        out.append(
+            f"  <item>\n    <title>{html.escape((name + ' coupon: ' + c['title'])[:100])}</title>\n    <link>{html.escape(link)}</link>\n"
+            f"    <guid isPermaLink=\"false\">gs-coupon-{c['id']}</guid>\n    <description>{html.escape(desc)}</description>\n"
+            f"    <category>Coupons</category>\n    <pubDate>{now}</pubDate>\n"
+            f"    <enclosure url=\"{img_url}\" length=\"{img.stat().st_size}\" type=\"image/png\"/>\n"
+            f"    <media:content url=\"{img_url}\" medium=\"image\" type=\"image/png\" width=\"{W}\" height=\"{H}\"/>\n  </item>")
+    return out
+
+
 def main():
     try:
         from PIL import Image
@@ -122,6 +181,12 @@ def main():
             f"    <category>{html.escape(p['category'])}</category>\n    <pubDate>{now}</pubDate>\n"
             f"    <enclosure url=\"{img_url}\" length=\"{img.stat().st_size}\" type=\"image/png\"/>\n"
             f"    <media:content url=\"{img_url}\" medium=\"image\" type=\"image/png\" width=\"{W}\" height=\"{H}\"/>\n  </item>")
+    try:  # coupon items (never breaks the product feed)
+        coupon_feed = coupon_items(base_img, logo, now, wanted)
+    except Exception as ex:  # noqa: BLE001
+        coupon_feed = []
+        print("coupon feed items skipped:", str(ex)[:160])
+    items += coupon_feed
     for stale in PINS.glob("*.png"):  # products no longer eligible: remove their images
         if stale.name not in wanted:
             stale.unlink()
@@ -134,7 +199,8 @@ def main():
                 + "\n".join(items) + "\n</channel>\n</rss>\n")
     xml.dom.minidom.parseString(xml_text.encode())  # raises if invalid
     (SITE / "feed.xml").write_text(xml_text)
-    print(f"feed.xml: {len(items)} items (eligible {len(ok)}, rejected {len(rejected)}, skipped {len(skipped)})")
+    print(f"feed.xml: {len(items)} items ({len(items) - len(coupon_feed)} products, {len(coupon_feed)} coupons; "
+          f"eligible {len(ok)}, rejected {len(rejected)}, skipped {len(skipped)})")
     for k, why in skipped:
         print(f"  skipped {k}: {why}")
     return 0

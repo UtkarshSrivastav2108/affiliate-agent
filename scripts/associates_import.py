@@ -151,7 +151,11 @@ def month_totals(data):
 
 def update_earnings_log(data, path=None):
     """Replace previously imported rows (notes start with 'import:') with fresh monthly totals; keep everything else."""
-    path = path or gs.DATA / "earnings-log.csv"
+    path = path or gs.earnings_log_path(write=True)
+    legacy = gs.DATA / "earnings-log.csv"
+    if not Path(path).exists() and legacy.exists() and Path(path) != legacy:  # one-time move of manual rows
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
+        Path(path).write_text(legacy.read_text())
     header = ["month", "network", "channel_tag", "clicks", "orders", "gross_sales_inr", "commission_pending_inr",
               "commission_approved_inr", "commission_paid_inr", "notes", "campaign"]
     rows = []
@@ -174,12 +178,14 @@ def update_earnings_log(data, path=None):
 
 
 def run(import_dir=None, out=None):
-    import_dir = Path(import_dir or gs.DATA / "revenue" / "imports")
-    out = Path(out or gs.DATA / "revenue" / "associates.json")
+    import_dir = Path(import_dir or gs.private_path("amazon-imports"))
+    out = Path(out or gs.private_path("associates.json"))
+    import_dir.mkdir(parents=True, exist_ok=True)
+    legacy = gs.DATA / "revenue" / "imports"  # old drop folder (now git-ignored) is still read
     data = gs.load_json(out, {"imports": [], "orders": [], "earnings": [], "clicks": []})
     seen = {i["sha256"] for i in data["imports"]}
     added, skipped = 0, []
-    for f in sorted(import_dir.glob("*")):
+    for f in sorted(list(import_dir.glob("*")) + (sorted(legacy.glob("*")) if legacy.exists() else [])):
         if f.suffix.lower() not in (".csv", ".tsv", ".txt"):
             if f.suffix.lower() in (".xlsx", ".xls"):
                 skipped.append(f"{f.name}: open it and save as CSV")

@@ -119,3 +119,29 @@ python3 scripts/coupon_report.py --ga4-events ga4.csv        # optional GA4 expo
   - Engagement goes to GA4 (consent-gated) instead. A first-party store needs Netlify Functions plus storage (Netlify Blobs or Supabase), rate limiting and privacy work.
   - To add later: a function `/api/coupon-event` that validates the payload, rate-limits per IP hash, and appends daily aggregates.
 - **Automatic redemption tracking:** impossible from our side. Only the merchant or network knows if a code was used. We report what they report.
+
+## Distribution (scripts/coupon_distribute.py)
+
+One coordinator decides which live coupon goes where and logs every publication in
+`data/coupons/publications.json` (coupon_id, platform, signature, content_id, url, published_at, tracking_source,
+status, error). A coupon is published once per platform; it is posted again only when the offer materially changes
+(code, title or expiry). Merchants rotate (no merchant twice in a row; merchants posted in the last 3 days go last;
+one coupon per merchant per run).
+
+| Channel | Status | How |
+|---|---|---|
+| Website | live | /coupons pages (see above), sitemap + internal links |
+| Telegram | live | `coupon_distribute.py telegram` in the Telegram workflow after the product posts: 1 per run, max 2/day (`COUPON_TELEGRAM_DAY_CAP`), only programs whose approved traffic includes messengers; links to our coupon page; `ENABLE_COUPON_TELEGRAM=0` turns it off |
+| Pinterest | live via RSS | `build_feed.py` selects max 2 new coupons/day (`COUPON_PINTEREST_DAY_CAP`) and adds every selected, still-live coupon to feed.xml with our own coupon card (no brand logos), linking to our coupon page |
+| Reddit / Quora | drafts only | `community_draft.coupon_note`: a draft mentions a live coupon only when the question names that merchant, only where links are allowed, never on answer-only items, with the link disclosure and no discount amounts |
+| YouTube | not per coupon | per-coupon videos would be repetitive, and network/brand images may not be used in videos; Shorts keep using our own product pins |
+
+Coupon page content (coupon_pages.py): brand pages show offer types, how to use a code, the network's terms, related
+merchants and categories, related buying guides and factual FAQs; unique titles ("<Brand> coupons & offers in India")
+and descriptions. Coupon SEO checks (seo_rules.coupon_page_issues, run by check_site, the pre-deploy gate and the SEO
+agent): no non-live coupon listed, sitemap iff indexable (errors); duplicate titles/descriptions, missing canonical,
+orphan pages (warnings).
+
+Growth report: `scripts/growth_daily_report.py` -> `reports/growth/<date>.md` (written by the evening summary step):
+website, SEO and distribution numbers, no revenue (revenue and the publication log are in the encrypted admin
+dashboard).
