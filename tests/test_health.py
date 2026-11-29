@@ -217,13 +217,16 @@ class TestMissedSchedules(unittest.TestCase):
         out = json.dumps(items)
         return lambda *a, **k: mock.Mock(stdout=out)
 
-    def test_manual_runs_only_means_every_schedule_missed(self):
+    def test_no_runs_means_every_schedule_missed_and_dispatched_runs_count(self):
         now = dt.datetime(2026, 11, 29, 19, 0, tzinfo=dt.timezone.utc)
         manual = [{"workflowName": "Morning run", "conclusion": "success", "status": "completed",
                    "createdAt": "2026-11-29T11:27:00Z", "event": "workflow_dispatch", "url": "u"}]
         rows = hc.cloud_job_results(now, run=self.runs(manual))
         missed = sorted(r["job"] for r in rows if r["status"] == "missed")
-        self.assertEqual(missed, sorted(hc.EXPECTED_SCHEDULED))
+        self.assertEqual(missed, sorted(set(hc.EXPECTED_SCHEDULED) - {"Morning run"}))
+        morning = next(r for r in rows if r["job"] == "Morning run")
+        self.assertEqual(morning["status"], "ok")
+        self.assertIn("GitHub cron not firing", morning["detail"])
         rep = {"jobs": rows, "steps": {"failed": []}, "stale_locks": [], "low_disk": False}
         self.assertIn("Telegram posts:missed", hc.issues(rep))
 

@@ -235,10 +235,16 @@ def step_social(state, ctx):
 
 def site_hash():
     h = hashlib.sha256()
-    for f in sorted((ROOT / "deals-site").rglob("*")):
-        if f.is_file():
-            h.update(f.relative_to(ROOT).as_posix().encode())
-            h.update(f.read_bytes())
+    for d in ("deals-site", "netlify/functions"):  # functions are deployed with the site (backup scheduler)
+        for f in sorted((ROOT / d).rglob("*")) if (ROOT / d).is_dir() else []:
+            if f.is_file():
+                h.update(f.relative_to(ROOT).as_posix().encode())
+                h.update(f.read_bytes())
+    try:  # a new GH_DISPATCH_TOKEN must reach the function env once -> forces one redeploy (value never stored)
+        import netlify_env
+        h.update(netlify_env.fingerprint().encode())
+    except Exception:  # noqa: BLE001
+        pass
     return h.hexdigest()
 
 
@@ -266,8 +272,15 @@ def step_deploy(state, ctx):
     site_id = env("NETLIFY_SITE_ID")
     if not site_id:
         raise RuntimeError("NETLIFY_SITE_ID missing")
-    out = run([gs_tool("netlify"), "deploy", "--prod", "--dir", "deals-site", "--site", site_id,
-               "--message", f"daily run {TODAY}"], timeout=600)
+    try:  # function env (GH_DISPATCH_TOKEN for netlify/functions/dispatch.mjs); never blocks the deploy
+        import netlify_env
+        log("netlify function env: " + ", ".join(f"{k} {v}" for k, v in netlify_env.sync().items()))
+    except Exception as e:  # noqa: BLE001
+        log(f"netlify function env sync failed: {str(e)[:120]}")
+    cmd = [gs_tool("netlify"), "deploy", "--prod", "--dir", "deals-site", "--site", site_id, "--message", f"daily run {TODAY}"]
+    if (ROOT / "netlify" / "functions").is_dir():
+        cmd[3:3] = ["--functions", "netlify/functions"]
+    out = run(cmd, timeout=600)
     if "Deploy is live" not in out:
         raise RuntimeError("deploy did not report live")
     state["last_deploy_hash"], state["last_deploy"] = h, TODAY

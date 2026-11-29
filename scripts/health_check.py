@@ -252,20 +252,30 @@ def cloud_job_results(now, run=subprocess.run, hours=26):
                  "detail": f"could not read workflow runs: {str(e)[:80]}"}]
     cutoff = now.astimezone(dt.timezone.utc) - dt.timedelta(hours=hours) if now.tzinfo else \
         dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=hours)
-    latest = {}
+    latest, dispatched = {}, {}
     for r in runs:
         when = dt.datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00"))
-        if r.get("event") != "schedule" or when < cutoff or r["workflowName"] in latest:
+        if when < cutoff:
+            continue
+        if r.get("event") == "workflow_dispatch":  # started by the Netlify backup scheduler (or by hand)
+            dispatched.setdefault(r["workflowName"], (r, when))
+        if r.get("event") != "schedule" or r["workflowName"] in latest:
             continue
         latest[r["workflowName"]] = (r, when)
     rows = []
-    # A scheduled workflow with NO scheduled run in the window is a problem too (29 Nov 2026: GitHub never registered
-    # the crons of the new repo and this report still said "all good"). Workflows run by hand don't count.
+    # A scheduled workflow with no run at all in the window is "missed" (29 Nov 2026: GitHub never registered the
+    # crons of the new repo and this report still said "all good"). Runs started by the backup scheduler
+    # (netlify/functions/dispatch.mjs, workflow_dispatch) count as ran, with a note that GitHub's cron isn't firing.
     for name in EXPECTED_SCHEDULED:
-        if name not in latest:
-            rows.append({"job": name, "label": "github", "schedule": [], "status": "missed",
-                         "detail": f"no scheduled run in the last {hours} h (cron not firing? re-enable the workflow: "
-                                   f"gh workflow disable/enable)"})
+        if name in latest:
+            continue
+        if name in dispatched:
+            r, when = dispatched[name]
+            latest[name] = (r, when)
+            continue
+        rows.append({"job": name, "label": "github", "schedule": [], "status": "missed",
+                     "detail": f"no run in the last {hours} h (GitHub cron not firing and the Netlify backup "
+                               f"scheduler didn't start it: is GH_DISPATCH_TOKEN set?)"})
     for name, (r, when) in sorted(latest.items()):
         if r["status"] != "completed":
             status = "running"
@@ -273,8 +283,9 @@ def cloud_job_results(now, run=subprocess.run, hours=26):
             status = "failed"
         else:
             status = "ok"
+        via = " (via backup scheduler / manual: GitHub cron not firing)" if r.get("event") == "workflow_dispatch" else ""
         rows.append({"job": name, "label": "github", "schedule": [], "status": status,
-                     "detail": f"{r.get('conclusion') or r['status']} at {when.astimezone().strftime('%d %b %H:%M')} {r.get('url', '')}"})
+                     "detail": f"{r.get('conclusion') or r['status']} at {when.astimezone().strftime('%d %b %H:%M')}{via} {r.get('url', '')}"})
     return rows
 
 
