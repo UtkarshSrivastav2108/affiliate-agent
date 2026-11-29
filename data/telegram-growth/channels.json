@@ -427,5 +427,374 @@
   "description": "FASTEST ONLINE SHOPPING DEAL ALERT Channel 💰🛒\n💥Never Miss Big Loots\n💥 Join Our Channel and get alert for free. \n💥Money Saved Is Money Made 😍\n\nAffiliate Disclosure:  https://bit.ly/3xpJZK6\nFor Business ➡️ naveencheekatlla@gmail.com",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T13:51:21"
+ },
+ "loot_dealsx": {
+  "username": "loot_dealsx",
+  "link": "https://t.me/loot_dealsx",
+  "title": "Trending Loot Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:09:44",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:09:46",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 1670626,
+   "fetched_at": "2026-11-29T14:09:46",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, offer",
+    "India audience: flipkart, india",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Loot_Dealsx",
+  "topic": "Loot deals, Amazon/Flipkart/Nykaa",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_loot_dealsx",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:09:44",
+  "source": "discovery-agent",
+  "description": "Join India's Best Free & Fastest Loot Deals & Offers Broadcast Service & Enjoy Saving ♥️🙏\n\nBest Telegram Channel For Loots & Deals. 🙂\n\nAdmin : @SauravX3\n\nAbout Us : bit.ly/About_uS\nChannel Link : bit.ly/TldTG\nAffiliate Disclosure : bit.ly/AffDisc",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:09:46"
+ },
+ "premiumlootdeals": {
+  "username": "premiumlootdeals",
+  "link": "https://t.me/premiumlootdeals",
+  "title": "Premium Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:09:44",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:09:48",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 30246,
+   "fetched_at": "2026-11-29T14:09:48",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, offer, shop",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "telegram": "pdhelp1_bot",
+   "source_url": "https://t.me/s/PremiumLootDeals"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/PremiumLootDeals",
+  "topic": "Loot deals, Amazon/Flipkart/AJIO, bank offers",
+  "language": "English/Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_premiumlootdeals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:09:44",
+  "source": "discovery-agent",
+  "description": "Premium Deals Will Provide The Best Money Saving Online Shopping Deals and Offers & Many More ❤️😍.\n\nJoin Our Channel : https://t.me/+7ufF-z6CPo8zYzI1\n\nContact : @PremiumDeals_bot\n\nFor Business Related :  @PdHelp1_bot",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:09:48"
+ },
+ "fire_deals": {
+  "username": "fire_deals",
+  "link": "https://t.me/fire_deals",
+  "title": "Fire Deals - Premium Loot Offers",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:09:44",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:09:49",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 5657,
+   "fetched_at": "2026-11-29T14:09:49",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, myntra, offer",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/fire_deals",
+  "topic": "Loot deals of Flipkart, Amazon, Myntra, AJIO",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_fire_deals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:09:44",
+  "source": "discovery-agent",
+  "description": "This is a VIP / Premium group for Fire Deals. We share TOP loot deals of Flipkart, Amazon, Myntra, AJIO etc.\n\nJoin our main channel here - https://t.me/+voSs2KE8Qco2Y2E1",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:09:49"
+ },
+ "gopaisadeals": {
+  "username": "gopaisadeals",
+  "link": "https://t.me/gopaisadeals",
+  "title": "GoPaisa Cashback & Loot Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:09:44",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:09:51",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 14420,
+   "fetched_at": "2026-11-29T14:09:51",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, myntra, offer",
+    "India audience: flipkart, india",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/gopaisadeals",
+  "topic": "Amazon/Flipkart/Myntra deals, cashback, price errors",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_gopaisadeals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:09:44",
+  "source": "discovery-agent",
+  "description": "India's Fastest & Best Loot Deals Channel 🔔 Amazing Promo & Offer Codes 🔥Hot Deals & Offers ⚡️Flash Sale Alerts‼️\n\nExclusive & Premium Cashback Offers available on GoPaisa\n\nSign Up: https://gopaisa.app.link/LaJrktZHmzb\n\nEnquiries: support@gopaisa.com",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:09:51"
+ },
+ "dealsvelocity": {
+  "username": "dealsvelocity",
+  "link": "https://t.me/dealsvelocity",
+  "title": "Deals Velocity",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:09:44",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:09:53",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 484078,
+   "fetched_at": "2026-11-29T14:09:53",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, myntra, offer",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/dealsvelocity",
+  "topic": "Online shopping deals & offers",
+  "language": "English/Hindi (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_dealsvelocity",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:09:44",
+  "source": "discovery-agent",
+  "description": "Best Online Shopping Deals & Offers Channel. Join Our Channel & Never Miss Any Loots from Amazon,Flipkart,Myntra,AJIO etc.\n\nChannel Link: https://t.me/+yqgcolaIc-BjNDBl\n\nContact @Dealsvelocity_bot\n\nAffiliate Disc. https://t.me/c/1193622774/4",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:09:53"
+ },
+ "loot_offers_dealss": {
+  "username": "loot_offers_dealss",
+  "link": "https://t.me/loot_offers_dealss",
+  "title": "Jugadudeals™ Never pay full 💰",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:09:44",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:09:55",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 7210,
+   "fetched_at": "2026-11-29T14:09:55",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, fashion, flipkart, home, kitchen",
+    "India audience: amazon.in, flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Loot_Offers_Dealss",
+  "topic": "Amazon.in deals, home & kitchen, fashion",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_loot_offers_dealss",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:09:44",
+  "source": "discovery-agent",
+  "description": "Get All Alerts at One Place!\n\n🔥 Amazon & Flipkart Shopping Offers\n🛍️  Products Loot\n🌟 Get Best Online Shopping Deals & Offer\n💖 Exclusive Giveaways and More 😍\n\nContact: @\n\nAffliate Disclosure:- https://telegra.ph/Affliate-Disclosure-10-09",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:09:55"
  }
 }

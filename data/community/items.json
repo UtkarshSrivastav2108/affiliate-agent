@@ -1270,8 +1270,8 @@
   "source": "web-agent",
   "product_asins": [
    "B078YVH3VF",
-   "B07LF3PQYF",
-   "B0D9KB25P5"
+   "B0D9KB25P5",
+   "B07LF3PQYF"
   ],
   "score": 68.0,
   "score_explanation": {
@@ -1299,9 +1299,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
+  "draft": "Placing a Buddha statue is mostly about respect, so it is considered good as long as it is treated well. Traditions differ (Buddhist practice, Vastu and Feng Shui each have their own advice), but a few points are common to all of them.\n\nKeep the statue at or above eye level, never on the floor. Good spots are a shelf, a console table or a clean altar corner in the living room, or a quiet meditation or study corner. Vastu usually suggests facing east or the entrance side, and many people place it facing the main door to welcome calm into the house. Keep it away from clutter and shoes, and don't put it in the bathroom, the kitchen or directly under a staircase. Avoid the bedroom unless you can keep it in a clean, raised spot. Don't use it as pure decoration at the foot of a bed or next to a TV.\n\nA calm expression, such as a meditating or serene pose, suits a home best. Dust it regularly, and a small fresh flower or a lamp beside it keeps the space feeling respectful. The most common mistakes are putting it low down, putting it in untidy places, and treating it as a trendy garden ornament. If it is placed with care and cleaned regularly, it is considered auspicious rather than bad.",
   "mentions_product": false,
-  "status": "discovered",
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -1319,6 +1319,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "sensitive topic (religious-practice): answer-only, no products or links"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": "",
@@ -2193,9 +2207,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "There is no single best brand, because popularity and fragrance are different things. The big names in India sell very widely, but whether an incense smells good to you depends on the scent family and on how the stick is made.\n\nCheck the scent first. Chandan (sandalwood), mogra, rose, loban and guggul are the usual daily puja choices. Sandalwood and loban are calmer, while rose and mogra are sweeter and floral. Then check how it is made. Charcoal-based sticks often smell harsh and smoky, whereas low-smoke, charcoal-free sticks smell cleaner and are easier on the throat in a small room. Very strong synthetic perfume that makes your head ache usually means a cheap fragrance oil. Look for a clear ingredient list and a stick that burns evenly without crackling.\n\nA good way to choose is to buy a small variety pack first and see which fragrances you actually keep reaching for. Also keep the pack sealed after use, because incense loses its scent when exposed to air and humidity. A multi-fragrance set works well for trying scents, and a low-smoke chandan stick works well for daily use. Light it in a ventilated spot and let it burn fully on a proper holder.\n\nIf it helps, one option: Deepam Multi Fragrance Agarbatti for Puja 6 Fragrance 100 Sticks. A multi-fragrance agarbatti set with six varieties including rose, mogra, and rajnigandha for daily puja. It is a fit if you are setting up a home pooja space.\nhttps://goingsocial-deals.netlify.app/p/b0cp9vc4ty.html?utm_source=quora&utm_medium=answer&utm_campaign=q-68f401d5a4\n\nIf it helps, one option: Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chandan. Premium low-smoke, zero-charcoal chandan incense sticks for daily puja, meditation, and home fragrance. It is a fit if you are setting up a home pooja space.\nhttps://goingsocial-deals.netlify.app/p/b0bgm5vh4s.html?utm_source=quora&utm_medium=answer&utm_campaign=q-68f401d5a4\n\nDisclosure: I run Going Social Deals and may earn a commission if you buy through this link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -2206,6 +2220,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -2252,9 +2280,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "The most thoughtful hampers are the ones built around the person, not just filled with generic sweets. Here are some ideas that work well for family and friends.\n\nFor elders and relatives, a dry fruits hamper is a safe choice. It is easy to share, useful for guests, and healthier than a box of mithai. Check that the nuts are fresh and the jars are properly sealed. Other ideas are a puja hamper with a brass or silver diya, incense and kumkum, or a hamper of organic or homemade snacks and chocolates. For friends, scented candles, a small indoor plant, a nice tea or coffee set, or a personalised mug go down well. For the younger crowd, a beauty or skincare set is a good fit.\n\nMake it feel unique by adding a handwritten note, wrapping it in fabric or a reusable basket and avoiding too much plastic. Keep the budget even across similar relationships so nobody feels left out. Also think about dietary needs, such as sugar-free or nut allergies, before you pack.\n\nIf it helps, one option: Nature Prime Celebration Pack Dry Fruits Gift Hamper 4 Jars 400g. A dry fruits celebration hamper with four jars of almonds, cashews, apricots, and raisins for festive gifting. It is a fit if you are looking for a home gift.\nhttps://goingsocial-deals.netlify.app/p/b0hlssvfm1.html?utm_source=quora&utm_medium=answer&utm_campaign=q-2ff53c6090\n\nDisclosure: I run Going Social Deals and may earn a commission if you buy through this link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -2265,6 +2293,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -2311,9 +2353,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "You have a few good places to look, depending on whether you want handmade or ready-made pieces.\n\nFor something truly unique, check local craft markets and Diwali melas, where potters and metal artisans sell terracotta, brass and carved wood holders. State emporiums and handicraft fairs often have Rajasthani, Moradabad brass and Channapatna-style pieces that you won't find in regular shops. Small Instagram sellers and online marketplaces are good for modern designs such as lotus shapes, jali cut-outs, mosaic glass and hanging holders. Home decor stores usually have a good selection a few weeks before the festival.\n\nWhen you choose, think about material and safety. Metal and glass work well for tealights, while painted terracotta can look pretty but may get soot-stained. Make sure the cup is deep enough to hold the tealight steadily, keep it away from curtains, and use a tray on a wooden surface. Lotus designs look great floating or placed in a group at different heights. If you need holders in a hurry, you can also pair a few with LED tealights for safe spots such as balconies.\n\nIf it helps, one option: Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting. A colorful lotus-design candle holder diya stand for Diwali home decoration and festive gifting. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b0fwkk76m1.html?utm_source=quora&utm_medium=answer&utm_campaign=q-6f4254dfda\n\nDisclosure: I run Going Social Deals and may earn a commission if you buy through this link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -2324,6 +2366,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -2340,9 +2396,9 @@
   "discovered_at": "2026-11-29T12:18:09",
   "source": "web-agent",
   "product_asins": [
-   "B0BFCZTYJH",
    "B0B97N5V97",
-   "B0FPD5XHSJ"
+   "B0FPD5XHSJ",
+   "B0BFCZTYJH"
   ],
   "score": 68.0,
   "score_explanation": {
@@ -2370,9 +2426,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
+  "draft": "It is worth being realistic here. Many fairy lights sold in India are imported or use imported LED strips and components, and a brand name or an Indian-sounding seller does not always mean the lights were made in India. If origin matters to you, it is best to check the 'country of origin' field on the product page or the label on the box. Don't rely on the marketing.\n\nA few options are worth looking at. Indian lighting makers such as Havells, Philips (which sells Indian-assembled strings), Wipro and Syska do have decorative lights in some ranges. Local manufacturers in Delhi, Mumbai and elsewhere also sell serial lights, and traditional alternatives such as clay diyas, marigold garlands and paper lanterns made by local artisans.\n\nWhichever you buy, look for BIS marking, a proper plug and a low-voltage adapter, as cheap strings can overheat. Check that the wire is not thin, and prefer outdoor-rated lights (IP44 or higher) for balconies. Don't overload one socket with many strings.",
   "mentions_product": false,
-  "status": "discovered",
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -2383,6 +2439,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -2400,8 +2470,8 @@
   "source": "web-agent",
   "product_asins": [
    "B0HBR7B2WZ",
-   "B0FWKK76M1",
-   "B0CQRQK8L8"
+   "B0CQRQK8L8",
+   "B0FWKK76M1"
   ],
   "score": 68.0,
   "score_explanation": {
@@ -2429,9 +2499,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "A good makeup kit depends on your skin tone, skin type and how often you will use it, so start with what you really need.\n\nFor beginners, look for a compact set with the basics: a foundation or tinted base, concealer or compact, kajal or eyeliner, mascara, a few eyeshadow shades, blush, and two or three lipsticks. Check the shade range, as one-shade kits often look ashy or too dark on many Indian skin tones. Neutral browns, peaches and nudes work for most people. Choose products with a good formula for your skin: gel or cream bases if your skin is dry, and matte, oil-free ones if it is oily. Check expiry dates and avoid kits that are heavily discounted from unknown sellers, because fake or old products can cause breakouts.\n\nA festive kit that covers face, eyes and lips works well as a gift or for parties, but if you will use makeup daily, buy a few good individual items. Always patch-test new products, and clean your brushes weekly.\n\nIf it helps, one option: Just Herbs Festive Makeup Kit Complete Face Eye Lip Diwali Gift. A complete festive makeup kit from Just Herbs covering face, eye, and lip products as a Diwali party gift. It is a fit if you are building a simple beauty routine.\nhttps://goingsocial-deals.netlify.app/p/b0hbr7b2wz.html?utm_source=quora&utm_medium=answer&utm_campaign=q-fe0dd6ab87\n\nDisclosure: I run Going Social Deals and may earn a commission if you buy through this link.",
+  "mentions_product": true,
+  "status": "skipped",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -2442,6 +2512,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:09:05",
+    "from": "draft_generated",
+    "to": "skipped",
+    "actor": "auto",
+    "note": "contains a price/discount/rating/availability claim"
    }
   ],
   "posted_at": ""
