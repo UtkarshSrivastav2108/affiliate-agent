@@ -1,0 +1,11 @@
+name: Runner check
+
+# Manual only: proves GitHub Actions can start a job (billing OK). Does nothing else.
+on: workflow_dispatch
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo "GitHub Actions runner OK"
