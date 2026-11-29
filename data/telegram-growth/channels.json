@@ -796,5 +796,615 @@
   "description": "Get All Alerts at One Place!\n\n🔥 Amazon & Flipkart Shopping Offers\n🛍️  Products Loot\n🌟 Get Best Online Shopping Deals & Offer\n💖 Exclusive Giveaways and More 😍\n\nContact: @\n\nAffliate Disclosure:- https://telegra.ph/Affliate-Disclosure-10-09",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T14:09:55"
+ },
+ "bigtricksin": {
+  "username": "bigtricksin",
+  "link": "https://t.me/bigtricksin",
+  "title": "Bigtricks Official ( Deals & Offers )",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:17:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:17:02",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 24204,
+   "fetched_at": "2026-11-29T14:17:02",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, offer, product",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/bigtricksin",
+  "topic": "Loot deals, cashback, Amazon & Flipkart offers",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_bigtricksin",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:17:00",
+  "source": "discovery-agent",
+  "description": "Loot Deals & Cashback Offers\nAmazon Affiliate Disiclamer: https://t.me/bigtricksin/28067 \n \n👉 Product prices and availability are accurate as of the date/time indicated\nWebsite: bigtricks.in\n\nJoin - https://t.me/addlist/X9L-a8MzPB1lMDhl\n\n Since 2015❤️",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:17:02"
+ },
+ "tech_flames": {
+  "username": "tech_flames",
+  "link": "https://t.me/tech_flames",
+  "title": "TechFlames",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:17:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:17:04",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 1645,
+   "fetched_at": "2026-11-29T14:17:04",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 68,
+   "reasons": [
+    "topic: amazon, deal, offer, sale",
+    "India audience: English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/tech_flames",
+  "topic": "Tech news, early sale news and Amazon deals",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_tech_flames",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:17:00",
+  "source": "discovery-agent",
+  "description": "Welcome Techie's 👌👨‍💻💐\nShort line tech news on the go turn on notifications 📱\n• EARLY SALE NEWS AND OFFERS",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:17:04"
+ },
+ "megadealstelugu": {
+  "username": "megadealstelugu",
+  "link": "https://t.me/megadealstelugu",
+  "title": "Mega Deals Telugu",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:17:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:17:06",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 476,
+   "fetched_at": "2026-11-29T14:17:06",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, meesho, myntra",
+    "India audience: flipkart, meesho",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/megadealstelugu",
+  "topic": "Amazon, Flipkart, Myntra, Meesho offers",
+  "language": "English/Telugu (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_megadealstelugu",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:17:00",
+  "source": "discovery-agent",
+  "description": "MegaDealsTelugu | Best Online Offers & Loot Deals🇮🇳\n\n🌐  https://megadealstelugu.shop\n📢 https://t.me/megadealstelugu\n\n👉Disclaimer:We are Just Posting Offers & we are not responsible for Product Quality. Please make your own purchase decisions. ♥️",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:17:06"
+ },
+ "popcorndeal": {
+  "username": "popcorndeal",
+  "link": "https://t.me/popcorndeal",
+  "title": "Popcorn Deal 🍿",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:17:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:17:08",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 32305,
+   "fetched_at": "2026-11-29T14:17:08",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, coupon, deal, loot, offer, shop",
+    "India audience: india",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/popcorndeal",
+  "topic": "Online loot deals, offers, coupons (mostly Amazon India)",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_popcorndeal",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:17:00",
+  "source": "discovery-agent",
+  "description": "Join India's BEST Fastest Loot Deals and Enjoy Saving on every shopping 🤩.\n\nBest Telegram Channel For Online Loot deals, offers, coupons.😎\n\nAffiliate Disclosure:- https://t.me/popcorndeal/13715\n\nChannel Link: https://t.me/popcorndeal\n\nDeals channel",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:17:08"
+ },
+ "dealboxnew": {
+  "username": "dealboxnew",
+  "link": "https://t.me/dealboxnew",
+  "title": "DealBox - Loot Deals & Offers",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:17:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:17:10",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 3560,
+   "fetched_at": "2026-11-29T14:17:10",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, coupon, deal, flipkart, loot, myntra",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/dealboxnew",
+  "topic": "Coupons and deals from Amazon, Flipkart, Myntra, Ajio",
+  "language": "English/Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_dealboxnew",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:17:00",
+  "source": "discovery-agent",
+  "description": "Get instant notification for Coupons, Deals & Loot offers of your ❤️ Websites like Myntra, Flipkart, Amazon, Ajio & more\n\nTo get instant alerts, make sure you keep notifications on for this channel\n\nAffiliate Disclosure: \nhttps://t.me/dealboxnew/358",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:17:10"
+ },
+ "couponbazi": {
+  "username": "couponbazi",
+  "link": "https://t.me/couponbazi",
+  "title": "COUPONBAZI",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:17:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:17:12",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 25221,
+   "fetched_at": "2026-11-29T14:17:12",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: coupon, deal, loot, shop, shopping",
+    "India audience: English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/couponbazi",
+  "topic": "Online shopping loot deals, cashback, promo codes",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_couponbazi",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:17:00",
+  "source": "discovery-agent",
+  "description": "Channel For Best Online Shopping Loot Deals 💯\n\n✔️ Cashback | Promo Codes | Deals\n\nEmail:-  couponbazi@creativefuel.io",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:17:12"
+ },
+ "lootping": {
+  "username": "lootping",
+  "link": "https://t.me/lootping",
+  "title": "LootPing 🇮🇳 Official",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:17:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:17:14",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 99133,
+   "fetched_at": "2026-11-29T14:17:14",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: coupon, deal, loot, sale, shop, shopping",
+    "India audience: English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/lootping",
+  "topic": "Price errors, big sales, shopping deals, coupons",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_lootping",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:17:00",
+  "source": "discovery-agent",
+  "description": "Official Lootping Channel 🎁💰🛒\n\nONLINE SHOPPING DEALS\n\n✅ Never Miss Big Loots\n✅ Join Our Channel and get alert for free. \n😍 Price Errors, Big Sales, Shopping deals, Coupons, Free Samples, Contests & Shopping Guide\n\nFor Any Query \nMessage @lootping_bot",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:17:14"
+ },
+ "ihdbroadcast": {
+  "username": "ihdbroadcast",
+  "link": "https://t.me/ihdbroadcast",
+  "title": "IHD Deals Broadcast",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:17:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:17:16",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 20069,
+   "fetched_at": "2026-11-29T14:17:16",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, coupon, deal, flipkart, loot, myntra",
+    "India audience: flipkart, india",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/IHDBroadcast",
+  "topic": "Daily loot deals: Amazon, Flipkart, Myntra, bank offers",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_ihdbroadcast",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:17:00",
+  "source": "discovery-agent",
+  "description": "🇮🇳 IHD Deals – Daily Loot Deals India (Since 2016)\n\nAmazon, Flipkart, Myntra | Bank Offers | Cashback | Coupons | Limited-time deals\n\n📩 Admin: @SaanviSaatvik\n\n🛍 Under 99: @Under99Bazaar",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:17:16"
+ },
+ "online_shopping_offers_live": {
+  "username": "online_shopping_offers_live",
+  "link": "https://t.me/online_shopping_offers_live",
+  "title": "ONLINE SHOPPING OFFERS Live 🛍️ 🛒 OfferBoard",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:17:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:17:18",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 66159,
+   "fetched_at": "2026-11-29T14:17:18",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, coupon, deal, flipkart, myntra, offer",
+    "India audience: flipkart, india, indian",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Online_Shopping_Offers_Live",
+  "topic": "Amazon, Flipkart, Myntra, Ajio live offers and coupons",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_online_shopping_offers_live",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:17:00",
+  "source": "discovery-agent",
+  "description": "📢 Live Shopping offers from Amazon, Flipkart, Myntra, Ajio, shopsy etc., \n\n❤Now save your hard earned money everytime while shopping online.! \n\n❤Rs.1 Deals, Free Recharge Coupons\n\nBig Billion Days  | Great Indian Festival \n\nContact: @OfferBoardbot",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:17:18"
+ },
+ "lootdealsapp": {
+  "username": "lootdealsapp",
+  "link": "https://t.me/lootdealsapp",
+  "title": "Loot Deals App Online Shopping Offers And Loot Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:17:00",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:17:20",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 105934,
+   "fetched_at": "2026-11-29T14:17:20",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: deal, loot, offer, shop, shopping",
+    "India audience: English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/lootdealsapp",
+  "topic": "Shopping offers, cheap deals, cashback",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_lootdealsapp",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:17:00",
+  "source": "discovery-agent",
+  "description": "Loot Deals App Online Shopping Offers And Loot Deals 🛍️\n\n🛒 Shopping Offers | Cheap Deals | Loot Deals | Cashback Offers \n\n📞Contact Admin: @Loot_deals_app_admin\n\n🌟Affiliate Disclosure: https://bit.ly/3VvZpY9\n\n⏩ Download Our App: http://bit.ly/34S5ojI",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:17:20"
  }
 }

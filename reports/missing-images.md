@@ -2,7 +2,7 @@
 
 - Products: 108
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
-- Labelled product illustrations: 108
+- Photo not available (honest panel, title + Amazon button shown): 108
 - Real-photo coverage: 0% (target 80%)
 - Products with a verified image: 108 (108 tile)
 - Products hidden because no valid image exists: 0

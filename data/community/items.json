@@ -249,9 +249,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
+  "draft": "Traditions differ on this, so here is the logic behind the usual advice. In Hindu belief Lord Shiva lives on Mount Kailash in the north, which is why people say 'North' for Shiva pictures. Most Vastu guidance is about the direction the picture faces, not which wall it hangs on, and sources do not fully agree.\n\nThe version you describe is common: hang the picture on the south wall so Shiva faces north. In that case the person praying faces south, and some texts do not recommend that. Others suggest the north wall so the picture faces south, which means you stand facing north while praying. That is a direction many people consider good for worship. A third common suggestion is to hang it on the west wall facing east, so you face west.\n\nIn practice, pick the wall where the picture can be at eye level or slightly above, in a clean, quiet spot. Avoid placing it in the bedroom, near the bathroom wall, or somewhere you pass by constantly. If you follow a family tradition or have a family priest, their guidance counts more than general Vastu rules. Shiva is regarded as the lord of all directions, so sincere devotion matters more than the exact wall.",
   "mentions_product": false,
-  "status": "discovered",
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -269,6 +269,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "sensitive topic (religious-practice): answer-only, no products or links"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "answer_only": true
@@ -369,9 +383,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
+  "draft": "The trick with a husband who has everything is to stop buying objects and start giving experiences or personal touches. Start with what he does in his free time. If he loves cooking, book a class together. If he likes the outdoors, plan a weekend trek or a stay at a place he has wanted to visit. A day planned entirely around his tastes, from the food to the activity, often means more than any product.\n\nSentimental gifts also work well because he can't already own them. Try a framed collage of your favourite photos, a handwritten letter or a list of reasons you love him, or a book made of memories from your years together. A custom item such as a print of a map from your first meeting or a piece with a meaningful date feels personal.\n\nAnother idea is to upgrade something he uses every day but wouldn't buy for himself, like a good leather wallet, a quality watch strap, or a well-made bag. Consumable gifts are also safe: specialty coffee, good whisky or a gourmet hamper he can enjoy and finish.\n\nFinally, listen for small complaints he mentions in passing. A gift that solves one of those shows you were paying attention, which is what he will value most.",
   "mentions_product": false,
-  "status": "discovered",
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -382,6 +396,20 @@
     "to": "discovered",
     "actor": "migration",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ]
  },
@@ -1475,8 +1503,8 @@
   "discovered_at": "2026-11-29T03:34:17",
   "source": "web-agent",
   "product_asins": [
-   "B0F2SJKH5J",
    "B0D9KB25P5",
+   "B0F2SJKH5J",
    "B0CFDWCYLQ"
   ],
   "score": 63.0,
@@ -1505,9 +1533,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
+  "draft": "No, it is not considered harmful. Many families keep a small Ganesha idol on the dashboard because Ganesha is the remover of obstacles and is invoked before journeys. Nothing in mainstream Hindu practice says an idol in a car brings bad luck.\n\nThere are a few respectful and practical points. Keep the idol clean, and don't let it get dusty or sit in a corner where it gets knocked around. Fix it firmly with a non-slip base or secure adhesive so it doesn't slide or fall while you brake or turn. Choose a small, light idol, because a heavy one can become a hazard in a sudden stop. Don't place it where it blocks your view or the airbag area. If the idol is damaged or broken, it is traditionally immersed in flowing water or a clean place with respect, not thrown away.\n\nSome people also offer a brief prayer or a flower now and then. If your family has specific customs, follow those. Otherwise a well-secured idol in the car is fine.",
   "mentions_product": false,
-  "status": "discovered",
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -1525,6 +1553,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "sensitive topic (religious-practice): answer-only, no products or links"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": "",
@@ -1542,8 +1584,8 @@
   "discovered_at": "2026-11-29T03:34:17",
   "source": "web-agent",
   "product_asins": [
-   "B0DB2R2HXX",
    "B09RXY328G",
+   "B0DB2R2HXX",
    "B07LF3PQYF"
   ],
   "score": 63.0,
@@ -1572,9 +1614,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "Wall shelves are useful in a living room because they give you storage and display space without using any floor area. That matters most in small or medium rooms, where a bulky cabinet would make the space feel cramped.\n\nThe main benefits are these. You can show books, plants, photo frames and travel souvenirs at eye level, which makes the wall look personal instead of bare. You can keep small items such as remotes, candles or decorative pieces off the table. Shelves also add visual depth and break up a plain wall, and floating ones look clean because no brackets show.\n\nA few tips. Fit them into the available space instead of filling the whole wall, and leave some gaps so it does not look cluttered. Mix heights, such as a plant, a frame and a few books. Use wall plugs and screws suited to your wall type (brick versus hollow board) and check the weight limit, because heavy books need strong fixing. Pick a finish that matches your furniture, and keep shelves out of direct sun if you display delicate items. A set of several shelves in a matching finish is an easy way to build a tidy display wall.\n\nIf it helps, one option: VM DECOR Wooden Floating Wall Shelves, Set of 4 (Teak). A set of four wooden floating wall shelves in a teak finish. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b09rxy328g.html?utm_source=quora&utm_medium=answer&utm_campaign=q-377417bdd2\n\nDisclosure: I run Going Social Deals and may earn a commission if you buy through this link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -1585,6 +1627,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -2542,8 +2598,8 @@
   "discovered_at": "2026-11-29T12:18:09",
   "source": "web-agent",
   "product_asins": [
-   "B0FN6BPW8J",
    "B0DPVCGGXJ",
+   "B0FN6BPW8J",
    "B0BGM5VH4S"
   ],
   "score": 68.0,
@@ -2572,9 +2628,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "For a budget under Rs. 2500, the choice is mainly between a fan heater and a convection or oil-filled heater. A fan heater warms a small room fastest and is the most common type at this budget. Convection heaters are quieter and don't dry the air as much, but they take longer to warm the room.\n\nFor a bedroom or study of about 100-120 sq ft, look for a unit with 1000W/2000W settings so you can use low power once the room is warm. Check that it has an automatic thermal cut-out and tip-over protection, since these are the features that prevent accidents. Also check the body material (flame-retardant plastic is better) and how loud the fan is if you want to use it at night.\n\nA few common mistakes to avoid. Don't plug a 2000W heater into a loose extension board; use a proper wall socket with a good-quality wire. Don't dry clothes on it or leave it running unattended while you sleep. Don't expect it to heat a large hall, because these heaters only suit small rooms. Keep it at least a metre away from curtains and beds, and keep the room door closed so the heat stays in.\n\nIf you want a fan-assisted heater, a model with two heat settings and a thermal safety cut-out is a good, practical fit for a small room.\n\nIf it helps, one option: Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black. A fan-assisted room heater from Bajaj with two heat settings and an automatic thermal safety cut-out. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0dpvcggxj.html?utm_source=quora&utm_medium=answer&utm_campaign=q-68ad4478a6\n\nDisclosure: I run Going Social Deals and may earn a commission if you buy through this link.",
+  "mentions_product": true,
+  "status": "skipped",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -2585,6 +2641,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "draft_generated",
+    "to": "skipped",
+    "actor": "auto",
+    "note": "contains a price/discount/rating/availability claim"
    }
   ],
   "posted_at": ""
@@ -2631,9 +2701,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "Yes, you can hang a Lord Shiva painting at home. Many homes have one, and Shiva in a meditative pose is a popular choice because it suggests calm and focus. Some people prefer to avoid the fierce Tandava or Rudra forms in a living space, but this is a matter of personal preference and family tradition.\n\nA few common guidelines: hang it in a clean, respectful spot, at or slightly above eye level, and not in the bathroom, kitchen or bedroom. It should not sit near shoes or a messy area. Many people choose the north or east side of the room, but there is no single fixed rule, and a family priest's advice is the best guide if you want certainty.\n\nPractically, think about the room. A meditative or abstract canvas works well in a prayer corner, study or living room. Check that the print has sharp detail and good colour, that the canvas is stretched on a sturdy frame, and that the size suits the wall. A piece that is too small looks lost, so leave some empty wall around it. Keep it out of direct sunlight to prevent fading and dust it with a dry cloth.\n\nIf it helps, one option: 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait. A contemporary canvas print of Lord Shiva in a meditative pose for spiritual home and meditation spaces. It is a fit if you are decorating a pooja corner or a living-room wall.\nhttps://goingsocial-deals.netlify.app/p/b0ddy6mjgr.html?utm_source=quora&utm_medium=answer&utm_campaign=q-28b6770be5\n\nDisclosure: I run Going Social Deals and may earn a commission if you buy through this link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -2644,6 +2714,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:15:51",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
