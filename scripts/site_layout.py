@@ -79,6 +79,7 @@ def head_assets(site=SITE):
             f'<script>{THEME_JS}</script>\n'
             '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
             '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+            # kept render-blocking on purpose: async font CSS let phones swap fonts late (CLS up to 0.15, measured 29 Nov)
             f'<link rel="stylesheet" href="{FONTS}">\n'
             f'<link rel="stylesheet" href="/assets/site.css?v={v}">\n'
             f'<script defer src="/assets/site.js?v={v}"></script>\n'
@@ -290,6 +291,9 @@ def inject_layout(site, nav):
         t = f.read_text(encoding="utf-8")
         if "</head>" not in t or "<body" not in t:
             continue
+        # hand-written pages carried their own render-blocking Google Fonts link (a 2nd copy, display=swap): drop
+        # every font stylesheet link; the shared GSHEAD block below re-adds the single non-blocking one.
+        t = re.sub(r'[ \t]*<link[^>]+fonts\.googleapis\.com/css2[^>]*>\n?', "", t)
         t = re.sub(r"<!-- GSHEAD:START -->.*?<!-- GSHEAD:END -->", lambda m: head_assets(site), t, flags=re.S) \
             if "<!-- GSHEAD:START -->" in t else t.replace("</head>", head_assets(site) + "\n</head>", 1)
         hdr = header(nav, _active_for(rel))
