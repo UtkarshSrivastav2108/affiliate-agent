@@ -38,6 +38,12 @@ def _env(k):
 
 
 TAGS = {t for t in (_env("AMAZON_TRACKING_ID") or "formlessrealm-21", _env("AMAZON_TAG_WEB")) if t}
+try:  # our own tracking IDs (not secret), so the check works without .env (tests, fresh clones, cloud copies)
+    import json as _json
+    TAGS |= {v for k, v in _json.loads((Path(__file__).resolve().parent.parent / "data" / "tracking-ids.json").read_text()).items()
+             if not k.startswith("_") and isinstance(v, str) and v}
+except (OSError, ValueError):
+    pass
 sys.path.insert(0, str(ROOT / "scripts"))
 import analytics_tags  # noqa: E402
 import seo_rules  # noqa: E402

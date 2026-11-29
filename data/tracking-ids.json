@@ -1,0 +1,7 @@
+{
+ "_about": "Our own Amazon Associates tracking IDs (not secret; created in Associates Central -> Manage Tracking IDs). .env AMAZON_TAG_* values override these. Used for per-channel attribution and by the link checks.",
+ "main": "formlessrealm-21",
+ "web": "goingsocialweb-21",
+ "telegram": "goingsocialtg-21",
+ "youtube": "goingsocialyt-21"
+}

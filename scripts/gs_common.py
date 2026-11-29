@@ -170,20 +170,36 @@ CHANNEL_TAG_ENV = {"web": "AMAZON_TAG_WEB", "telegram": "AMAZON_TAG_TELEGRAM", "
                    "whatsapp": "AMAZON_TAG_WHATSAPP"}
 
 
+def tag_file():
+    """data/tracking-ids.json: our own tracking IDs (not secret) so checks and cloud runs know them without .env."""
+    try:
+        d = json.loads((DATA / "tracking-ids.json").read_text())
+        return {k: v for k, v in d.items() if not k.startswith("_") and isinstance(v, str) and v}
+    except (OSError, ValueError):
+        return {}
+
+
 def amazon_tag(channel=None):
     specific = CHANNEL_TAG_ENV.get(channel or "")
-    return (env(specific) if specific else "") or env("AMAZON_TRACKING_ID")
+    f = tag_file()
+    return ((env(specific) if specific else "") or (f.get(channel) if channel else "")
+            or env("AMAZON_TRACKING_ID") or f.get("main", ""))
 
 
 def all_amazon_tags():
-    """Every tracking ID we own: main Store ID + any configured channel IDs."""
-    return {t for t in [env("AMAZON_TRACKING_ID")] + [env(k) for k in CHANNEL_TAG_ENV.values()] if t}
+    """Every tracking ID we own: main Store ID + configured channel IDs (.env and data/tracking-ids.json)."""
+    return {t for t in [env("AMAZON_TRACKING_ID")] + [env(k) for k in CHANNEL_TAG_ENV.values()]
+            + list(tag_file().values()) if t}
 
 
 def channel_of_tag(tag):
     """Which channel a tracking ID belongs to ('main' for the Store ID, None if not ours)."""
     for ch, k in CHANNEL_TAG_ENV.items():
         if tag and env(k) == tag:
+            return ch
+    f = tag_file()
+    for ch, t in f.items():
+        if tag and t == tag:
             return ch
     return "main" if tag and tag == env("AMAZON_TRACKING_ID") else None
 

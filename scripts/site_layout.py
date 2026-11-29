@@ -87,10 +87,15 @@ def asset_version(site=SITE):
     return h.hexdigest()[:10]
 
 
+# Ownership-verification meta tags from partner networks (public tokens, not secrets).
+VERIFY_META = {"mitgo-verification": "d8d8356b-9550-49f9-aff5-df2c993d8aa2"}  # Admitad ad-space verification
+
+
 def head_assets(site=SITE):
     v = asset_version(site)
     return ("<!-- GSHEAD:START -->\n"
-            f'<script>{THEME_JS}</script>\n'
+            + "".join(f'<meta name="{e(k)}" content="{e(val)}">\n' for k, val in VERIFY_META.items())
+            + f'<script>{THEME_JS}</script>\n'
             '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
             '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
             # kept render-blocking on purpose: async font CSS let phones swap fonts late (CLS up to 0.15, measured 29 Nov)

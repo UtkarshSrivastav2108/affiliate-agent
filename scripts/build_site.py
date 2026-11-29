@@ -1055,6 +1055,26 @@ def main():
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
     print("sitemap.xml:", len(dict.fromkeys(pages)), "urls")
     print("_redirects:", write_redirects(SITE), "aliases -> .html")
+    print("web tracking ID on hand-written pages:", web_tag_pages(SITE), "page(s) updated")
+
+
+def web_tag_pages(site=SITE, main=None, web=None):
+    """Website links use the website tracking ID (AMAZON_TAG_WEB) so Amazon reports clicks/orders per channel.
+    Hand-written pages (guides, tools) were written with the main Store ID; switch only our own amazon.in links
+    from the main ID to the web ID. No-op when no web ID is configured. Returns the number of pages changed."""
+    main = main or env("AMAZON_TRACKING_ID")
+    web = web or env("AMAZON_TAG_WEB")
+    if not main or not web or main == web:
+        return 0
+    pat = re.compile(r'(https://(?:www\.)?amazon\.in/[^"\'\s<>]*?[?&]tag=)' + re.escape(main) + r'(?=[&"\'\s<>]|$)')
+    changed = 0
+    for f in sorted(Path(site).rglob("*.html")):
+        text = f.read_text(encoding="utf-8")
+        new_text = pat.sub(lambda m: m.group(1) + web, text)
+        if new_text != text:
+            f.write_text(new_text, encoding="utf-8")
+            changed += 1
+    return changed
 
 
 REDIRECT_SKIP = {"index.html", "404.html"}

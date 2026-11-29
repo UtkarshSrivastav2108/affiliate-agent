@@ -30,6 +30,25 @@ def prod(asin, title="Prestige Iris 750W Mixer Grinder", cat="Home & Kitchen", *
 
 
 class TestTrackingIds(unittest.TestCase):
+    def setUp(self):  # isolate from the repo's data/tracking-ids.json (tested separately below)
+        self._tf = mock.patch.object(gs, "tag_file", lambda: {})
+        self._tf.start()
+
+    def tearDown(self):
+        self._tf.stop()
+
+    def test_tag_file_gives_channel_ids_without_env(self):
+        with mock.patch.object(gs, "tag_file", lambda: {"main": MAIN, "web": "gsweb-21", "telegram": "gstgf-21"}), \
+                mock.patch.object(gs, "env", fake_env({})):
+            self.assertEqual(gs.amazon_tag("web"), "gsweb-21")
+            self.assertEqual(gs.amazon_tag("telegram"), "gstgf-21")
+            self.assertEqual(gs.amazon_tag("facebook"), MAIN)     # not in file -> main
+            self.assertEqual(gs.channel_of_tag("gsweb-21"), "web")
+            self.assertIn("gstgf-21", gs.all_amazon_tags())
+        with mock.patch.object(gs, "tag_file", lambda: {"telegram": "gstgf-21"}), \
+                mock.patch.object(gs, "env", fake_env({"AMAZON_TAG_TELEGRAM": "envtg-21"})):
+            self.assertEqual(gs.amazon_tag("telegram"), "envtg-21")  # .env overrides the file
+
     def test_channel_tags_and_fallback(self):
         with mock.patch.object(gs, "env", fake_env(ENV)):
             self.assertEqual(gs.amazon_tag("telegram"), "gstg-21")
