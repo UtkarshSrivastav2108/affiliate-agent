@@ -29,6 +29,38 @@ def same_as(path=None):
         if not k.startswith("_") and isinstance(v, str) and v.startswith("https://") and v not in out:
             out.append(v)
     return out
+SOCIAL_ICONS = {  # simple inline marks (decorative; the link has an aria-label)
+    "telegram": '<path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3Z"/>',
+    "instagram": '<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3"/>',
+    "facebook": '<path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3Z"/>',
+    "youtube": '<path d="M21.6 7.2c-.2-.9-.9-1.6-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4c-.9.2-1.6.9-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8c.2.9.9 1.6 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3L10 15Z"/>',
+    "pinterest": '<path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.3-5.4s-.3-.7-.3-1.6c0-1.5.9-2.7 2-2.7.9 0 1.4.7 1.4 1.5 0 .9-.6 2.3-.9 3.6-.3 1.1.5 2 1.6 2 1.9 0 3.4-2 3.4-5 0-2.6-1.9-4.4-4.5-4.4-3.1 0-4.9 2.3-4.9 4.7 0 .9.4 1.9.8 2.5.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.4-.6-2.2-2.7-2.2-4.3 0-3.5 2.5-6.7 7.3-6.7 3.8 0 6.8 2.7 6.8 6.4 0 3.8-2.4 6.9-5.8 6.9-1.1 0-2.2-.6-2.6-1.3l-.7 2.7c-.3 1-1 2.2-1.4 3A10 10 0 1 0 12 2Z"/>',
+}
+SOCIAL_LABELS = {"telegram": "Telegram", "instagram": "Instagram", "facebook": "Facebook", "youtube": "YouTube", "pinterest": "Pinterest"}
+
+
+def social_links(path=None):
+    """Footer icons: Telegram + brand profiles + footer_extra (e.g. the owner's Instagram), https URLs only."""
+    try:
+        prof = json.loads(Path(path or BRAND_PROFILES).read_text())
+    except (OSError, ValueError):
+        prof = {}
+    links = [("telegram", TELEGRAM)]
+    extra = prof.get("footer_extra") if isinstance(prof.get("footer_extra"), dict) else {}
+    for k in ("instagram", "facebook", "youtube", "pinterest"):
+        v = prof.get(k) or extra.get(k)
+        if isinstance(v, str) and v.startswith("https://"):
+            links.append((k, v))
+    return links
+
+
+def social_html(path=None):
+    items = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener me" aria-label="{e(SOCIAL_LABELS[k])}" title="{e(SOCIAL_LABELS[k])}">'
+                    f'<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">{SOCIAL_ICONS[k]}</svg></a></li>'
+                    for k, u in social_links(path))
+    return f'<ul class="gs-social" aria-label="Follow Going Social Deals">{items}</ul>'
+
+
 NAME = "Going Social Deals"
 DISCLOSURE = ("Links to stores are affiliate links: we may earn a commission at no extra cost to you. "
               "As an Amazon Associate we earn from qualifying purchases. We are not the seller; prices and "
@@ -170,6 +202,7 @@ def footer(nav):
         <a class="gs-brand" href="/"><img src="/logo-68.png" alt="" width="30" height="24" loading="lazy"><span>{NAME}</span></a>
         <p style="margin-top:12px">Hand-checked product picks from Indian stores. We list live, well-rated products and send you to the store for today’s price.</p>
         <p><a href="{TELEGRAM}" target="_blank" rel="noopener">Telegram: @goingsocial</a></p>
+        {social_html()}
       </div>
       <div><h2>Shop</h2><ul><li><a href="/picks.html">All picks</a></li>{cats}</ul></div>
       <div><h2>Discover</h2><ul><li><a href="/trending.html">Trending today</a></li><li><a href="/saved.html">Saved products</a></li>

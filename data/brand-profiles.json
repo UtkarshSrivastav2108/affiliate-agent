@@ -1,7 +1,11 @@
 {
- "_about": "Owner-confirmed public profile URLs of the Going Social Deals brand, used in the homepage Organization schema (sameAs). Only add accounts that belong to this brand (not @formless.realm_). Empty = not listed.",
- "youtube": "",
- "facebook": "",
+ "_about": "Owner-confirmed public profile URLs of the Going Social Deals brand, used in the homepage Organization schema (sameAs). Only add accounts that belong to this brand (not @formless.realm_). Empty = not listed. footer_extra = accounts linked in the footer but not part of this brand's schema.",
+ "youtube": "https://www.youtube.com/@goingsocialdeals",
+ "facebook": "https://www.facebook.com/profile.php?id=61597147825841",
  "pinterest": "",
- "whatsapp_channel": ""
+ "whatsapp_channel": "",
+ "footer_extra": {
+  "_about": "Shown as footer icons only (NOT in Organization sameAs: a separate brand).",
+  "instagram": "https://www.instagram.com/formless.realm_/"
+ }
 }

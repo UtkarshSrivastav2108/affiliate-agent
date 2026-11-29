@@ -570,9 +570,11 @@ IG_SECTIONS = [  # first match wins, so each product appears once
      or (t in ("painting", "wallart", "frame") and DEITY_RE.search(p["title"]))),
     ("car-idols", "Car dashboard idols", lambda p, t: p["category"] == "Car Dashboard Idols"),
     ("idols", "Idols & statues for home", lambda p, t: t in ("idol", "buddha") or (t == "showpiece" and DEITY_RE.search(p["title"]))),
+    # keychains before pooja: "...Rudraksha Damru Keychain" is a keychain, not a mala
+    ("keychains", "Spiritual keychains & small gifts", lambda p, t: p["category"] == "Keychains"
+     or re.search(r"key ?(chain|ring)", p["title"], re.I)),
     ("pooja", "Pooja & spiritual items", lambda p, t: p["category"] == "Devotional" or t in ("incense", "mala", "candle")
      or POOJA_RE.search(p["title"])),
-    ("keychains", "Spiritual keychains & small gifts", lambda p, t: p["category"] == "Keychains"),
 ]
 IG_QS = "utm_source=instagram&utm_medium=social&utm_campaign=devotional_products"
 
@@ -612,7 +614,7 @@ def ig_page(products, nav):
     <p class="gs-pagehead__lede">Shiva paintings, idols and pooja essentials we picked from Amazon India. Tap a product to see photos and today’s price on the store.</p></div>
   <nav class="gs-quick" aria-label="Sections">{chips}</nav>
   {blocks}
-  <p class="gs-fine ig-disclosure">Links on this page are affiliate links: we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Images are illustrations; real photos are on the store page.</p>
+  <p class="gs-fine ig-disclosure">Links on this page are affiliate links: we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Product photos and today’s price are on the store page.</p>
   <p><a class="gs-link-more" href="/">Browse everything on Going Social Deals {L.I['arrow']}</a></p>
 </div>"""
     return L.page(title="Devotional finds from @formless.realm_ | Going Social Deals",

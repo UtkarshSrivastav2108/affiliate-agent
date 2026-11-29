@@ -602,3 +602,10 @@ footer.gs-footer .gs-footer__legal p { max-width: 90ch; margin: 0; }
 .cpn-section { margin: var(--sp-6) 0; } .cpn-section h2 { font-size: var(--fs-lg); margin: 0 0 var(--sp-3); }
 .cpn-section ol, .cpn-section ul { padding-left: 1.2em; color: var(--c-muted); } .cpn-section details { margin: var(--sp-2) 0; }
 .cpn-links { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-4); }
+
+/* footer social icons */
+.gs-footer .gs-social { list-style: none; display: flex; flex-direction: row; flex-wrap: wrap; gap: 10px; padding: 0; margin: 12px 0 0; }
+.gs-footer .gs-social li { margin: 0; padding: 0; display: block; }
+.gs-social a { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid var(--c-border); color: var(--c-text); background: var(--c-surface); }
+.gs-social a:hover, .gs-social a:focus-visible { color: var(--c-accent); border-color: var(--c-accent); }
