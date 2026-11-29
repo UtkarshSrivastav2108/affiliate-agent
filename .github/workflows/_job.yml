@@ -54,6 +54,9 @@ jobs:
             v="${line#*=}"; v="${v%\"}"; v="${v#\"}"
             if [ ${#v} -ge 4 ]; then echo "::add-mask::$v"; fi
           done < .env
+          # The Netlify CLI reads its login from the environment (on the Mac it uses `netlify login`).
+          t=$(grep -E '^NETLIFY_AUTH_TOKEN=' .env | head -1 | cut -d= -f2- | tr -d '"')
+          if [ -n "$t" ]; then echo "NETLIFY_AUTH_TOKEN=$t" >> "$GITHUB_ENV"; else echo "warn: NETLIFY_AUTH_TOKEN empty in DOTENV"; fi
       - name: Python deps
         run: pip install --quiet Pillow
       - name: Fonts

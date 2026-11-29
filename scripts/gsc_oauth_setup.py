@@ -17,6 +17,7 @@ import json
 import secrets
 import sys
 import threading
+import urllib.error
 import urllib.parse
 import urllib.request
 import webbrowser
@@ -96,16 +97,36 @@ def main():
     if not tok.get("refresh_token"):
         print("Google did not return a refresh token; run again.")
         return 1
-    sites = list_sites(tok["access_token"])
+    try:
+        sites = list_sites(tok["access_token"])
+    except urllib.error.HTTPError as e:
+        try:
+            msg = json.loads(e.read().decode()).get("error", {}).get("message", "")
+        except Exception:
+            msg = ""
+        print(f"Google said HTTP {e.code}: {msg[:300] or e.reason}")
+        if e.code == 403 and ("disabled" in msg or "not been used" in msg):
+            print("-> The Search Console API is not enabled in this Google Cloud project yet.\n"
+                  "   Open https://console.cloud.google.com/apis/library/searchconsole.googleapis.com, pick the SAME\n"
+                  "   project as your YouTube client, click Enable, wait 1-2 minutes, then run this again.")
+        elif e.code == 403:
+            print("-> The signed-in account may not have access to the property. Run again and pick the account\n"
+                  "   that owns goingsocial-deals.netlify.app in Search Console.")
+        return 1
     if not sites:
         print("This Google account has no verified Search Console properties. Sign in with the owner account.")
         return 1
     for i, s in enumerate(sites, 1):
         print(f"  {i}. {s['siteUrl']}  ({s.get('permissionLevel')})")
-    site = pick_site(sites, input("Number of the Going Social Deals property: ").strip())
-    if not site or input(f"Use {site}? [y/N] ").strip().lower() != "y":
-        print("Nothing saved.")
-        return 1
+    ours = [s for s in sites if "goingsocial-deals" in s["siteUrl"] and s.get("permissionLevel") in ("siteOwner", "siteFullUser")]
+    if len(ours) == 1:  # exactly one Going Social Deals property the account owns: use it, no questions
+        site = ours[0]["siteUrl"]
+        print(f"Using {site}")
+    else:
+        site = pick_site(sites, input("Number of the Going Social Deals property: ").strip())
+        if not site or input(f"Use {site}? [y/N] ").strip().lower() != "y":
+            print("Nothing saved.")
+            return 1
     set_env("GSC_REFRESH_TOKEN", tok["refresh_token"])
     set_env("GSC_SITE_URL", site)
     print("Saved GSC_REFRESH_TOKEN and GSC_SITE_URL to .env. Run: python3 scripts/seo_gsc_report.py")
