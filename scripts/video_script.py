@@ -152,6 +152,14 @@ FEATURES = [
 ]
 
 
+# Appearance features describe how the exact product LOOKS (material, finish, frame, form). When the video shows a
+# similar item instead of the exact product, saying them would contradict the picture (e.g. "silver plating" over a
+# clay idol), so they are dropped for similar visuals; use/function features (charging, dashboard use) stay.
+APPEARANCE = {"बिना फ्रेम", "फ्रेम के साथ", "कैनवास", "सोने की परत", "चांदी की परत", "पीतल", "स्टील", "एक्रेलिक", "रेज़िन",
+              "लकड़ी", "सिरेमिक", "कांच", "कॉटन", "ऊनी", "जूट", "नारियल रेशा", "दोनों तरफ़ से दिखने वाला", "पंचमुखी रूप",
+              "फोल्ड होने वाला", "हाथ से बना"}
+
+
 def features_hi(p, limit=2):
     t = (p.get("title") or "").lower()
     out = []
@@ -212,6 +220,8 @@ def build(p, platform, lang, similar, profile_confirmed=None, features=True):
     if lang == "hi":
         why = f"यह {f['why_hi']} लिया जाता है।" if f.get("why_hi") else f"आज की कीमत और पूरी जानकारी {f['store_hi']} पर देखें।"
         feats = [x for x in f.get("features_hi") or [] if x.replace(" के लिए", "") not in f.get("why_hi", "")]
+        if similar:
+            feats = [x for x in feats if x not in APPEARANCE]
         if features and feats:
             why += " खासियत: " + " और ".join(feats) + "।"
         lines = [(f"{f['noun_hi']} ढूंढ रहे हैं?", "hook"),

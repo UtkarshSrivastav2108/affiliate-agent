@@ -685,3 +685,30 @@ class TestSmokeRender(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestSimilarVisualFeatures(unittest.TestCase):
+    def test_appearance_features_not_spoken_over_a_similar_item(self):
+        import video_script as vs
+        p = {"asin": "B0C5MT21KB", "title": "Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated",
+             "category": "Car Dashboard Idols", "store": "amazon"}
+        exact = " ".join(l["text"] for l in vs.build(p, "youtube", "hi", False))
+        similar = " ".join(l["text"] for l in vs.build(p, "youtube", "hi", True))
+        self.assertIn("चांदी की परत", exact)            # exact visual: the real product's look may be described
+        self.assertNotIn("चांदी की परत", similar)       # similar visual: never describe a look the screen doesn't show
+        self.assertNotIn("सोने की परत", similar)
+        self.assertIn("मिलता-जुलता", similar)
+        self.assertIsNone(vs.validate_hindi(vs.build(p, "youtube", "hi", True)))
+
+
+
+class TestVoiceLicenceSwitch(unittest.TestCase):
+    def test_hindi_voice_switch(self):
+        import video_render as vr2
+        from unittest import mock as m
+        v = vr2.PIPER_VOICES["hi"]
+        with m.patch.object(vr2.gs, "automation", lambda k, d=None: {"hindi_commercial_ok": False} if k == "video_voice" else d):
+            self.assertFalse(vr2.voice_commercial_ok("hi", v))      # owner says the licence doesn't allow it -> never publish
+            self.assertTrue(vr2.voice_commercial_ok("en", vr2.PIPER_VOICES["en"]))
+        with m.patch.object(vr2.gs, "automation", lambda k, d=None: d):
+            self.assertTrue(vr2.voice_commercial_ok("hi", v))        # default unchanged

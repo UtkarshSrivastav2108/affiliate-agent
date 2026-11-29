@@ -145,8 +145,8 @@ Operations:
 ## Product images, Wishlink and SEO health (29 Nov 2026)
 - **Images** (`images` step, morning run, before build): `amazon_creators.py refresh` (official Amazon image URLs,
   cached ≤ 24 h, never downloaded; NOT_CONFIGURED until the Associates account qualifies for the Creators API and
-  `AMAZON_CREATORS_CLIENT_ID/SECRET` are set), `image_library.py acquire --limit 15` (owner photos from
-  `deals-site/assets/products/owner/<ASIN>.jpg` or `video_assets.py add`; otherwise a CC0/PDM/CC BY "Similar item"
+  `AMAZON_CREATORS_CLIENT_ID/SECRET` are set), `image_library.py acquire --limit 15` (owner photos: `owner-photos/<ASIN>.jpg` → cleaned, GPS removed,
+  website + video copies; `owner-import` / `owner-add` / `owner-status`, docs/owner-actions.md §3; otherwise a CC0/PDM/CC BY "Similar item"
   photo via the Openverse API — strict relevance: the photo title must name the product type; misses are remembered
   14 days), `image_library.py validate`. Resolver order (product_images.py): owner → product feed → Creators API →
   brand with permission → licensed similar item (labelled, credited on the product page + /image-credits.html) →
@@ -155,3 +155,7 @@ Operations:
   links the owner supplies are imported: CSV/JSON in `data/wishlink/inbox/` or `store: "wishlink"` seeds. Exact
   Wishlink links kept; dedupe by ASIN/link; never Wishlink's content-type icons as photos.
 - **SEO health**: `seo_health.py inspect` runs inside the morning `seo_report` step (read-only GSC scope).
+
+## Owner actions & new laptop
+- Steps only the owner can do: docs/owner-actions.md
+- Restore on a new laptop: docs/new-laptop.md

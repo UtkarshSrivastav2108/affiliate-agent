@@ -21,8 +21,20 @@ status() {
   echo "== GitHub secrets"; gh secret list --repo "$REPO" | awk '{print "  " $1}'
 }
 
+# Keys the cloud jobs cannot run without. A new laptop with a partial .env must never overwrite the working cloud
+# secret (it would silently break deploys/posting). Override only on purpose: FORCE_SECRETS=1 scripts/cutover.sh secrets
+REQUIRED_KEYS=(AMAZON_TRACKING_ID TELEGRAM_BOT_TOKEN TELEGRAM_CHANNEL NETLIFY_AUTH_TOKEN NETLIFY_SITE_ID
+               GA4_MEASUREMENT_ID GTM_CONTAINER_ID ADMIN_DASH_PATH ADMIN_DASH_USER ADMIN_DASH_PASSWORD)
+
 secrets() {
   test -s .env || { echo ".env missing"; exit 1; }
+  missing=()
+  for k in "${REQUIRED_KEYS[@]}"; do grep -qE "^${k}=.+" .env || missing+=("$k"); done
+  if [ ${#missing[@]} -gt 0 ] && [ "${FORCE_SECRETS:-0}" != "1" ]; then
+    echo "NOT uploaded: .env is missing ${missing[*]}"
+    echo "(the cloud keeps its current DOTENV secret; restore the full .env first, or FORCE_SECRETS=1 if intended)"
+    exit 1
+  fi
   gh secret set DOTENV --repo "$REPO" < .env && echo "DOTENV secret updated from .env"
   if ! gh secret list --repo "$REPO" | grep -q CLAUDE_CODE_OAUTH_TOKEN; then
     echo "note: CLAUDE_CODE_OAUTH_TOKEN not set -> the AI discovery agents (trending, community, Telegram growth,"

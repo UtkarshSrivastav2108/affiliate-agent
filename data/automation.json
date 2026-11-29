@@ -18,5 +18,9 @@
  },
  "youtube_profile_link_confirmed": false,
  "_youtube_profile_link_confirmed_about": "Optional upgrade flag (never blocks publishing). false: YouTube CTA = 'उत्पाद देखने के लिए Telegram पर @goingsocial खोजें' (works today). true: CTA points to the channel profile link; set it after youtube_channel_profile_link is added in YouTube Studio (our upload-only token cannot read or set profile links).",
- "youtube_channel_profile_link": "https://goingsocial-deals.netlify.app/?utm_source=youtube&utm_medium=social&utm_campaign=channel_profile"
+ "youtube_channel_profile_link": "https://goingsocial-deals.netlify.app/?utm_source=youtube&utm_medium=social&utm_campaign=channel_profile",
+ "video_voice": {
+  "_about": "Hindi voice = Piper hi_IN-rohan-medium (IIT Madras IndicTTS data). Owner: read https://www.iitm.ac.in/donlab/indictts/downloads/license.pdf once; if it does NOT allow commercial use, set hindi_commercial_ok to false (Hindi videos then never publish). Not a per-video approval.",
+  "hindi_commercial_ok": true
+ }
 }

@@ -168,9 +168,28 @@ def tracking_health(site=SITE):
             "tags_detail": tags.get("detail", "")}
 
 
+def image_summary():
+    """Image coverage from the last build (data/product-images.json) + owner inbox + Creators API status."""
+    m = gs.load_json(gs.DATA / "product-images.json", {})
+    kinds = {}
+    for e in (m.values() if isinstance(m, dict) else []):
+        if isinstance(e, dict):
+            k = "exact" if e.get("image_status") == "verified_exact" else ("similar" if e.get("kind") == "representative" else "panel")
+            kinds[k] = kinds.get(k, 0) + 1
+    try:
+        import image_library as lib
+        waiting = len(lib.inbox_files())
+    except Exception:  # noqa: BLE001
+        waiting = 0
+    st, _ = gs.integration_status("AMAZON_CREATORS_CLIENT_ID", "AMAZON_CREATORS_CLIENT_SECRET")
+    return {"total": sum(kinds.values()), **{k: kinds.get(k, 0) for k in ("exact", "similar", "panel")},
+            "inbox_waiting": waiting, "creators_api": "connected" if st == gs.CONFIGURED else NC}
+
+
 def gather(site=SITE, today=None, http=gs.http_json, ga4=True):
     return {"site": site_audit(site), "inspection": inspection_summary(), "gsc": gsc_summary(),
-            "ga4": ga4_summary(today, http) if ga4 else {"status": NA}, "tracking": tracking_health(site)}
+            "ga4": ga4_summary(today, http) if ga4 else {"status": NA}, "tracking": tracking_health(site),
+            "images": image_summary()}
 
 
 # ------------------------------------------------------------------ dashboard section
@@ -204,6 +223,11 @@ def section_html(h):
     track = (f"{ok(bool(tr['ga4_id']))} GA4 id {e(tr['ga4_id'] or 'missing')} · {ok(tr['consent_default_denied'])} consent default denied · "
              f"{ok(tr['production_host_only'])} tags only on {e(tr['host'] or 'any host')} · {ok(tr['affiliate_click_event'])} affiliate_click event · "
              f"{ok(tr['amazon_tags_ok'])} Amazon tags ({e(tr['tags_detail'] or 'gate not run')})")
+    im = h.get("images") or {}
+    images_html = (f'{im.get("exact", 0)} exact photos · {im.get("similar", 0)} labelled similar-item photos · '
+                   f'{im.get("panel", 0)} "Photo on store" panels (of {im.get("total", 0)}) · Amazon Creators API: '
+                   f'{e(str(im.get("creators_api", NC)))} · owner-photos inbox: {im.get("inbox_waiting", 0)} waiting'
+                   if im.get("total") else NA)
     groups = ", ".join(f"{e(k)}: {v}" for k, v in sorted(s["noindex_groups"].items()))
     issues = s["canonical_issues"] + s["sitemap_noindex_conflicts"] + s["indexable_not_in_sitemap"]
     return f"""<h2>SEO &amp; analytics health</h2><table>
@@ -218,6 +242,7 @@ def section_html(h):
 {row("Search Console", g)}
 {ga_rows}
 {row("Tracking health", track)}
+{row("Product images", images_html)}
 </table><p class="m">{e(ga_note)}</p>"""
 
 

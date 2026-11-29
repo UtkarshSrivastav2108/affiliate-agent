@@ -74,6 +74,14 @@ PIPER_VOICES = {
            "license": "Piper voice en_US-ljspeech-medium; LJ Speech dataset, public domain", "commercial_ok": True},
 }
 SAY_VOICES = {"hi": "Lekha", "en": "Rishi"}
+
+
+def voice_commercial_ok(lang, v):
+    """Licence switch for the Piper Hindi voice (owner confirms the IITM licence once): data/automation.json
+    video_voice.hindi_commercial_ok (default true). false -> Hindi videos are BLOCKED_AUDIO_FAILURE (never published)."""
+    if lang == "hi":
+        return bool((gs.automation("video_voice", {}) or {}).get("hindi_commercial_ok", v["commercial_ok"]))
+    return v["commercial_ok"]
 HF = "https://huggingface.co/rhasspy/piper-voices/resolve/main/"
 PIPER_LENGTH_SCALE = "0.92"
 
@@ -271,6 +279,13 @@ def openverse_visual(key, f, opener=None, search=openverse_search, max_results=2
     (incl. object form and no-landmark) + download + image validation; every failing candidate is rejected
     and the next is tried, over a bounded list (query + one variant, max_results each). None -> skip product."""
     problems, seen = [], set()
+    # Same rules as the website image library (scripts/image_library.py): photos rejected in the visual audit
+    # (data/image-rejects.json) are never used, the photo title must name the product type itself, and a photo
+    # showing another brand/logo is rejected.
+    import image_library as lib
+    rejected = (gs.load_json(gs.DATA / "image-rejects.json", {}) or {}).get("rejected", {})
+    product_title = next((x.get("title", "") for x in gs.load_json(gs.DATA / "products.json", [])
+                          if str(gs.product_key(x)) == str(key)), "")
     for query in query_variants(f):
         try:
             results = search(query, opener)[:max_results]
@@ -282,6 +297,9 @@ def openverse_visual(key, f, opener=None, search=openverse_search, max_results=2
             if rid in seen:
                 continue
             seen.add(rid)
+            if str(rid) in rejected:
+                problems.append(f"{rid}: rejected in the image audit ({rejected[str(rid)].get('reason', '')})")
+                continue
             ok, lic = license_ok(r)
             if not ok:
                 problems.append(f"{rid}: license {lic or '?'} not allowed")
@@ -296,6 +314,13 @@ def openverse_visual(key, f, opener=None, search=openverse_search, max_results=2
             confident, why = relevance(r, f)
             if not confident:
                 problems.append(f"{rid}: not relevant ({why})")
+                continue
+            if not lib.strict_title_match(r, f):
+                problems.append(f"{rid}: title does not name the product type ({f.get('query')})")
+                continue
+            brand = lib.other_brand(r.get("title"), product_title)
+            if brand:
+                problems.append(f"{rid}: shows another brand/logo ({brand})")
                 continue
             ext = ".png" if (r.get("filetype") or "").lower() == "png" else ".jpg"
             dest = CACHE / "openverse" / f"{rid}{ext}"
@@ -414,7 +439,7 @@ def voice_engine(lang):
         if exe and model:
             v = PIPER_VOICES[lang]
             return {"engine": "piper", "bin": exe, "model": model, "name": v["name"], "license": v["license"],
-                    "commercial_ok": v["commercial_ok"]}
+                    "commercial_ok": voice_commercial_ok(lang, v)}
     except Exception:  # noqa: BLE001
         pass
     if shutil.which("say"):

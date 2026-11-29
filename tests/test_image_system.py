@@ -42,6 +42,7 @@ class Base(unittest.TestCase):
         self.site.mkdir()
         self.p = [mock.patch.object(lib, "DB", self.tmp / "image-library.json"),
                   mock.patch.object(lib, "OWNER_DIR", self.site / "assets" / "products" / "owner"),
+                  mock.patch.object(lib, "INBOX", self.tmp / "owner-photos"),
                   mock.patch.object(gs, "DATA", self.tmp),
                   mock.patch.object(ac, "CACHE", self.tmp / "amazon-image-cache.json")]
         for x in self.p:
@@ -111,16 +112,14 @@ class TestLibrary(Base):
         self.assertIsNone(lib.entry_for("B0TESTKET1", self.site))
 
     def test_owner_photo_wins_and_is_exact(self):
-        src = self.tmp / "mine.jpg"
-        from PIL import Image
-        Image.new("RGB", (900, 900), (10, 10, 10)).save(src)
         lib.OWNER_DIR.mkdir(parents=True)
-        shutil.copy(src, lib.OWNER_DIR / "B0TESTKET1.jpg")
+        phone_photo(lib.OWNER_DIR / "B0TESTKET1.jpg")   # legacy drop straight into the site folder still works
         s = lib.acquire([KETTLE], search=lambda q, o=None: self.fail("no search when the owner has a photo"),
                         site=self.site, sleep=lambda s: None)
         self.assertEqual(s["owner"], 1)
         e = lib.entry_for("B0TESTKET1", self.site)
         self.assertEqual((e["source"], e["exact"]), ("owner", True))
+        self.assertFalse((lib.OWNER_DIR / "B0TESTKET1.jpg").exists())   # uncleaned original moved out of the site
 
     def test_tampered_file_is_not_served(self):
         db = {}
@@ -187,6 +186,115 @@ class TestResolverAndHtml(Base):
         for _ in range(2):
             pi.inject_static(self.site, products=[KETTLE])
         self.assertEqual(page.read_text().count('class="media'), 1)
+
+
+def phone_photo(path, w=1200, h=900, gps=True):
+    """A 'phone' photo: landscape pixels with EXIF orientation 6 (display rotated) and a GPS block."""
+    from PIL import Image
+    im = Image.new("RGB", (w, h))
+    im.putdata([((x * 3) % 256, (y * 2) % 256, 90) for y in range(h) for x in range(w)])
+    exif = im.getexif()
+    exif[0x0112] = 6                      # orientation: rotate 90 CW for display
+    exif[0x010E] = "my home address"      # ImageDescription
+    if gps:
+        exif[0x8825] = {1: "N", 2: (28.0, 36.0, 50.0), 3: "E", 4: (77.0, 12.0, 30.0)}
+    im.save(path, "JPEG", exif=exif)
+
+
+class TestOwnerPhotos(Base):
+    def setUp(self):
+        super().setUp()
+        self.inbox = self.tmp / "owner-photos"
+        self.inbox.mkdir()
+        self.media = self.tmp / "media-owner"
+
+    def run_import(self, products=(KETTLE,)):
+        return lib.import_owner_photos(list(products), inbox=self.inbox, site=self.site, media_dir=self.media)
+
+    def test_photo_is_cleaned_rotated_and_becomes_the_exact_image(self):
+        db = {}
+        lib.acquire_one(KETTLE, db, self.site, search=lambda q, o=None: [ov("3", "Electric Kettle")], download=fake_download())
+        lib.save(db)
+        rep_file = self.site / db["B0TESTKET1"]["path"].lstrip("/")
+        phone_photo(self.inbox / "b0testket1.JPG")                       # any case works
+        out = self.run_import()
+        self.assertEqual(out["imported"], ["B0TESTKET1"])
+        e = lib.entry_for("B0TESTKET1", self.site)
+        self.assertEqual((e["source"], e["exact"], e["metadata_stripped"]), ("owner", True, True))
+        from PIL import Image
+        with Image.open(self.site / e["path"].lstrip("/")) as im:
+            self.assertEqual(len(im.getexif()), 0)                       # no EXIF at all (GPS, description gone)
+            self.assertLess(im.size[0], im.size[1])                      # turned upright (portrait after orientation 6)
+            self.assertLessEqual(max(im.size), lib.MAX_SIDE)
+        vids = list((self.media / "B0TESTKET1").glob("photo-*.jpg"))
+        self.assertEqual(len(vids), 1)
+        with Image.open(vids[0]) as im:
+            self.assertEqual(len(im.getexif()), 0)
+            self.assertEqual(max(im.size), 1200)                        # video copy keeps more pixels (<= 1600)
+        self.assertFalse(rep_file.exists())                             # similar-item photo replaced
+        self.assertTrue((self.inbox / "processed" / "b0testket1.JPG").exists())
+        entry, _ = pi.resolve(KETTLE, site=self.site, write=True)
+        self.assertEqual((entry["kind"], entry["image_status"], entry["image_source"]), ("photo", "verified_exact", "owner"))
+        self.assertTrue(pi.has_exact_photo(KETTLE, self.site))
+
+    def test_bad_files_are_reported_not_imported(self):
+        phone_photo(self.inbox / "kettle.jpg")                           # not an ASIN name
+        phone_photo(self.inbox / "B0UNKNOWN1.jpg")                       # not a product on the site
+        phone_photo(self.inbox / "B0TESTKET1.jpg", 300, 200, gps=False)  # too small
+        out = self.run_import()
+        reasons = dict(out["skipped"])
+        self.assertIn("not an ASIN", reasons["kettle.jpg"])
+        self.assertIn("not a product", reasons["B0UNKNOWN1.jpg"])
+        self.assertIn("too small", reasons["B0TESTKET1.jpg"])
+        self.assertEqual(out["imported"], [])
+        self.assertIsNone(lib.entry_for("B0TESTKET1", self.site))
+        self.assertTrue((self.inbox / "kettle.jpg").exists())             # rejected files stay for the owner to fix
+
+    def test_blank_photo_rejected_and_reimport_is_idempotent(self):
+        from PIL import Image
+        Image.new("RGB", (900, 900), (240, 240, 240)).save(self.inbox / "B0TESTKET1.jpg")
+        self.assertIn("blank", dict(self.run_import()["skipped"])["B0TESTKET1.jpg"])
+        (self.inbox / "B0TESTKET1.jpg").unlink()
+        phone_photo(self.inbox / "B0TESTKET1.jpg")
+        self.assertEqual(self.run_import()["imported"], ["B0TESTKET1"])
+        first = lib.entry_for("B0TESTKET1", self.site)["sha256"]
+        shutil.copy(self.inbox / "processed" / "B0TESTKET1.jpg", self.inbox / "B0TESTKET1.jpg")
+        self.run_import()
+        self.assertEqual(lib.entry_for("B0TESTKET1", self.site)["sha256"], first)
+        self.assertEqual(len(list((self.site / "assets" / "products" / "owner").glob("B0TESTKET1-*.jpg"))), 1)
+
+
+class TestVideoAssetsAdd(TestOwnerPhotos):
+    def test_photo_and_clip_are_stored_without_metadata(self):
+        import subprocess
+        import video_assets as va
+        import video_render as vr
+        (self.tmp / "products.json").write_text(json.dumps([KETTLE]))
+        phone_photo(self.tmp / "shot.jpg")
+        code, lines = va.add("B0TESTKET1", [str(self.tmp / "shot.jpg")], owner_dir=self.media, site=self.site)
+        self.assertEqual(code, 0, lines)
+        from PIL import Image
+        vid = next((self.media / "B0TESTKET1").glob("photo-*.jpg"))
+        with Image.open(vid) as im:
+            self.assertEqual(len(im.getexif()), 0)
+        self.assertEqual(lib.entry_for("B0TESTKET1", self.site)["source"], "owner")   # website gets it too
+        ff = vr.tool("ffmpeg")
+        if not ff:
+            self.skipTest("ffmpeg not installed")
+        clip = self.tmp / "clip.mp4"
+        subprocess.run([ff, "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc=size=640x480:rate=10", "-t", "1.5",
+                        "-metadata", "location=+28.6139+077.2090/", "-pix_fmt", "yuv420p", str(clip)], check=True)
+        code, lines = va.add("B0TESTKET1", [str(clip)], owner_dir=self.media, site=self.site)
+        self.assertEqual(code, 0, lines)
+        probe = subprocess.run([ff.replace("ffmpeg", "ffprobe"), "-v", "error", "-show_entries", "format_tags",
+                                "-of", "json", str(self.media / "B0TESTKET1" / "clip.mp4")], capture_output=True, text=True)
+        self.assertNotIn("28.6139", probe.stdout)                 # GPS location gone
+
+    def test_unknown_product_rejected(self):
+        import video_assets as va
+        (self.tmp / "products.json").write_text(json.dumps([KETTLE]))
+        code, lines = va.add("B0NOTHERE1", ["x.jpg"], owner_dir=self.media, site=self.site)
+        self.assertEqual(code, 1)
 
 
 if __name__ == "__main__":

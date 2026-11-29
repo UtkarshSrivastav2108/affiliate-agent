@@ -582,13 +582,18 @@ def cat_page_of(p):
 
 
 def credit_html(img):
-    """CC attribution under a representative photo (TASL: title, author, source, licence), with the 'not exact' note."""
+    """CC attribution under a representative photo (TASL: title, author, source, licence) + the 'not exact' note."""
     if (img or {}).get("kind") != "representative":
         return ""
-    url = img.get("credit_url") or ""
-    src = f' <a href="{e(url)}" rel="nofollow noopener" target="_blank">Source</a>' if url.startswith("https://") else ""
-    return (f'<p class="pd__credit">Similar item shown, not the exact product. {e(img.get("attribution", ""))}{src} · '
-            f'<a href="/image-credits.html">Image credits</a></p>')
+    return f'<p class="pd__credit">Similar item shown, not the exact product. {credit_line(img)} · <a href="/image-credits.html">Image credits</a></p>'
+
+
+def credit_line(img):
+    import product_images as pi
+    title, creator, lic, lic_url, src = pi.credit_parts(img)
+    lic_html = f'<a href="{e(lic_url)}" rel="license nofollow noopener" target="_blank">{e(lic)}</a>' if lic_url.startswith("https://") else e(lic)
+    src_html = f' (<a href="{e(src)}" rel="nofollow noopener" target="_blank">source</a>)' if src.startswith("https://") else ""
+    return f'Photo: “{e(title)}”{(" by " + e(creator)) if creator else ""}, {lic_html}, via Openverse{src_html}; resized.'
 
 
 def image_credits_page(products, nav):
@@ -597,9 +602,7 @@ def image_credits_page(products, nav):
     for p in products:
         img = image_for(p)
         if (img or {}).get("kind") == "representative":
-            url = img.get("credit_url") or ""
-            rows.append(f'<li><a href="{ppath(pkey(p))}">{e(p["title"][:80])}</a>: {e(img.get("attribution", ""))}'
-                        + (f' <a href="{e(url)}" rel="nofollow noopener">Source</a>' if url.startswith("https://") else "") + "</li>")
+            rows.append(f'<li><a href="{ppath(pkey(p))}">{e(p["title"][:80])}</a>: {credit_line(img)}</li>')
     inner = ("<p>Some product cards show a <strong>similar item</strong> photo when we don't have a photo of the exact "
              "product. These photos are openly licensed (CC0, Public Domain or CC BY) and found through Openverse; they are "
              "resized, and always labelled “Similar item”. The exact product photos are on the store page.</p>"

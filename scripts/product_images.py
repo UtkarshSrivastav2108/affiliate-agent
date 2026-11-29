@@ -2,8 +2,8 @@
 """Product image resolver: one image for every product card on every page.
 
 Order of sources (first valid one wins), recorded per ASIN in data/product-images.json:
-  0. owner   - the owner's own photo of the exact product, stored locally (scripts/image_library.py: drop
-               deals-site/assets/products/owner/<ASIN>.jpg or use video_assets.py add) -> exact
+  0. owner   - the owner's own photo of the exact product, cleaned + stored locally (scripts/image_library.py:
+               owner-photos/<ASIN>.jpg -> `owner-import`, or video_assets.py add) -> exact
   1b. creators-api cache - Amazon image URL from the official API, max 24 h old (scripts/amazon_creators.py), served
                from Amazon's URL, never stored as a file -> exact
   4. representative - a licensed (CC0/PDM/CC BY) similar-item photo found automatically via Openverse and stored
@@ -306,8 +306,9 @@ def source_representative(p, site=SITE):
     e = lib.entry_for(key(p), site)
     if e and e.get("source") == "openverse":
         return {"image_url": e["path"], "image_source": "openverse", "kind": "representative", "store_local": True,
-                "license": e.get("license"), "attribution": e.get("attribution", ""), "credit_url": e.get("foreign_landing_url"),
-                "creator": e.get("creator"), "sha256": e.get("sha256")}
+                "license": e.get("license"), "license_version": e.get("license_version"), "license_url": e.get("license_url"),
+                "attribution": e.get("attribution", ""), "credit_url": e.get("foreign_landing_url"),
+                "photo_title": e.get("title"), "creator": e.get("creator"), "sha256": e.get("sha256")}
     return None
 
 
@@ -466,6 +467,18 @@ def write_report(mapping, missing):
 ONERROR = ("var f=(this.dataset.fb||'').split('|').filter(Boolean);"
            "if(f.length){this.dataset.fb=f.slice(1).join('|');this.src=f[0];}"
            "else{this.onerror=null;var m=this.parentNode;m.classList.add('noimg');m.setAttribute('data-note','Product photos on the store page');this.remove();}")
+
+
+LICENSE_NAMES = {"cc0": "CC0", "pdm": "Public Domain Mark", "by": "CC BY"}
+
+
+def credit_parts(entry):
+    """(title, creator, licence label, licence url, source url) for a representative photo (TASL attribution)."""
+    lic = LICENSE_NAMES.get(entry.get("license") or "", (entry.get("license") or "").upper())
+    if entry.get("license") == "by" and entry.get("license_version"):
+        lic += f" {entry['license_version']}"
+    return ((entry.get("photo_title") or "Untitled").strip()[:90], (entry.get("creator") or "").strip()[:60], lic,
+            entry.get("license_url") or "", entry.get("credit_url") or "")
 
 
 def store_note(store_label="the store"):

@@ -30,3 +30,8 @@ data/secure/*.tmp
 data/media/previews/
 data/media/instagram/
 deals-site/media/reels/
+
+# owner photo inbox: originals (may contain GPS/EXIF) never committed; only the cleaned copies made by
+# `python3 scripts/image_library.py owner-import` (deals-site/assets/products/owner/, data/media/owner/) are.
+owner-photos/*
+!owner-photos/README.md
