@@ -629,7 +629,7 @@ class TestWorkflows(unittest.TestCase):
         self.assertNotIn("auto_video_shorts.py --mode branded", wf)
         auto = json.loads((ROOT / "data" / "automation.json").read_text())
         self.assertTrue(auto["shorts_paused"])
-        self.assertTrue(auto["video_pipeline"]["enabled"])
+        self.assertIsInstance(auto["video_pipeline"]["enabled"], bool)  # owner's on/off switch (off since 29 Nov)
         self.assertEqual(auto["video_pipeline"]["daily_cap"], 1)
         self.assertEqual(auto["video_language"]["hindi_share"], 0.90)
         self.assertEqual(auto["video_language"]["english_max_per_week"], 2)
