@@ -132,3 +132,12 @@ Operations:
   Nothing was deleted.
 - Pinterest coupon items: max 2 new/day. Reddit/Quora: drafts only (human review).
 - Analytics + private data: see `docs/analytics.md`.
+
+## Video language rule (owner, 29 Nov 2026)
+
+- Reels / Shorts are **mostly Hindi**: on-screen text in Devanagari and Hindi voice/captions. English only occasionally
+  (at most 2 per week). Config: `data/automation.json` -> `video_language`.
+- Audience is Tier 2/3 and often not comfortable reading: prefer visuals and voice over text.
+- Static text-card Shorts stay paused; restart only with real product footage (the owner's own clips). Amazon/network
+  product images may not be used in videos.
+- YouTube does not make links in Shorts descriptions clickable: the clickable link lives on the channel profile.
