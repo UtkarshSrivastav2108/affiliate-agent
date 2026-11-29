@@ -100,8 +100,12 @@
   "46257336962": {
    "name": "Morning run",
    "minutes": 5
+  },
+  "46259415763": {
+   "name": "Coupon refresh",
+   "minutes": 2
   }
  },
- "used": 103,
- "checked_at": "2026-11-29T17:23"
+ "used": 105,
+ "checked_at": "2026-11-29T17:28"
 }

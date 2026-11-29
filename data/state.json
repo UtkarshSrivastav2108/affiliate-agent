@@ -9,8 +9,8 @@
  "last_run": "2026-11-29",
  "last_results": {
   "coupons": "3 live coupon(s); expired today 0; admitad: 209 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
-  "build": "ERROR: pre-deploy gate failed; deploy blocked:\ntDiscoveryOutcomes.test_preflight_detects_login_problem); ERROR: test_upload_error_recorded_without_secrets (test_youtube_publish.TestMainFlow.test_upload_error_recorded_without_secrets); ERROR: test_validation_or_channel_failure_means_no_upload (test_youtube_",
-  "deploy": "skipped (checks not OK)",
+  "build": "build + checks + pre-deploy gate OK",
+  "deploy": "deployed",
   "report": "reports/daily/2026-11-29.md"
  },
  "feed": {
@@ -30,6 +30,6 @@
    "problems": []
   }
  },
- "last_deploy_hash": "3c26dbd2adeeb50bd06916c49e4cccea7f5f04f58806447c0a14e318d95ac5e3",
+ "last_deploy_hash": "d160b7787b684f8e1c725c37210ea159c6d207af5621012199b686bf1459a901",
  "last_deploy": "2026-11-29"
 }

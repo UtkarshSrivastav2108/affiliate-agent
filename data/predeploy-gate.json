@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-11-29T17:24",
- "deploy_allowed": false,
+ "checked_at": "2026-11-29T17:29",
+ "deploy_allowed": true,
  "checks": {
   "tests": {
-   "pass": false,
-   "detail": "FAILED (failures=2, errors=3, skipped=2); ERROR: test_preflight_detects_login_problem (test_trending.TestDiscoveryOutcomes.test_preflight_detects_login_problem); ERROR: test_upload_error_recorded_without_secrets (test_youtube_publish.TestMainFlow.test_upload_error_recorded_without_secrets); ERROR: test_validation_or_channel_failure_means_no_upload (test_youtube_publish.TestMainFlow.test_validation_or_channel_failure_means_no_upload); FAIL: test_locked_private_blocks_further_uploads (test_youtube_publish.TestMainFlow.test_locked_private_blocks_further_uploads); FAIL: test_publish_then_no_duplicate (test_youtube_publish.TestMainFlow.test_publish_then_no_duplicate)"
+   "pass": true,
+   "detail": "Ran 405 tests in 28.533s OK (skipped=2)"
   },
   "site": {
    "pass": true,
