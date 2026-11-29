@@ -4,9 +4,7 @@
   "image_url": "/img/p/B07PNJGH6Q.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B07PNJGH6Q.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -19,9 +17,7 @@
   "image_url": "/img/p/B0CHN76Y2H.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CHN76Y2H.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -34,9 +30,7 @@
   "image_url": "/img/p/B0CHWFS59C.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CHWFS59C.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -49,9 +43,7 @@
   "image_url": "/img/p/B0CHWD6M18.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CHWD6M18.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -64,9 +56,7 @@
   "image_url": "/img/p/B0D9KB25P5.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0D9KB25P5.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -79,9 +69,7 @@
   "image_url": "/img/p/B0CFDWCYLQ.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CFDWCYLQ.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -94,9 +82,7 @@
   "image_url": "/img/p/B0F2SJKH5J.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0F2SJKH5J.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -109,9 +95,7 @@
   "image_url": "/img/p/B09MMFCCX2.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B09MMFCCX2.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -124,9 +108,7 @@
   "image_url": "/img/p/B0CQRQK8L8.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CQRQK8L8.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -139,9 +121,7 @@
   "image_url": "/img/p/B0BVR7PGQ7.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0BVR7PGQ7.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -154,9 +134,7 @@
   "image_url": "/img/p/B0CTQ9CZ1N.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CTQ9CZ1N.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -169,9 +147,7 @@
   "image_url": "/img/p/B0CVRXDBFN.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CVRXDBFN.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -184,9 +160,7 @@
   "image_url": "/img/p/B087FXHB6J.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B087FXHB6J.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -199,9 +173,7 @@
   "image_url": "/img/p/B0FMRKSLJY.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0FMRKSLJY.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -211,42 +183,56 @@
  },
  "B07WMS7TWB": {
   "asin": "B07WMS7TWB",
-  "image_url": "/img/p/B07WMS7TWB.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B07WMS7TWB.png"
-  ],
+  "image_url": "/assets/products/openverse/B07WMS7TWB-b5c77ff3.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Reflection of a Toaster on an Electric Kettle\" by zeevveez, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/29001414@N00/7853607814 (resized)",
+  "credit_url": "https://www.flickr.com/photos/29001414@N00/7853607814",
+  "photo_title": "Reflection of a Toaster on an Electric Kettle",
+  "creator": "zeevveez",
+  "sha256": "b5c77ff3aa92357d168d4bcf9da1e34f56757e38110fd81a58b6d051e5f24f5e",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Pigeon Amaze Plus Electric Kettle 1.5 L, 1300W, Stainless Steel",
-  "verified_at": "2026-11-29T03:02"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0G1BS4QF4": {
   "asin": "B0G1BS4QF4",
-  "image_url": "/img/p/B0G1BS4QF4.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0G1BS4QF4.png"
-  ],
+  "image_url": "/assets/products/openverse/B0G1BS4QF4-b5c77ff3.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Reflection of a Toaster on an Electric Kettle\" by zeevveez, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/29001414@N00/7853607814 (resized)",
+  "credit_url": "https://www.flickr.com/photos/29001414@N00/7853607814",
+  "photo_title": "Reflection of a Toaster on an Electric Kettle",
+  "creator": "zeevveez",
+  "sha256": "b5c77ff3aa92357d168d4bcf9da1e34f56757e38110fd81a58b6d051e5f24f5e",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Pigeon Tesla Electric Kettle 1.5 L, 1300W (Matt Blue)",
-  "verified_at": "2026-11-29T03:02"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0FDKKLYWV": {
   "asin": "B0FDKKLYWV",
   "image_url": "/img/p/B0FDKKLYWV.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0FDKKLYWV.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -259,9 +245,7 @@
   "image_url": "/img/p/B0756K5DYZ.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0756K5DYZ.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -274,9 +258,7 @@
   "image_url": "/img/p/B07D2N8FDG.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B07D2N8FDG.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -286,42 +268,56 @@
  },
  "B01HWCNXXO": {
   "asin": "B01HWCNXXO",
-  "image_url": "/img/p/B01HWCNXXO.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B01HWCNXXO.png"
-  ],
+  "image_url": "/assets/products/openverse/B01HWCNXXO-814ccee9.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"LED Light Bulb Upgrade\" by MSVG, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/13907834@N00/6671091413 (resized)",
+  "credit_url": "https://www.flickr.com/photos/13907834@N00/6671091413",
+  "photo_title": "LED Light Bulb Upgrade",
+  "creator": "MSVG",
+  "sha256": "814ccee9bf0693793d52606ac62e8279faaa3a0f33ec78c3275991db8bc0826b",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Wipro 9W B22 LED Cool Day Light Bulb, Pack of 3",
-  "verified_at": "2026-11-29T03:02"
+  "verified_at": "2026-11-29T19:09"
  },
  "B095SWYF6M": {
   "asin": "B095SWYF6M",
-  "image_url": "/img/p/B095SWYF6M.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B095SWYF6M.png"
-  ],
+  "image_url": "/assets/products/openverse/B095SWYF6M-409c78e3.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Elektrostandard LED light bulb\" by Anton Fomkin, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/32598846@N07/5374917423 (resized)",
+  "credit_url": "https://www.flickr.com/photos/32598846@N07/5374917423",
+  "photo_title": "Elektrostandard LED light bulb",
+  "creator": "Anton Fomkin",
+  "sha256": "409c78e31f8f2da130152d129a8c305e61cdfeb9da612c84bff308904c34e752",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Wipro 9W WiFi Smart LED Bulb (Alexa & Google Assistant)",
-  "verified_at": "2026-11-29T03:02"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0BPCQBCNP": {
   "asin": "B0BPCQBCNP",
   "image_url": "/img/p/B0BPCQBCNP.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0BPCQBCNP.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -334,9 +330,7 @@
   "image_url": "/img/p/B0FTZB3N91.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0FTZB3N91.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -349,9 +343,7 @@
   "image_url": "/img/p/B01LWYDEQ7.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B01LWYDEQ7.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -364,9 +356,7 @@
   "image_url": "/img/p/B083KGR7BC.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B083KGR7BC.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -379,9 +369,7 @@
   "image_url": "/img/p/B0834Q1VK4.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0834Q1VK4.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -394,9 +382,7 @@
   "image_url": "/img/p/B07D17R2PP.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B07D17R2PP.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -409,9 +395,7 @@
   "image_url": "/img/p/B09GVYMJJ2.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B09GVYMJJ2.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -424,9 +408,7 @@
   "image_url": "/img/p/B0123G8CZ8.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0123G8CZ8.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -439,9 +421,7 @@
   "image_url": "/img/p/B0B93PRF8G.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0B93PRF8G.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -454,9 +434,7 @@
   "image_url": "/img/p/B08BXGNK36.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B08BXGNK36.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -469,9 +447,7 @@
   "image_url": "/img/p/B07LF3PQYF.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B07LF3PQYF.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -484,9 +460,7 @@
   "image_url": "/img/p/B09LVJ8C8T.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B09LVJ8C8T.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -499,9 +473,7 @@
   "image_url": "/img/p/B078YVH3VF.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B078YVH3VF.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -511,42 +483,56 @@
  },
  "B0F195HLY2": {
   "asin": "B0F195HLY2",
-  "image_url": "/img/p/B0F195HLY2.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0F195HLY2.png"
-  ],
+  "image_url": "/assets/products/openverse/B0F195HLY2-d73bde23.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Wall Clock\" by polapix, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/93918130@N00/7090278461 (resized)",
+  "credit_url": "https://www.flickr.com/photos/93918130@N00/7090278461",
+  "photo_title": "Wall Clock",
+  "creator": "polapix",
+  "sha256": "d73bde2375127f65b8e45c78d63a44ddd1bacf21528d2872abcd9748624ddd4d",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "URBAN INSPIRATIONS Antique Decorative Metal Wall Clock",
-  "verified_at": "2026-11-29T03:02"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0FXH6VM1W": {
   "asin": "B0FXH6VM1W",
-  "image_url": "/img/p/B0FXH6VM1W.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0FXH6VM1W.png"
-  ],
+  "image_url": "/assets/products/openverse/B0FXH6VM1W-3615b76f.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Wall Clock\" by polapix, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/93918130@N00/6944212612 (resized)",
+  "credit_url": "https://www.flickr.com/photos/93918130@N00/6944212612",
+  "photo_title": "Wall Clock",
+  "creator": "polapix",
+  "sha256": "3615b76ff9093ef2d422ea0681f59986be886a2321866ae2459989fc689a5142",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Sehaz Artworks Wall Clock for Hall / Living Room",
-  "verified_at": "2026-11-29T03:02"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0DB2R2HXX": {
   "asin": "B0DB2R2HXX",
   "image_url": "/img/p/B0DB2R2HXX.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0DB2R2HXX.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -559,9 +545,7 @@
   "image_url": "/img/p/B09RXY328G.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B09RXY328G.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -574,9 +558,7 @@
   "image_url": "/img/p/B08NYJKG4D.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B08NYJKG4D.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -589,9 +571,7 @@
   "image_url": "/img/p/B0FN6BPW8J.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0FN6BPW8J.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -604,9 +584,7 @@
   "image_url": "/img/p/B0DPVCGGXJ.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0DPVCGGXJ.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -616,57 +594,79 @@
  },
  "B0CJTKBMK7": {
   "asin": "B0CJTKBMK7",
-  "image_url": "/img/p/B0CJTKBMK7.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CJTKBMK7.png"
-  ],
+  "image_url": "/assets/products/openverse/B0CJTKBMK7-b5c77ff3.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Reflection of a Toaster on an Electric Kettle\" by zeevveez, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/29001414@N00/7853607814 (resized)",
+  "credit_url": "https://www.flickr.com/photos/29001414@N00/7853607814",
+  "photo_title": "Reflection of a Toaster on an Electric Kettle",
+  "creator": "zeevveez",
+  "sha256": "b5c77ff3aa92357d168d4bcf9da1e34f56757e38110fd81a58b6d051e5f24f5e",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "amazon basics Electric Multipurpose Kettle Stainless Steel Auto Shut-off",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0DH2BX11X": {
   "asin": "B0DH2BX11X",
-  "image_url": "/img/p/B0DH2BX11X.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0DH2BX11X.png"
-  ],
+  "image_url": "/assets/products/openverse/B0DH2BX11X-bc6a0e9b.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"KULLU BLACK WOOLEN SHAWL\" by RubyGoes, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/61997808@N00/4195777251 (resized)",
+  "credit_url": "https://www.flickr.com/photos/61997808@N00/4195777251",
+  "photo_title": "KULLU BLACK WOOLEN SHAWL",
+  "creator": "RubyGoes",
+  "sha256": "bc6a0e9bf8ce9dec63e7a89715fe9a5a7e9491fe44806d5550ed55ede32d47bf",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Fully Plain Pashmina Stole Shawl Scarf for Women and Girls Grey",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0CLHWY2WN": {
   "asin": "B0CLHWY2WN",
-  "image_url": "/img/p/B0CLHWY2WN.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CLHWY2WN.png"
-  ],
+  "image_url": "/assets/products/openverse/B0CLHWY2WN-ffbe9e97.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"KULLU SHAWL\" by RubyGoes, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/61997808@N00/5306483758 (resized)",
+  "credit_url": "https://www.flickr.com/photos/61997808@N00/5306483758",
+  "photo_title": "KULLU SHAWL",
+  "creator": "RubyGoes",
+  "sha256": "ffbe9e9782f1538f20d76919964f26a210ff9d5896cccd21798c25c861ae33f1",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Fabture Woolen Shawl for Women Winter Wear Warm Shawls Green",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0DDY6MJGR": {
   "asin": "B0DDY6MJGR",
   "image_url": "/img/p/B0DDY6MJGR.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0DDY6MJGR.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -679,9 +679,7 @@
   "image_url": "/img/p/B0C5MT21KB.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0C5MT21KB.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -694,9 +692,7 @@
   "image_url": "/img/p/B0FWKK76M1.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0FWKK76M1.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -709,9 +705,7 @@
   "image_url": "/img/p/B0BFCZTYJH.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0BFCZTYJH.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -724,9 +718,7 @@
   "image_url": "/img/p/B0CWLPD8VP.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CWLPD8VP.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -736,27 +728,33 @@
  },
  "B0BGM5VH4S": {
   "asin": "B0BGM5VH4S",
-  "image_url": "/img/p/B0BGM5VH4S.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0BGM5VH4S.png"
-  ],
+  "image_url": "/assets/products/openverse/B0BGM5VH4S-8ebef0ca.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"incense stick\" by zackzen, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/95151275@N00/2643970889 (resized)",
+  "credit_url": "https://www.flickr.com/photos/95151275@N00/2643970889",
+  "photo_title": "incense stick",
+  "creator": "zackzen",
+  "sha256": "8ebef0ca339bc758f250673a189884003d39808c9005ed8f4e4ea48e7d4b3266",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chandan",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0CP9VC4TY": {
   "asin": "B0CP9VC4TY",
   "image_url": "/img/p/B0CP9VC4TY.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CP9VC4TY.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -766,42 +764,56 @@
  },
  "B0HDXVTY9V": {
   "asin": "B0HDXVTY9V",
-  "image_url": "/img/p/B0HDXVTY9V.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0HDXVTY9V.png"
-  ],
+  "image_url": "/assets/products/openverse/B0HDXVTY9V-8a28b0fe.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Image: \"GX-01K Black Aroma diffuser\" by Sulen Lee, CC0 (https://creativecommons.org/publicdomain/zero/1.0/), via Openverse: https://www.flickr.com/photos/133369866@N05/18224734465 (resized)",
+  "credit_url": "https://www.flickr.com/photos/133369866@N05/18224734465",
+  "photo_title": "GX-01K Black Aroma diffuser",
+  "creator": "Sulen Lee",
+  "sha256": "8a28b0feafc378b30238a4ed2025571b02bc3b72cf1c18f71c0e98b755fbac20",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Aroma Diffuser Wooden Finish Ultrasonic Essential Oil Humidifier LED Night",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0G52HVDWR": {
   "asin": "B0G52HVDWR",
-  "image_url": "/img/p/B0G52HVDWR.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0G52HVDWR.png"
-  ],
+  "image_url": "/assets/products/openverse/B0G52HVDWR-8d1b3c89.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Image: \"GX-01K Black Aroma diffuser\" by Sulen Lee, CC0 (https://creativecommons.org/publicdomain/zero/1.0/), via Openverse: https://www.flickr.com/photos/133369866@N05/18221027922 (resized)",
+  "credit_url": "https://www.flickr.com/photos/133369866@N05/18221027922",
+  "photo_title": "GX-01K Black Aroma diffuser",
+  "creator": "Sulen Lee",
+  "sha256": "8d1b3c89697699934e84b7a0670f1e0ba8c95f05a5348657092f863cf93dbf4f",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "300ml Essential Oil Diffuser & Humidifier LED Night Light",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0CR1851X8": {
   "asin": "B0CR1851X8",
   "image_url": "/img/p/B0CR1851X8.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CR1851X8.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -811,42 +823,56 @@
  },
  "B0HBR7B2WZ": {
   "asin": "B0HBR7B2WZ",
-  "image_url": "/img/p/B0HBR7B2WZ.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0HBR7B2WZ.png"
-  ],
+  "image_url": "/assets/products/openverse/B0HBR7B2WZ-7acbea39.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Image: \"Makeup Kit\" by Freestocks.org, CC0 (https://creativecommons.org/publicdomain/zero/1.0/), via Openverse: https://stocksnap.io/photo/makeup-kit-49SXMSQI48 (resized)",
+  "credit_url": "https://stocksnap.io/photo/makeup-kit-49SXMSQI48",
+  "photo_title": "Makeup Kit",
+  "creator": "Freestocks.org",
+  "sha256": "7acbea39ca0d801173a17e9526787db0da5ce8e3a78bd064d7c3236076117420",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Just Herbs Festive Makeup Kit Complete Face Eye Lip Diwali Gift",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0HLSSVFM1": {
   "asin": "B0HLSSVFM1",
-  "image_url": "/img/p/B0HLSSVFM1.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0HLSSVFM1.png"
-  ],
+  "image_url": "/assets/products/openverse/B0HLSSVFM1-09607aaa.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Still life of sweets & dry fruits\" by ramnath bhat, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/31341155@N07/8186932887 (resized)",
+  "credit_url": "https://www.flickr.com/photos/31341155@N07/8186932887",
+  "photo_title": "Still life of sweets & dry fruits",
+  "creator": "ramnath bhat",
+  "sha256": "09607aaaff02f09d5e7c7334c09fc30c9976fcd12731d98dbe7996fa6db6f78b",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Nature Prime Celebration Pack Dry Fruits Gift Hamper 4 Jars 400g",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0CPYHZLV5": {
   "asin": "B0CPYHZLV5",
   "image_url": "/img/p/B0CPYHZLV5.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CPYHZLV5.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -859,9 +885,7 @@
   "image_url": "/img/p/B0G1YBM73M.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0G1YBM73M.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -871,27 +895,33 @@
  },
  "B0DF5D9241": {
   "asin": "B0DF5D9241",
-  "image_url": "/img/p/B0DF5D9241.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0DF5D9241.png"
-  ],
+  "image_url": "/assets/products/openverse/B0DF5D9241-7c808703.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Radha Krishna painting\" by Deepanjali, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/54997849@N00/273671842 (resized)",
+  "credit_url": "https://www.flickr.com/photos/54997849@N00/273671842",
+  "photo_title": "Radha Krishna painting",
+  "creator": "Deepanjali",
+  "sha256": "7c80870397dd6ca8768d97224ff7e4b7ca71b5a8b2d1e71b11fc27554e7b71d2",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Nozvera Radha Krishna Painting, Round Golden Frame",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B084FFQK38": {
   "asin": "B084FFQK38",
   "image_url": "/img/p/B084FFQK38.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B084FFQK38.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -904,9 +934,7 @@
   "image_url": "/img/p/B07XJYFM5V.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B07XJYFM5V.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -919,9 +947,7 @@
   "image_url": "/img/p/B09WK9BG2J.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B09WK9BG2J.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -934,9 +960,7 @@
   "image_url": "/img/p/B0D1R4P5JH.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0D1R4P5JH.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -949,9 +973,7 @@
   "image_url": "/img/p/B0B18R54LD.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0B18R54LD.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -961,42 +983,56 @@
  },
  "B0D7MM7SLT": {
   "asin": "B0D7MM7SLT",
-  "image_url": "/img/p/B0D7MM7SLT.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0D7MM7SLT.png"
-  ],
+  "image_url": "/assets/products/openverse/B0D7MM7SLT-f9c95fd5.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Lord Shiva's Trishul\" by Mike Prince, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/70804987@N00/3308013719 (resized)",
+  "credit_url": "https://www.flickr.com/photos/70804987@N00/3308013719",
+  "photo_title": "Lord Shiva's Trishul",
+  "creator": "Mike Prince",
+  "sha256": "f9c95fd57375da6a59ba67018b4e6b84a0450c04ed797506e4b0388fa2937b4d",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "ARUM HANDICRAFT Brass Trishul, Om & Swastik Wall Art",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0HCVPF14L": {
   "asin": "B0HCVPF14L",
-  "image_url": "/img/p/B0HCVPF14L.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0HCVPF14L.png"
-  ],
+  "image_url": "/assets/products/openverse/B0HCVPF14L-bf14303c.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"wall-clock-vintage.jpg\" by r.nial.bradshaw, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/33227787@N05/10200608863 (resized)",
+  "credit_url": "https://www.flickr.com/photos/33227787@N05/10200608863",
+  "photo_title": "wall-clock-vintage.jpg",
+  "creator": "r.nial.bradshaw",
+  "sha256": "bf14303c6871460f93a955e7ae9198af43af521915795be8a3e9c283b0dca5f1",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "MACODECO Luxury Metal Wall Clock for Hall",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0CH4Q3M2D": {
   "asin": "B0CH4Q3M2D",
   "image_url": "/img/p/B0CH4Q3M2D.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CH4Q3M2D.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1009,9 +1045,7 @@
   "image_url": "/img/p/B0G8KJRDMM.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0G8KJRDMM.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1024,9 +1058,7 @@
   "image_url": "/img/p/B0CTFD4MGD.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CTFD4MGD.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1039,9 +1071,7 @@
   "image_url": "/img/p/B0H6G1TFF6.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0H6G1TFF6.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1054,9 +1084,7 @@
   "image_url": "/img/p/B09RB7BR2C.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B09RB7BR2C.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1069,9 +1097,7 @@
   "image_url": "/img/p/B0F7LLN5KL.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0F7LLN5KL.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1081,27 +1107,33 @@
  },
  "B08L1WH5WH": {
   "asin": "B08L1WH5WH",
-  "image_url": "/img/p/B08L1WH5WH.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B08L1WH5WH.png"
-  ],
+  "image_url": "/assets/products/openverse/B08L1WH5WH-5be517c9.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"moon lamp\" by OiMax, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/72396314@N00/2504507951 (resized)",
+  "credit_url": "https://www.flickr.com/photos/72396314@N00/2504507951",
+  "photo_title": "moon lamp",
+  "creator": "OiMax",
+  "sha256": "5be517c991e7805f7e891a405df93bae4c0de4bc294080f7bb71a5237a58d6d4",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "LOGROTATE 3D LED Moon Lamp, 16 Colours, with Remote",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B09NRBHC8C": {
   "asin": "B09NRBHC8C",
   "image_url": "/img/p/B09NRBHC8C.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B09NRBHC8C.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1114,9 +1146,7 @@
   "image_url": "/img/p/B0G5FQJDP2.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0G5FQJDP2.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1129,9 +1159,7 @@
   "image_url": "/img/p/B0913LWRKP.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0913LWRKP.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1144,9 +1172,7 @@
   "image_url": "/img/p/B0FSSTXTX9.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0FSSTXTX9.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1159,9 +1185,7 @@
   "image_url": "/img/p/B0C53VDCF7.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0C53VDCF7.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1174,9 +1198,7 @@
   "image_url": "/img/p/B0965L8WVH.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0965L8WVH.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1186,42 +1208,56 @@
  },
  "B08QNDMG8V": {
   "asin": "B08QNDMG8V",
-  "image_url": "/img/p/B08QNDMG8V.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B08QNDMG8V.png"
-  ],
+  "image_url": "/assets/products/openverse/B08QNDMG8V-429834d7.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Image: \"Lighted tealight candle holders\", CC0 (https://creativecommons.org/publicdomain/zero/1.0/), via Openverse: https://www.rawpixel.com/image/3286401/free-photo-image-candle-cc0-creative-commons (resized)",
+  "credit_url": "https://www.rawpixel.com/image/3286401/free-photo-image-candle-cc0-creative-commons",
+  "photo_title": "Lighted tealight candle holders",
+  "creator": null,
+  "sha256": "429834d7af71e3c072d7f6b1dd2a763724ad37e3b6e131e1b93440349ed9abb0",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "eCraftIndia Green Mosaic Glass Tea Light Holder",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0GSWKP9Q5": {
   "asin": "B0GSWKP9Q5",
-  "image_url": "/img/p/B0GSWKP9Q5.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0GSWKP9Q5.png"
-  ],
+  "image_url": "/assets/products/openverse/B0GSWKP9Q5-429834d7.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Image: \"Lighted tealight candle holders\", CC0 (https://creativecommons.org/publicdomain/zero/1.0/), via Openverse: https://www.rawpixel.com/image/3286401/free-photo-image-candle-cc0-creative-commons (resized)",
+  "credit_url": "https://www.rawpixel.com/image/3286401/free-photo-image-candle-cc0-creative-commons",
+  "photo_title": "Lighted tealight candle holders",
+  "creator": null,
+  "sha256": "429834d7af71e3c072d7f6b1dd2a763724ad37e3b6e131e1b93440349ed9abb0",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "HearthEase Ceramic Tea Light Holders, Set of 2",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0B97N5V97": {
   "asin": "B0B97N5V97",
   "image_url": "/img/p/B0B97N5V97.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0B97N5V97.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1234,9 +1270,7 @@
   "image_url": "/img/p/B08L7HY8CZ.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B08L7HY8CZ.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1249,9 +1283,7 @@
   "image_url": "/img/p/B0DNJXG174.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0DNJXG174.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1264,9 +1296,7 @@
   "image_url": "/img/p/B0FPD5XHSJ.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0FPD5XHSJ.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1279,9 +1309,7 @@
   "image_url": "/img/p/B0D25C6QP2.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0D25C6QP2.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1294,9 +1322,7 @@
   "image_url": "/img/p/B0BT25NYVR.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0BT25NYVR.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1306,42 +1332,56 @@
  },
  "B08PDH9PWZ": {
   "asin": "B08PDH9PWZ",
-  "image_url": "/img/p/B08PDH9PWZ.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B08PDH9PWZ.png"
-  ],
+  "image_url": "/assets/products/openverse/B08PDH9PWZ-ca0369a0.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Artificial flowers\" by nurpax, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/50813633@N00/3632480395 (resized)",
+  "credit_url": "https://www.flickr.com/photos/50813633@N00/3632480395",
+  "photo_title": "Artificial flowers",
+  "creator": "nurpax",
+  "sha256": "ca0369a0bef236c80bded99f6d0f21b4f7ded4de6a4db85cee2c746fe70bae86",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "ARTSY Artificial Rose Bunch, Cream, 2 Piece, 35 cm",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0FMRD4Z3C": {
   "asin": "B0FMRD4Z3C",
-  "image_url": "/img/p/B0FMRD4Z3C.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0FMRD4Z3C.png"
-  ],
+  "image_url": "/assets/products/openverse/B0FMRD4Z3C-1608e49b.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Artificial flowers\" by Clean Wal-Mart, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/33677599@N00/404213755 (resized)",
+  "credit_url": "https://www.flickr.com/photos/33677599@N00/404213755",
+  "photo_title": "Artificial flowers",
+  "creator": "Clean Wal-Mart",
+  "sha256": "1608e49b32d7b86f61aa2941d6c500aec32679a0ba909d13c149aa9e608b464b",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "TIED RIBBONS Artificial Baby's Breath Flowers, Set of 6",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0C46R8KMK": {
   "asin": "B0C46R8KMK",
   "image_url": "/img/p/B0C46R8KMK.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0C46R8KMK.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1354,9 +1394,7 @@
   "image_url": "/img/p/B0B2LVSH9R.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0B2LVSH9R.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1369,9 +1407,7 @@
   "image_url": "/img/p/B0DGTWJCBR.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0DGTWJCBR.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1384,9 +1420,7 @@
   "image_url": "/img/p/B07QX71HS8.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B07QX71HS8.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1399,9 +1433,7 @@
   "image_url": "/img/p/B07QLF1C82.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B07QLF1C82.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1414,9 +1446,7 @@
   "image_url": "/img/p/B08Y6YKXM2.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B08Y6YKXM2.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1429,9 +1459,7 @@
   "image_url": "/img/p/B09175YYK1.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B09175YYK1.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1444,9 +1472,7 @@
   "image_url": "/img/p/B0H3769V5P.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0H3769V5P.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1459,9 +1485,7 @@
   "image_url": "/img/p/B09961Q2KF.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B09961Q2KF.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1474,9 +1498,7 @@
   "image_url": "/img/p/B07FWWMJ6N.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B07FWWMJ6N.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1489,9 +1511,7 @@
   "image_url": "/img/p/B07ZQBTZJ6.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B07ZQBTZJ6.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1504,9 +1524,7 @@
   "image_url": "/img/p/B01AGJBLYS.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B01AGJBLYS.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1519,9 +1537,7 @@
   "image_url": "/img/p/B081WY4GBS.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B081WY4GBS.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1534,9 +1550,7 @@
   "image_url": "/img/p/B0D3PWW2G5.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0D3PWW2G5.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1549,9 +1563,7 @@
   "image_url": "/img/p/B0BCDRBZF5.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0BCDRBZF5.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",
@@ -1561,57 +1573,79 @@
  },
  "B0BVRZLZV6": {
   "asin": "B0BVRZLZV6",
-  "image_url": "/img/p/B0BVRZLZV6.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0BVRZLZV6.png"
-  ],
+  "image_url": "/assets/products/openverse/B0BVRZLZV6-6ee102e2.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Wooden desk organizer, pencil holder - Overview\" by ZERGE_VIOLATOR, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/47257185@N03/29967923790 (resized)",
+  "credit_url": "https://www.flickr.com/photos/47257185@N03/29967923790",
+  "photo_title": "Wooden desk organizer, pencil holder - Overview",
+  "creator": "ZERGE_VIOLATOR",
+  "sha256": "6ee102e2617e9353afb4062cd9683a9328a44da4a494437dfedfc78c2e3cf06c",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Wooden Desk Organiser with Drawer, 7 Slots",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0H1M3XB46": {
   "asin": "B0H1M3XB46",
-  "image_url": "/img/p/B0H1M3XB46.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0H1M3XB46.png"
-  ],
+  "image_url": "/assets/products/openverse/B0H1M3XB46-e937fbef.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"Wooden desk organizer, pencil holder #1\" by ZERGE_VIOLATOR, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/47257185@N03/29633962454 (resized)",
+  "credit_url": "https://www.flickr.com/photos/47257185@N03/29633962454",
+  "photo_title": "Wooden desk organizer, pencil holder #1",
+  "creator": "ZERGE_VIOLATOR",
+  "sha256": "e937fbef802208677f0c0c725d9379ec31d555cf2556d84c44fe7818549affea",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "HOMEDANT Solid Oak Dual Cup Pen Holder",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B095PWB3B4": {
   "asin": "B095PWB3B4",
-  "image_url": "/img/p/B095PWB3B4.svg",
-  "image_source": "goingsocial-tile",
-  "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B095PWB3B4.png"
-  ],
+  "image_url": "/assets/products/openverse/B095PWB3B4-42e0dada.jpg",
+  "image_source": "openverse",
+  "kind": "representative",
+  "store_local": true,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "Image: \"scented candles table decor\" by Light Through My Lense, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/71652156@N08/6470065585 (resized)",
+  "credit_url": "https://www.flickr.com/photos/71652156@N08/6470065585",
+  "photo_title": "scented candles table decor",
+  "creator": "Light Through My Lense",
+  "sha256": "42e0dadad54c82170a1815d16b955fe68b49e3dbc9ac455e57519b25100a56fb",
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
-  "image_status": "unavailable",
-  "image_fallback_type": "photo_unavailable_panel",
+  "image_status": "representative",
+  "image_product_match": "category",
+  "image_label": "Similar item",
   "image_alt": "Floryn Decor Scented Candles Gift Set, 6 Fragrances",
-  "verified_at": "2026-11-29T03:30"
+  "verified_at": "2026-11-29T19:09"
  },
  "B0CYHG36QS": {
   "asin": "B0CYHG36QS",
   "image_url": "/img/p/B0CYHG36QS.svg",
   "image_source": "goingsocial-tile",
   "kind": "tile",
-  "fallbacks": [
-   "/pins/p/B0CYHG36QS.png"
-  ],
+  "fallbacks": [],
   "verified": true,
   "matched_by": "asin",
   "image_status": "unavailable",

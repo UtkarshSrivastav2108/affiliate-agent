@@ -2,21 +2,23 @@
 
 - Products: 108
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
-- Photo not available (honest panel, title + Amazon button shown): 108
+- Representative licensed photos (labelled "Similar item", CC attribution): 25
+- Photo not available (compact panel, title + store button shown): 83
+- Stored locally: 25 · served from the source's URL: 0 · temporary (24 h refresh): 0
+- Duplicate images across products: 3 (B0G1BS4QF4 = B07WMS7TWB; B0CJTKBMK7 = B07WMS7TWB; B0GSWKP9Q5 = B08QNDMG8V)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 108 (108 tile)
+- Products with a verified image: 108 (25 representative, 83 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 108 unavailable
+- By status: 25 representative, 83 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (108)
+## Products still needing an exact photo (83)
 
 - B0123G8CZ8 Nova NHP 8100 1200W Foldable Hair Dryer
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
-- B01HWCNXXO Wipro 9W B22 LED Cool Day Light Bulb, Pack of 3
 - B01LWYDEQ7 Pigeon Mini Handy Chopper with 3 Blades
 - B0756K5DYZ Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar
 - B078YVH3VF ESPLANADE Brass Sleeping Buddha Reclining Statue Showpiece
@@ -27,7 +29,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B07PNJGH6Q Tamatina Religious Art Canvas Painting - Shiva Mahadev - Lord Shiva - Large Wall
 - B07QLF1C82 STITCHNEST Jute Cushion Covers, Set of 5, Yellow Print
 - B07QX71HS8 AEROHAVEN Handmade Jute Cushion Covers, Set of 5 (16x16)
-- B07WMS7TWB Pigeon Amaze Plus Electric Kettle 1.5 L, 1300W, Stainless Steel
 - B07XJYFM5V Gold Plated Apple Shaped Ganesha Car Dashboard Idol
 - B07ZQBTZJ6 Onlymat "Don't Ring Bell" Coir Doormat
 - B081WY4GBS Onlymat "Scrub The Floor" Coir Doormat
@@ -36,16 +37,11 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B084FFQK38 U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic
 - B087FXHB6J ZEBRONICS Companion 107 Wireless Keyboard & Mouse Combo
 - B08BXGNK36 Nova NHP 8105 1200W Hot & Cold Foldable Hair Dryer
-- B08L1WH5WH LOGROTATE 3D LED Moon Lamp, 16 Colours, with Remote
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
 - B08NYJKG4D Awestuffs 3D LED Moon Night Light with Stand
-- B08PDH9PWZ ARTSY Artificial Rose Bunch, Cream, 2 Piece, 35 cm
-- B08QNDMG8V eCraftIndia Green Mosaic Glass Tea Light Holder
 - B08Y6YKXM2 Yellow Weaves Jute Texture Cushion Covers, Set of 5
 - B0913LWRKP Chhariya Golden Metal Elephant Showpiece, Set of 2
 - B09175YYK1 RD TREND Printed Jute Cushion Covers 16x16
-- B095PWB3B4 Floryn Decor Scented Candles Gift Set, 6 Fragrances
-- B095SWYF6M Wipro 9W WiFi Smart LED Bulb (Alexa & Google Assistant)
 - B0965L8WVH Sawcart Couple on Scooter Figurine Showpiece, 23 cm
 - B09961Q2KF Home Self Design Cotton Table Runner, 4 Seater
 - B09GVYMJJ2 Xiaomi Mi Beard Trimmer 2, Type-C Charging, LED Display
@@ -61,11 +57,9 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0B97N5V97 One94Store Fairy Curtain String Lights
 - B0BCDRBZF5 HOMESTEAD Seagrass Storage Baskets, 2-Pack
 - B0BFCZTYJH Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration
-- B0BGM5VH4S Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chandan
 - B0BPCQBCNP CELLO Diamond Kitchen Storage Containers, Set of 24 with Lids
 - B0BT25NYVR ARTSY Artificial Rose Flower Bunch, Cream Pink, 70 cm
 - B0BVR7PGQ7 Noise ColorFit Ultra 3 Bluetooth Calling Smart Watch, 1.96" AMOLED
-- B0BVRZLZV6 Wooden Desk Organiser with Drawer, 7 Slots
 - B0C46R8KMK Art Street Green Ceramic Flower Vase with Groove
 - B0C53VDCF7 SATYAM KRAFT Romantic Couple Figurine
 - B0C5MT21KB Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated
@@ -74,8 +68,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CHN76Y2H Sikhash Modern Art Canvas Paintings, Lord Shiva, Mahadev, Unframed, 27 X 15 inch
 - B0CHWD6M18 SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272
 - B0CHWFS59C SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273
-- B0CJTKBMK7 amazon basics Electric Multipurpose Kettle Stainless Steel Auto Shut-off
-- B0CLHWY2WN Fabture Woolen Shawl for Women Winter Wear Warm Shawls Green
 - B0CP9VC4TY Deepam Multi Fragrance Agarbatti for Puja 6 Fragrance 100 Sticks
 - B0CPYHZLV5 Ritwika's Abstract Lord Shiva Canvas, Brown
 - B0CQRQK8L8 Noise ColorFit Pulse 3 Bluetooth Calling Smart Watch, 1.96" Display
@@ -88,38 +80,24 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0D1R4P5JH M Men Style Lord Shiv Mahadev Bronze Keychain
 - B0D25C6QP2 Amazon Basics Artificial Plants with Pot, Pack of 8
 - B0D3PWW2G5 Urban Space Handmade Cotton Sofa Throw with Tassels
-- B0D7MM7SLT ARUM HANDICRAFT Brass Trishul, Om & Swastik Wall Art
 - B0D9KB25P5 Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev Murti, 12
 - B0DB2R2HXX Modern Floating Wall Shelves, Set of 3
 - B0DDY6MJGR 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait
-- B0DF5D9241 Nozvera Radha Krishna Painting, Round Golden Frame
 - B0DGTWJCBR Cortina White Ceramic Flower Vase
-- B0DH2BX11X Fully Plain Pashmina Stole Shawl Scarf for Women and Girls Grey
 - B0DNJXG174 fizzytech 120 LED Waterfall Curtain Lights, Warm White
 - B0DPVCGGXJ Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black
-- B0F195HLY2 URBAN INSPIRATIONS Antique Decorative Metal Wall Clock
 - B0F2SJKH5J Hanuman Ji & Ganesha Idol for Car Dashboard Blessing Showpiece
 - B0F7LLN5KL Multi-Photo Collage Gallery Wall Set, 11 Frames
 - B0FDKKLYWV Prestige Astra 750W Mixer Grinder with 5 Jars
-- B0FMRD4Z3C TIED RIBBONS Artificial Baby's Breath Flowers, Set of 6
 - B0FMRKSLJY boAt Type C to C 65W Fast Charging Cable, Nylon Braided
 - B0FN6BPW8J AmazonBasics Compact Portable Room Heater Electric Convection
 - B0FPD5XHSJ FLYNGO 300 LED Fairy Curtain Lights, Warm White
 - B0FSSTXTX9 Hastcraft Gold Metal African Elephant Showpiece
 - B0FTZB3N91 CELLO Airlock Storage Canister Set of 6
 - B0FWKK76M1 Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting
-- B0FXH6VM1W Sehaz Artworks Wall Clock for Hall / Living Room
-- B0G1BS4QF4 Pigeon Tesla Electric Kettle 1.5 L, 1300W (Matt Blue)
 - B0G1YBM73M Livin'luxe Nataraja Round Embossed Wall Art
-- B0G52HVDWR 300ml Essential Oil Diffuser & Humidifier LED Night Light
 - B0G5FQJDP2 3D Moon Crystal Globe Night Light with Wooden Base
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
-- B0GSWKP9Q5 HearthEase Ceramic Tea Light Holders, Set of 2
-- B0H1M3XB46 HOMEDANT Solid Oak Dual Cup Pen Holder
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable
 - B0H6G1TFF6 Art Street Collage Photo Frames, Set of 10
-- B0HBR7B2WZ Just Herbs Festive Makeup Kit Complete Face Eye Lip Diwali Gift
-- B0HCVPF14L MACODECO Luxury Metal Wall Clock for Hall
-- B0HDXVTY9V Aroma Diffuser Wooden Finish Ultrasonic Essential Oil Humidifier LED Night
-- B0HLSSVFM1 Nature Prime Celebration Pack Dry Fruits Gift Hamper 4 Jars 400g
 

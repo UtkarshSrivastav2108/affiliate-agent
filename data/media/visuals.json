@@ -1,0 +1,12 @@
+{
+ "_about": "Visual sources used for videos (metadata only; files are cached, never committed). owner = exact; openverse = representative 'similar product' with license + attribution.",
+ "B0TESTKET1": {
+  "source": "owner",
+  "exact": true,
+  "files": [
+   "photo-aac44527.jpg"
+  ],
+  "status": "READY",
+  "checked_at": "2026-11-29T19:10:48"
+ }
+}
