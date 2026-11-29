@@ -1,254 +1,184 @@
 [
  {
-  "asin": "B0BBFCG66M",
-  "title": "DesiDiya 35 Ft LED Pixel String Light",
+  "asin": "B0DC6NHB6D",
+  "title": "LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (36 x 48 Inch)",
+  "category": "Shiva Paintings",
+  "blurb": "A large framed canvas painting of Lord Shiva for living room wall décor.",
+  "seen_at": "https://www.amazon.in/LADECOR-Paintings-Artwork-Hinduism-Religious/dp/B0DC6NHB6D",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding and housewarming season in November drives demand for devotional wall art and home décor",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T17:02",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0DC6QPBCF",
+  "title": "LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (C, 36 x 48 Inch)",
+  "category": "Shiva Paintings",
+  "blurb": "A large framed canvas painting of Lord Shiva for living room wall décor.",
+  "seen_at": "https://www.amazon.in/LADECOR-Paintings-Artwork-Hinduism-Religious/dp/B0DC6QPBCF",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding and housewarming season in November drives demand for devotional wall art and home décor",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T17:02",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0DJ3FKXXL",
+  "title": "The Castle Decor Lord Shiva painting with frame Big Size 36x60 Wall art",
+  "category": "Shiva Paintings",
+  "blurb": "A big wooden-framed Lord Shiva painting for living room, bedroom or drawing room walls.",
+  "seen_at": "https://www.amazon.in/Castle-Decor-painting-Hotels-Wooden-Framed-653/dp/B0DJ3FKXXL",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding and housewarming season in November drives demand for devotional wall art and home décor",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T17:02",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0CBHSL4CG",
+  "title": "Vighnaharta Ganesh Hanuman Ji God Idol Photo Frame for Car Dashboard, Table Décor",
+  "category": "Car Dashboard Idols",
+  "blurb": "An acrylic-frame Ganesh and Hanuman idol with 24K gold plated foil for car dashboards or tables.",
+  "seen_at": "https://www.amazon.in/Vighnaharta-Hanuman-Dashboard-Acrylic-5-8X4-8/dp/B0CBHSL4CG",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding-season and year-end gifting plus new car purchases drive demand for dashboard idols",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T17:02",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0DXBJ8GH8",
+  "title": "UNOVATE Hanuman Idol for Car Dashboard, Home, Office Desk",
+  "category": "Car Dashboard Idols",
+  "blurb": "A Hanuman idol for car dashboard, home or office desk.",
+  "seen_at": "https://www.amazon.in/UNOVATE-Lord-Hanuman-Dashboard-Office/dp/B0DXBJ8GH8",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding-season and year-end gifting plus new car purchases drive demand for dashboard idols",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T17:02",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0CHVN275G",
+  "title": "Ibrahim Enterprises Brass Pooja Thali Set",
+  "category": "Devotional",
+  "blurb": "A brass pooja thali set suited to festive puja and gifting.",
+  "seen_at": "https://www.amazon.in/Ibrahim-Enterprises-Pooja-Thali-Set/dp/B0CHVN275G",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding season and festive gifting keep demand up for brass puja sets",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T17:02",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0FHH7KMV6",
+  "title": "Narayan Product Brass Pooja Thali Set of 6",
+  "category": "Devotional",
+  "blurb": "A compact brass pooja thali set of six pieces for puja and return gifts.",
+  "seen_at": "https://www.amazon.in/Narayan-Product-Ghanti-Kalash-Wedding/dp/B0FHH7KMV6",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding season return-gift demand for brass puja sets",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T17:02",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B091KY7MX6",
+  "title": "ROLIMOLI Brass Pooja thali Set 7 Inch Festival Puja Thali for Home Office Mandir",
+  "category": "Devotional",
+  "blurb": "A 7-inch brass puja thali for festivals, mandir use and wedding return gifts.",
+  "seen_at": "https://www.amazon.in/Rolimoli-Brass-Pooja-Thali-Decorative/dp/B091KY7MX6",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding season return-gift demand for brass puja sets",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T17:02",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0B5RR23G5",
+  "title": "PHILIPS Starlit 12 Meter 72 LEDs String Light for Decoration",
   "category": "Home Decor",
-  "blurb": "A 35 ft LED pixel string light for indoor and outdoor decoration.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/",
+  "blurb": "A 12-meter, 72-LED string light for festive and room decoration.",
+  "seen_at": "https://www.amazon.in/PHILIPS-Starlit-Decoration-Festival-Christmas/dp/B0B5RR23G5",
   "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker). Also fits Diwali and wedding-season lighting demand.",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
+   "source": "season",
+   "detail": "December Christmas décor and wedding lighting demand",
+   "evidence_url": ""
   },
-  "discovered_at": "2026-11-29T16:49",
+  "discovered_at": "2026-11-29T17:02",
   "source": "trending-agent"
  },
  {
-  "asin": "B0F54GKQ38",
-  "title": "Milton Rapid Electric Kettle, 1.8L",
-  "category": "Home & Kitchen",
-  "blurb": "A 1.8 litre electric kettle with a single-touch operation.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/",
+  "asin": "B0B5RQFV6H",
+  "title": "PHILIPS Starlit 12 Meter 72 LEDs String Light for Decoration (variant)",
+  "category": "Home Decor",
+  "blurb": "A 12-meter, 72-LED string light for festive and room decoration.",
+  "seen_at": "https://www.amazon.in/PHILIPS-Starlit-Decoration-Festival-Christmas/dp/B0B5RQFV6H",
   "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
+   "source": "season",
+   "detail": "December Christmas décor and wedding lighting demand",
+   "evidence_url": ""
   },
-  "discovered_at": "2026-11-29T16:49",
+  "discovered_at": "2026-11-29T17:02",
   "source": "trending-agent"
  },
  {
-  "asin": "B083C6XMKQ",
-  "title": "Aliston Atom Kitchen Weighing Machine, 10 kg",
-  "category": "Home & Kitchen",
-  "blurb": "A 10 kg digital kitchen weighing scale.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/",
+  "asin": "B081Z6MH5V",
+  "title": "Collectible India 50 Pcs Christmas Decor Mini Ornaments Decoration Set",
+  "category": "Home Decor",
+  "blurb": "A 50-piece set of mini ornaments for decorating a Christmas tree, home or office.",
+  "seen_at": "https://www.amazon.in/Collectible-India-Christmas-Ornaments-Decoration/dp/B081Z6MH5V",
   "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
+   "source": "season",
+   "detail": "Christmas décor demand begins in late November and peaks in December",
+   "evidence_url": ""
   },
-  "discovered_at": "2026-11-29T16:49",
+  "discovered_at": "2026-11-29T17:02",
   "source": "trending-agent"
  },
  {
-  "asin": "B09J2T124D",
-  "title": "NutriPro Juicer Mixer Grinder, 500W",
-  "category": "Home & Kitchen",
-  "blurb": "A 500W juicer mixer grinder with multiple blades.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/",
+  "asin": "B0772X7KT6",
+  "title": "ST. D'VENCE Bordelais Autumn Moisturiser Body Lotion for Dry Skin Women & Men",
+  "category": "Personal Care",
+  "blurb": "A body lotion for dry skin from St. D'Vence.",
+  "seen_at": "https://www.amazon.in/ST-DVENCE-Autumn-Lotion-Avocado/dp/B0772X7KT6",
   "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
+   "source": "season",
+   "detail": "Winter skincare demand in late November",
+   "evidence_url": ""
   },
-  "discovered_at": "2026-11-29T16:49",
+  "discovered_at": "2026-11-29T17:02",
   "source": "trending-agent"
  },
  {
-  "asin": "B08LQRXXNB",
-  "title": "Homestrap Non-Woven Saree Cover Set of 6",
-  "category": "Fashion",
-  "blurb": "A set of 6 non-woven saree covers for wardrobe storage.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/",
+  "asin": "B0G2LPTQC1",
+  "title": "Ningen Winter Cherry Body Lotion, 24h Deep Moisture Care, 400g",
+  "category": "Personal Care",
+  "blurb": "A winter-edition cherry body lotion for dry skin in a 400g pump bottle.",
+  "seen_at": "https://www.amazon.in/Ningen-Winter-Moisture-Complete-Dermatologically/dp/B0G2LPTQC1",
   "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker). Also fits wedding-season saree storage and gifting.",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
+   "source": "season",
+   "detail": "Winter skincare demand in late November",
+   "evidence_url": ""
   },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0C1S894S3",
-  "title": "Wakefit Waterproof Terry Cotton Mattress Protector, King",
-  "category": "Home & Kitchen",
-  "blurb": "A waterproof terry cotton mattress protector in king size.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CXDQWYQP",
-  "title": "Godrej aer O Hanging Car Air Freshener (Assorted Pack of 3)",
-  "category": "Car Accessories",
-  "blurb": "A pack of 3 hanging car air fresheners in assorted fragrances.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CPYSWJV5",
-  "title": "Frido Ultimate Car Neck Rest Pillow",
-  "category": "Car Accessories",
-  "blurb": "A neck rest pillow designed for car seats.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B077BFH786",
-  "title": "SOFTSPUN Microfiber Cloth (4 pcs, 40x40 cm)",
-  "category": "Car Accessories",
-  "blurb": "A pack of 4 microfiber cleaning cloths, 40x40 cm.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0C4NQSQH9",
-  "title": "SOFTSPUN Microfiber Cloth for Car (1600 GSM, 40x60 cm)",
-  "category": "Car Accessories",
-  "blurb": "A thick 1600 GSM microfiber cloth for car cleaning.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0FR94CZKJ",
-  "title": "ShineXPro Car Duster with Long Handle",
-  "category": "Car Accessories",
-  "blurb": "A long-handle duster for cleaning cars.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B00RJQ8XHU",
-  "title": "Jopasu Car Duster with Paraffin Wax-Treated Cotton Strands",
-  "category": "Car Accessories",
-  "blurb": "A car duster with wax-treated cotton strands.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B01CCGW4OE",
-  "title": "Cetaphil Gentle Skin Hydrating Face Wash (118ml)",
-  "category": "Beauty",
-  "blurb": "A 118ml hydrating face wash for sensitive skin.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Beauty bestseller report (MetricsCart tracker). Winter skincare demand adds to it.",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B000LQUA6M",
-  "title": "Simple Kind To Skin Refreshing Facial Wash (150ml)",
-  "category": "Beauty",
-  "blurb": "A 150ml refreshing facial wash.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Beauty bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0GYCT961V",
-  "title": "Ghar Soaps De-Tan Face Wash (100ml)",
-  "category": "Beauty",
-  "blurb": "A 100ml de-tan face wash with sandalwood and saffron.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Beauty bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B08M4T5FJG",
-  "title": "Vaseline Deep Moisture Body Lotion (600ml)",
-  "category": "Beauty",
-  "blurb": "A 600ml deep moisture body lotion.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Beauty bestseller report (MetricsCart tracker). Winter dry-skin season adds to it.",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B07VKM2HR5",
-  "title": "NIVEA Nourishing Body Milk (600ml)",
-  "category": "Beauty",
-  "blurb": "A 600ml nourishing body lotion.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Beauty bestseller report (MetricsCart tracker). Winter dry-skin season adds to it.",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B006QHB88O",
-  "title": "L'Oréal Paris Permanent Hair Colour (3 Natural Darkest Brown)",
-  "category": "Beauty",
-  "blurb": "A permanent hair colour in the shade Natural Darkest Brown.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Beauty bestseller report (MetricsCart tracker). Wedding season grooming demand adds to it.",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/"
-  },
-  "discovered_at": "2026-11-29T16:49",
+  "discovered_at": "2026-11-29T17:02",
   "source": "trending-agent"
  }
 ]

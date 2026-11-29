@@ -3823,5 +3823,66 @@
   "description": "Join @great_online_offers for all the offers channels\n\nBiggest loot deals at one place. Online offers from Amazon, Flipkart and other official websites\n\nBest deals on Boat, Oneplus, Realme, Apple and Electronics, Beauty care, grocery and many more",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T16:48:51"
+ },
+ "offerszon": {
+  "username": "offerszon",
+  "link": "https://t.me/offerszon",
+  "title": "Offers zone",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T17:00:55",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T17:00:57",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 9630,
+   "fetched_at": "2026-11-29T17:00:57",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, myntra, offer",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/offerszon",
+  "topic": "Amazon deals (Amazon Associate disclosure)",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_offerszon",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T17:00:55",
+  "source": "discovery-agent",
+  "description": "Daily best deals and offers from Amazon, Flipkart, and Myntra.\n\nDisclosure: As an Amazon Associate, I earn from qualifying purchases made through links on this channel.",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T17:00:57"
  }
 }

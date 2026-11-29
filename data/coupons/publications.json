@@ -11,7 +11,22 @@
    "tracking_source": "pinterest",
    "status": "published",
    "error": null
+  },
+  {
+   "coupon_id": "admitad-532222",
+   "platform": "pinterest",
+   "signature": "6f1884f3d6",
+   "content_id": "gs-coupon-admitad-532222",
+   "url": "https://goingsocial-deals.netlify.app/coupons/acer.html?utm_source=pinterest&utm_medium=coupon&utm_campaign=admitad-532222#c-admitad-532222",
+   "published_at": "2026-11-29T16:59:07",
+   "tracking_source": "pinterest",
+   "status": "published",
+   "error": null
   }
  ],
- "daily": {}
+ "daily": {
+  "2026-11-29": {
+   "duplicates_prevented": 1
+  }
+ }
 }

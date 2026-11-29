@@ -92,8 +92,12 @@
   "46250494475": {
    "name": "Morning run",
    "minutes": 4
+  },
+  "46256271573": {
+   "name": "Morning run",
+   "minutes": 6
   }
  },
- "used": 92,
- "checked_at": "2026-11-29T16:48"
+ "used": 98,
+ "checked_at": "2026-11-29T17:01"
 }

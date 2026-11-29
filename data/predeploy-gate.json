@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-11-29T16:47",
+ "checked_at": "2026-11-29T16:59",
  "deploy_allowed": true,
  "checks": {
   "tests": {
    "pass": true,
-   "detail": "Ran 404 tests in 26.873s OK (skipped=1)"
+   "detail": "Ran 404 tests in 39.487s OK (skipped=1)"
   },
   "site": {
    "pass": true,
@@ -12,7 +12,7 @@
   },
   "feed": {
    "pass": true,
-   "detail": "109 items"
+   "detail": "110 items"
   },
   "schema": {
    "pass": true,

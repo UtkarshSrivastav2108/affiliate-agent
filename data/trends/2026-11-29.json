@@ -2,6 +2,10 @@
  "date": "2026-11-29",
  "google_trends_in": [
   {
+   "topic": "everton vs liverpool",
+   "traffic": "5000+"
+  },
+  {
    "topic": "udinese vs fiorentina",
    "traffic": "200+"
   },
@@ -15,7 +19,7 @@
   },
   {
    "topic": "goa vs kerala blasters",
-   "traffic": "10000+"
+   "traffic": "20000+"
   },
   {
    "topic": "la nina",
@@ -27,7 +31,7 @@
   },
   {
    "topic": "mitchell marsh",
-   "traffic": "5000+"
+   "traffic": "10000+"
   },
   {
    "topic": "new zealand national cricket team vs india national cricket team",
@@ -36,10 +40,6 @@
   {
    "topic": "motogp",
    "traffic": "500+"
-  },
-  {
-   "topic": "সৌরভ গঙ্গোপাধ্যায়",
-   "traffic": "200+"
   }
  ],
  "context": [

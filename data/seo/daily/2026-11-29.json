@@ -67,6 +67,8 @@
  "content": {
   "value": {
    "commits": [
+    "e5c8873 2026-11-29 Footer social icons (Telegram, Instagram, Facebook, YouTube); brand profiles in Organization sameAs (FB, YouTube); ig.html: keychains section before pooja, accurate photo note",
+    "5c30228 2026-11-29 Morning run (29 Nov 16:49 IST, cloud)",
     "ac7b6b9 2026-11-29 Growth system: /ig.html (Instagram tag goingsocialig-21, GA4 events), GA4 Data API client + OAuth setup, central Telegram cap 5/day, Shorts paused, coupon distribution (Telegram 1/day, Pinterest 2/day, drafts), richer coupon pages + SEO checks, growth report, revenue data moved private",
     "3aa5b36 2026-11-29 Morning run (29 Nov 15:39 IST, cloud)",
     "b47455d 2026-11-29 Morning run (29 Nov 15:29 IST, cloud)",
@@ -529,6 +531,7 @@
     "deals-site/home-decor.html",
     "deals-site/home-kitchen.html",
     "deals-site/icon.png",
+    "deals-site/ig.html",
     "deals-site/img/p/B0123G8CZ8.svg",
     "deals-site/img/p/B01AGJBLYS.svg",
     "deals-site/img/p/B01HWCNXXO.svg",
@@ -1014,6 +1017,7 @@
     "deals-site/pins/p/B0HCVPF14L.png",
     "deals-site/pins/p/B0HDXVTY9V.png",
     "deals-site/pins/p/B0HLSSVFM1.png",
+    "deals-site/pins/p/coupon-admitad-532223.png",
     "deals-site/privacy.html",
     "deals-site/robots.txt",
     "deals-site/sale-amazon-black-friday.html",
