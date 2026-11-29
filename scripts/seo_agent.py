@@ -738,8 +738,40 @@ def slot_for(now):
 
 # ------------------------------------------------------------------ main run
 
+def gsc_section(today=None, builder=None):
+    """Search Console summary for the run report (real GSC data via scripts/seo_gsc_report.py, last 28 days).
+    Returns (markdown, summary dict). Never raises: an API problem is reported, not hidden."""
+    try:
+        import seo_gsc_report as gscr
+        rep = (builder or gscr.build)(today)
+    except Exception as e:  # noqa: BLE001
+        return f"Search Console check failed: {type(e).__name__}: {str(e)[:200]}", {"status": "error"}
+    if rep.get("status") != "ok":
+        return (f"Search Console: {rep.get('status')} ({rep.get('reason', '')}). "
+                "Setup: python3 scripts/gsc_oauth_setup.py"), {"status": rep.get("status")}
+    a, t = rep["analysis"], rep["analysis"]["totals"]
+    pos = [q["position"] for q in a.get("top_queries", []) if q.get("impressions")]
+    lines = [f"Source: Search Console API, {rep['period'][0]} to {rep['period'][1]} (actual data).",
+             f"- Clicks {t['clicks']}, impressions {t['impressions']}, CTR {t['ctr'] * 100:.1f}%, "
+             f"pages with impressions {t['pages']}, queries {t['queries']}"
+             + (f", avg position of top queries {sum(pos) / len(pos):.1f}" if pos else "")]
+    for label, key, fmt in (("Low CTR pages (fix title/description first)", "low_ctr_pages",
+                             lambda x: f"{x.get('page', '')} — {x['impressions']} impr, CTR {x['ctr'] * 100:.1f}%"),
+                            ("Striking distance (positions 8-20)", "striking_distance",
+                             lambda x: f"\"{x.get('query', '')}\" pos {x['position']:.1f}, {x['impressions']} impr")):
+        items = a.get(key, [])[:5]
+        lines.append(f"- {label}: " + ("none" if not items else ""))
+        lines += [f"  - {fmt(x)}" for x in items]
+    if not t["impressions"]:
+        lines.append("- No impressions yet: Google has not shown the site in results in this period (new site). "
+                     "Technical fixes continue; GSC-driven title changes start once impressions exist.")
+    summary = {"status": "ok", "clicks": t["clicks"], "impressions": t["impressions"], "ctr": t["ctr"],
+               "low_ctr": len(a.get("low_ctr_pages", [])), "striking": len(a.get("striking_distance", []))}
+    return "\n".join(lines), summary
+
+
 def run(run_no=None, dry_run=False, no_deploy=False, pages_limit=None, now=None, lh=run_lighthouse,
-        builder=build, issues_fn=site_issues, deployer=gate_and_deploy, notify=alert):
+        builder=build, issues_fn=site_issues, deployer=gate_and_deploy, notify=alert, gsc_fn=None):
     now = now or dt.datetime.now()
     cfg = load_config()
     run_no = run_no or slot_for(now)
@@ -815,6 +847,8 @@ def run(run_no=None, dry_run=False, no_deploy=False, pages_limit=None, now=None,
         rec["error"] = f"{type(e).__name__}: {str(e)[:500]}"
         rec["trace"] = traceback.format_exc()[-2000:]
     rec["finished"] = dt.datetime.now().isoformat(timespec="seconds")
+    if gsc_fn:  # real Search Console data in every run report (main() passes gsc_section; tests stay offline)
+        rec["gsc"], rec["gsc_summary"] = gsc_fn(now.date())
     if rec["status"] == "ok":
         learn(history, rec, lessons, cfg)
     report = write_report(rec, history + [rec], cfg)
@@ -869,7 +903,7 @@ def main(argv=None):
         s = gs.load_json(P("state"), {})
         print(json.dumps({**s, "stale": stale_check(load_config(), dt.datetime.now())}, indent=1))
         return 0
-    rec = run(a.run, a.dry_run, a.no_deploy, a.pages)
+    rec = run(a.run, a.dry_run, a.no_deploy, a.pages, gsc_fn=gsc_section)
     return 0 if rec["status"] == "ok" else 1
 
 
