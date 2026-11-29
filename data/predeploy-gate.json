@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-11-29T12:42",
+ "checked_at": "2026-11-29T12:45",
  "deploy_allowed": true,
  "checks": {
   "tests": {
    "pass": true,
-   "detail": "Ran 301 tests in 22.272s OK (skipped=1)"
+   "detail": "Ran 301 tests in 34.374s OK (skipped=1)"
   },
   "site": {
    "pass": true,
