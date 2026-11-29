@@ -94,8 +94,11 @@ def hero_picture(site=SITE, day=None):
     alt = d.get("alt") or ""
     src = ""
     if _exists(mob, site):
-        src += (f'<source media="(max-width: 760px)" type="image/webp" srcset="{srcset(mob, "webp")}" sizes="100vw">'
-                f'<source media="(max-width: 760px)" srcset="{srcset(mob, "jpg")}" sizes="100vw">')
+        # width/height on the phone sources: the phone crop is taller than the desktop image, so without its own
+        # size the browser reserves a 16:9 box first and the text below jumps when the crop arrives (mobile CLS).
+        wh = f' width="{mob["w"]}" height="{mob["h"]}"' if mob.get("w") and mob.get("h") else ""
+        src += (f'<source media="(max-width: 760px)" type="image/webp" srcset="{srcset(mob, "webp")}" sizes="100vw"{wh}>'
+                f'<source media="(max-width: 760px)" srcset="{srcset(mob, "jpg")}" sizes="100vw"{wh}>')
     src += f'<source type="image/webp" srcset="{srcset(d, "webp")}" sizes="100vw">'
     return (f'<picture class="gs-hero__media{" has-mobile" if _exists(mob, site) else ""}">{src}'
             f'{_img(d, alt=alt, sizes="100vw", eager=True)}</picture>')
