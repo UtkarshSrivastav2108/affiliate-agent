@@ -48,17 +48,15 @@ OFFERS = []
 
 
 def offer_bar():
-    """Thin scrolling stripe of live offers (server-rendered: no layout shift). Only real, active items: running
-    campaign pages, today's trending list, and prices ONLY when Amazon's API verified them (with the time)."""
+    """Thin stripe of live offers, one at a time (server-rendered: no layout shift; site.js rotates gently every 6 s,
+    pauses on hover/focus, never with reduced motion). Only real, active items: running campaign pages, today's
+    trending list, and prices ONLY when Amazon's API verified them (with the time)."""
     if not OFFERS:
         return ""
-    def items(hidden=False):
-        attrs = ' tabindex="-1"' if hidden else ""
-        return "".join(f'<a class="gs-offer" href="{e(o["href"])}"{attrs}><b>{e(o["tag"])}</b> {e(o["text"])}</a>'
-                       for o in OFFERS)
-    return (f'<div class="gs-offerbar" role="region" aria-label="Latest offers"><div class="gs-offerbar__track">'
-            f'<div class="gs-offerbar__set">{items()}</div>'
-            f'<div class="gs-offerbar__set" aria-hidden="true">{items(True)}</div></div></div>')
+    links = "".join(f'<a class="gs-offer{" is-on" if i == 0 else ""}" href="{e(o["href"])}" data-gs-offer="{i}"'
+                    f'{"" if i == 0 else " hidden"}><b>{e(o["tag"])}</b> {e(o["text"])}</a>'
+                    for i, o in enumerate(OFFERS))
+    return f'<div class="gs-offerbar" role="region" aria-label="Latest offers">{links}</div>'
 # 1200x630 social card (scripts/banners.ensure_og); build_site sets it. Fallback: the small app icon.
 DEFAULT_OG = f"{SITE_URL}/apple-touch-icon.png"
 SMALL_OG = (f"{SITE_URL}/apple-touch-icon.png", f"{SITE_URL}/icon.png")

@@ -41,14 +41,13 @@ class TestOfferBar(unittest.TestCase):
         self.assertTrue(any(i["href"] == "/trending.html" for i in items))
         self.assertTrue(any("t.me/goingsocial" in i["href"] for i in items))
 
-    def test_bar_rendered_in_header_and_hidden_copy_not_focusable(self):
+    def test_bar_rendered_in_header_one_offer_visible(self):
         old = list(L.OFFERS)
         try:
             L.OFFERS[:] = [{"tag": "Trending", "text": "Today's picks", "href": "/trending.html"}]
             html = L.header({"cats": [], "collections": [], "total": 0})
             self.assertIn('class="gs-offerbar"', html)
-            self.assertIn('aria-hidden="true"', html)
-            self.assertIn('tabindex="-1"', html)
+            self.assertIn('class="gs-offer is-on"', html)       # first offer visible, server-rendered
             L.OFFERS[:] = []
             self.assertNotIn("gs-offerbar", L.header({"cats": [], "collections": [], "total": 0}))
         finally:

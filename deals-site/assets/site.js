@@ -530,3 +530,29 @@ if (typeof document !== "undefined") (function () {
     if (a.dataset.collection) track("collection_clicked", { collection: a.dataset.collection });
   }, true);
 })();
+
+/* Offer stripe: rotate one offer at a time every 6 s; pause on hover/focus; no rotation with reduced motion. */
+(function () {
+  var bar = document.querySelector('.gs-offerbar');
+  if (!bar) return;
+  var items = bar.querySelectorAll('.gs-offer');
+  bar.addEventListener('click', function (ev) {
+    var a = ev.target.closest('.gs-offer');
+    if (a && window.gtag) { try { gtag('event', 'offer_strip_click', { offer_text: a.textContent.trim().slice(0, 90), link_url: a.href }); } catch (e) {} }
+  });
+  if (items.length < 2 || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+  var i = 0, paused = false;
+  ['mouseenter', 'focusin'].forEach(function (t) { bar.addEventListener(t, function () { paused = true; }); });
+  ['mouseleave', 'focusout'].forEach(function (t) { bar.addEventListener(t, function () { paused = false; }); });
+  setInterval(function () {
+    if (paused || document.hidden) return;
+    var cur = items[i];
+    cur.classList.add('is-fading');
+    setTimeout(function () {
+      cur.hidden = true; cur.classList.remove('is-fading', 'is-on');
+      i = (i + 1) % items.length;
+      var nx = items[i]; nx.classList.add('is-fading'); nx.hidden = false; nx.classList.add('is-on');
+      requestAnimationFrame(function () { nx.classList.remove('is-fading'); });
+    }, 400);
+  }, 6000);
+})();

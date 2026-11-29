@@ -559,16 +559,13 @@ footer.gs-footer .gs-footer__legal p { max-width: 90ch; margin: 0; }
 .media.noimg { display: grid; place-items: center; background: var(--c-surface-2); }
 .media.noimg::after { content: attr(data-note); font-size: var(--fs-sm); color: var(--c-muted); padding: var(--sp-4); text-align: center; }
 
-/* top offer stripe: thin, server-rendered (no layout shift), scrolls slowly, pauses on hover/focus, static if reduced motion */
-.gs-offerbar { background: linear-gradient(90deg, #b0006a, #5a3aa6); color: #fff; height: 32px; overflow: hidden; font-size: 13px; line-height: 32px; }
-.gs-offerbar__track { display: flex; width: max-content; animation: gs-offer-scroll 45s linear infinite; }
-.gs-offerbar:hover .gs-offerbar__track, .gs-offerbar:focus-within .gs-offerbar__track { animation-play-state: paused; }
-.gs-offerbar__set { display: flex; }
-.gs-offer { color: #fff; text-decoration: none; white-space: nowrap; padding: 0 28px; position: relative; }
-.gs-offer::after { content: "•"; position: absolute; right: -4px; opacity: .6; }
-.gs-offer b { font-weight: 700; margin-right: 6px; background: rgba(255,255,255,.18); padding: 2px 8px; border-radius: 999px; }
+/* top offer stripe: thin, server-rendered (no layout shift); one offer at a time, gentle fade (site.js) */
+.gs-offerbar { background: linear-gradient(90deg, #b0006a, #5a3aa6); color: #fff; height: 34px; overflow: hidden;
+  font-size: 13px; line-height: 34px; text-align: center; padding: 0 12px; }
+.gs-offer { color: #fff; text-decoration: none; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  transition: opacity .4s ease; }
+.gs-offer[hidden] { display: none; }
+.gs-offer.is-fading { opacity: 0; }
+.gs-offer b { font-weight: 700; margin-right: 8px; background: rgba(255,255,255,.18); padding: 2px 8px; border-radius: 999px; }
 .gs-offer:hover, .gs-offer:focus-visible { text-decoration: underline; }
-@keyframes gs-offer-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) {
-  .gs-offerbar { overflow-x: auto; } .gs-offerbar__track { animation: none; } .gs-offerbar__set[aria-hidden] { display: none; }
-}
+@media (prefers-reduced-motion: reduce) { .gs-offer { transition: none; } }
