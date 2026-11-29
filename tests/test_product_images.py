@@ -107,7 +107,10 @@ class TestRendering(Base):
         self.assertIn('data-fb="/pins/p/B0KETTLE01.png"', img)
         self.assertIn('loading="lazy"', img)
         self.assertIn("onerror=", img)
-        self.assertIn("closest('article').hidden=true", img)  # all fallbacks failed -> hide card, no broken icon
+        # all fallbacks failed -> image removed (no broken icon), honest note shown, card title + CTA stay
+        self.assertIn("classList.add('noimg')", img)
+        self.assertIn("this.remove()", img)
+        self.assertNotIn("closest('article').hidden", img)
 
     def test_card_not_rendered_without_image(self):
         with mock.patch.dict(build_site.IMAGES, {}, clear=True), \
@@ -130,6 +133,80 @@ class TestRendering(Base):
         self.assertEqual(once.count('class="media'), 1)
         self.assertNotIn("B0NOIMG001", once)
         self.assertIn(".media {", once)
+
+
+
+class TestExactImageRules(Base):
+    """Exact-product image rules: source priority, brand permission + match, statuses, honest illustrations."""
+    def brand(self, rows):
+        f = self.site / "brand.json"
+        f.write_text(json.dumps(rows))
+        return mock.patch.object(pi, "BRAND_IMAGES", f)
+
+    def test_priority_api_photo_then_brand_then_illustration(self):
+        api = prod("B0PRIO0001", image_url="https://m.media-amazon.com/images/I/x.jpg", image_source="creators-api")
+        ok_brand = {"B0PRIO0001": {"image_url": "https://brand.example/p.jpg", "source_page": "https://brand.example/p",
+                                   "license_note": "brand media kit, reuse allowed", "match": "exact"}}
+        with self.brand(ok_brand):
+            e, _ = pi.resolve(api, site=self.site)
+            self.assertEqual((e["kind"], e["image_status"]), ("photo", "verified_exact"))
+            e, _ = pi.resolve(prod("B0PRIO0001"), site=self.site)
+            self.assertEqual((e["kind"], e["image_status"], e["image_product_match"]), ("brand", "verified_exact", "exact"))
+        e, _ = pi.resolve(prod("B0PRIO0001"), site=self.site)
+        self.assertEqual((e["kind"], e["image_status"], e["image_fallback_type"]), ("tile", "unavailable", "labelled_illustration"))
+
+    def test_brand_image_needs_permission_page_match_and_no_amazon_host(self):
+        base = {"image_url": "https://brand.example/p.jpg", "source_page": "https://brand.example/p",
+                "license_note": "permission by email", "match": "exact"}
+        cases = {"no licence": {**base, "license_note": ""}, "no page": {**base, "source_page": ""},
+                 "no match": {**base, "match": ""}, "variant w/o note": {**base, "match": "variant"},
+                 "amazon host": {**base, "image_url": "https://m.media-amazon.com/images/I/x.jpg"},
+                 "not an image": {**base, "image_url": "https://brand.example/page.html"}}
+        for name, row in cases.items():
+            with self.brand({"B0BRND0001": row}):
+                e, tried = pi.resolve(prod("B0BRND0001"), site=self.site)
+            self.assertEqual(e["kind"], "tile", name)
+            self.assertTrue(any("brand" in t for t in tried), name)
+        with self.brand({"B0BRND0001": {**base, "match": "variant", "variant_note": "black, 1.5 L"}}):
+            e, _ = pi.resolve(prod("B0BRND0001"), site=self.site)
+        self.assertEqual((e["image_status"], e["image_variant"]), ("verified_variant", "black, 1.5 L"))
+
+    def test_brand_image_for_other_asin_is_never_used(self):
+        row = {"image_url": "https://brand.example/p.jpg", "source_page": "https://brand.example/p",
+               "license_note": "ok", "match": "exact"}
+        with self.brand({"B0OTHER001": row}):
+            e, _ = pi.resolve(prod("B0MINE0001"), site=self.site)
+        self.assertEqual(e["kind"], "tile")
+
+    def test_illustration_is_product_specific_and_labelled(self):
+        a = pi.tile_svg(prod("B0IDOL0001", "Gold Plated Ganesha Car Dashboard Idol", "Car Dashboard Idols"))
+        b = pi.tile_svg(prod("B0IDOL0002", "U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic", "Car Dashboard Idols"))
+        self.assertIn("Ganesha", a)
+        self.assertIn("Shiva", b)
+        self.assertNotEqual(re.sub(r"B0IDOL000\d", "", a), re.sub(r"B0IDOL000\d", "", b))
+        for svg in (a, b):
+            self.assertIn("Illustration — actual product photos on the store page", svg)
+            self.assertNotIn("<image", svg)  # flat artwork, never an embedded photo
+
+    def test_no_amazon_image_is_copied_into_the_site(self):
+        api = prod("B0COPY0001", image_url="https://m.media-amazon.com/images/I/x.jpg", image_source="creators-api")
+        with mock.patch("urllib.request.urlopen", side_effect=AssertionError("must not download")):
+            e, _ = pi.resolve(api, site=self.site)
+        self.assertTrue(e["image_url"].startswith("https://m.media-amazon.com/"))  # linked, not stored
+        files = [f for f in self.site.rglob("*") if f.is_file() and f.suffix in (".jpg", ".jpeg", ".png", ".webp")
+                 and "pins" not in f.parts]
+        self.assertEqual(files, [])
+
+    def test_report_lists_every_product_still_needing_a_photo(self):
+        products = [prod("B0REP00001", "Brass Diya"), prod("B0REP00002", "Wall Clock")]
+        with mock.patch.object(pi, "ROOT", self.site):
+            (self.site / "data").mkdir()
+            (self.site / "data" / "products.json").write_text(json.dumps(products))
+            pi.resolve_all(products, site=self.site)
+        rep = (self.site / "missing.md").read_text()
+        self.assertIn("Real-photo coverage: 0%", rep)
+        self.assertIn("Products still needing an exact photo (2)", rep)
+        self.assertIn("B0REP00001 Brass Diya", rep)
 
 
 if __name__ == "__main__":

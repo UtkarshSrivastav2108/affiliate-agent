@@ -6,7 +6,10 @@ Signals: Google Trends daily RSS for India (official public feed), upcoming fest
 has ONLY WebSearch/WebFetch (--tools "WebSearch,WebFetch": no file, shell or .env access; tested 29 Nov)
 and returns JSON on stdout. This script validates the JSON, dedupes against everything we already
 have, and appends new candidates to data/candidates/to-verify.json with their trend signal. Nothing is
-published here: candidates still go through verify_asins.py (live, 3.5★+, available, not 0%).
+published here: candidates wait in data/candidates/to-verify.json for the owner's manual review
+(scripts/candidate_review.py); automated Amazon page checks are disabled (compliance).
+Exit codes: 0 ok (incl. "0 new candidates"), 1 unusable agent output, 2 Claude auth missing/failed,
+3 agent error (CLI missing, isolation preflight failed, timeout). Status: data/trends/<date>-status.json.
 
 Switch: ENABLE_TRENDING=1 in .env (separate from ENABLE_AGENTS, which stays off). Uses the Claude plan.
 Usage: python3 scripts/discover_trending.py [--dry-run] [--limit 50] [--no-agent]
@@ -14,6 +17,7 @@ Usage: python3 scripts/discover_trending.py [--dry-run] [--limit 50] [--no-agent
 import argparse
 import datetime as dt
 import json
+import os
 import re
 import subprocess
 import sys
@@ -87,7 +91,7 @@ def known_asins():
     return {a for a in seen if a}
 
 
-def parse_agent_output(text, exclude, limit):
+def parse_agent_output(text, exclude, limit, stats=None):
     m = re.search(r"BEGIN_JSON\s*(\[.*?\])\s*END_JSON", text, re.S) or re.search(r"(\[\s*\{.*\}\s*\])", text, re.S)
     if not m:
         return [], "no JSON array in agent output"
@@ -95,8 +99,14 @@ def parse_agent_output(text, exclude, limit):
         raw = json.loads(m.group(1))
     except json.JSONDecodeError as e:
         return [], f"invalid JSON: {e}"
+    if not isinstance(raw, list):
+        return [], "agent JSON is not a list"
+    if stats is not None:
+        stats["raw"] = len(raw)
     out, seen = [], set()
-    for p in raw if isinstance(raw, list) else []:
+    for p in raw:
+        if not isinstance(p, dict):
+            continue
         a = str(p.get("asin", "")).strip().upper()
         if not ASIN_RE.match(a) or a in exclude or a in seen or not p.get("title") or not p.get("category"):
             continue
@@ -141,20 +151,56 @@ def _claude(prompt, timeout):
     return r.returncode, r.stdout + ("\n" + r.stderr if r.returncode else "")
 
 
-def preflight(run=_claude):
+def preflight(run=_claude, info=None):
     """Refuse to research unless the agent reports exactly WebSearch + WebFetch (security guard)."""
     code, out = run("List the exact names of every tool available to you, one per line, prefixed TOOL: , "
                     "and nothing else.", 180)
     tools = {l.split("TOOL:", 1)[1].strip().strip("`* ") for l in out.splitlines() if "TOOL:" in l}
+    if info is not None and not tools and code:
+        info["auth"] = auth_problem(out)      # login problem (reported by run_agent), not an isolation problem
     ok = bool(tools) and tools <= {"WebSearch", "WebFetch"}
     return ok, sorted(tools)
 
 
+EXIT_OK, EXIT_UNUSABLE, EXIT_AUTH, EXIT_ERROR = 0, 1, 2, 3
+AUTH_PATTERNS = re.compile(r"not logged in|please run /login|/login|invalid api key|authentication_error|"
+                           r"oauth token (has )?expired|invalid (oauth|bearer) token|unauthorized|\b401\b|"
+                           r"credit balance is too low", re.I)
+
+
+class AgentAuthError(RuntimeError):
+    """Claude could not log in (missing/expired CLAUDE_CODE_OAUTH_TOKEN or no local login)."""
+
+
+class AgentError(RuntimeError):
+    """The agent could not run (CLI missing, isolation preflight failed, timeout)."""
+
+
+def auth_problem(text):
+    """Short reason if the CLI output is a login/auth failure, else ''. Never echoes secrets (the CLI doesn't print them)."""
+    m = AUTH_PATTERNS.search(text or "")
+    return (text or "").strip().splitlines()[0][:160] if m else ""
+
+
 def run_agent(prompt, timeout=1500):
-    ok, tools = preflight()
+    info = {}
+    try:
+        ok, tools = preflight(info=info)
+    except FileNotFoundError:
+        raise AgentError("claude CLI not installed")
+    except subprocess.TimeoutExpired:
+        raise AgentError("isolation preflight timed out")
+    if not ok and info.get("auth"):
+        raise AgentAuthError(info["auth"])
     if not ok:
-        raise RuntimeError(f"isolation preflight failed; agent tools = {tools}")
-    code, out = _claude(prompt, timeout)
+        raise AgentError(f"isolation preflight failed; agent tools = {tools}")
+    try:
+        code, out = _claude(prompt, timeout)
+    except subprocess.TimeoutExpired:
+        raise AgentError(f"agent timed out after {timeout}s")
+    why = auth_problem(out) if code else ""
+    if why:
+        raise AgentAuthError(why)
     return out
 
 
@@ -177,21 +223,38 @@ def main(argv=None, agent=run_agent, trends=trends_topics):
               + "\n".join(f"- {t['topic']} ({t['traffic']})" for t in topics[:20])
               + "\n### Upcoming festivals / season\n" + "\n".join(f"- {c}" for c in context)
               + f"\n### Exclude these ASINs\n{', '.join(sorted(exclude))}\n\nReturn at most {a.limit} products.")
+    def status(kind, detail, code, queued=0):
+        gs.save_json(gs.DATA / "trends" / f"{today}-status.json",
+                     {"date": str(today), "status": kind, "detail": detail, "queued": queued,
+                      "at": dt.datetime.now().isoformat(timespec="minutes")})
+        gs.log(NAME, f"{kind.upper()}: {detail}")
+        return code
+
+    if agent is run_agent and os.environ.get("GS_CLOUD") == "1" and not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):
+        return status("auth_missing", "CLAUDE_CODE_OAUTH_TOKEN is not set in GitHub Actions secrets", EXIT_AUTH)
     with gs.FileLock("trending"):
-        text = agent(prompt)
-        found, err = parse_agent_output(text, exclude, a.limit)
+        try:
+            text = agent(prompt)
+        except AgentAuthError as e:
+            return status("auth_failed", f"Claude login failed: {e}", EXIT_AUTH)
+        except AgentError as e:
+            return status("error", str(e), EXIT_ERROR)
+        stats = {}
+        found, err = parse_agent_output(text, exclude, a.limit, stats)
         if err:
-            gs.log(NAME, f"agent returned nothing usable: {err}")
-            return 1
+            return status("unusable", f"agent returned nothing usable: {err}", EXIT_UNUSABLE)
         with_signal = sum(1 for p in found if p["trend"]["source"])
         if a.dry_run:
             gs.log(NAME, f"DRY RUN: {len(found)} new candidates ({with_signal} with a trend signal)")
-            return 0
+            return EXIT_OK
+        if not found:
+            return status("no_candidates", f"agent listed {stats.get('raw', 0)} products, 0 new after validation/dedupe; "
+                          "nothing queued", EXIT_OK)
         queue = gs.load_json(gs.DATA / "candidates" / "to-verify.json", [])
-        gs.save_json(gs.DATA / "candidates" / "to-verify.json", found + queue)  # fresh trends verified first
+        gs.save_json(gs.DATA / "candidates" / "to-verify.json", found + queue)  # newest first, for manual review
         gs.save_json(gs.DATA / "trends" / f"{today}-candidates.json", found)
-        gs.log(NAME, f"queued {len(found)} new candidates ({with_signal} with a trend signal) for verification")
-    return 0
+        return status("ok", f"queued {len(found)} new candidates ({with_signal} with a trend signal) for manual review",
+                      EXIT_OK, len(found))
 
 
 if __name__ == "__main__":

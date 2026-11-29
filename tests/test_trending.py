@@ -146,3 +146,141 @@ class TestTelegramPool(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestDiscoveryOutcomes(Temp):
+    """Auth missing/failed, invalid JSON, empty list, timeouts: clear status, nothing queued, no false success."""
+    def setUp(self):
+        super().setUp()
+        (gs.ROOT / "agents").mkdir()
+        (gs.ROOT / "agents" / "trending-discovery.md").write_text("prompt")
+        gs.save_json(gs.DATA / "candidates" / "to-verify.json", [])
+
+    def status(self):
+        import datetime as _dt
+        return gs.load_json(gs.DATA / "trends" / f"{_dt.date.today()}-status.json", {})
+
+    def run_main(self, agent):
+        return dtg.main([], agent=agent, trends=lambda: [])
+
+    def test_cloud_without_token_is_auth_missing(self):
+        with mock.patch.dict("os.environ", {"GS_CLOUD": "1"}, clear=False), \
+                mock.patch.object(gs, "env", env({"ENABLE_TRENDING": "1"})):
+            import os
+            os.environ.pop("CLAUDE_CODE_OAUTH_TOKEN", None)
+            with mock.patch.object(dtg, "_claude", side_effect=AssertionError("agent must not run")):
+                self.assertEqual(dtg.main([], trends=lambda: []), dtg.EXIT_AUTH)
+        self.assertEqual(self.status()["status"], "auth_missing")
+        self.assertEqual(gs.load_json(gs.DATA / "candidates" / "to-verify.json", []), [])
+
+    def test_auth_failure_reported(self):
+        def bad(prompt):
+            raise dtg.AgentAuthError("Invalid API key · Please run /login")
+        self.assertEqual(self.run_main(bad), dtg.EXIT_AUTH)
+        self.assertEqual(self.status()["status"], "auth_failed")
+
+    def test_preflight_detects_login_problem(self):
+        info = {}
+        ok, _ = dtg.preflight(lambda prompt, timeout: (1, "Invalid API key · Please run /login"), info)
+        self.assertFalse(ok)
+        self.assertIn("login", info["auth"])
+        with mock.patch.object(dtg, "_claude", return_value=(1, "Invalid API key · Please run /login")):
+            with self.assertRaises(dtg.AgentAuthError):
+                dtg.run_agent("x")
+
+    def test_invalid_json_is_unusable(self):
+        self.assertEqual(self.run_main(lambda p: "BEGIN_JSON [{oops] END_JSON"), dtg.EXIT_UNUSABLE)
+        self.assertEqual(self.status()["status"], "unusable")
+
+    def test_empty_list_is_no_candidates_not_success(self):
+        self.assertEqual(self.run_main(lambda p: "BEGIN_JSON [] END_JSON"), dtg.EXIT_OK)
+        st = self.status()
+        self.assertEqual((st["status"], st["queued"]), ("no_candidates", 0))
+
+    def test_agent_error_and_timeout(self):
+        def boom(prompt):
+            raise dtg.AgentError("agent timed out after 1500s")
+        self.assertEqual(self.run_main(boom), dtg.EXIT_ERROR)
+        self.assertEqual(self.status()["status"], "error")
+        import subprocess as sp
+        with mock.patch.object(dtg, "preflight", return_value=(True, ["WebFetch", "WebSearch"])), \
+                mock.patch.object(dtg, "_claude", side_effect=sp.TimeoutExpired("claude", 1)):
+            with self.assertRaises(dtg.AgentError):
+                dtg.run_agent("x", timeout=1)
+
+    def test_valid_response_queues_for_manual_review(self):
+        ok = 'BEGIN_JSON [{"asin":"B0VALID001","title":"Lamp","category":"Home Decor"},{"asin":"bad","title":"x","category":"y"}] END_JSON'
+        self.assertEqual(self.run_main(lambda p: ok), dtg.EXIT_OK)
+        self.assertEqual([p["asin"] for p in gs.load_json(gs.DATA / "candidates" / "to-verify.json", [])], ["B0VALID001"])
+        self.assertEqual(self.status()["status"], "ok")
+
+
+class TestNoAmazonScraping(Temp):
+    def test_verify_asins_refuses_by_default_and_in_cloud(self):
+        import verify_asins
+        src = self.tmp / "in.json"
+        src.write_text('[{"asin":"B0TEST0001","title":"t"}]')
+        with mock.patch("urllib.request.urlopen", side_effect=AssertionError("must not fetch Amazon")):
+            for envs in ({}, {"GS_CLOUD": "1", "AMAZON_PAGE_CHECKS": "manual-local"}):
+                with mock.patch.dict("os.environ", envs, clear=False):
+                    import os
+                    if not envs:
+                        os.environ.pop("AMAZON_PAGE_CHECKS", None)
+                    self.assertEqual(verify_asins.main(str(src), str(self.tmp / "out.json")), 0)
+        self.assertFalse((self.tmp / "out.json").exists())
+
+    def test_daily_verify_step_never_fetches(self):
+        import daily_run
+        gs.save_json(gs.DATA / "candidates" / "to-verify.json", [{"asin": "B0TEST0001"}])
+        with mock.patch.object(daily_run, "DATA", gs.DATA), mock.patch.object(daily_run, "run", side_effect=AssertionError("no subprocess")):
+            msg = daily_run.step_verify({}, {})
+        self.assertIn("disabled", msg)
+        self.assertIn("1 candidates await manual review", msg)
+
+
+class TestMergeAndReview(Temp):
+    def test_merge_rejects_invalid_duplicates_and_rejected_files(self):
+        import daily_run
+        gs.save_json(gs.DATA / "products.json", [prod("B0HAVE0001")])
+        gs.save_json(gs.DATA / "candidates" / "verified-manual-2026-12-01.json", [
+            prod("B0GOOD0001"), prod("B0HAVE0001"), {"asin": "B0NOTITLE1", "category": "x", "_stars": 4.5},
+            {"asin": "bad", "title": "t", "category": "c", "_stars": 4.5}, prod("B0LOW00001", _stars=3.0)])
+        gs.save_json(gs.DATA / "candidates" / "verified-manual-2026-12-01-rejected.json", [prod("B0REJ00001")])
+        with mock.patch.object(daily_run, "DATA", gs.DATA):
+            ctx = {}
+            msg = daily_run.step_merge({}, ctx)
+        self.assertEqual([p["asin"] for p in gs.load_json(gs.DATA / "products.json", [])], ["B0HAVE0001", "B0GOOD0001"])
+        self.assertIn("added 1, rejected 4", msg)
+        self.assertTrue(any("invalid data" in r for r in ctx["rejections"]))
+
+    def test_trending_step_reports_auth_failure_as_error(self):
+        import daily_run
+        fake = mock.Mock(returncode=2, stdout="[trending] AUTH_FAILED: Claude login failed: Please run /login\n", stderr="")
+        with mock.patch.object(daily_run, "env", lambda k, d="": {"ENABLE_TRENDING": "1"}.get(k, d)), \
+                mock.patch.object(daily_run, "agent_login_missing", lambda: False), \
+                mock.patch.object(daily_run, "LOG", self.tmp / "log.txt"), \
+                mock.patch("subprocess.run", return_value=fake):
+            with self.assertRaisesRegex(RuntimeError, "authentication"):
+                daily_run.step_trending({}, {})
+        fake0 = mock.Mock(returncode=0, stdout="[trending] NO_CANDIDATES: agent listed 5 products, 0 new\n", stderr="")
+        with mock.patch.object(daily_run, "env", lambda k, d="": {"ENABLE_TRENDING": "1"}.get(k, d)), \
+                mock.patch.object(daily_run, "agent_login_missing", lambda: False), \
+                mock.patch.object(daily_run, "LOG", self.tmp / "log.txt"), \
+                mock.patch("subprocess.run", return_value=fake0):
+            self.assertIn("NO_CANDIDATES", daily_run.step_trending({}, {}))
+
+    def test_manual_review_approve_reject_and_audio_guard(self):
+        import candidate_review as cr
+        gs.save_json(gs.DATA / "candidates" / "to-verify.json", [
+            {"asin": "B0LAMP0001", "title": "Lamp", "category": "Home Decor"},
+            {"asin": "B0BUDS0001", "title": "TWS Earbuds", "category": "Electronics"},
+            {"asin": "B0JUNK0001", "title": "Junk", "category": "Home Decor"}])
+        self.assertEqual(cr.cmd_approve("B0LAMP0001", 4.2, "2026-12-01"), 0)
+        self.assertEqual(cr.cmd_approve("B0BUDS0001", 4.5, "2026-12-01"), 2)   # audio refused
+        self.assertEqual(cr.cmd_approve("B0JUNK0001", 3.0, "2026-12-01"), 2)   # below 3.5: must reject
+        self.assertEqual(cr.cmd_reject("B0JUNK0001", "low quality", "2026-12-01"), 0)
+        ok = gs.load_json(gs.DATA / "candidates" / "verified-manual-2026-12-01.json", [])
+        self.assertEqual([(p["asin"], p["_stars"], p["_verified_by"][:5]) for p in ok], [("B0LAMP0001", 4.2, "owner")])
+        rej = {p["asin"] for p in gs.load_json(gs.DATA / "candidates" / "verified-manual-2026-12-01-rejected.json", [])}
+        self.assertEqual(rej, {"B0BUDS0001", "B0JUNK0001"})
+        self.assertEqual(gs.load_json(gs.DATA / "candidates" / "to-verify.json", []), [])

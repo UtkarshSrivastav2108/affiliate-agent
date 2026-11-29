@@ -740,7 +740,7 @@ def search_index(products, tag):
         vp = verified_price(p)
         it = {"key": pkey(p), "title": p["title"], "brand": brand_of(p), "category": p["category"], "type": type_label(p),
               "blurb": p.get("blurb", ""), "url": ppath(pkey(p)), "buy": affiliate_url(p, tag), "store": store_label(p),
-              "img": img["image_url"], "fb": img.get("fallbacks", []), "photo": img.get("kind") == "photo",
+              "img": img["image_url"], "fb": img.get("fallbacks", []), "photo": img.get("kind") in ("photo", "brand"),
               "rank": RANK.get(pkey(p), 999), "added": ADDED.get(pkey(p), "")}
         if vp:
             it.update(price=vp[0], price_source=vp[1], price_verified_at=vp[2].isoformat(timespec="minutes"))

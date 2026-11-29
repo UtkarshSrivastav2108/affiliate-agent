@@ -250,7 +250,7 @@ if (typeof document !== "undefined") (function () {
   }
   function imgTag(it, cls) {
     return '<img class="' + (cls || "") + '" src="' + GS.esc(it.img) + '" alt="" width="800" height="500" loading="lazy" decoding="async" data-fb="'
-      + GS.esc((it.fb || []).join("|")) + '" onerror="var f=(this.dataset.fb||\'\').split(\'|\').filter(Boolean);if(f.length){this.dataset.fb=f.slice(1).join(\'|\');this.src=f[0];}else{this.onerror=null;this.style.visibility=\'hidden\';}">';
+      + GS.esc((it.fb || []).join("|")) + '" onerror="var f=(this.dataset.fb||\'\').split(\'|\').filter(Boolean);if(f.length){this.dataset.fb=f.slice(1).join(\'|\');this.src=f[0];}else{this.onerror=null;var m=this.parentNode;m.classList.add(\'noimg\');m.setAttribute(\'data-note\',\'Product photos on the store page\');this.remove();}">';
   }
   function cardHTML(it, placement) {
     var saved = (get("gs-saved", []) || []).indexOf(it.key) !== -1;

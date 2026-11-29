@@ -423,6 +423,9 @@ header.gs-header { position: sticky; top: 0; z-index: 40; background: var(--c-su
 .pd__media { position: sticky; top: calc(var(--header-h) + 16px); border-radius: var(--r-xl); overflow: hidden; border: 1px solid var(--c-border); background: var(--c-surface-2); }
 .pd__media .media { margin: 0; border-radius: 0; aspect-ratio: 16 / 10; }
 .pd__media .media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* real product photos are never cropped: whole product visible on white */
+.feature__lead .media.photo, .pd__media .media.photo { background: #fff; }
+.feature__lead .media.photo img, .pd__media .media.photo img { object-fit: contain; padding: 12px; }
 .pd__info h1 { font-size: clamp(1.6rem, 3vw, 2.25rem); line-height: 1.15; margin: var(--sp-2) 0 var(--sp-3); }
 .pd__meta { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 .pd__tag { display: inline-flex; align-items: center; min-height: 28px; padding: 0 10px; border-radius: var(--r-pill); background: var(--c-surface-2); font-size: var(--fs-xs); font-weight: var(--fw-semibold); color: var(--c-muted); text-decoration: none; }
@@ -533,6 +536,10 @@ footer.gs-footer .gs-footer__legal p { max-width: 90ch; margin: 0; }
 .gs-trust--row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--sp-6); padding: var(--sp-4) var(--sp-6); }
 .gs-trust--row h2 { margin: 0; font-size: var(--fs-base); }
 .gs-trust--row ul { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; }
+/* the "independent site" note gets its own full-width line under the row (it used to squeeze the 4 points) */
+.gs-trust--row .gs-trust__about { grid-column: 1 / -1; grid-row: 2; margin: 0; max-width: none;
+  padding-top: var(--sp-3); border-top: 1px solid var(--c-border); }
+@media (max-width: 1000px) { .gs-trust--row .gs-trust__about { grid-row: auto; } }
 @media (max-width: 1000px) { .gs-trust--row { grid-template-columns: 1fr; gap: var(--sp-3); padding: var(--sp-4); } .gs-trust--row ul { grid-template-columns: 1fr 1fr; } }
 .cat-tile picture { display: block; }
 .gs-seasonal { padding-top: var(--sp-6); padding-bottom: 0; }
@@ -547,3 +554,7 @@ footer.gs-footer .gs-footer__legal p { max-width: 90ch; margin: 0; }
   .pcard:hover .media img { transform: none; }
 }
 @media print { header.gs-header, footer.gs-footer, .gs-top, .filters, .toolbar { display: none !important; } }
+
+/* every image source failed: honest panel, the card's title and CTA stay visible */
+.media.noimg { display: grid; place-items: center; background: var(--c-surface-2); }
+.media.noimg::after { content: attr(data-note); font-size: var(--fs-sm); color: var(--c-muted); padding: var(--sp-4); text-align: center; }

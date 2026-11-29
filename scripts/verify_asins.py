@@ -60,6 +60,13 @@ def page_title(asin):
 
 
 def main(src, dst, min_rating=None):
+    # DISABLED by default (29 Nov 2026): fetching amazon.in product pages is automated scraping (Amazon Conditions of
+    # Use; Associates account risk). Never runs in the cloud. Manual review: scripts/candidate_review.py.
+    import os as _os
+    if _os.environ.get("GS_CLOUD") == "1" or _os.environ.get("AMAZON_PAGE_CHECKS") != "manual-local":
+        print("verify_asins: automated Amazon page checks are disabled (compliance). "
+              "Review candidates manually: python3 scripts/candidate_review.py list")
+        return 0
     items = json.load(open(src))
     good, seen, pending, streak = [], set(), [], 0
     rejected = []

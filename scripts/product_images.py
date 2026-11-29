@@ -31,8 +31,10 @@ MAP = ROOT / "data" / "product-images.json"
 REPORT = ROOT / "reports" / "missing-images.md"
 TILE_DIR = SITE / "img" / "p"
 PIN_DIR = SITE / "pins" / "p"
-TILE_VERSION = 3  # 2: calm tinted background + accent icon; 3: more product types (home decor, festive, apparel)
-PHOTO_SOURCES = {"pa-api", "creators-api", "network-feed", "owner"}
+TILE_VERSION = 4  # 2: calm tinted background + accent icon; 3: more product types; 4: product name on the tile
+PHOTO_SOURCES = {"pa-api", "creators-api", "network-feed", "owner", "brand_official"}
+BRAND_IMAGES = ROOT / "data" / "brand-images.json"  # owner-curated: {asin: {image_url, source_page, license_note}}
+TILE_NOTE = "Illustration — actual product photos on the store page"
 PHOTO_HOSTS = {"m.media-amazon.com", "images-na.ssl-images-amazon.com", "images-eu.ssl-images-amazon.com",
                "rukminim1.flixcart.com", "rukminim2.flixcart.com", "images.meesho.com"}
 ASIN_RE = re.compile(r"^[A-Z0-9]{10}$")
@@ -164,27 +166,59 @@ def key(p):
     return p.get("asin") or hashlib.sha1((p.get("url") or p.get("title", "")).encode()).hexdigest()[:10].upper()
 
 
+def short_name(title, limit=56):
+    """The product's own name for the tile: drop pack/size noise after separators, cut at a word boundary."""
+    t = re.split(r"\s[|(\[]|,\s(?=\d)|\s-\s", (title or "").strip())[0].strip()
+    if len(t) > limit:
+        t = t[:limit].rsplit(" ", 1)[0].rstrip(",;:-") + "…"
+    return t
+
+
+def wrap(text, width=30, lines=2):
+    out, cur = [], ""
+    for w in text.split():
+        if len(cur) + len(w) + (1 if cur else 0) <= width:
+            cur = f"{cur} {w}".strip()
+        else:
+            out.append(cur)
+            cur = w
+            if len(out) == lines:
+                break
+    if cur and len(out) < lines:
+        out.append(cur)
+    if len(out) == lines and " ".join(out) != text and not out[-1].endswith("…"):
+        out[-1] = out[-1].rstrip(",;:-") + "…"
+    return out
+
+
 def tile_svg(p):
-    """Product-specific artwork: the product's own type icon, label and ASIN (for mapping checks)."""
+    """Product-specific artwork: the product's own type icon and short name, clearly labelled as an illustration.
+    It never imitates a photo: flat icon, tinted background, and the note 'Illustration · product photos on Amazon'."""
     k, kind = key(p), product_type(p)
     bg, bg2, ac = PALETTES[int(hashlib.md5(k.encode()).hexdigest(), 16) % len(PALETTES)]
     label = LABELS[kind]
     chip_w = 40 + 13 * len(label)
     title = html.escape(p.get("title", ""))
     icon = ICONS[kind].replace('"#fff"', f'"{ac}"')
+    name_lines = wrap(short_name(p.get("title", "")))
+    name_svg = "".join(f'<text x="400" y="{372 + 36 * i}" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" '
+                       f'font-size="28" font-weight="700" fill="#2b2530">{html.escape(line)}</text>'
+                       for i, line in enumerate(name_lines))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
-            f'data-asin="{html.escape(k)}" data-kind="{kind}" data-version="{TILE_VERSION}" role="img" aria-label="{html.escape(label)}">'
+            f'data-asin="{html.escape(k)}" data-kind="{kind}" data-version="{TILE_VERSION}" role="img" '
+            f'aria-label="{html.escape(label)} illustration: {title}">'
             f'<title>{title}</title><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">'
             f'<stop offset="0" stop-color="{bg}"/><stop offset="1" stop-color="{bg2}"/></linearGradient></defs>'
             f'<rect width="{W}" height="{H}" fill="url(#g)"/>'
             f'<circle cx="700" cy="60" r="150" fill="#fff" fill-opacity=".45"/><circle cx="80" cy="480" r="130" fill="#fff" fill-opacity=".35"/>'
-            f'<circle cx="400" cy="240" r="160" fill="#fff" fill-opacity=".75"/>'
-            f'<g transform="translate(400 240) scale(1.02)">{icon}</g>'
+            f'<circle cx="400" cy="178" r="118" fill="#fff" fill-opacity=".75"/>'
+            f'<g transform="translate(400 178) scale(.72)">{icon}</g>'
+            f'{name_svg}'
             f'<rect x="28" y="28" width="{chip_w}" height="46" rx="23" fill="#fff" fill-opacity=".92"/>'
             f'<text x="{28 + chip_w / 2}" y="59" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" '
             f'font-size="22" font-weight="700" fill="{ac}">{html.escape(label)}</text>'
-            f'<text x="772" y="476" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="18" '
-            f'fill="#5d5866">Illustration · real photos on the store page</text></svg>\n')
+            f'<text x="400" y="474" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" '
+            f'fill="#5d5866">{TILE_NOTE}</text></svg>\n')
 
 
 # ------------------------------------------------------------------ validation
@@ -221,6 +255,16 @@ def validate(entry, asin, site=SITE):
         return "image URL must be https"
     if entry.get("image_source") not in PHOTO_SOURCES:
         return f"photo source not authorized: {entry.get('image_source') or 'none'}"
+    if entry.get("image_source") == "brand_official":
+        if "amazon" in u.netloc:
+            return "Amazon images only via Amazon's API"
+        if not (entry.get("license_note") or "").strip() or not (entry.get("source_page") or "").startswith("https://"):
+            return "brand image needs a permission note and the https page it came from"
+        if entry.get("match") not in ("exact", "variant") or (entry.get("match") == "variant" and not entry.get("variant_note")):
+            return "needs_review: say whether the photo is the exact product or which variant it shows"
+        if not re.search(r"\.(jpe?g|png|webp)(\?|$)", u.path.lower()):
+            return "brand image must be a .jpg, .png or .webp URL"
+        return None
     if u.netloc not in PHOTO_HOSTS:
         return f"image host not allowed: {u.netloc}"
     if "amazon" in u.netloc and entry.get("image_source") not in ("pa-api", "creators-api"):
@@ -234,6 +278,18 @@ def source_photo(p):
     if p.get("image_url"):
         return {"image_url": p["image_url"], "image_source": p.get("image_source", ""), "kind": "photo"}
     return None
+
+
+def source_brand(p, path=None):
+    """Owner-curated official brand/manufacturer photo (data/brand-images.json). Only listed with the page it came
+    from and a permission note; nothing is downloaded: the site loads the brand's URL, and falls back if it breaks."""
+    rows = json.loads((path or BRAND_IMAGES).read_text()) if (path or BRAND_IMAGES).exists() else {}
+    e = rows.get(key(p)) if isinstance(rows, dict) else None
+    if not e or not e.get("image_url"):
+        return None
+    return {"image_url": e["image_url"], "image_source": "brand_official", "kind": "brand",
+            "source_page": e.get("source_page", ""), "license_note": e.get("license_note", ""),
+            "match": e.get("match", ""), "variant_note": e.get("variant_note", "")}
 
 
 def creators_api_status():
@@ -260,12 +316,26 @@ def pin_fallback(p, site=SITE):
     return f"/pins/p/{key(p)}.png" if f.exists() else None
 
 
+def image_status(entry):
+    """verified_exact: official API photo for this ASIN (or the owner's own photo of it), or a brand photo marked exact.
+    verified_variant: brand photo of a stated variant. unavailable: no photo, the labelled illustration is shown."""
+    kind, src = entry.get("kind"), entry.get("image_source")
+    if kind == "photo" and src in ("creators-api", "pa-api", "owner", "network-feed"):
+        st = {"image_status": "verified_exact", "image_product_match": "asin"}
+    elif kind == "brand":
+        st = {"image_status": "verified_exact" if entry.get("match") == "exact" else "verified_variant",
+              "image_product_match": entry.get("match"), "image_variant": entry.get("variant_note", "")}
+    else:
+        st = {"image_status": "unavailable", "image_fallback_type": "labelled_illustration"}
+    return st
+
+
 def resolve(p, mapping=None, site=SITE, write=True):
     """Best valid image for p: (entry or None, reasons tried). Entry includes 'fallbacks' for the browser."""
     k = key(p)
     tried = []
     tile = source_tile(p, site, write)
-    for cand in (source_photo(p), tile):
+    for cand in (source_photo(p), source_brand(p), tile):
         if not cand:
             continue
         entry = {"asin": k, **cand}
@@ -276,7 +346,8 @@ def resolve(p, mapping=None, site=SITE, write=True):
         fallbacks = [x for x in ((tile or {}).get("image_url"), pin_fallback(p, site)) if x and x != entry["image_url"]]
         if fallbacks and validate({"asin": k, "image_url": fallbacks[0]}, k, site):
             fallbacks = fallbacks[1:]
-        return {**entry, "fallbacks": fallbacks, "verified": True, "matched_by": "asin"}, tried
+        return {**entry, "fallbacks": fallbacks, "verified": True, "matched_by": "asin",
+                **image_status(entry), "image_alt": p.get("title", "")}, tried
     return None, tried
 
 
@@ -306,10 +377,31 @@ def write_report(mapping, missing):
     kinds = {}
     for m in mapping.values():
         kinds[m["kind"]] = kinds.get(m["kind"], 0) + 1
+    total = len(mapping) + len(missing)
+    real = kinds.get("photo", 0) + kinds.get("brand", 0)
     lines = [f"# Product images ({dt.date.today()})", "",
+             f"- Products: {total}",
+             f"- Real product photos: {real} ({kinds.get('photo', 0)} official API/owner, {kinds.get('brand', 0)} brand-official)",
+             f"- Labelled product illustrations: {kinds.get('tile', 0)}",
+             f"- Real-photo coverage: {round(100 * real / total) if total else 0}% (target 80%)",
              f"- Products with a verified image: {len(mapping)} ({', '.join(f'{v} {k}' for k, v in sorted(kinds.items())) or 'none'})",
              f"- Products hidden because no valid image exists: {len(missing)}",
              f"- Amazon Creators API (real product photos): {status}" + (f" (needs {', '.join(need)})" if need else ""), ""]
+    statuses = {}
+    for m in mapping.values():
+        statuses[m.get("image_status", "?")] = statuses.get(m.get("image_status", "?"), 0) + 1
+    lines += [f"- By status: {', '.join(f'{v} {k}' for k, v in sorted(statuses.items()))}", "",
+              "Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), "
+              "owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.", ""]
+    need = [(a, m) for a, m in mapping.items() if m.get("image_status") == "unavailable"]
+    if need:
+        titles = {}
+        try:
+            titles = {key(x): x.get("title", "") for x in json.loads((ROOT / "data" / "products.json").read_text())}
+        except Exception:
+            pass
+        lines += [f"## Products still needing an exact photo ({len(need)})", ""] + [
+            f"- {a} {titles.get(a, m.get('image_alt', ''))[:80]}" for a, m in sorted(need)] + [""]
     if missing:
         lines += ["## Missing images (not shown on the site)", ""] + [
             f"- {key(p)} {p.get('title', '')[:70]}: {'; '.join(r)}" for p, r in missing]
@@ -321,15 +413,15 @@ def write_report(mapping, missing):
 
 ONERROR = ("var f=(this.dataset.fb||'').split('|').filter(Boolean);"
            "if(f.length){this.dataset.fb=f.slice(1).join('|');this.src=f[0];}"
-           "else{this.onerror=null;this.closest('article').hidden=true;}")
+           "else{this.onerror=null;var m=this.parentNode;m.classList.add('noimg');m.setAttribute('data-note','Product photos on the store page');this.remove();}")
 
 
 def media_html(entry, alt, cls="media", eager=False):
     """<div class="media"> with the image; on load error the browser walks the fallbacks, and if every one
-    fails it hides the whole card (never a broken-image icon)."""
+    fails it shows an honest "Product photos on the store page" panel; title and CTA stay (never a broken-image icon)."""
     e = html.escape
-    photo = entry["kind"] == "photo"
-    return (f'<div class="{cls}{" photo" if photo else ""}"><img src="{e(entry["image_url"])}" alt="{e(alt if photo else "")}" '
+    photo = entry["kind"] in ("photo", "brand")
+    return (f'<div class="{cls}{" photo" if photo else ""}"><img src="{e(entry["image_url"])}" alt="{e(alt if photo else ("Illustration of " + alt if alt else ""))}" '
             f'width="{W}" height="{H}" {"" if eager else "loading=\"lazy\" "}decoding="async" '
             f'data-fb="{e("|".join(entry.get("fallbacks", [])))}" onerror="{ONERROR}"></div>')
 

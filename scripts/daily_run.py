@@ -30,6 +30,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -130,17 +131,21 @@ def run(cmd, timeout=1800, check=True):
 
 # ---------------------------------------------------------------- steps
 
+ASIN_OK = re.compile(r"^[A-Z0-9]{10}$")
+
+
 def step_merge(state, ctx):
     products = load(DATA / "products.json", [])
     have = {p.get("asin") or p.get("url") for p in products}
     merged = set(state.setdefault("merged_files", []))
     added, rejected = 0, 0
     for f in sorted((DATA / "candidates").glob("verified-*.json")):
-        if f.name in merged:
+        if f.name in merged or f.name.endswith(("-rejected.json", "-pending.json")):
             continue
         for p in load(f, []):
             a = p.get("asin")
-            ok = (a and a not in have and a not in KNOWN_BAD and (p.get("_stars") or 0) >= MIN_STARS
+            valid = bool(a and ASIN_OK.match(str(a)) and str(p.get("title", "")).strip() and str(p.get("category", "")).strip())
+            ok = (valid and a not in have and a not in KNOWN_BAD and (p.get("_stars") or 0) >= MIN_STARS
                   and p.get("_available", True) and not p.get("_commission_note"))
             if ok:
                 p.setdefault("store", "amazon")
@@ -151,7 +156,8 @@ def step_merge(state, ctx):
                 added += 1
             else:
                 rejected += 1
-                reason = ("duplicate" if a in have else "known bad" if a in KNOWN_BAD
+                reason = ("invalid data (asin/title/category)" if not valid else "duplicate" if a in have
+                          else "known bad" if a in KNOWN_BAD
                           else "unavailable" if p.get("_available") is False
                           else p.get("_commission_note") or f"rating {p.get('_stars')}")
                 ctx.setdefault("rejections", []).append(f"{a} {p.get('title', '')[:50]} — {reason}")
@@ -164,23 +170,12 @@ def step_merge(state, ctx):
 
 
 def step_verify(state, ctx):
+    """Automated Amazon product-page checks (scripts/verify_asins.py) are DISABLED: fetching amazon.in pages
+    is scraping (Amazon Conditions of Use; Associates risk). Candidates stay in data/candidates/to-verify.json
+    for the owner's manual review (scripts/candidate_review.py). Official API path: PA-API / Creators API."""
     queue = load(DATA / "candidates" / "to-verify.json", [])
-    if not queue:
-        return "queue empty"
-    batch, rest = queue[:VERIFY_BATCH], queue[VERIFY_BATCH:]
-    src = DATA / "candidates" / f"batch-{TODAY}.json"
-    out = DATA / "candidates" / f"verified-{TODAY}.json"
-    if out.exists():
-        return "already verified a batch today"
-    save(src, batch)
-    run([PY, "scripts/verify_asins.py", str(src), str(out), str(MIN_STARS)], timeout=900, check=False)
-    pending = load(str(out).replace(".json", "") + "-pending.json", [])
-    save(DATA / "candidates" / "to-verify.json", pending + rest)  # captcha'd items go back on top
-    src.unlink(missing_ok=True)
-    ctx["verified_today"] = len(load(out, []))
-    ctx["captcha_pending"] = len(pending)
-    # merge immediately so today's build includes them
-    return f"checked {len(batch) - len(pending)}, passed {ctx['verified_today']}, back in queue {len(pending)}; " + step_merge(state, ctx)
+    return (f"skipped (automated Amazon page checks disabled; {len(queue)} candidates await manual review: "
+            "python3 scripts/candidate_review.py list)")
 
 
 def claude_agent(prompt_file, extra, allowed, timeout=1500):
@@ -407,9 +402,19 @@ def step_trending(state, ctx):
         return "skipped (ENABLE_TRENDING is off)"
     if agent_login_missing():
         return NO_AGENT_LOGIN
-    out = run([PY, "scripts/discover_trending.py", "--limit", "50"], timeout=2400, check=False)
-    tail = [l for l in out.strip().splitlines() if "[trending]" in l][-1:] or ["no output"]
-    return tail[0].split("] ", 1)[-1]
+    log("$ discover_trending.py --limit 50")
+    r = subprocess.run([PY, "scripts/discover_trending.py", "--limit", "50"], cwd=ROOT, capture_output=True,
+                       text=True, timeout=2400)
+    out = (r.stdout or "") + (r.stderr or "")
+    with LOG.open("a") as f:
+        f.write(out[-6000:] + "\n")
+    tail = ([l for l in out.strip().splitlines() if "[trending]" in l][-1:] or ["no output"])[0].split("] ", 1)[-1]
+    # exit codes (discover_trending.py): 0 ok / 0 new, 1 unusable output, 2 auth missing/failed, 3 agent error
+    if r.returncode == 2:
+        raise RuntimeError(f"Claude authentication problem, no discovery ran: {tail}")
+    if r.returncode != 0:
+        raise RuntimeError(f"trend discovery failed (exit {r.returncode}): {tail}")
+    return tail
 
 
 def step_pool(state, ctx):
@@ -590,7 +595,7 @@ def main():
                 except Exception as e:
                     log(f"step {name} attempt {attempt} failed: {e}\n{traceback.format_exc()[-1500:]}")
                     results[name] = f"ERROR: {str(e)[:300]}"
-                    if name in {"build"}:  # don't retry failed checks; block deploy instead
+                    if name in {"build", "trending"}:  # no retry: failed checks block deploy; agent runs are long
                         break
                     time.sleep(10)
             log(f"{name}: {results[name]}")
