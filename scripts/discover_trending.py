@@ -151,8 +151,9 @@ def _claude(prompt, timeout):
     return r.returncode, r.stdout + ("\n" + r.stderr if r.returncode else "")
 
 
-def preflight(run=_claude, info=None):
+def preflight(run=None, info=None):
     """Refuse to research unless the agent reports exactly WebSearch + WebFetch (security guard)."""
+    run = run or _claude  # looked up at call time (a default argument would freeze it and bypass test mocks)
     code, out = run("List the exact names of every tool available to you, one per line, prefixed TOOL: , "
                     "and nothing else.", 180)
     tools = {l.split("TOOL:", 1)[1].strip().strip("`* ") for l in out.splitlines() if "TOOL:" in l}

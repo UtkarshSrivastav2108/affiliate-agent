@@ -91,6 +91,7 @@ class TestMainFlow(unittest.TestCase):
                   mock.patch.object(v, "BLOCK", self.tmp / "history" / "youtube-block.json"),
                   mock.patch.object(gs, "env", lambda k, d="": self.envs.get(k, d)),
                   mock.patch.object(v, "download_image", lambda u, dst: Path(dst).write_bytes(b"x")),
+                  mock.patch.object(v, "ffmpeg_path", lambda: "/usr/bin/ffmpeg"),  # runners without ffmpeg too
                   mock.patch("subprocess.run", return_value=mock.Mock(returncode=0, stderr="")),
                   mock.patch.object(v, "make_overlay", lambda path, *a, **k: path),
                   mock.patch.object(v, "validate_video", lambda path: None),
