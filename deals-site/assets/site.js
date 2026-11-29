@@ -533,6 +533,7 @@ if (typeof document !== "undefined") (function () {
 
 /* Offer stripe: rotate one offer at a time every 6 s; pause on hover/focus; no rotation with reduced motion. */
 (function () {
+  if (typeof document === 'undefined') return;  // site.js is also loaded by the Node unit tests
   var bar = document.querySelector('.gs-offerbar');
   if (!bar) return;
   var items = bar.querySelectorAll('.gs-offer');
