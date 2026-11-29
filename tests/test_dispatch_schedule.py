@@ -57,7 +57,8 @@ class TestNetlifyEnvSync(unittest.TestCase):
         method, url, data = sent[-1]
         self.assertEqual(method, "PUT")
         self.assertIn("/accounts/acc9/env/GH_DISPATCH_TOKEN?site_id=site123", url)
-        self.assertEqual(json.loads(data)["scopes"], ["functions"])
+        self.assertNotIn("scopes", json.loads(data))  # free plan: scoped env vars are refused (403)
+        self.assertEqual(json.loads(data)["values"][0]["context"], "all")
 
     def test_missing_token_is_reported_not_sent(self):
         env = {"NETLIFY_AUTH_TOKEN": "nf", "NETLIFY_SITE_ID": "s"}.get

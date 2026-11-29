@@ -45,7 +45,8 @@ def sync(keys=KEYS, opener=urllib.request.urlopen, env=gs.env):
         if not value:
             out[k] = "not in .env"
             continue
-        body = {"key": k, "scopes": ["functions"], "values": [{"context": "all", "value": value}]}
+        # no "scopes": scoped variables need a paid Netlify plan (403 on the free plan); default = all scopes
+        body = {"key": k, "values": [{"context": "all", "value": value}]}
         code, _ = _req("PUT", f"/accounts/{account}/env/{k}?site_id={site}", token, body, opener)
         if code == 404:
             code, _ = _req("POST", f"/accounts/{account}/env?site_id={site}", token, [body], opener)
