@@ -2,6 +2,10 @@
  "date": "2026-11-29",
  "google_trends_in": [
   {
+   "topic": "kerala blasters",
+   "traffic": "500+"
+  },
+  {
    "topic": "liam dawson",
    "traffic": "2000+"
   },
@@ -36,10 +40,6 @@
   {
    "topic": "मन की बात कार्यक्रम",
    "traffic": "1000+"
-  },
-  {
-   "topic": "england cricket team vs australia national cricket team match scorecard",
-   "traffic": "50000+"
   }
  ],
  "context": [

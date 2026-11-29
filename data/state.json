@@ -8,11 +8,11 @@
  ],
  "last_run": "2026-11-29",
  "last_results": {
-  "trending": "NO_CANDIDATES: agent listed 0 products, 0 new after validation/dedupe; nothing queued",
+  "trending": "OK: queued 36 new candidates (36 with a trend signal) for manual review",
   "report": "reports/daily/2026-11-29.md"
  },
  "feed": {
-  "checked_at": "2026-11-29T14:36:17",
+  "checked_at": "2026-11-29T14:45:46",
   "local": {
    "valid": true,
    "items": 108,
@@ -28,6 +28,6 @@
    "problems": []
   }
  },
- "last_deploy_hash": "7893c7817ebed0afbbc08d92311959cf4eb68367ab4752745762ff44edb13078",
+ "last_deploy_hash": "34ee0954d592f55343ea48dcf176b96680b8d7dca37c35a207f8819858d42b3b",
  "last_deploy": "2026-11-29"
 }

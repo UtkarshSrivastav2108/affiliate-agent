@@ -2160,5 +2160,316 @@
   "description": "No.1 Quality Deals Channel\n\nOur Mission✌️\n1️⃣Providing best product suggestions.\n2️⃣Sharing best deals with huge price drops.\n3️⃣Saving time, effort & money of our fam\n\nAffiliate Disclosure : https://bit.ly/3BGuiki\n✉️ business.telugutechtv@gmail.com",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T14:27:13"
+ },
+ "deals_offerzone_loots": {
+  "username": "deals_offerzone_loots",
+  "link": "https://t.me/deals_offerzone_loots",
+  "title": "Offerzone",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:45:34",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:45:35",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 1125454,
+   "fetched_at": "2026-11-29T14:45:35",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, discount, flipkart, loot, meesho",
+    "India audience: flipkart, meesho",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Deals_Offerzone_Loots",
+  "topic": "Verified online deals, loot offers (Amazon/Flipkart/Meesho)",
+  "language": "Hindi/English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_deals_offerzone_loots",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:45:34",
+  "source": "discovery-agent",
+  "description": "Welcome to Offerzone - Your trusted place for real, verified online deals and offers.\n\nWe share only genuine discounts from reputable merchant sites so you can shop with confidence.",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:45:35"
+ },
+ "pakkaoffers": {
+  "username": "pakkaoffers",
+  "link": "https://t.me/pakkaoffers",
+  "title": "Pakka Offers",
+  "status": "admin_approval_required",
+  "history": [
+   {
+    "at": "2026-11-29T14:45:34",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:45:38",
+    "from": "discovered",
+    "to": "admin_approval_required",
+    "actor": "auto",
+    "note": "public policy: admin_approval"
+   }
+  ],
+  "subscribers": {
+   "count": 122361,
+   "fetched_at": "2026-11-29T14:45:38",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 85,
+   "reasons": [
+    "topic: amazon, deal, flipkart, myntra, offer",
+    "India audience: flipkart",
+    "activity unknown",
+    "public promo policy: admin_approval"
+   ]
+  },
+  "promo_policy": {
+   "kind": "admin_approval",
+   "quote": "Contact/promotions : @pakkaoffersbot",
+   "url": "https://t.me/s/PakkaOffers"
+  },
+  "contact": {
+   "telegram": "pakkaoffersbot",
+   "source_url": "https://t.me/s/PakkaOffers"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/PakkaOffers",
+  "topic": "Handpicked Flipkart, Myntra, Ajio and Amazon deals",
+  "language": "Hindi/English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_pakkaoffers",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:45:34",
+  "source": "discovery-agent",
+  "description": "Get all Good offers & deals from  Flipkart,Myntra,Ajio & Other stores 🤩🤩\n\n➡️ We post only \"Handpicked Deals\"\n\nContact/promotions : @pakkaoffersbot\n\nAffiliate Disclosure: http://bit.ly/3KPgrNa",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:45:38"
+ },
+ "newgadgest": {
+  "username": "newgadgest",
+  "link": "https://t.me/newgadgest",
+  "title": "New Gadgets",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:45:34",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:45:40",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 43487,
+   "fetched_at": "2026-11-29T14:45:40",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, gadget, home, product, shop, shopping",
+    "India audience: English/Hindi (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/NewGadgest",
+  "topic": "Gadgets and home/office products with Amazon links",
+  "language": "English/Hindi (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_newgadgest",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:45:34",
+  "source": "discovery-agent",
+  "description": "😍Buy Your Favourite Products from new gadgets👇👇\n\nAdmin @New_Gadgets_bot\n\nWe Update Daily New Invention & Gadgets For Home Or Office Use.🛍️ Any Kind Of Problem Shopping Released Contact Us\n\nAffiliate Disclosure - https://bit.ly/3OEZVi6",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:45:40"
+ },
+ "lootifyxdeals": {
+  "username": "lootifyxdeals",
+  "link": "https://t.me/lootifyxdeals",
+  "title": "Lootify Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:45:34",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:45:41",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 960,
+   "fetched_at": "2026-11-29T14:45:41",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, coupon, deal, flipkart, loot, myntra",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/lootifyxdeals",
+  "topic": "Amazon, Flipkart, Myntra, Ajio deals and coupons",
+  "language": "Hindi/English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_lootifyxdeals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:45:34",
+  "source": "discovery-agent",
+  "description": "💯 Amazon, Flipkart, Myntra & Ajio Deals ✅\n 💸 Cashback • Coupons • Price Drops ✅\n 🎁 Daily Verified Loot Deals ✅",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:45:41"
+ },
+ "coolztricks": {
+  "username": "coolztricks",
+  "link": "https://t.me/coolztricks",
+  "title": "CoolzTricks Official - Deals & Offers",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:45:34",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:45:43",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 326283,
+   "fetched_at": "2026-11-29T14:45:43",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 61,
+   "reasons": [
+    "topic: deal, offer, sale",
+    "India audience: Hindi/English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/CoolzTricks",
+  "topic": "Sale, offers, deals, cashback",
+  "language": "Hindi/English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_coolztricks",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:45:34",
+  "source": "discovery-agent",
+  "description": "coolzTricks official : Sale, Offers, Deals, Cashback, Free PayTM/Recharge\n\nWin FREE iPhone16 📱\n\ncontact Us @iCoolzTricksBot\n\nAlso @coolzTricks \n\nMade in 🇮🇳 | Serving since 2014 🇮🇳",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:45:43"
  }
 }
