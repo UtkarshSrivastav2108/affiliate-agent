@@ -67,8 +67,23 @@ def _walk_keys(o):
             yield from _walk_keys(v)
 
 
+_REDIRECT_SOURCES = None
+
+
+def redirect_sources():
+    """Paths with a rule in deals-site/_redirects (e.g. /go/<coupon-id> affiliate redirects)."""
+    global _REDIRECT_SOURCES
+    if _REDIRECT_SOURCES is None:
+        f = SITE / "_redirects"
+        lines = f.read_text().splitlines() if f.exists() else []
+        _REDIRECT_SOURCES = {l.split()[0] for l in lines if l.strip() and not l.startswith("#")}
+    return _REDIRECT_SOURCES
+
+
 def resolve(page, href):
     path = urlparse(href).path
+    if path.startswith("/go/"):
+        return path in redirect_sources()
     target = (SITE / path.lstrip("/")) if path.startswith("/") else (page.parent / path)
     if path.endswith("/") or path == "":
         target = target / "index.html"

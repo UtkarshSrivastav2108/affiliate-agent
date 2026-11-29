@@ -15,3 +15,7 @@ data/.job-*.lockdir/
 
 # temp files from interrupted pin renders
 deals-site/pins/p/.*
+
+# coupon platform: revenue/conversion data and the private dashboard must never be published (public repo)
+data/private/
+reports/private/

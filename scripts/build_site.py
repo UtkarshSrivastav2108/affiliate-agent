@@ -692,7 +692,7 @@ def newsletter_block(action, lists):
     </section>"""
 
 
-def offer_items(products, camp_pages, now=None):
+def offer_items(products, camp_pages, now=None, coupons=None, coupon_db=None):
     """Items for the top offer stripe. Never invents a price or a discount:
     - a price appears only for products whose price came from Amazon's API (price_source pa-api/creators-api)
       and was checked in the last 24 h, shown with the check time (Amazon's price-display rule);
@@ -714,6 +714,10 @@ def offer_items(products, camp_pages, now=None):
         short = re.split(r"[,|(]", p["title"])[0][:48]
         out.append({"tag": f"₹{price:,}", "text": f"{short} (price at {checked:%d %b %H:%M} IST)",
                     "href": f"/p/{p['asin'].lower()}.html"})
+    if coupons:  # only LIVE coupons (published, verified, valid); featured first
+        top = coupons[0]
+        brand = next((b["name"] for b in (coupon_db or {}).get("brands", []) if b.get("slug") == top.get("brand")), top.get("brand", ""))
+        out.append({"tag": "Coupon", "text": f"{brand}: {top['title']}", "href": f"/coupons.html#c-{top['id']}"})
     for c, items in camp_pages[:2]:
         out.append({"tag": "Sale picks", "text": f"{c['name']}: {len(items)} products, prices on Amazon", "href": "/" + c["page"]})
     out.append({"tag": "Trending", "text": "Today's 15 trending picks, updated daily", "href": "/trending.html"})
@@ -855,8 +859,19 @@ def main():
             continue
         camp_pages.append((c, sorted(items, key=lambda p: -campaign_engine.score_offer(p, c))))
     collections_nav = [(c["name"], "/" + c["page"]) for c, _ in camp_pages] + [("Devotional picks", "/devotional.html")]
+    global COUPON_RULES
+    try:  # coupon platform (data/coupons/, docs/coupons.md): never breaks the product site build
+        import coupons_lib
+        coupon_db = coupons_lib.load()
+        live_coupons = coupons_lib.live_coupons(coupon_db)
+        COUPON_RULES = coupons_lib.redirect_rules(coupon_db)
+    except Exception as ex:  # noqa: BLE001
+        print("coupons skipped:", ex)
+        coupon_db, live_coupons, COUPON_RULES = None, [], []
+    if live_coupons:
+        collections_nav.append(("Coupons & deals", "/coupons.html"))
     NAV = build_nav(products, collections_nav)
-    L.OFFERS[:] = offer_items(products, camp_pages)
+    L.OFFERS[:] = offer_items(products, camp_pages, coupons=live_coupons, coupon_db=coupon_db)
     print(f"offer stripe: {len(L.OFFERS)} items")
 
     pages = ["", "picks.html"]
@@ -1011,6 +1026,14 @@ def main():
         f'<p>This page does not exist or has moved. Try a search, or browse a category.</p>{L.search_form("listing", "Search products or brands", prefill=False)}'
         f'<div class="gs-quick" style="margin-top:16px">{nf_links}<a class="gs-quick-a" href="/picks.html">All picks</a><a class="gs-quick-a" href="/guides.html">Guides</a></div>',
         NAV, robots="noindex, follow"))
+    if coupon_db is not None:
+        try:
+            import coupon_pages
+            cp = coupon_pages.build(SITE, NAV, coupon_db)
+            pages += cp
+            print(f"coupons: {len(live_coupons)} live; {len(cp)} indexable coupon page(s)")
+        except Exception as ex:  # noqa: BLE001
+            print("coupon pages skipped:", ex)
     pages += ["guides.html", "about.html", "affiliate-disclosure.html", "terms.html", "privacy.html"]
     for extra in ["bank-offer-calculator.html", "fake-discount-guide.html"]:
         if (SITE / extra).exists():
@@ -1054,7 +1077,7 @@ def main():
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
     print("sitemap.xml:", len(dict.fromkeys(pages)), "urls")
-    print("_redirects:", write_redirects(SITE), "aliases -> .html")
+    print("_redirects:", write_redirects(SITE, extra=COUPON_RULES), "aliases -> .html,", len(COUPON_RULES), "coupon /go/ rules")
     print("web tracking ID on hand-written pages:", web_tag_pages(SITE), "page(s) updated")
 
 
@@ -1078,21 +1101,25 @@ def web_tag_pages(site=SITE, main=None, web=None):
 
 
 REDIRECT_SKIP = {"index.html", "404.html"}
+COUPON_RULES = []
 
 
-def write_redirects(site=SITE):
+def write_redirects(site=SITE, extra=None):
     """One permanent redirect per real page from its extensionless alias to the canonical .html URL
     (/about -> /about.html, /guides/x -> /guides/x.html, /p/b0x -> /p/b0x.html). Forced ('!') because Netlify
     otherwise serves about.html for /about with HTTP 200 (duplicate URL). A request for the .html URL itself never
     matches a rule, so no loop is possible. Only pages that exist get a rule; nothing else is redirected."""
     rules = []
-    for folder, prefix in ((site, "/"), (site / "guides", "/guides/"), (site / "p", "/p/")):
+    for folder, prefix in ((site, "/"), (site / "guides", "/guides/"), (site / "p", "/p/"), (site / "coupons", "/coupons/")):
         for f in sorted(folder.glob("*.html")) if folder.exists() else []:
             if f.name in REDIRECT_SKIP or f.name.startswith("google"):
                 continue
             rules.append(f"{prefix}{f.stem} {prefix}{f.name} 301!")
+    extra = list(extra or [])
     (site / "_redirects").write_text("# generated by scripts/build_site.py: extensionless aliases -> canonical .html\n"
-                                     + "\n".join(rules) + "\n")
+                                     + "\n".join(rules) + "\n"
+                                     + ("# coupon affiliate redirects (coupons_lib.redirect_rules; destinations only from our data)\n"
+                                        + "\n".join(extra) + "\n" if extra else ""))
     return len(rules)
 
 

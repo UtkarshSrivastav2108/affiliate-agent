@@ -1,0 +1,381 @@
+{
+ "_about": "Affiliate campaigns (one per merchant per network). Fields: id, network, external_id, name, brand, commission_model, terms, coupon_policy (allowed|only_supplied|not_allowed|unknown), traffic_types[], tracking_url, tracking_hosts[] (domains the network's tracking links use), status.",
+ "items": [
+  {
+   "id": "admitad-141228",
+   "network": "admitad",
+   "external_id": "141228",
+   "brand": "milton",
+   "name": "Milton [CPS] IN",
+   "status": "active",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-121884",
+   "network": "admitad",
+   "external_id": "121884",
+   "brand": "havells",
+   "name": "Havells [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-42616",
+   "network": "admitad",
+   "external_id": "42616",
+   "brand": "bewakoof",
+   "name": "Bewakoof [Web, App, CPS] IN",
+   "status": "active",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-29435",
+   "network": "admitad",
+   "external_id": "29435",
+   "brand": "dot-key",
+   "name": "Dot&Key [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-21497",
+   "network": "admitad",
+   "external_id": "21497",
+   "brand": "themancompany",
+   "name": "TheManCompany [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-193908",
+   "network": "admitad",
+   "external_id": "193908",
+   "brand": "homecentre-web-app",
+   "name": "Homecentre Web & App [CPS] IN",
+   "status": "active",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-15481",
+   "network": "admitad",
+   "external_id": "15481",
+   "brand": "myntra",
+   "name": "Myntra [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-28735",
+   "network": "admitad",
+   "external_id": "28735",
+   "brand": "lenskart",
+   "name": "Lenskart [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-21812",
+   "network": "admitad",
+   "external_id": "21812",
+   "brand": "tanishq",
+   "name": "Tanishq [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-21435",
+   "network": "admitad",
+   "external_id": "21435",
+   "brand": "titan",
+   "name": "Titan [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-23961",
+   "network": "admitad",
+   "external_id": "23961",
+   "brand": "boat-lifestyle",
+   "name": "Boat Lifestyle [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-22221",
+   "network": "admitad",
+   "external_id": "22221",
+   "brand": "mivi",
+   "name": "Mivi [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-26279",
+   "network": "admitad",
+   "external_id": "26279",
+   "brand": "gonoise",
+   "name": "GoNoise [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-144572",
+   "network": "admitad",
+   "external_id": "144572",
+   "brand": "kama-ayurveda",
+   "name": "Kama Ayurveda [ CPS ] IN",
+   "status": "active",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-14719",
+   "network": "admitad",
+   "external_id": "14719",
+   "brand": "firstcry",
+   "name": "Firstcry [CPS] IN",
+   "status": "active",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-148423",
+   "network": "admitad",
+   "external_id": "148423",
+   "brand": "ajmal-perfumes",
+   "name": "Ajmal Perfumes [CPS] IN",
+   "status": "pending",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-24575",
+   "network": "admitad",
+   "external_id": "24575",
+   "brand": "acer",
+   "name": "Acer [CPS] IN",
+   "status": "active",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [
+    "tjzuh.com"
+   ],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-36176",
+   "network": "admitad",
+   "external_id": "36176",
+   "brand": "asus",
+   "name": "Asus [CPS] IN",
+   "status": "active",
+   "coupon_policy": "allowed",
+   "market_note": null,
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-24159",
+   "network": "admitad",
+   "external_id": "24159",
+   "brand": "minimal-ua",
+   "name": "MINIMAL UA",
+   "status": "excluded",
+   "coupon_policy": "not_allowed",
+   "market_note": "program does not target IN",
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-6115",
+   "network": "admitad",
+   "external_id": "6115",
+   "brand": "aliexpress",
+   "name": "AliExpress WW",
+   "status": "excluded",
+   "coupon_policy": "not_allowed",
+   "market_note": "program does not target IN",
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "id": "admitad-26025",
+   "network": "admitad",
+   "external_id": "26025",
+   "brand": "g-star-raw-many-geos",
+   "name": "G-Star Raw Many Geos",
+   "status": "excluded",
+   "coupon_policy": "not_allowed",
+   "market_note": "program does not target IN",
+   "approved_traffic": [
+    "coupons",
+    "messengers"
+   ],
+   "commission_model": "CPS",
+   "terms": "",
+   "tracking_hosts": [],
+   "created_at": "2026-11-29T15:22:30"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{
+ "_about": "Advertiser-assigned codes that attribute sales to Going Social Deals. Fields: id, code, brand, network, campaign, attribution, valid_from, valid_to, approval (approved|pending|rejected).",
+ "items": []
+}

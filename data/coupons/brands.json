@@ -1,0 +1,320 @@
+{
+ "_about": "Merchants we list coupons for. Fields: slug, name, website_url, logo_url, description, categories[], active, allowed_hosts[] (domains the merchant's offer/destination may use). Add with: coupon_admin.py add-brand",
+ "items": [
+  {
+   "slug": "milton",
+   "name": "Milton",
+   "website_url": "https://www.milton.in/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2025/8/12/141228-4f5066c08496d44c.svg",
+   "description": "",
+   "categories": [
+    "home-kitchen"
+   ],
+   "allowed_hosts": [
+    "www.milton.in"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "havells",
+   "name": "Havells",
+   "website_url": "https://havells.com",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2025/4/4/121884-633432b6e24f56d4.svg",
+   "description": "",
+   "categories": [
+    "home-kitchen"
+   ],
+   "allowed_hosts": [
+    "havells.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "bewakoof",
+   "name": "Bewakoof",
+   "website_url": "https://www.bewakoof.com/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2025/7/21/42616-1ec7ab8ca5c9a996.svg",
+   "description": "",
+   "categories": [
+    "fashion"
+   ],
+   "allowed_hosts": [
+    "www.bewakoof.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "dot-key",
+   "name": "Dot&Key",
+   "website_url": "https://www.dotandkey.com/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2022/9/13/29435-f5523001c291926a.jpg",
+   "description": "",
+   "categories": [
+    "beauty-grooming"
+   ],
+   "allowed_hosts": [
+    "www.dotandkey.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "themancompany",
+   "name": "TheManCompany",
+   "website_url": "https://www.themancompany.com/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2021/2/12/21497-25ea3beffe5f2b4a.png",
+   "description": "",
+   "categories": [
+    "beauty-grooming"
+   ],
+   "allowed_hosts": [
+    "www.themancompany.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "homecentre-web-app",
+   "name": "Homecentre Web & App",
+   "website_url": "https://www.homecentre.in/in/en/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2026/10/6/193908-9da42a4596748cf1.svg",
+   "description": "",
+   "categories": [
+    "home-kitchen"
+   ],
+   "allowed_hosts": [
+    "www.homecentre.in"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "myntra",
+   "name": "Myntra",
+   "website_url": "https://www.myntra.com/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2024/7/8/15481-f9379e7121cb2490.svg",
+   "description": "",
+   "categories": [
+    "other"
+   ],
+   "allowed_hosts": [
+    "www.myntra.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "lenskart",
+   "name": "Lenskart",
+   "website_url": "https://www.lenskart.com/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2023/5/22/28735-ae63c4aa1de2aa32.svg",
+   "description": "",
+   "categories": [
+    "fashion"
+   ],
+   "allowed_hosts": [
+    "www.lenskart.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "tanishq",
+   "name": "Tanishq",
+   "website_url": "https://www.tanishq.co.in/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2020/10/12/21812-b3c6c49436f9a86e.png",
+   "description": "",
+   "categories": [
+    "fashion"
+   ],
+   "allowed_hosts": [
+    "www.tanishq.co.in"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "titan",
+   "name": "Titan",
+   "website_url": "https://www.titan.co.in/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2023/11/28/21435-9616b06210787653.svg",
+   "description": "",
+   "categories": [
+    "fashion"
+   ],
+   "allowed_hosts": [
+    "www.titan.co.in"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "boat-lifestyle",
+   "name": "Boat Lifestyle",
+   "website_url": "https://www.boat-lifestyle.com/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2020/11/2/23961-1e8d6426985c24d7.png",
+   "description": "",
+   "categories": [
+    "beauty-grooming"
+   ],
+   "allowed_hosts": [
+    "www.boat-lifestyle.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "mivi",
+   "name": "Mivi",
+   "website_url": "https://www.mivi.in/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2023/1/25/22221-657f2db221c2c925.svg",
+   "description": "",
+   "categories": [
+    "electronics"
+   ],
+   "allowed_hosts": [
+    "www.mivi.in"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "gonoise",
+   "name": "GoNoise",
+   "website_url": "https://www.gonoise.com/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2022/6/10/26279-077c5cfe858bb189.jpg",
+   "description": "",
+   "categories": [
+    "electronics"
+   ],
+   "allowed_hosts": [
+    "www.gonoise.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "kama-ayurveda",
+   "name": "Kama Ayurveda",
+   "website_url": "https://www.kamaayurveda.in/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2025/10/15/144572-77cb8da509dca568.svg",
+   "description": "",
+   "categories": [
+    "beauty-grooming"
+   ],
+   "allowed_hosts": [
+    "www.kamaayurveda.in"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "firstcry",
+   "name": "Firstcry",
+   "website_url": "https://www.firstcry.com/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2021/2/12/14719-f2d5c6a3e6d2374e.jpg",
+   "description": "",
+   "categories": [
+    "other"
+   ],
+   "allowed_hosts": [
+    "www.firstcry.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "ajmal-perfumes",
+   "name": "Ajmal Perfumes",
+   "website_url": "https://in.ajmal.com/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2025/12/2/148423-392a270a5ae9d64f.svg",
+   "description": "",
+   "categories": [
+    "beauty-grooming"
+   ],
+   "allowed_hosts": [
+    "in.ajmal.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "acer",
+   "name": "Acer",
+   "website_url": "https://store.acer.com/en-in/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2021/3/26/24575-e5a159bd7cde6682.png",
+   "description": "",
+   "categories": [
+    "electronics"
+   ],
+   "allowed_hosts": [
+    "store.acer.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "asus",
+   "name": "Asus",
+   "website_url": "https://asus.com/in/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2024/9/4/36176-af15c85bc3ab6496.svg",
+   "description": "",
+   "categories": [
+    "electronics"
+   ],
+   "allowed_hosts": [
+    "asus.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "minimal-ua",
+   "name": "MINIMAL UA",
+   "website_url": "https://minimal.com.ua/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2025/7/1/24159-ff4788c53c2a6f65.svg",
+   "description": "",
+   "categories": [
+    "fashion"
+   ],
+   "allowed_hosts": [
+    "minimal.com.ua"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "aliexpress",
+   "name": "AliExpress",
+   "website_url": "https://www.aliexpress.com/",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2025/1/14/6115-e9b6f3723f58304b.svg",
+   "description": "",
+   "categories": [
+    "fashion"
+   ],
+   "allowed_hosts": [
+    "www.aliexpress.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  },
+  {
+   "slug": "g-star-raw-many-geos",
+   "name": "G-Star Raw Many Geos",
+   "website_url": "https://www.g-star.com/en",
+   "logo_url": "https://cdn.admitad-connect.com/campaign/images/2024/4/12/26025-b87dba1811aecac5.svg",
+   "description": "",
+   "categories": [
+    "fashion"
+   ],
+   "allowed_hosts": [
+    "www.g-star.com"
+   ],
+   "active": true,
+   "created_at": "2026-11-29T15:22:30"
+  }
+ ]
+}

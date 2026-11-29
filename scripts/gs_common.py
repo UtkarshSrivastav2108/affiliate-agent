@@ -115,7 +115,7 @@ def http_json(method, url, headers=None, body=None, retries=4, timeout=30, opene
                     sleep(min(wait, 120))
                     continue
             raise HttpError(e.code, text)
-        except urllib.error.URLError as e:
+        except (urllib.error.URLError, TimeoutError) as e:  # timeouts retry with backoff too
             if attempt < retries:
                 sleep((2 ** attempt) + random.random())
                 continue

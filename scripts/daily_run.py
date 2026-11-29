@@ -417,6 +417,23 @@ def step_trending(state, ctx):
     return tail
 
 
+def step_coupons(state, ctx):
+    """Coupon platform (docs/coupons.md): expire past-dated coupons; import network offers as UNVERIFIED
+    (never published automatically) when API credentials exist. Never fails the daily run."""
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import coupons_lib
+        import coupon_sync
+        db = coupons_lib.load()
+        expired = coupons_lib.auto_expire(db)
+        coupons_lib.save(db)
+        notes = coupon_sync.run_offers()
+        live = len(coupons_lib.live_coupons(coupons_lib.load()))
+        return f"{live} live coupon(s); expired today: {len(expired)}; " + "; ".join(notes)
+    except Exception as e:  # noqa: BLE001
+        return f"coupons step error (non-fatal): {str(e)[:200]}"
+
+
 def step_pool(state, ctx):
     """Balanced 10–20 product pool for today's channels (scripts/daily_pool.py)."""
     out = run([PY, "scripts/daily_pool.py"], check=False)
@@ -548,7 +565,7 @@ def step_health(state, ctx):
     return f"health check written (reports/health-{TODAY}.md)"
 
 
-STEPS = ["catalog", "trending", "merge", "verify", "pool", "research", "content", "social", "revenue_prep", "growth_content", "build", "deploy", "growth_publish", "feed_check",
+STEPS = ["catalog", "trending", "merge", "verify", "pool", "coupons", "research", "content", "social", "revenue_prep", "growth_content", "build", "deploy", "growth_publish", "feed_check",
          "telegram_queue", "newsletter_push", "shorts_review", "community", "telegram_growth", "seo_report", "revenue_report", "growth_insights", "backup", "health", "summary"]
 AGENT_STEPS = {"research", "content", "social"}
 
