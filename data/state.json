@@ -8,11 +8,11 @@
  ],
  "last_run": "2026-11-29",
  "last_results": {
-  "trending": "OK: queued 13 new candidates (13 with a trend signal) for manual review",
+  "trending": "OK: queued 3 new candidates (3 with a trend signal) for manual review",
   "report": "reports/daily/2026-11-29.md"
  },
  "feed": {
-  "checked_at": "2026-11-29T14:17:23",
+  "checked_at": "2026-11-29T14:22:34",
   "local": {
    "valid": true,
    "items": 108,
@@ -28,6 +28,6 @@
    "problems": []
   }
  },
- "last_deploy_hash": "1cfd71b9680f00d1ce7e924f277c62bd14eff211867488d7c4a4374e9c56316a",
+ "last_deploy_hash": "ca7df31d3267d2282328af766ca4c5d72b8229cafec23f0687ff5e095f215dcb",
  "last_deploy": "2026-11-29"
 }

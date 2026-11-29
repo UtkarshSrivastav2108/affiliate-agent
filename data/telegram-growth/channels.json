@@ -1406,5 +1406,255 @@
   "description": "Loot Deals App Online Shopping Offers And Loot Deals 🛍️\n\n🛒 Shopping Offers | Cheap Deals | Loot Deals | Cashback Offers \n\n📞Contact Admin: @Loot_deals_app_admin\n\n🌟Affiliate Disclosure: https://bit.ly/3VvZpY9\n\n⏩ Download Our App: http://bit.ly/34S5ojI",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T14:17:20"
+ },
+ "trickxpert": {
+  "username": "trickxpert",
+  "link": "https://t.me/trickxpert",
+  "title": "Trick Xpert (Loots & Deals)",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:22:23",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:22:25",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 840066,
+   "fetched_at": "2026-11-29T14:22:25",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: coupon, deal, discount, loot, offer, product",
+    "India audience: English/Hinglish (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "telegram": "trickxpertbusiness_bot",
+   "source_url": "https://t.me/s/TrickXpert"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/TrickXpert",
+  "topic": "Shopping loot deals, coupons, cashback",
+  "language": "English/Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_trickxpert",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:22:23",
+  "source": "discovery-agent",
+  "description": "Trick Xpert will provide you the latest Loots, Deals & Offers. Join & Enjoy Best Loots & Get Huge Discount On Products.\n\nContact Me - @trickxpert_bot\n\nBusiness Related Queries - @TrickXpertBusiness_bot\n\nAffiliate Disclosure : https://bit.ly/3mRMsad",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:22:25"
+ },
+ "bestlootdeals07": {
+  "username": "bestlootdeals07",
+  "link": "https://t.me/bestlootdeals07",
+  "title": "Lallantop deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:22:23",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:22:26",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 119824,
+   "fetched_at": "2026-11-29T14:22:26",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 36,
+   "reasons": [
+    "topic: amazon, deal, loot",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "telegram": "dealsbysonu",
+   "source_url": "https://t.me/s/bestlootdeals07"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/bestlootdeals07",
+  "topic": "Amazon deals",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_bestlootdeals07",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:22:23",
+  "source": "discovery-agent",
+  "description": "Contact : @dealsbysonu",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:22:26"
+ },
+ "icoolztricks": {
+  "username": "icoolztricks",
+  "link": "https://t.me/icoolztricks",
+  "title": "CoolzTricks Official - Deals & Offers",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:22:23",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:22:28",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 326298,
+   "fetched_at": "2026-11-29T14:22:28",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 43,
+   "reasons": [
+    "topic: amazon, deal, offer, sale",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "telegram": "icoolztricksbot",
+   "source_url": "https://t.me/s/icoolzTricks"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/icoolzTricks",
+  "topic": "Amazon deals, offers, cashback",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_icoolztricks",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:22:23",
+  "source": "discovery-agent",
+  "description": "coolzTricks official : Sale, Offers, Deals, Cashback, Free PayTM/Recharge\n\nWin FREE iPhone16 📱\n\ncontact Us @iCoolzTricksBot\n\nAlso @coolzTricks \n\nMade in 🇮🇳 | Serving since 2014 🇮🇳",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:22:28"
+ },
+ "offerzone_tricks_1": {
+  "username": "offerzone_tricks_1",
+  "link": "https://t.me/offerzone_tricks_1",
+  "title": "Offerzone Tricks",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:22:23",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:22:30",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 4250,
+   "fetched_at": "2026-11-29T14:22:30",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 29,
+   "reasons": [
+    "topic: deal, offer",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/Offerzone_Tricks_1",
+  "topic": "Deals/offers (unconfirmed; the preview showed no content)",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_offerzone_tricks_1",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:22:23",
+  "source": "discovery-agent",
+  "description": "",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:22:30"
  }
 }

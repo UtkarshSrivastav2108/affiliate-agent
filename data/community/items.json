@@ -453,9 +453,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "There isn't one best juicer mixer grinder for everyone. It depends on what you use it for. Here is what I'd check, based on typical Indian kitchen use.\n\nMotor power: For daily Indian cooking (wet masala, idli/dosa batter, chutneys, dry grinding), look for about 750W. Lower wattage models tend to struggle with tough jobs like turmeric or batter, and they heat up faster. Also check whether the motor has overload protection and a decent duty cycle, because most burnt motors come from running too long without a break.\n\nJars: Stainless steel jars last longer than plastic ones. A typical set is a large jar for wet grinding, a medium jar for dry grinding and a small chutney jar. If you want juice, check that the juicer jar is included. Look at the blade quality and the jar lids. Leaking or loose-fitting lids are the most common complaint.\n\nDesign and safety: Check the lock mechanism, the coupler (the part that connects jar and motor, which wears out with heavy use) and the speed control knob. Three speeds plus a pulse option give you much better control. Ask about service centre availability in your city, because that matters more than a few extra features.\n\nCommon mistakes: Overfilling the jar, running it continuously for more than a few minutes, and grinding hard items like whole spices in the wet jar. Also remember that a mixer's juicer jar works well for soft fruits but won't match a dedicated slow juicer for greens or sugarcane. If juice is your main use, consider a separate juicer.\n\nIf it helps, one option: Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar. A 750W mixer grinder with three steel jars plus a juicer jar. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0756k5dyz.html?utm_source=quora&utm_medium=answer&utm_campaign=q-11f16daf7a\n\nDisclosure: I run Going Social Deals and may earn a commission if you buy through this link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -466,6 +466,20 @@
     "to": "discovered",
     "actor": "migration",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:21:44",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:21:44",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ]
  },
@@ -677,9 +691,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "The best brand matters less than choosing the right features for your hair type. Most well-known brands sold in India make decent dryers, so check the specs and after-sales support.\n\nWattage: About 1200W to 1600W is enough for most people. Very high wattage (2000W and above) dries faster but can cause heat damage to fine, coloured or already dry hair. Thick, long hair benefits from a bit more power, while short or thin hair does fine with 1000W to 1200W.\n\nHeat and speed settings: Look for at least two heat settings and a cool-air option. The cool shot helps set a style and reduces frizz. Overheat protection is also worth having, since it shuts the dryer off if the air vents get blocked by lint or hair.\n\nOther things to check: Weight and handle comfort matter more than you'd think if you dry long hair. A removable rear filter makes cleaning easy. A concentrator nozzle gives you control for styling. Also check the cord length and whether the brand has a service network near you.\n\nCommon mistakes: Using the highest heat on wet hair, holding the dryer too close to the scalp (keep it about 15 cm away), and never cleaning the filter. Towel-dry first, and let hair air-dry partly before using heat. This cuts both drying time and damage.\n\nIf it helps, one option: Havells HD1903 1200W Hair Dryer. A 1200W hair dryer with two heat settings and overheat protection. It is a fit if you want a home grooming tool.\nhttps://goingsocial-deals.netlify.app/p/b0b93prf8g.html?utm_source=quora&utm_medium=answer&utm_campaign=q-40baeead45\n\nDisclosure: I run Going Social Deals and may earn a commission if you buy through this link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -690,6 +704,20 @@
     "to": "discovered",
     "actor": "migration",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-11-29T14:21:44",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-11-29T14:21:44",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ]
  },

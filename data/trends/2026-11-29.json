@@ -2,8 +2,20 @@
  "date": "2026-11-29",
  "google_trends_in": [
   {
+   "topic": "সংবাদ",
+   "traffic": "200+"
+  },
+  {
    "topic": "england vs australia",
    "traffic": "100000+"
+  },
+  {
+   "topic": "eng vs aus",
+   "traffic": "50000+"
+  },
+  {
+   "topic": "phil salt",
+   "traffic": "5000+"
   },
   {
    "topic": "eng बनाम aus",
@@ -28,18 +40,6 @@
   {
    "topic": "lottery sambad live",
    "traffic": "200+"
-  },
-  {
-   "topic": "aus vs eng",
-   "traffic": "50000+"
-  },
-  {
-   "topic": "asa tribe",
-   "traffic": "200+"
-  },
-  {
-   "topic": "સરકાર",
-   "traffic": "500+"
   }
  ],
  "context": [
