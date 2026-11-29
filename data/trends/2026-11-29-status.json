@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
- "status": "ok",
- "detail": "queued 36 new candidates (36 with a trend signal) for manual review",
- "queued": 36,
- "at": "2026-11-29T14:47"
+ "status": "no_candidates",
+ "detail": "agent listed 0 products, 0 new after validation/dedupe; nothing queued",
+ "queued": 0,
+ "at": "2026-11-29T14:51"
 }

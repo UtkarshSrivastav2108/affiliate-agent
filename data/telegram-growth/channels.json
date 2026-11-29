@@ -2471,5 +2471,191 @@
   "description": "coolzTricks official : Sale, Offers, Deals, Cashback, Free PayTM/Recharge\n\nWin FREE iPhone16 📱\n\ncontact Us @iCoolzTricksBot\n\nAlso @coolzTricks \n\nMade in 🇮🇳 | Serving since 2014 🇮🇳",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T14:45:43"
+ },
+ "omgdeals": {
+  "username": "omgdeals",
+  "link": "https://t.me/omgdeals",
+  "title": "OMG Loot Deals",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:51:22",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:51:23",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 428785,
+   "fetched_at": "2026-11-29T14:51:23",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, discount, flipkart, loot, product",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {
+   "telegram": "geekboyravi",
+   "source_url": "https://t.me/s/OMGDeals"
+  },
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/OMGDeals",
+  "topic": "Loot deals, discounted products (Amazon/Flipkart)",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_omgdeals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:51:22",
+  "source": "discovery-agent",
+  "description": "Welcome To Team 😳MG. Be Active & Keep Looting Products At Discounted Price. \n\nContact @GeekBoyRavi for any Query.\n\nChannel Link - https://telegram.me/OMGDeals\n\nhttps://t.me/+U0JGtNSiohCClvnC\n\nServing Since 2014 ❤️",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:51:23"
+ },
+ "lbdeals": {
+  "username": "lbdeals",
+  "link": "https://t.me/lbdeals",
+  "title": "Looter Boys Channel",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:51:22",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:51:25",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 5200,
+   "fetched_at": "2026-11-29T14:51:25",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, coupon, deal, flipkart, loot, offer",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/lbdeals",
+  "topic": "Loot deals, Amazon/Flipkart offers, freebies",
+  "language": "English/Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_lbdeals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:51:22",
+  "source": "discovery-agent",
+  "description": "░▒▓█▓▒░ [ Welcome to @lbdeals] ░▒▓█▓▒░\n🅱️est Deal Coupon & Offers Channel On Telegram ❤️\n⏩ Contact us on Facebook.\n⏩Our Facebook group - Facebook.com/groups/looterboys !\nAlso U Can Contact us on direct messages\n🙏Share this channel with your friends🙏",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:51:25"
+ },
+ "stg003": {
+  "username": "stg003",
+  "link": "https://t.me/stg003",
+  "title": "Tricks By Stg",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-29T14:51:22",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-29T14:51:27",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 1621,
+   "fetched_at": "2026-11-29T14:51:27",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, coupon, deal, flipkart, loot, myntra",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/stg003",
+  "topic": "Amazon, Myntra and Flipkart affiliate deals",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_stg003",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-29T14:51:22",
+  "source": "discovery-agent",
+  "description": "Shopping Deals, Coupons, Free Samples, All Online/Offline Offers.Join & Never Miss Any LooT❤️.\n\nAs an Amazon Associate I earn from qualifying purchases.\n\nDisclosure -",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-29T14:51:27"
  }
 }
