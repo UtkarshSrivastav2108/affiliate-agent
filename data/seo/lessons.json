@@ -1,6 +1,10 @@
 {
  "failed_fixes": {},
  "worked": [],
- "recurring": {},
+ "recurring": {
+  "broken-link": 1,
+  "canonical": 1,
+  "meta-description": 1
+ },
  "notes": []
 }

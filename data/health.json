@@ -1,18 +1,55 @@
 {
- "checked_at": "2026-11-29T13:05",
- "jobs": [],
+ "checked_at": "2026-11-30T04:07",
+ "jobs": [
+  {
+   "job": "Coupon refresh",
+   "label": "github",
+   "schedule": [],
+   "status": "ok",
+   "detail": "success at 30 Nov 00:04 (via backup scheduler / manual: GitHub cron not firing) https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46296008910"
+  },
+  {
+   "job": "Evening run",
+   "label": "github",
+   "schedule": [],
+   "status": "running",
+   "detail": "in_progress at 30 Nov 03:57 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46317879775"
+  },
+  {
+   "job": "Morning run",
+   "label": "github",
+   "schedule": [],
+   "status": "ok",
+   "detail": "success at 29 Nov 16:57 (via backup scheduler / manual: GitHub cron not firing) https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46257336962"
+  },
+  {
+   "job": "SEO agent",
+   "label": "github",
+   "schedule": [],
+   "status": "ok",
+   "detail": "success at 29 Nov 12:43 (via backup scheduler / manual: GitHub cron not firing) https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46237026774"
+  },
+  {
+   "job": "Telegram posts",
+   "label": "github",
+   "schedule": [],
+   "status": "ok",
+   "detail": "success at 29 Nov 12:35 (via backup scheduler / manual: GitHub cron not firing) https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46236393729"
+  }
+ ],
  "not_installed_from_ops": [],
  "steps": {
   "failed": {},
   "off_by_flag": {},
-  "skipped": {
-   "trending": "skipped (cloud: CLAUDE_CODE_OAUTH_TOKEN secret not set; run `claude setup-token` once)"
-  },
+  "skipped": {},
   "ok": {
-   "report": "reports/daily/2026-11-29.md"
+   "coupons": "3 live coupon(s); expired today 0; admitad: 209 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credential",
+   "build": "build + checks + pre-deploy gate OK",
+   "deploy": "deployed",
+   "report": "reports/daily/2026-11-30.md"
   }
  },
- "last_daily_run": "2026-11-29",
+ "last_daily_run": "2026-11-30",
  "flags": {
   "AUTO_COMMIT": "1",
   "AUTO_DEPLOY": "1",
@@ -43,10 +80,10 @@
   "UMAMI_API_KEY": "missing",
   "GSC_REFRESH_TOKEN": "set",
   "META_LONG_LIVED_TOKEN": "missing",
-  "AMAZON_TAG_WEB": "missing",
-  "AMAZON_TAG_TELEGRAM": "missing"
+  "AMAZON_TAG_WEB": "set",
+  "AMAZON_TAG_TELEGRAM": "set"
  },
- "disk_free_gb": 91.8,
+ "disk_free_gb": 95.5,
  "low_disk": false,
  "stale_locks": [],
  "launchctl_available": false,
