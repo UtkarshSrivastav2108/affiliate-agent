@@ -31,10 +31,10 @@ MAP = ROOT / "data" / "product-images.json"
 REPORT = ROOT / "reports" / "missing-images.md"
 TILE_DIR = SITE / "img" / "p"
 PIN_DIR = SITE / "pins" / "p"
-TILE_VERSION = 4  # 2: calm tinted background + accent icon; 3: more product types; 4: product name on the tile
+TILE_VERSION = 5  # 5: honest "photo not available" panel (no product artwork); 2-4 were type illustrations
 PHOTO_SOURCES = {"pa-api", "creators-api", "network-feed", "owner", "brand_official"}
 BRAND_IMAGES = ROOT / "data" / "brand-images.json"  # owner-curated: {asin: {image_url, source_page, license_note}}
-TILE_NOTE = "Illustration — actual product photos on the store page"
+TILE_NOTE = "See the actual product photos on Amazon"
 PHOTO_HOSTS = {"m.media-amazon.com", "images-na.ssl-images-amazon.com", "images-eu.ssl-images-amazon.com",
                "rukminim1.flixcart.com", "rukminim2.flixcart.com", "images.meesho.com"}
 ASIN_RE = re.compile(r"^[A-Z0-9]{10}$")
@@ -192,33 +192,24 @@ def wrap(text, width=30, lines=2):
 
 
 def tile_svg(p):
-    """Product-specific artwork: the product's own type icon and short name, clearly labelled as an illustration.
-    It never imitates a photo: flat icon, tinted background, and the note 'Illustration · product photos on Amazon'."""
+    """Image-unavailable state, NOT a product picture: a neutral panel that says the photo isn't shown here.
+    No product artwork, icon or name (the card's real title and Amazon button sit right below it).
+    data-asin / data-kind stay as metadata for mapping checks."""
     k, kind = key(p), product_type(p)
-    bg, bg2, ac = PALETTES[int(hashlib.md5(k.encode()).hexdigest(), 16) % len(PALETTES)]
-    label = LABELS[kind]
-    chip_w = 40 + 13 * len(label)
     title = html.escape(p.get("title", ""))
-    icon = ICONS[kind].replace('"#fff"', f'"{ac}"')
-    name_lines = wrap(short_name(p.get("title", "")))
-    name_svg = "".join(f'<text x="400" y="{372 + 36 * i}" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" '
-                       f'font-size="28" font-weight="700" fill="#2b2530">{html.escape(line)}</text>'
-                       for i, line in enumerate(name_lines))
+    g = 'fill="none" stroke="#a39dab" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"'
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
             f'data-asin="{html.escape(k)}" data-kind="{kind}" data-version="{TILE_VERSION}" role="img" '
-            f'aria-label="{html.escape(label)} illustration: {title}">'
-            f'<title>{title}</title><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">'
-            f'<stop offset="0" stop-color="{bg}"/><stop offset="1" stop-color="{bg2}"/></linearGradient></defs>'
-            f'<rect width="{W}" height="{H}" fill="url(#g)"/>'
-            f'<circle cx="700" cy="60" r="150" fill="#fff" fill-opacity=".45"/><circle cx="80" cy="480" r="130" fill="#fff" fill-opacity=".35"/>'
-            f'<circle cx="400" cy="178" r="118" fill="#fff" fill-opacity=".75"/>'
-            f'<g transform="translate(400 178) scale(.72)">{icon}</g>'
-            f'{name_svg}'
-            f'<rect x="28" y="28" width="{chip_w}" height="46" rx="23" fill="#fff" fill-opacity=".92"/>'
-            f'<text x="{28 + chip_w / 2}" y="59" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" '
-            f'font-size="22" font-weight="700" fill="{ac}">{html.escape(label)}</text>'
-            f'<text x="400" y="474" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" '
-            f'fill="#5d5866">{TILE_NOTE}</text></svg>\n')
+            f'aria-label="Product photo not available here. {TILE_NOTE}.">'
+            f'<title>Photo not available: {title}</title>'
+            f'<rect width="{W}" height="{H}" fill="#f2f1f4"/>'
+            f'<g transform="translate(400 190)"><rect x="-62" y="-48" width="124" height="96" rx="14" {g}/>'
+            f'<path d="M-44 30L-12 -4L10 18L24 6L44 30" {g}/><circle cx="22" cy="-20" r="9" {g}/>'
+            f'<path d="M-70 -62L70 62" {g}/></g>'
+            f'<text x="400" y="318" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="27" '
+            f'font-weight="700" fill="#45404d">Product photo not shown here</text>'
+            f'<text x="400" y="356" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="21" '
+            f'fill="#6b6575">{TILE_NOTE}</text></svg>\n')
 
 
 # ------------------------------------------------------------------ validation
@@ -326,7 +317,7 @@ def image_status(entry):
         st = {"image_status": "verified_exact" if entry.get("match") == "exact" else "verified_variant",
               "image_product_match": entry.get("match"), "image_variant": entry.get("variant_note", "")}
     else:
-        st = {"image_status": "unavailable", "image_fallback_type": "labelled_illustration"}
+        st = {"image_status": "unavailable", "image_fallback_type": "photo_unavailable_panel"}
     return st
 
 
@@ -382,7 +373,7 @@ def write_report(mapping, missing):
     lines = [f"# Product images ({dt.date.today()})", "",
              f"- Products: {total}",
              f"- Real product photos: {real} ({kinds.get('photo', 0)} official API/owner, {kinds.get('brand', 0)} brand-official)",
-             f"- Labelled product illustrations: {kinds.get('tile', 0)}",
+             f"- Photo not available (honest panel, title + Amazon button shown): {kinds.get('tile', 0)}",
              f"- Real-photo coverage: {round(100 * real / total) if total else 0}% (target 80%)",
              f"- Products with a verified image: {len(mapping)} ({', '.join(f'{v} {k}' for k, v in sorted(kinds.items())) or 'none'})",
              f"- Products hidden because no valid image exists: {len(missing)}",
@@ -421,7 +412,7 @@ def media_html(entry, alt, cls="media", eager=False):
     fails it shows an honest "Product photos on the store page" panel; title and CTA stay (never a broken-image icon)."""
     e = html.escape
     photo = entry["kind"] in ("photo", "brand")
-    return (f'<div class="{cls}{" photo" if photo else ""}"><img src="{e(entry["image_url"])}" alt="{e(alt if photo else ("Illustration of " + alt if alt else ""))}" '
+    return (f'<div class="{cls}{" photo" if photo else ""}"><img src="{e(entry["image_url"])}" alt="{e(alt if photo else "Product photo not available here")}" '
             f'width="{W}" height="{H}" {"" if eager else "loading=\"lazy\" "}decoding="async" '
             f'data-fb="{e("|".join(entry.get("fallbacks", [])))}" onerror="{ONERROR}"></div>')
 

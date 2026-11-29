@@ -71,7 +71,7 @@ class TestResolver(Base):
             svg = (self.site / e["image_url"].lstrip("/")).read_text()
             self.assertIn(f'data-asin="{p["asin"]}"', svg)
             kinds[p["asin"]] = re.search(r'data-kind="([^"]+)"', svg).group(1)
-            self.assertIn("Illustration", svg)  # never presented as a real photo
+            self.assertIn("Product photo not shown here", svg)  # honest unavailable state, never a fake photo
         self.assertEqual(kinds, {"B0KETTLE01": "kettle", "B0WATCH001": "watch", "B0BUDDHA01": "buddha"})
 
     def test_authorized_photo_wins_and_tile_is_fallback(self):
@@ -153,7 +153,7 @@ class TestExactImageRules(Base):
             e, _ = pi.resolve(prod("B0PRIO0001"), site=self.site)
             self.assertEqual((e["kind"], e["image_status"], e["image_product_match"]), ("brand", "verified_exact", "exact"))
         e, _ = pi.resolve(prod("B0PRIO0001"), site=self.site)
-        self.assertEqual((e["kind"], e["image_status"], e["image_fallback_type"]), ("tile", "unavailable", "labelled_illustration"))
+        self.assertEqual((e["kind"], e["image_status"], e["image_fallback_type"]), ("tile", "unavailable", "photo_unavailable_panel"))
 
     def test_brand_image_needs_permission_page_match_and_no_amazon_host(self):
         base = {"image_url": "https://brand.example/p.jpg", "source_page": "https://brand.example/p",
@@ -178,15 +178,17 @@ class TestExactImageRules(Base):
             e, _ = pi.resolve(prod("B0MINE0001"), site=self.site)
         self.assertEqual(e["kind"], "tile")
 
-    def test_illustration_is_product_specific_and_labelled(self):
+    def test_unavailable_panel_never_imitates_the_product(self):
         a = pi.tile_svg(prod("B0IDOL0001", "Gold Plated Ganesha Car Dashboard Idol", "Car Dashboard Idols"))
         b = pi.tile_svg(prod("B0IDOL0002", "U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic", "Car Dashboard Idols"))
-        self.assertIn("Ganesha", a)
-        self.assertIn("Shiva", b)
-        self.assertNotEqual(re.sub(r"B0IDOL000\d", "", a), re.sub(r"B0IDOL000\d", "", b))
+        body = lambda svg: re.sub(r"<title>.*?</title>|data-asin=\"[^\"]+\"", "", svg)
+        self.assertEqual(body(a), body(b))                 # same neutral panel: no product-specific artwork
         for svg in (a, b):
-            self.assertIn("Illustration — actual product photos on the store page", svg)
-            self.assertNotIn("<image", svg)  # flat artwork, never an embedded photo
+            self.assertIn("Product photo not shown here", svg)
+            self.assertIn("See the actual product photos on Amazon", svg)
+            self.assertNotIn("<image", svg)
+            self.assertNotIn(pi.ICONS["idol"][:40], svg)   # no idol artwork
+            self.assertNotIn(">Gold Plated", svg)          # product name only in <title> (accessibility), not drawn
 
     def test_no_amazon_image_is_copied_into_the_site(self):
         api = prod("B0COPY0001", image_url="https://m.media-amazon.com/images/I/x.jpg", image_source="creators-api")
