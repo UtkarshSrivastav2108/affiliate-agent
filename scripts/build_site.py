@@ -467,7 +467,7 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
             <p>{e(lead.get('blurb', ''))}{(' ' + e(ed['best_for']) + '.') if ed.get('best_for') else ''}</p>
             <div class="pd__row"><a class="gs-btn gs-btn--primary" href="{e(affiliate_url(lead, tag))}" target="_blank" rel="sponsored nofollow noopener" lang="hi">{e(buy_label(lead))}</a>
               <a class="gs-btn gs-btn--outline" href="{ppath(pkey(lead))}">Details</a></div>
-            <p class="pd__fine">Sold by the merchant · we may earn a commission</p>
+            <p class="pd__fine">Sold by the merchant · affiliate link</p>
           </div></article>"""
     side_html = "".join(card(p, tag, "home-feature") for p in side)
     rail = "".join(card(p, tag, "home-trending") for p in trending)
@@ -643,7 +643,7 @@ def detail_page(p, tag, related, nav):
       <p class="pd__lede">{e(p.get('blurb', ''))}</p>{price}
       <div class="pd__box pd__cta">
         <a class="gs-btn gs-btn--primary gs-btn--block" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener" lang="hi">{e(buy_label(p))}</a>
-        <p class="pd__fine">Sold and shipped by the merchant on {e(store_label(p))}, which shows today’s price and delivery. We may earn a commission; it doesn’t change your price. <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
+        <p class="pd__fine">Sold and shipped by the merchant on {e(store_label(p))}, which shows today’s price and delivery. Affiliate link · <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
         <div class="pd__row"><button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-save="{e(k)}" aria-pressed="false">{L.I['heart']}Save</button>
           <button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-share="{L.SITE_URL}{ppath(k)}" data-title="{e(p['title'])}">{L.I['share']}Share</button></div>
       </div>
@@ -825,7 +825,7 @@ def ig_page(products, nav):
     <p class="gs-pagehead__lede">Shiva paintings, idols and pooja essentials we picked from Amazon India. Tap a product to see photos and today’s price on the store.</p></div>
   <nav class="gs-quick" aria-label="Sections">{chips}</nav>
   {blocks}
-  <p class="gs-fine ig-disclosure">Links on this page are affiliate links: we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Product photos and today’s price are on the store page.</p>
+  <p class="gs-fine ig-disclosure">Links on this page are affiliate links. As an Amazon Associate we earn from qualifying purchases. Product photos and today’s price are on the store page.</p>
   <p><a class="gs-link-more" href="/">Browse everything on Going Social Deals {L.I['arrow']}</a></p>
 </div>"""
     return L.page(title="Devotional finds from @formless.realm_ | Going Social Deals",

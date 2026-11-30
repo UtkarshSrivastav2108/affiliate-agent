@@ -94,7 +94,7 @@ def esc(s):
 
 BUTTON_PRODUCT = "उत्पाद देखें"
 CTA_HI = "उत्पाद देखने के लिए नीचे दिए गए बटन पर क्लिक करें"
-DISCLOSURE_HI = "इस लिंक से खरीदने पर हमें कमीशन मिल सकता है।"
+DISCLOSURE_HI = "#ad"  # owner (30 Nov 2026): no commission sentence; the short ad label stays (Amazon/ASCI rules)
 
 
 def lead_hi(p):
@@ -122,7 +122,7 @@ def message(p, tag):
         f"👇 {CTA_HI}\n"
         f"🛒 <a href=\"{link(p, tag)}\">{store} पर देखें</a>\n"
         f"🗂 और प्रोडक्ट: {SITE}/picks.html?utm_source=telegram&utm_medium=post\n\n"
-        f"<i>{DISCLOSURE_HI} #ad · affiliate link</i>"
+        f"<i>{DISCLOSURE_HI} · affiliate link</i>"
     )
 
 

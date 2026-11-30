@@ -147,30 +147,31 @@ def texts(p, platform, lang, lines, f, dest, aff, vis):
     noun_tag = re.sub(r"[^a-z0-9]", "", f["noun_en"].lower())
     cat_tag = re.sub(r"[^a-z0-9]", "", (p.get("category") or "").lower())
     listing = (p.get("title") or "").strip()[:120]
+    # Shorts descriptions never have clickable links, so long tracking URLs are only clutter: show the profile-link
+    # instruction and ONE short address a viewer can type. (The tracked links live on the site and in the manifest.)
+    short_site = re.sub(r"^https?://", "", gs.SITE_URL).rstrip("/")
     if lang == "hi":
         why = f.get("why_hi") or f"{f['store_hi']} पर देखें"
         title = f"{f['noun_hi']} – {why} #shorts"
         if len(title) > 95:
             title = f"{f['noun_hi']} | {f['store_hi']} पर देखें #shorts"
-        where = ("🔗 क्लिक करने वाला लिंक: ऊपर चैनल के नाम पर टैप करें → प्रोफाइल का लिंक खोलें।" if profile
-                 else "🔗 लिंक के लिए Telegram पर @goingsocial खोजें।")
-        body = [where, "", lines[0]["text"], lines[2]["text"], "", f"उत्पाद: {listing}",
-                f"वेबसाइट: {dest}", f"{f['store_en']}: {aff}", "", disc,
-                "Affiliate link: we may earn a commission at no extra cost to you.", credit,
-                f"#shorts #{noun_tag} #{cat_tag or 'deals'} #amazonfinds #hindi #goingsocialdeals"]
+        where = ("🔗 उत्पाद का लिंक: ऊपर चैनल के नाम पर टैप करें → प्रोफाइल में दिया लिंक खोलें।" if profile
+                 else "🔗 उत्पाद के लिंक के लिए Telegram पर @goingsocial खोजें।")
+        body = [where, f"या ब्राउज़र में लिखें: {short_site}", "", lines[0]["text"], lines[2]["text"], "",
+                f"उत्पाद: {listing}", "", credit,
+                f"#ad #shorts #{noun_tag} #{cat_tag or 'deals'} #amazonfinds #hindi #goingsocialdeals"]
         tags = [f["noun_hi"], f["noun_en"], f["query"], p.get("category") or "", "amazon finds india", "hindi", "shorts",
                 "going social deals"]
     else:
         title = f"{f['noun_en'].capitalize()} on {f['store_en']} #shorts"
         where = ("🔗 Clickable link: tap the channel name above, then the link on the profile." if profile
                  else "🔗 For the link, search @goingsocial on Telegram.")
-        body = [where, "", lines[0]["text"], lines[2]["text"], "", f"Product: {listing}",
-                f"Website: {dest}", f"{f['store_en']}: {aff}", "", disc,
-                "Affiliate link: we may earn a commission at no extra cost to you.", credit,
-                f"#shorts #{noun_tag} #{cat_tag or 'deals'} #amazonfinds #goingsocialdeals"]
+        body = [where, f"Or type in your browser: {short_site}", "", lines[0]["text"], lines[2]["text"], "",
+                f"Product: {listing}", "", credit,
+                f"#ad #shorts #{noun_tag} #{cat_tag or 'deals'} #amazonfinds #goingsocialdeals"]
         tags = [f["noun_en"], f["query"], p.get("category") or "", "amazon finds india", "shorts", "going social deals"]
     desc = "\n".join(x for x in body if x is not None).strip()
-    caption = "\n".join(x for x in [lines[0]["text"], lines[3]["text"], disc, credit, "#ad #affiliate #goingsocialdeals"] if x)
+    caption = "\n".join(x for x in [lines[0]["text"], lines[3]["text"], credit, "#ad #goingsocialdeals"] if x)
     tags = list(dict.fromkeys(t.strip()[:60] for t in tags if t and t.strip()))[:12]
     return {"title": title[:100], "description": desc[:4900], "tags": tags, "link": dest}, caption
 
@@ -559,7 +560,7 @@ def _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uplo
 
 REASON_HI = {"insufficient product facts": "उत्पाद की जानकारी कम", vr.SKIPPED_FACTS: "उत्पाद की जानकारी कम",
              vr.B_VISUAL: "सही इमेज नहीं मिली", vr.B_PATH: "लिंक/रास्ता सही नहीं", vr.B_AUDIO: "आवाज़ में समस्या",
-             vr.B_DISCLOSURE: "कमीशन सूचना की समस्या", vr.B_VIDEO: "वीडियो जाँच फेल",
+             vr.B_DISCLOSURE: "#ad लेबल की समस्या", vr.B_VIDEO: "वीडियो जाँच फेल",
              "video already published recently": "हाल में प्रकाशित", "video generated in the last 7 days": "हाल में बना",
              "no valid visual found in the last 7 days; add owner photos to retry": "हाल में इमेज नहीं मिली"}
 AUTH_RE = re.compile(r"\b(401|403)\b|invalid_grant|unauthori[sz]ed|token|NOT_CONFIGURED|missing YT_|credential", re.I)

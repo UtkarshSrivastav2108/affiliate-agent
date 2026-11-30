@@ -98,7 +98,8 @@ class TestScript(unittest.TestCase):
                     text = " ".join(l["text"] for l in lines)
                     for bad in ("BEST", "50", "OFF", "4.9", "stars", "free", "₹", "499", "guaranteed", "Pigeon"):
                         self.assertNotIn(bad, text)
-                    self.assertEqual(lines[-1]["text"], vs.DISCLOSURE[lang])
+                    self.assertEqual(lines[-1]["kind"], "cta")           # the ad label is never a spoken line
+                    self.assertFalse(any("कमीशन" in l["text"] or "commission" in l["text"].lower() for l in lines))
         hi = " ".join(l["text"] for l in vs.build(p, "instagram", "hi", False))
         self.assertIn("इलेक्ट्रिक केतली", hi)
         self.assertIn("अमेज़न", hi)
@@ -349,10 +350,10 @@ class TestVoiceAndChecks(Isolated):
         run, _ = self.fake_run()
         lines = vs.build(prod(), "instagram", "hi", False)
         out, timings, eng = vr.synthesize(lines, "hi", self.tmp, engine=self.engine(), run=run, sleep=lambda s: None)
-        self.assertEqual(len(timings), 5)
+        self.assertEqual(len(timings), 4)   # hook, what, why, CTA: the ad label is on screen only, never voiced
         with wave.open(str(out)) as w:
             secs = w.getnframes() / w.getframerate()
-        self.assertAlmostEqual(secs, 5 * 1.2 + 4 * 0.35, places=1)
+        self.assertAlmostEqual(secs, 4 * 1.2 + 3 * 0.35, places=1)
         self.assertEqual(timings[1][0], round(1.2 + 0.35, 3))
 
     def test_tts_retries_twice_then_fails(self):
@@ -588,7 +589,7 @@ class TestButtons(unittest.TestCase):
         self.assertEqual(markup["inline_keyboard"][0][0], {"text": "उत्पाद देखें", "url": btn[1]})
         self.assertIn("tag=goingsocialtg-21", markup["inline_keyboard"][0][0]["url"])
         text = sent["text"][0]
-        for s in ("उत्पाद देखने के लिए नीचे दिए गए बटन पर क्लिक करें", "इस लिंक से खरीदने पर हमें कमीशन मिल सकता है।",
+        for s in ("उत्पाद देखने के लिए नीचे दिए गए बटन पर क्लिक करें", "affiliate link",
                   "इलेक्ट्रिक केतली", p["title"], "#ad"):
             self.assertIn(s, text)
         with self.assertRaises(ValueError):
@@ -736,8 +737,11 @@ class TestYouTubeMetadata(unittest.TestCase):
         first = m["description"].splitlines()[0]
         self.assertIn("प्रोफाइल", first)                       # first line: where the clickable link is
         self.assertIn("Panchmukhi Hanuman Idol", m["description"])   # listing title = English search keywords
-        self.assertIn("tag=goingsocialyt-21", m["description"])
-        self.assertIn("कमीशन", m["description"])                # disclosure
+        self.assertIn("goingsocial-deals.netlify.app", m["description"].splitlines()[1])   # short, typeable address
+        self.assertNotIn("utm_", m["description"])      # Shorts links are never clickable: no long tracking URLs
+        self.assertNotIn("amazon.in/dp", m["description"])
+        self.assertIn("#ad", m["description"])                  # short ad label; no commission sentence
+        self.assertNotIn("कमीशन", m["description"])
         self.assertIn("hanuman idol statue", m["tags"])
         self.assertGreaterEqual(len(m["tags"]), 5)
 

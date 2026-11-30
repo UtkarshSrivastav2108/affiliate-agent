@@ -130,7 +130,7 @@ def telegram_text(c, db, url):
     if c.get("expiry_date"):
         lines.append(f"⏳ Valid till {dt.date.fromisoformat(c['expiry_date']):%d %b %Y}")
     lines += ["", "👇 डील देखने के लिए नीचे दिए गए बटन पर क्लिक करें", f"👉 <a href=\"{e(url)}\">See the offer and terms</a>", "",
-              f"<i>इस लिंक से खरीदने पर हमें कमीशन मिल सकता है। #ad · affiliate link · terms set by {e(brand)}</i>"]
+              f"<i>#ad · affiliate link · terms set by {e(brand)}</i>"]
     return "\n".join(lines)
 
 

@@ -62,7 +62,7 @@ def social_html(path=None):
 
 
 NAME = "Going Social Deals"
-DISCLOSURE = ("Links to stores are affiliate links: we may earn a commission at no extra cost to you. "
+DISCLOSURE = ("Links to stores are affiliate links. "
               "As an Amazon Associate we earn from qualifying purchases. We are not the seller; prices and "
               "availability are set by the store and change often.")
 # Google Fonts with display=optional: no late font swap, so text never reflows after first paint (fixed the desktop

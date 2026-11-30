@@ -11,9 +11,10 @@ import re
 
 import gs_common as gs
 
-# Owner-specified on-screen strings (exact).
-DISCLOSURE = {"hi": "इस लिंक से खरीदने पर हमें कमीशन मिल सकता है।",
-              "en": "We may earn a commission if you buy through this link."}
+# Advertising label (owner, 30 Nov 2026: no "commission" sentence anywhere, never spoken). A short on-screen "#ad"
+# for the whole video + in the description is the minimum that keeps the Amazon Associates account and the Indian
+# ad-disclosure rules (ASCI/CCPA: "Ad" label on the video) satisfied; removing it entirely risks the account.
+DISCLOSURE = {"hi": "#ad", "en": "#ad"}
 SIMILAR = {"hi": "मिलता-जुलता उत्पाद", "en": "Similar product shown"}
 TELEGRAM_HANDLE = "@goingsocial"
 CTA = {
@@ -228,12 +229,12 @@ def build(p, platform, lang, similar, profile_confirmed=None, features=True):
                  (f"स्क्रीन पर मिलता-जुलता उत्पाद है, असली {f['store_hi']} पर है।" if similar
                   else f"यह {f['noun_hi']} {f['store_hi']} पर उपलब्ध है।", "body"),
                  (why, "body"),
-                 (cta + "।", "cta"), (DISCLOSURE["hi"], "disclosure")]
+                 (cta + "।", "cta")]  # the ad label is on screen only (static overlay); it is never voiced
     else:
         lines = [(f"Looking for a {f['noun_en']}?", "hook"),
                  ("A similar product is shown on screen." if similar else f"This {f['noun_en']} is available on {f['store_en']}.", "body"),
                  (f"Check today's price and full details on {f['store_en']}.", "body"),
-                 (cta + ".", "cta"), (DISCLOSURE["en"], "disclosure")]
+                 (cta + ".", "cta")]
     return [{"text": t, "speech": spoken(t) if lang == "hi" else t, "kind": k} for t, k in lines]
 
 
