@@ -123,15 +123,30 @@ def asset_version(site=SITE):
 VERIFY_META = {"mitgo-verification": "d8d8356b-9550-49f9-aff5-df2c993d8aa2"}  # Admitad ad-space verification
 
 
+FONT_PRELOAD = ("plus-jakarta-sans-normal-latin-", "fraunces-normal-latin-")  # body text + headings, above the fold
+
+
+def font_head(site=SITE):
+    d = site / "assets" / "fonts"
+    try:
+        css = (d / "fonts.css").read_text(encoding="utf-8").strip()
+    except OSError:  # fonts not self-hosted: fall back to Google Fonts (blocking, as before)
+        return ('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+                f'<link rel="stylesheet" href="{FONTS}">\n')
+    pre = "".join(f'<link rel="preload" href="/assets/fonts/{f.name}" as="font" type="font/woff2" crossorigin>\n'
+                  for p in FONT_PRELOAD for f in sorted(d.glob(p + "*.woff2"))[:1] if "-ext-" not in f.name)
+    return pre + f"<style>{css}</style>\n"
+
+
 def head_assets(site=SITE):
     v = asset_version(site)
     return ("<!-- GSHEAD:START -->\n"
             + "".join(f'<meta name="{e(k)}" content="{e(val)}">\n' for k, val in VERIFY_META.items())
             + f'<script>{THEME_JS}</script>\n'
-            '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
-            '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-            # kept render-blocking on purpose: async font CSS let phones swap fonts late (CLS up to 0.15, measured 29 Nov)
-            f'<link rel="stylesheet" href="{FONTS}">\n'
+            # Self-hosted fonts (OFL, deals-site/assets/fonts/): no render-blocking request to fonts.googleapis.com
+            # (Lighthouse 30 Nov: ~0.8 s blocked). font-display:optional keeps CLS at 0 (async Google CSS gave 0.15 on 29 Nov).
+            + font_head(site)
+            +
             f'<link rel="stylesheet" href="/assets/site.css?v={v}">\n'
             f'<script defer src="/assets/site.js?v={v}"></script>\n'
             + (f'<script defer src="/assets/push.js?v={v}"></script>\n' if GROWTH.get("push") else "")
