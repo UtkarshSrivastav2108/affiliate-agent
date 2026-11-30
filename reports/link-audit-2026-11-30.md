@@ -7,7 +7,7 @@ Errors: 0 · Warnings: 28
 | website | 1364 |
 | pinterest feed | 0 |
 | telegram (generated) | 108 |
-| telegram queue | 12 |
+| telegram queue | 24 |
 | content bundles | 26 |
 | regional calendar | 0 |
 | community drafts | 0 |
