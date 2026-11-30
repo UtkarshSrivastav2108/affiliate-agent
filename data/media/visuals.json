@@ -105,5 +105,32 @@
   "query": "incense sticks",
   "status": "READY",
   "checked_at": "2026-11-30T15:35:50"
+ },
+ "B0CP9VC4TY": {
+  "source": "openverse",
+  "kind": "image",
+  "exact": false,
+  "sha256": "64fc58a9384306f7c604c2d14e76e8970f211422899a0abb7eb84cc39db511e3",
+  "id": "d4258212-fc3f-49af-aa00-cebd10f76417",
+  "url": "https://live.staticflickr.com/3143/2643970889_d7fc1ce183_b.jpg",
+  "title": "incense stick",
+  "creator": "zackzen",
+  "creator_url": "https://www.flickr.com/photos/95151275@N00",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "foreign_landing_url": "https://www.flickr.com/photos/95151275@N00/2643970889",
+  "provider": "flickr",
+  "tags": [
+   "hand",
+   "incense",
+   "macro"
+  ],
+  "attribution": "Image: \"incense stick\" by zackzen, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/95151275@N00/2643970889",
+  "confident": true,
+  "relevance": "title has 'incense', tags have 'incense'",
+  "query": "incense sticks",
+  "status": "READY",
+  "checked_at": "2026-11-30T16:58:11"
  }
 }

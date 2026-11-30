@@ -276,6 +276,151 @@
    "id": "B0BGM5VH4S-instagram-hi-5872788273",
    "status": "generated",
    "info": "data/media/instagram/B0BGM5VH4S-instagram-hi-5872788273"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "run",
+   "considered": 112,
+   "eligible": 100,
+   "language": "hi",
+   "dry_run": false,
+   "cap": 2
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B07TBFY4VF",
+   "reason": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B09V2W1PRB",
+   "reason": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B07PNJGH6Q",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B0CHN76Y2H",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B0CHWFS59C",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B0CHWD6M18",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B0D9KB25P5",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B0CFDWCYLQ",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B0F2SJKH5J",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B0DDY6MJGR",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B0C5MT21KB",
+   "reason": "video generated in the last 7 days",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:57:41",
+   "event": "skipped",
+   "product": "B0BGM5VH4S",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-11-30T16:58:11",
+   "event": "generated",
+   "product": "B0CP9VC4TY",
+   "platform": "youtube",
+   "language": "hi",
+   "id": "B0CP9VC4TY-youtube-hi-fb715c5470",
+   "status": "READY",
+   "reasons": [],
+   "visual_source": "openverse",
+   "mean_volume_db": -15.2,
+   "seconds": 15.17
+  },
+  {
+   "at": "2026-11-30T16:58:31",
+   "event": "generated",
+   "product": "B0CP9VC4TY",
+   "platform": "instagram",
+   "language": "hi",
+   "id": "B0CP9VC4TY-instagram-hi-d786533bc7",
+   "status": "READY",
+   "reasons": [],
+   "visual_source": "openverse",
+   "mean_volume_db": -15.3,
+   "seconds": 14.12
+  },
+  {
+   "at": "2026-11-30T16:58:31",
+   "event": "language",
+   "product": "B0CP9VC4TY",
+   "language": "hi"
+  },
+  {
+   "at": "2026-11-30T16:58:31",
+   "event": "prepared",
+   "product": "B0CP9VC4TY",
+   "platform": "youtube",
+   "language": "hi",
+   "id": "B0CP9VC4TY-youtube-hi-fb715c5470",
+   "status": "skipped",
+   "info": "upload disabled (dry run, --no-upload or YOUTUBE_UPLOAD!=1)"
+  },
+  {
+   "at": "2026-11-30T16:58:31",
+   "event": "prepared",
+   "product": "B0CP9VC4TY",
+   "platform": "instagram",
+   "language": "hi",
+   "id": "B0CP9VC4TY-instagram-hi-d786533bc7",
+   "status": "generated",
+   "info": "/home/runner/work/affiliate-agent/affiliate-agent/data/media/instagram/B0CP9VC4TY-instagram-hi-d786533bc7"
   }
  ],
  "_about": "Video pipeline events (generated, published, skipped + reason). Public-safe: no revenue data."
