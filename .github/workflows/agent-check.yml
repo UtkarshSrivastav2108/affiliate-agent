@@ -1,0 +1,20 @@
+name: Agent check
+
+# Manual only: shows whether the isolated Claude agents (guides, product notes, photo checks, Quora/Reddit and trend
+# discovery) can log in and use their tools in GitHub Actions. Writes nothing.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write   # required by the reusable _job.yml; this check changes no files
+  actions: read
+concurrency: { group: gs-agent-check, cancel-in-progress: true }
+jobs:
+  check:
+    uses: ./.github/workflows/_job.yml
+    with:
+      name: Agent check
+      timeout: 20
+      claude: true
+      run: |
+        python3 scripts/agent_check.py
+    secrets: inherit
