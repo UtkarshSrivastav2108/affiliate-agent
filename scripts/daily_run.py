@@ -539,7 +539,7 @@ def step_growth_publish(state, ctx):
     weekly influencer discovery on Mondays (ENABLE_INFLUENCER_DISCOVERY). Each script enforces its own switch."""
     dry = ["--dry-run"] if "--dry-run" in sys.argv else []
     notes = []
-    for cmd in ([PY, "scripts/indexnow.py", "submit", *dry], [PY, "scripts/meta_publish.py", "publish", "--source", "calendar", *dry]):
+    for cmd in ([PY, "scripts/indexnow.py", "submit", *dry], [PY, "scripts/meta_publish.py", "publish", "--source", "pins", *dry]):
         out = run(cmd, check=False)
         notes.append((out.strip().splitlines() or ["no output"])[-1][:140])
     if dt.date.today().weekday() == 0 and env("ENABLE_INFLUENCER_DISCOVERY") == "1" and not dry and not agent_login_missing():

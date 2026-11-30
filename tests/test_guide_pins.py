@@ -197,6 +197,21 @@ class PinPlan(unittest.TestCase):
         self.assertIn("<title>Q1?</title>", later[0])
 
 
+class FacebookPins(unittest.TestCase):
+    def test_facebook_posts_are_photo_pins_with_disclosure_and_link(self):
+        import meta_publish as mp
+        items = mp.items_from_pins(dt.date(2026, 12, 1))
+        self.assertTrue(items)
+        for it in items:
+            self.assertRegex(it["image_url"], r"^https://goingsocial-deals\.netlify\.app/pins/g/.+\.jpg$")
+            self.assertIn("#ad · affiliate link", it["fb_caption"])
+            self.assertIn("utm_source=facebook", it["fb_caption"])
+            self.assertNotRegex(it["fb_caption"].lower(), r"commission|₹")
+            self.assertFalse(it["ig_ok"])            # @formless.realm_ is posted by the owner, not by this adapter
+        res = mp.publish_day(dt.date(2026, 12, 1), "pins")
+        self.assertTrue(all(r["status"] in ("disabled", "skipped") for r in res))   # Meta switches are off
+
+
 class NoTextOnlyVideos(unittest.TestCase):
     def test_branded_text_card_shorts_are_refused_even_when_unpaused(self):
         import auto_video_shorts as avs

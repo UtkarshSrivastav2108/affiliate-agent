@@ -115,8 +115,7 @@ class TestMetaFromCalendar(Temp):
         car = [i for i in items if i["kind"] == "carousel"]
         if car:
             self.assertTrue(all(u.endswith(".jpg") for u in car[0]["image_urls"]))
-        res = mp.publish_day(DAY, "calendar")
-        self.assertTrue(all(r["status"] == "disabled" for r in res))  # flags off by default
+        self.assertEqual(mp.publish_day(DAY, "calendar"), [])  # owner rule: text-card calendar posts are refused
         rep = mp.regional_report(DAY).read_text()
         self.assertIn("unavailable", rep)
         self.assertIn("never inferred", rep.replace("nothing is inferred", "never inferred"))

@@ -19,7 +19,7 @@ History data/history/meta.json (dedupe + cooldown), insights data/meta/insights-
 Usage:
   python3 scripts/meta_publish.py status
   python3 scripts/meta_publish.py prepare-media [--date D]
-  python3 scripts/meta_publish.py publish [--date D] [--source calendar|bundles] [--dry-run]
+  python3 scripts/meta_publish.py publish [--date D] [--source pins] [--dry-run]   # pins = photo pins only (owner rule)
   python3 scripts/meta_publish.py insights [--date D]
   python3 scripts/meta_publish.py report [--date D]       # regional per-cluster report
 """
@@ -311,6 +311,32 @@ def items_from_calendar(day, lang="hinglish"):
     return out
 
 
+def items_from_pins(day, site=None):
+    """Facebook Page photo posts from the Pinterest pin plan: released pins with a real, checked, openly licensed
+    photo (owner rule: never a text-only card), newest first. Image = the pin JPEG already served by the site."""
+    import guide_photos
+    import pin_plan
+    site = site or (gs.ROOT / "deals-site")
+    photos = guide_photos.load()
+    out = []
+    for t in sorted(pin_plan.targets(site=site), key=lambda t: t["release"], reverse=True):
+        if t["release"] > day or not guide_photos.photo(t["key"], photos):
+            continue
+        pins = sorted((site / "pins" / "g").glob(f"{t['key']}-*.jpg"))
+        pins = [f for f in pins if len(f.name) == len(t["key"]) + 13]
+        if not pins:
+            continue
+        hi = t["lang"] == "hi"
+        link = f"{gs.SITE_URL}{t['path']}?utm_source=facebook&utm_medium=social&utm_campaign=fb-{t['key']}"
+        more = "पूरी जानकारी यहाँ:" if hi else "Full guide:"
+        cap = (f"{t['image_title']}\n\n{t['desc']}\n\n{more} {link}\n\n#ad · affiliate link\n"
+               f"{guide_photos.credit(guide_photos.photo(t['key'], photos))}, cropped, text added")
+        out.append({"key": f"pin-{t['key']}", "campaign": f"fb-{t['key']}", "kind": "image", "ig_ok": False,
+                    "caption": cap, "fb_caption": cap, "video_url": None,
+                    "image_url": f"{gs.SITE_URL}/pins/g/{pins[-1].name}"})
+    return out
+
+
 def instagram_categories():
     """Product categories allowed on the connected Instagram account (data/meta/accounts.json), or None = all.
     The IG account is @formless.realm_ (devotional art audience), so only devotional/decor/gift products go there;
@@ -320,8 +346,11 @@ def instagram_categories():
     return set(cats) if cats else None
 
 
-def publish_day(day, source="calendar", dry_run=False, opener=None):
-    items = items_from_calendar(day) if source == "calendar" else items_from_bundles(day)
+def publish_day(day, source="pins", dry_run=False, opener=None):
+    if source != "pins":   # owner rule (1 Dec 2026): calendar/bundle posts use product text cards -> never published
+        gs.log(NAME, f"source {source!r} refused: its images are text-only cards (owner rule: real images only); use pins")
+        return []
+    items = items_from_pins(day)
     history = gs.History("meta")
     results = []
     for it in items:
@@ -420,7 +449,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["status", "prepare-media", "publish", "insights", "report"])
     ap.add_argument("--date")
-    ap.add_argument("--source", choices=["calendar", "bundles"], default="calendar")
+    ap.add_argument("--source", choices=["pins", "calendar", "bundles"], default="pins")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     day = dt.date.fromisoformat(a.date) if a.date else dt.date.today()

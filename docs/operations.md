@@ -149,6 +149,11 @@ Operations:
   Realm story (1080x1920: licensed checked photo, Hindi guide question, "#ad · affiliate link", arrow for the link sticker,
   credit) with the sticker URL, plus 2 ready Quora answers. Nothing is sent until the owner sends /start to the bot.
   Dec 1-7 were delivered by hand (~/Downloads/Formless Stories/Dec-week-1) and are marked in data/history/story-pack.json.
+- Facebook Page (1 Dec 2026): meta_publish.py publishes photo pins only (--source pins, from pin_plan + guide_photos;
+  caption = Hindi/English text + clickable guide link with utm_source=facebook + "#ad · affiliate link" + photo credit).
+  The calendar/bundles sources (product text cards) are refused by the owner rule. Nothing posts until the owner
+  connects Meta (docs/growth/meta-setup.md -> scripts/meta_oauth_setup.py) and ENABLE_META=1 + META_PUBLISH=1 are set.
+  @formless.realm_ is never auto-posted by this adapter (ig_ok False for pins).
 - Reddit/Quora: drafts only. Reddit closed new API access (Oct 2026); Quora has no posting API (only Ads/Conversion APIs).
   Drafts never contain the word "commission" (validate_draft rejects it). Empty discovery days log what the agent said.
 - Analytics + private data: see `docs/analytics.md`.
