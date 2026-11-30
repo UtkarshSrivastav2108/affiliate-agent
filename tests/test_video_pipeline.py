@@ -489,8 +489,11 @@ class TestGate(Isolated):
         kettle = prod()
         owner = prod("B0OWNER001", "Prestige Mixer Grinder", "Home & Kitchen")
         (vr.OWNER / "B0OWNER001").mkdir(parents=True)
-        ranked, _ = vp.select([kettle, shiva, owner], events=[], history=mock.Mock(items={}))
-        self.assertEqual([gs.product_key(p) for p in ranked], ["B0OWNER001", "B0SHIVA001", "B0TESTKET1"])
+        import performance_learner as pl
+        for learning in ({}, {"category_weight": {"devotional.html": 1.0}}):   # owner photos win even when devotional leads
+            with mock.patch.object(pl, "load", return_value=learning):
+                ranked, _ = vp.select([kettle, shiva, owner], events=[], history=mock.Mock(items={}))
+            self.assertEqual([gs.product_key(p) for p in ranked], ["B0OWNER001", "B0SHIVA001", "B0TESTKET1"])
 
     def test_run_publishes_once_no_partial_and_respects_cap(self):
         def fake_generate(p, plat, lang, **kw):

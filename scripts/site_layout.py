@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "deals-site"
 SITE_URL = "https://goingsocial-deals.netlify.app"
 TELEGRAM = "https://t.me/goingsocial"
+WISHLINK = "https://wishlink.com/formless.realm"   # owner's Wishlink shop (Amazon links carry the Associates tag)
 BRAND_PROFILES = ROOT / "data" / "brand-profiles.json"  # owner-confirmed brand profile URLs for Organization.sameAs
 
 
@@ -237,6 +238,7 @@ def footer(nav):
         <a class="gs-brand" href="/"><img src="/logo-68.png" alt="" width="30" height="24" loading="lazy"><span>{NAME}</span></a>
         <p style="margin-top:12px">Hand-checked product picks from Indian stores. We list live, well-rated products and send you to the store for today’s price.</p>
         <p><a href="{TELEGRAM}" target="_blank" rel="noopener">Telegram: @goingsocial</a></p>
+        <p><a href="{WISHLINK}" target="_blank" rel="sponsored noopener">Formless Realm शॉप (Wishlink)</a></p>
         {social_html()}
       </div>
       <div><h2>Shop</h2><ul><li><a href="/picks.html">All picks</a></li>{cats}</ul></div>

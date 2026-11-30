@@ -329,7 +329,8 @@ def items_from_pins(day, site=None):
         hi = t["lang"] == "hi"
         link = f"{gs.SITE_URL}{t['path']}?utm_source=facebook&utm_medium=social&utm_campaign=fb-{t['key']}"
         more = "पूरी जानकारी यहाँ:" if hi else "Full guide:"
-        cap = (f"{t['image_title']}\n\n{t['desc']}\n\n{more} {link}\n\n#ad · affiliate link\n"
+        shop = "Formless Realm की शॉप:" if hi else "Formless Realm shop:"
+        cap = (f"{t['image_title']}\n\n{t['desc']}\n\n{more} {link}\n{shop} https://wishlink.com/formless.realm\n\n#ad · affiliate link\n"
                f"{guide_photos.credit(guide_photos.photo(t['key'], photos))}, cropped, text added")
         out.append({"key": f"pin-{t['key']}", "campaign": f"fb-{t['key']}", "kind": "image", "ig_ok": False,
                     "caption": cap, "fb_caption": cap, "video_url": None,

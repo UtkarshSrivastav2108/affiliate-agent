@@ -1161,6 +1161,7 @@ def ig_page(products, nav):
     <p class="gs-pagehead__lede">Shiva paintings, idols and pooja essentials we picked from Amazon India. Tap a product to see photos and today’s price on the store.</p></div>
   <nav class="gs-quick" aria-label="Sections">{chips}</nav>
   {blocks}
+  <p class="ig-wishlink"><a class="gs-link-more" href="{L.WISHLINK}" target="_blank" rel="sponsored noopener">Formless Realm की पूरी शॉप (Wishlink) {L.I['arrow']}</a></p>
   <p class="gs-fine ig-disclosure">Links on this page are affiliate links. As an Amazon Associate we earn from qualifying purchases. Product photos and today’s price are on the store page.</p>
   <p><a class="gs-link-more" href="/">Browse everything on Going Social Deals {L.I['arrow']}</a></p>
 </div>"""
