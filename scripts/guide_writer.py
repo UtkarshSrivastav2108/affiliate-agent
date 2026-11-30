@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Daily guide writer: one new buying guide per day, alternating English and Hindi, for a keyword cluster we have
+"""Daily guide writer: two new buying guides per day (one English, one Hindi), for a keyword cluster we have
 not covered yet (data/seo/keyword-map.json = Google autocomplete evidence). Fully automatic, no approval step:
 a guide is published only if it passes every check below; otherwise nothing is published and the reason is logged.
 
-  python3 scripts/guide_writer.py run [--dry-run]    # morning run (cloud), at most one guide per day
+  python3 scripts/guide_writer.py run [--dry-run]    # morning run (cloud): one English + one Hindi guide per day
   python3 scripts/guide_writer.py next                # which topic/language would be written next
 
 Writer: the Claude CLI with no tools at all (it only writes from the facts we give it: our catalogue titles/blurbs).
@@ -54,14 +54,16 @@ def covered():
     return have | set(guide_data.HANDWRITTEN_COVERAGE)
 
 
-def next_topic(today=None, log=None):
-    """(cluster dict, lang) for the next guide, or (None, None) when everything is covered."""
+def next_topic(today=None, log=None, lang=None):
+    """(cluster dict, lang) for the next guide (only `lang` when given), or (None, None) when everything is covered."""
     log = log if log is not None else load_log()
     clusters = [c for c in gs.load_json(KEYWORDS, {}).get("clusters", []) if c["id"] not in SKIP_CLUSTERS]
     failed_recent = {(x["cluster"], x["lang"]) for x in log[-20:] if x.get("status") != "published"
                      and x.get("date", "") >= str((today or dt.date.today()) - dt.timedelta(days=7))}
     last = next((g.get("lang", "en") for g in reversed(gs.load_json(AUTO, []))), "hi")
     order = ["hi", "en"] if last == "en" else ["en", "hi"]
+    if lang:
+        order = [lang]
     have = covered()
     for lang in order:
         todo = [c for c in clusters if (c["id"], lang) not in have and (c["id"], lang) not in failed_recent]
@@ -175,12 +177,21 @@ def validate(g, lang, products, existing_slugs, site_name="Going Social Deals"):
     return errs
 
 
-def run(dry_run=False, today=None, ask=None):
+def run(dry_run=False, today=None, ask=None, langs=("en", "hi")):
+    """One guide per language per day (two a day by default). Returns the last entry (or a status)."""
+    today = today or dt.date.today()
+    out = {"status": "done today"}
+    for lang in langs:
+        if any(x.get("date") == str(today) and x.get("status") == "published" and x.get("lang") == lang for x in load_log()):
+            continue
+        out = write_one(lang, dry_run, today, ask)
+    return out
+
+
+def write_one(lang, dry_run=False, today=None, ask=None):
     today = today or dt.date.today()
     log = load_log()
-    if any(x.get("date") == str(today) and x.get("status") == "published" for x in log):
-        return {"status": "done today"}
-    cluster, lang = next_topic(today, log)
+    cluster, lang = next_topic(today, log, lang)
     if not cluster:
         return {"status": "all clusters covered"}
     products = catalogue()

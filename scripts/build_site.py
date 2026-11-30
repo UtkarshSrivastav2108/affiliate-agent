@@ -769,7 +769,8 @@ def car_guide(products, tag, nav, site=None):
     org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/"}
     article = {"@context": "https://schema.org", "@type": "Article", "headline": "Car dashboard idols: how to choose and fix one",
                "description": desc, "author": org, "publisher": org, "mainEntityOfPage": L.SITE_URL + path,
-               "datePublished": "2026-11-29", "dateModified": dt.date.today().isoformat(), "inLanguage": "en-IN"}
+               "datePublished": "2026-11-29", "inLanguage": "en-IN",
+               "dateModified": content_date(path, [CAR_GUIDE_PICKS, CAR_GUIDE_FAQ, [pkey(x) for x, *_ in picks]])}
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(L.page(title=title, desc=desc, path=path, body=body, nav=nav, active="/guides.html", og_type="article",
                              lds=[L.crumbs_ld(crumbs, path), article, fq_ld]))
@@ -786,6 +787,21 @@ GUIDE_TEXT = {
            "tip": "इस पेज पर affiliate links हैं। कीमत रोज़ बदलती है, इसलिए आज की कीमत के लिए हम store का link देते हैं।",
            "note": "कीमत और स्टॉक बदलते रहते हैं; खरीदने से पहले store पेज देखें। हम विक्रेता नहीं हैं।"},
 }
+
+
+def content_date(key, payload, today=None):
+    """Date the content behind `key` last really changed (stored hash). Honest dateModified / sitemap lastmod:
+    a rebuild that changes nothing keeps the old date (fake freshness is a spam signal)."""
+    import hashlib
+    path = Path(__file__).resolve().parent.parent / "data" / "seo" / "content-dates.json"
+    h = hashlib.sha256(json.dumps(payload, sort_keys=True, ensure_ascii=False, default=str).encode()).hexdigest()[:16]
+    db = gs.load_json(path, {})
+    cur = db.get(key)
+    if not cur or cur.get("hash") != h:
+        cur = {"hash": h, "date": str(today or dt.date.today())}
+        db[key] = cur
+        gs.save_json(path, db)
+    return cur["date"]
 
 
 def guide_pair_link(slug, site=None):
@@ -847,10 +863,13 @@ def catalog_guide(g, products, tag, nav, site=None):
     org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/"}
     article = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["desc"],
                "author": org, "publisher": org, "mainEntityOfPage": L.SITE_URL + path,
-               "datePublished": g["published"], "dateModified": dt.date.today().isoformat(), "inLanguage": T["lang"]}
+               "datePublished": g["published"], "inLanguage": T["lang"],
+               "dateModified": content_date(path, [g, [pkey(x) for x, *_ in picks]])}
+    item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": g["caption"], "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "url": L.SITE_URL + ppath(pkey(x))} for i, (x, n, *_) in enumerate(picks, 1)]}
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(L.page(title=f"{g['title']} | {L.NAME}", desc=g["desc"], path=path, body=body, nav=nav, lang=T["lang"],
-                             active="/guides.html", og_type="article", lds=[L.crumbs_ld(crumbs, path), article, fq_ld]))
+                             active="/guides.html", og_type="article", lds=[L.crumbs_ld(crumbs, path), article, item_list, fq_ld]))
     return path
 
 
@@ -1461,7 +1480,15 @@ def main():
     if u_index:
         pages.append("under-299.html")
     base = L.SITE_URL + "/"
-    urls = "".join(f"  <url><loc>{base}{p}</loc></url>\n" for p in dict.fromkeys(pages))
+    def lastmod(p):
+        f = SITE / (p or "index.html")
+        try:
+            t = f.read_text(encoding="utf-8")
+        except OSError:
+            return ""
+        m = re.search(r"<main\b.*?</main>", t, re.S)
+        return f"<lastmod>{content_date('sitemap:/' + p, m.group(0) if m else t)}</lastmod>"
+    urls = "".join(f"  <url><loc>{base}{p}</loc>{lastmod(p)}</url>\n" for p in dict.fromkeys(pages))
     (SITE / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
