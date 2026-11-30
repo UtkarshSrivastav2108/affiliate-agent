@@ -8,6 +8,11 @@ available, not 0% commission, valid affiliate link, no duplicates). Each item ha
   and an absolute image URL to a unique branded 1000x1500 pin image generated here
   (deals-site/pins/p/<id>.png). Amazon product images are NOT used (allowed only via PA-API).
 Items whose category page or card anchor is missing are skipped. Feed is validated as XML.
+
+Buying guides come first: one item per guide (English and Hindi) linking to the guide page, with a portrait pin that
+carries a real openly licensed topic photo when scripts/guide_photos.py found one that passed the photo check (else a
+clean title design). Pinterest gets ~0 views on text-only cards, so product and coupon text cards are left out of the
+feed unless data/automation.json "pinterest_text_cards" is true (their images are still drawn for other uses).
 Usage: python3 scripts/build_feed.py
 """
 import datetime as dt
@@ -139,6 +144,40 @@ def coupon_items(base_img, logo, now, wanted):
     return out
 
 
+def guide_items():
+    """Feed items for the buying guides, newest first: (items, count with a photo)."""
+    import guide_data
+    import guide_images
+    import guide_photos
+    photos = guide_photos.load()
+    out, with_photo = [], 0
+    guides = sorted(guide_data.GUIDES, key=lambda g: g.get("published", ""), reverse=True)
+    for g in guides:
+        slug, hi = g["slug"], g.get("lang") == "hi"
+        if not (SITE / "guides" / f"{slug}.html").exists():
+            continue
+        photo = guide_photos.photo(slug, photos)
+        rel = guide_images.pin_for(slug, g["h1"], g.get("lang", "en"), g["desc"], photo)
+        if not rel:
+            continue
+        img = SITE / rel.lstrip("/")
+        if not img.exists():
+            continue
+        with_photo += bool(photo)
+        link = f"{BASE}/guides/{slug}.html?utm_source=pinterest&utm_medium=rss&utm_campaign=guide-{slug}"
+        desc = g["desc"].strip() + (" पूरी गाइड Going Social Deals पर।" if hi else " Full guide on Going Social Deals.")
+        if photo:
+            desc += f" {guide_photos.credit(photo)}, cropped, text added."
+        day = dt.datetime.fromisoformat((g.get("published") or "2026-11-30") + "T06:00:00+05:30")
+        out.append(
+            f"  <item>\n    <title>{html.escape(g['h1'][:100])}</title>\n    <link>{html.escape(link)}</link>\n"
+            f"    <guid isPermaLink=\"false\">gs-guide-{slug}</guid>\n    <description>{html.escape(desc[:500])}</description>\n"
+            f"    <category>{'हिंदी गाइड' if hi else 'Buying guides'}</category>\n    <pubDate>{format_datetime(day)}</pubDate>\n"
+            f"    <enclosure url=\"{BASE}{rel}\" length=\"{img.stat().st_size}\" type=\"image/jpeg\"/>\n"
+            f"    <media:content url=\"{BASE}{rel}\" medium=\"image\" type=\"image/jpeg\" width=\"1000\" height=\"1500\"/>\n  </item>")
+    return out, with_photo
+
+
 def main():
     try:
         from PIL import Image
@@ -152,6 +191,7 @@ def main():
     logo_path = gs.ROOT / "brand" / "gs-square-transparent.png"
     logo = Image.open(logo_path).convert("RGBA").resize((120, 120)) if logo_path.exists() else None
     now = format_datetime(dt.datetime.now(dt.timezone.utc))
+    text_cards = bool(gs.load_json(gs.DATA / "automation.json", {}).get("pinterest_text_cards"))
     items, skipped, wanted = [], [], set()
     for p in ok:
         key = gs.product_key(p)
@@ -174,6 +214,8 @@ def main():
         wanted.add(img.name)
         link = f"{BASE}/{page}?utm_source=pinterest&utm_medium=rss&utm_campaign={pid}#{pid}"
         img_url = f"{BASE}/pins/p/{img.name}"
+        if not text_cards:
+            continue  # image kept for other uses; text-only cards are not sent to Pinterest
         desc = f"{p.get('blurb', '').strip()} Well-rated pick; see today's price on the store. Affiliate link."
         items.append(
             f"  <item>\n    <title>{html.escape(p['title'][:100])}</title>\n    <link>{html.escape(link)}</link>\n"
@@ -182,11 +224,18 @@ def main():
             f"    <enclosure url=\"{img_url}\" length=\"{img.stat().st_size}\" type=\"image/png\"/>\n"
             f"    <media:content url=\"{img_url}\" medium=\"image\" type=\"image/png\" width=\"{W}\" height=\"{H}\"/>\n  </item>")
     try:  # coupon items (never breaks the product feed)
-        coupon_feed = coupon_items(base_img, logo, now, wanted)
+        coupon_feed = coupon_items(base_img, logo, now, wanted) if text_cards else []
     except Exception as ex:  # noqa: BLE001
         coupon_feed = []
         print("coupon feed items skipped:", str(ex)[:160])
     items += coupon_feed
+    try:  # guide items first (never breaks the rest of the feed)
+        guide_feed, guide_photos_n = guide_items()
+    except Exception as ex:  # noqa: BLE001
+        guide_feed, guide_photos_n = [], 0
+        print("guide feed items skipped:", str(ex)[:160])
+    product_n = len(items) - len(coupon_feed)
+    items = guide_feed + items
     for stale in PINS.glob("*.png"):  # products no longer eligible: remove their images
         if stale.name not in wanted:
             stale.unlink()
@@ -194,12 +243,13 @@ def main():
                 '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">\n'
                 f'<channel>\n  <title>Going Social Deals</title>\n  <link>{BASE}/</link>\n'
                 f'  <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>\n'
-                '  <description>Hand-picked, well-rated finds from Amazon India. Links are affiliate links.</description>\n'
+                '  <description>Buying guides in Hindi and English: home decor, devotional finds, gifts. Links on the site are affiliate links.</description>\n'
                 f'  <language>en-in</language>\n  <lastBuildDate>{now}</lastBuildDate>\n'
                 + "\n".join(items) + "\n</channel>\n</rss>\n")
     xml.dom.minidom.parseString(xml_text.encode())  # raises if invalid
     (SITE / "feed.xml").write_text(xml_text)
-    print(f"feed.xml: {len(items)} items ({len(items) - len(coupon_feed)} products, {len(coupon_feed)} coupons; "
+    print(f"feed.xml: {len(items)} items ({len(guide_feed)} guides, {guide_photos_n} with a photo; {product_n} products, "
+          f"{len(coupon_feed)} coupons; text cards {'on' if text_cards else 'off'}; "
           f"eligible {len(ok)}, rejected {len(rejected)}, skipped {len(skipped)})")
     for k, why in skipped:
         print(f"  skipped {k}: {why}")

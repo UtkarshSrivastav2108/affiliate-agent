@@ -512,6 +512,8 @@ def validate_draft(d, link_ok=None, previous=()):
     if urls or d.get("mentions_product"):
         body = "\n".join(l for l in text.splitlines() if not l.strip().lower().startswith("disclosure:")).rstrip()
         text = f"{body}\n\n{DISCLOSURE_LINK if urls else DISCLOSURE}"
+    if re.search(r"commission|कमीशन", text, re.I):   # owner rule (30 Nov 2026): never in anything public
+        return False, "mentions commission (only '#ad · affiliate link' style disclosure is allowed)", text
     return True, "", text
 
 

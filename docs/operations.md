@@ -130,7 +130,15 @@ Operations:
 - **Static YouTube Shorts: PAUSED** (`data/automation.json` `"shorts_paused": true`). `auto_video_shorts.py` exits
   without rendering or uploading; workflows keep the step. Resume: set it to false (or env `SHORTS_PAUSED=0`).
   Nothing was deleted.
-- Pinterest coupon items: max 2 new/day. Reddit/Quora: drafts only (human review).
+- Pinterest (1 Dec 2026): profile pinterest.com/infogoingsocial reads deals-site/feed.xml daily and creates a pin for each
+  NEW item. Text-only product/coupon cards got 0 views, so the feed now carries the buying guides only (EN + HI, newest
+  first, 1000x1500 pins in deals-site/pins/g). scripts/guide_photos.py (morning) finds an openly licensed TOPIC photo per
+  guide on Openverse (CC0/PD/CC BY; never a photo presented as the product) and Claude must confirm the photo clearly shows
+  the topic; misses fall back to a clean title pin. Credits: pin description + /image-credits.html. Turn product/coupon
+  text cards back on with data/automation.json "pinterest_text_cards": true. feed_check.py reads the profile's public RSS
+  and warns when no new pin appears for 3 days although the feed has newer items.
+- Reddit/Quora: drafts only. Reddit closed new API access (Oct 2026); Quora has no posting API (only Ads/Conversion APIs).
+  Drafts never contain the word "commission" (validate_draft rejects it). Empty discovery days log what the agent said.
 - Analytics + private data: see `docs/analytics.md`.
 
 ## Video language rule (owner, 29 Nov 2026)

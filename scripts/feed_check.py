@@ -2,7 +2,8 @@
 """Pinterest RSS feed validation: local deals-site/feed.xml and the live URL.
 
 Checks: valid RSS 2.0, item count, unique guids, links + images on the claimed domain, and (live)
-HTTP 200 + XML content type for the feed and a sample of images. GETs only our own site.
+HTTP 200 + XML content type for the feed and a sample of images. GETs our own site, plus the public RSS of our own
+Pinterest profile to confirm Pinterest really turns feed items into pins (latest pin date, pins in the last 7 days).
 Writes the result to data/state.json["feed"]. Usage: python3 scripts/feed_check.py [--no-live]
 """
 import argparse
@@ -19,6 +20,38 @@ import gs_common as gs  # noqa: E402
 
 DOMAIN = "goingsocial-deals.netlify.app"
 LIVE = f"https://{DOMAIN}/feed.xml"
+PINTEREST_PROFILE = "infogoingsocial"   # our own business profile (public); its RSS lists the newest ~25 pins
+PIN_RSS = f"https://www.pinterest.com/{PINTEREST_PROFILE}/feed.rss"
+STALE_DAYS = 3
+
+
+def pinterest_activity(feed_items, opener=None, now=None):
+    """Are pins being created from our feed? Reads our profile's public RSS (newest pins first)."""
+    import email.utils
+    import re
+    now = now or dt.datetime.now(dt.timezone.utc)
+    status, ctype, body = fetch(PIN_RSS, opener)
+    text = body.decode("utf-8", "replace")
+    dates = [email.utils.parsedate_to_datetime(x) for x in re.findall(r"<pubDate>([^<]+)</pubDate>", text)]
+    titles = [html_unescape(t) for t in re.findall(r"<item>\s*<title>(.*?)</title>", text, re.S)]
+    latest = max(dates) if dates else None
+    week = sum(1 for d in dates if (now - d).days < 7)
+    fresh_feed = [it for it in feed_items if it.get("pubdate") and latest and it["pubdate"] > latest]
+    out = {"profile": f"https://www.pinterest.com/{PINTEREST_PROFILE}/", "pins_listed": len(dates),
+           "latest_pin": latest.isoformat() if latest else None, "pins_last_7_days": week,
+           "latest_titles": [t[:70] for t in titles[:3]], "feed_items_newer_than_latest_pin": len(fresh_feed)}
+    days = (now - latest).days if latest else None
+    if latest is None:
+        out["warning"] = "no pins listed on the profile"
+    elif days >= STALE_DAYS and fresh_feed:
+        out["warning"] = (f"no new pin for {days} days although {len(fresh_feed)} feed items are newer; check Pinterest "
+                          "Settings > Import content (RSS feed still connected?)")
+    return out
+
+
+def html_unescape(t):
+    import html
+    return html.unescape(html.unescape(t)).strip()
 
 
 def parse(xml_bytes):
@@ -38,7 +71,13 @@ def parse(xml_bytes):
         if guid in guids:
             problems.append(f"duplicate guid {guid}")
         guids.add(guid)
-        items.append({"title": g("title"), "link": link, "image": img})
+        pub = None
+        try:
+            import email.utils
+            pub = email.utils.parsedate_to_datetime(g("pubDate")) if g("pubDate") else None
+        except (TypeError, ValueError):
+            pass
+        items.append({"title": g("title"), "link": link, "image": img, "pubdate": pub})
     return items, problems
 
 
@@ -66,6 +105,7 @@ def main(argv=None, opener=None):
     a = ap.parse_args(argv)
     result = {"checked_at": dt.datetime.now().isoformat(timespec="seconds")}
     local = gs.ROOT / "deals-site" / "feed.xml"
+    items = []
     try:
         items, problems = parse(local.read_bytes())
         result["local"] = {"valid": not problems, "items": len(items), "problems": problems[:10]}
@@ -83,10 +123,14 @@ def main(argv=None, opener=None):
                               "items": len(items), "sample_images_ok": f"{img_ok}/{min(3, len(items))}", "problems": problems[:10]}
         except Exception as e:
             result["live"] = {"url": LIVE, "valid": False, "error": str(e)[:200]}
+        try:  # informational: never fails the job
+            result["pinterest"] = pinterest_activity(items, opener)
+        except Exception as e:  # noqa: BLE001
+            result["pinterest"] = {"error": str(e)[:160]}
     state = gs.load_json(gs.DATA / "state.json", {})
     state["feed"] = result
     gs.save_json(gs.DATA / "state.json", state)
-    print(result)
+    print({k: v for k, v in result.items()})
     return 0 if result["local"].get("valid") and result.get("live", {"valid": True}).get("valid") else 1
 
 

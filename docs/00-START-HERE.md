@@ -61,7 +61,7 @@ Logs: `logs/job-<name>.log`, `logs/telegram-post.log`. Commands: `launchctl list
 | `campaigns.py status/report/annotate/queue/timeline/upcoming` | campaign engine, festival & sale intelligence, Opportunity Report (see docs/campaign-engine.md) |
 
 ## Accounts
-Amazon tag `formlessrealm-21` · EarnKaro user 5819537 · Netlify project goingsocial-deals · Search Console + Pinterest site claim done · YouTube channel "Going Social Deals" (@goingsocialdeals, Google project 745154371431) · Telegram @goingsocial via @goingsocialdeals_bot · Pinterest API denied (RSS route) · Cuelinks login blocked.
+Amazon tag `formlessrealm-21` · EarnKaro user 5819537 · Netlify project goingsocial-deals · Search Console + Pinterest site claim done · YouTube channel "Going Social Deals" (@goingsocialdeals, Google project 745154371431) · Telegram @goingsocial via @goingsocialdeals_bot · Pinterest business profile pinterest.com/infogoingsocial: API denied, so pins come from the RSS feed (connected, auto-pins daily; guides only, with licensed topic photos) · Cuelinks login blocked.
 
 ## Rules that keep the accounts safe
 - No Amazon prices/images published until PA-API (after 3 sales). Every page/post has an affiliate disclosure.
@@ -73,4 +73,4 @@ Amazon tag `formlessrealm-21` · EarnKaro user 5819537 · Netlify project goings
 Headless Claude agents (product research, guides, social drafts) are built but OFF (`ENABLE_AGENTS=0`): on this Mac their file permissions were not enforced in tests (they could write into the project and read `.env`), which is unsafe for agents that read web pages. Research happens in supervised Claude sessions instead.
 
 ## Owner to-do (open)
-Pinterest: connect RSS feed `https://goingsocial-deals.netlify.app/feed.xml` · Amazon Associates: website list + channel tracking IDs · EarnKaro: convert `data/candidates/earnkaro-batches.md` · rotate exposed secrets (Telegram bot token, YouTube client secret, Cuelinks password) · Google API audit for public Shorts.
+Amazon Associates: website list + channel tracking IDs · EarnKaro: convert `data/candidates/earnkaro-batches.md` · rotate exposed secrets (Telegram bot token, YouTube client secret, Cuelinks password) · Google API audit for public Shorts.

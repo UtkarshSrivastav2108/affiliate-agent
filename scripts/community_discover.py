@@ -223,16 +223,19 @@ def main(argv=None, agent=None, reddit_factory=cc.Reddit, forum_agent=None):
             notes.append(f"reddit api: {str(e)[:160]}")
     else:
         notes.append(f"reddit api NOT_CONFIGURED (missing {', '.join(missing)}); web agent used for Reddit threads")
-    if not a.no_agent:
+    if a.no_agent:
+        notes.append("agent skipped (--no-agent: no Claude login in this run)")
+    else:
         if agent is None:
             import discover_trending as dtg
             agent = dtg.run_agent  # isolated: WebSearch/WebFetch only, preflight-checked
         try:
-            found, err = parse_agent(agent(agent_prompt(products, cc.candidate_subreddits(), a.limit)),
-                                     {gs.product_key(p) for p in products}, a.limit)
+            said = agent(agent_prompt(products, cc.candidate_subreddits(), a.limit))
+            found, err = parse_agent(said, {gs.product_key(p) for p in products}, a.limit)
             raw += found
-            if err:
-                notes.append(f"agent: {err}")
+            if err or not found:   # keep what the agent said so an empty day can be diagnosed from the report
+                import discover_trending as _dtg
+                notes.append(f"agent: {err or 'no threads returned'}; agent said: {_dtg.snippet(said)}")
         except Exception as e:
             notes.append(f"agent: {str(e)[:160]}")
     found = to_items(raw, products)[: a.limit]

@@ -198,9 +198,12 @@ class TestBuiltSite(unittest.TestCase):
         # product pages: only those with a product note (indexable) are listed, never a noindex one
         for loc in re.findall(r"<loc>[^<]*/p/([^<]+)\.html</loc>", sm):
             self.assertNotIn('content="noindex', self.read(f"p/{loc}.html"))
-        for good in ("about.html", "affiliate-disclosure.html", "terms.html", "privacy.html", "guides.html", "sale-amazon-black-friday.html"):
+        for good in ("about.html", "affiliate-disclosure.html", "terms.html", "privacy.html", "guides.html"):
             self.assertIn(good, sm)
-        self.assertIn('href="/sale-amazon-black-friday.html"', self.read("index.html"))  # campaign page not an orphan
+        import campaigns  # campaign pages are listed (and linked from home) only while the campaign is active
+        if {c["id"]: c["status"] for c in campaigns.campaigns()}.get("amazon-black-friday-2026") == "active":
+            self.assertIn("sale-amazon-black-friday.html", sm)
+            self.assertIn('href="/sale-amazon-black-friday.html"', self.read("index.html"))  # not an orphan
 
     def test_listing_controls_only_for_real_data(self):
         t = self.read("picks.html")

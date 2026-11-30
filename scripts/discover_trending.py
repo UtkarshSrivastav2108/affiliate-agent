@@ -169,6 +169,12 @@ AUTH_PATTERNS = re.compile(r"not logged in|please run /login|/login|invalid api 
                            r"credit balance is too low", re.I)
 
 
+def snippet(text, n=240):
+    """Short, log-safe view of what the agent said (long token-like strings masked) for diagnosing empty runs."""
+    t = re.sub(r"[A-Za-z0-9_\-+/=]{32,}", "[…]", " ".join((text or "").split()))
+    return (t[:n] + "…") if len(t) > n else (t or "(empty output)")
+
+
 class AgentAuthError(RuntimeError):
     """Claude could not log in (missing/expired CLAUDE_CODE_OAUTH_TOKEN or no local login)."""
 
@@ -243,7 +249,7 @@ def main(argv=None, agent=run_agent, trends=trends_topics):
         stats = {}
         found, err = parse_agent_output(text, exclude, a.limit, stats)
         if err:
-            return status("unusable", f"agent returned nothing usable: {err}", EXIT_UNUSABLE)
+            return status("unusable", f"agent returned nothing usable: {err}; agent said: {snippet(text)}", EXIT_UNUSABLE)
         with_signal = sum(1 for p in found if p["trend"]["source"])
         if a.dry_run:
             gs.log(NAME, f"DRY RUN: {len(found)} new candidates ({with_signal} with a trend signal)")

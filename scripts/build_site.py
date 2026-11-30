@@ -683,6 +683,18 @@ def image_credits_page(products, nav):
              "product. These photos are openly licensed (CC0, Public Domain or CC BY) and found through Openverse; they are "
              "resized, and always labelled “Similar item”. The exact product photos are on the store page.</p>"
              + (f"<ul>{''.join(rows)}</ul>" if rows else "<p>No similar-item photos are in use right now.</p>"))
+    try:  # topic photos behind the buying guides' Pinterest pins (scripts/guide_photos.py)
+        import guide_photos
+        gp = guide_photos.load()
+        pins = [f'<li><a href="/guides/{e(s)}.html">{e(s.replace("-", " "))}</a>: {e(guide_photos.credit(p))} '
+                f'(<a href="{e(p["license_url"] or p["landing"])}" rel="nofollow">licence</a>, '
+                f'<a href="{e(p["landing"])}" rel="nofollow">source</a>), cropped, text added</li>'
+                for s, p in sorted(gp["photos"].items()) if guide_photos.photo(s, gp)]
+        if pins:
+            inner += ("<h2>Pinterest pins for our guides</h2><p>Each guide's Pinterest pin shows an openly licensed photo "
+                      "of the guide's topic (not of a specific product on sale).</p>" + f"<ul>{''.join(pins)}</ul>")
+    except Exception:  # noqa: BLE001
+        pass
     return prose_page("/image-credits.html", f"Image credits | {L.NAME}",
                       "Credits and licences for the openly licensed similar-item photos shown on Going Social Deals.",
                       "Image credits", "Credits", inner, nav, robots="noindex, follow")
