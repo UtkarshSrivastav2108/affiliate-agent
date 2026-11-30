@@ -1,12 +1,12 @@
 {
  "date": "2026-12-01",
  "category_weight": {
-  "devotional.html": 0.453,
-  "car.html": 0.101,
-  "home-kitchen.html": 0.019,
-  "electronics.html": 0.017,
-  "fashion.html": 0.005,
-  "home-decor.html": 0.005
+  "devotional.html": 0.617,
+  "car.html": 0.169,
+  "home-kitchen.html": 0.023,
+  "electronics.html": 0.02,
+  "home-decor.html": 0.006,
+  "fashion.html": 0.006
  },
  "product_boost": {
   "B0BGM5VH4S": 3.0,
@@ -23,7 +23,9 @@
   "B0HLSSVFM1": 0.01,
   "B0FWKK76M1": 0.01,
   "B0CR1851X8": 0.01,
-  "B0FMRKSLJY": 0.12
+  "B0FMRKSLJY": 0.12,
+  "B0GGRWS65G": 0.47,
+  "B0CWY34GHS": 0.82
  },
  "winners": [
   {
@@ -32,6 +34,20 @@
    "youtube_views": 512,
    "telegram_views": 3,
    "site_clicks": 0
+  },
+  {
+   "product": "B0CWY34GHS",
+   "title": "SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.",
+   "youtube_views": 0,
+   "telegram_views": 0,
+   "site_clicks": 7
+  },
+  {
+   "product": "B0GGRWS65G",
+   "title": "Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), ",
+   "youtube_views": 0,
+   "telegram_views": 0,
+   "site_clicks": 4
   },
   {
    "product": "B0D9KB25P5",
@@ -44,20 +60,6 @@
    "product": "B0CFDWCYLQ",
    "title": "Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home &",
    "youtube_views": 22,
-   "telegram_views": 0,
-   "site_clicks": 0
-  },
-  {
-   "product": "B0FMRKSLJY",
-   "title": "boAt Type C to C 65W Fast Charging Cable, Nylon Braided",
-   "youtube_views": 0,
-   "telegram_views": 0,
-   "site_clicks": 1
-  },
-  {
-   "product": "B0CHWD6M18",
-   "title": "SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272",
-   "youtube_views": 10,
    "telegram_views": 0,
    "site_clicks": 0
   }

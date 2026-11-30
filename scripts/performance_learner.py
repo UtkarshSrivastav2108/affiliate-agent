@@ -8,6 +8,8 @@ Reads (each source optional; a failed source is reported, never invented):
   GA4       outbound affiliate clicks per page and sessions per source (consent-gated, so a lower bound)
   Pinterest our profile's public RSS: pins created recently (Pinterest gives no public view counts)
   Search    the latest Search Console file (data/seo/gsc-*.json): impressions / clicks
+  Owner     data/seo/owner-signals.json: numbers the owner shares from tools without an API (e.g. Wishlink clicks
+            per product), {"clicks": {ASIN: n}, "source": "...", "date": "YYYY-MM-DD"}; counted like store clicks
 
 Learns -> data/seo/learning.json:
   category_weight   0..1 per category page (devotional.html, car.html, ...): share of views + clicks, smoothed with
@@ -132,7 +134,7 @@ def topic_category(text):
     return None
 
 
-def learn(products, yt=None, tg=None, ga4_clicks=None, yt_history=None, previous=None):
+def learn(products, yt=None, tg=None, ga4_clicks=None, yt_history=None, previous=None, owner_clicks=None):
     """Pure function: signals -> {category_weight, product_boost, winners}."""
     by_key = {gs.product_key(p): p for p in products}
     by_asin = {str(p.get("asin", "")).upper(): gs.product_key(p) for p in products if p.get("asin")}
@@ -155,6 +157,8 @@ def learn(products, yt=None, tg=None, ga4_clicks=None, yt_history=None, previous
         m = re.match(r"/p/([a-z0-9]{10})\.html", path or "")
         if m:
             add(by_asin.get(m.group(1).upper()), "site_clicks", n)
+    for asin, n in (owner_clicks or {}).items():   # e.g. Wishlink clicks the owner shared (no API there)
+        add(by_asin.get(str(asin).upper()), "site_clicks", int(n or 0))
     # category signal: product signals + clicks on category pages; clicks weigh 20x a view
     cat = {}
     for k, s in prod.items():
@@ -212,7 +216,9 @@ def run(network=True, opener=None, today=None):
             except Exception as e:  # noqa: BLE001
                 notes.append(f"{name}: unavailable ({str(e)[:100]})")
     hist = gs.load_json(gs.DATA / "history" / "youtube.json", {})
-    res = learn(products, yt, tg, ga4c, hist if isinstance(hist, dict) else {}, previous)
+    owner = gs.load_json(gs.DATA / "seo" / "owner-signals.json", {})
+    owner_clicks = owner.get("clicks") if isinstance(owner, dict) else {}
+    res = learn(products, yt, tg, ga4c, hist if isinstance(hist, dict) else {}, previous, owner_clicks)
     rec = {"date": str(day), **res, "sources": {
         "youtube_videos": len(yt), "youtube_views_total": sum(v[0] for v in yt.values()),
         "telegram_posts": len(tg), "telegram_views_total": sum(v for _, v, _ in tg),
