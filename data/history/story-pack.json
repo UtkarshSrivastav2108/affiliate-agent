@@ -1,0 +1,70 @@
+{
+ "_about": "Owner pack on Telegram (scripts/story_pack.py). Dec 1-7 were delivered by hand as files.",
+ "stories": [
+  {
+   "date": "2026-12-01",
+   "guide": "shiv-ji-ki-painting-ghar-mein-kahan-lagaye",
+   "question": "शिव जी की पेंटिंग किस दिशा में लगानी चाहिए?",
+   "photo": "cat-shiv-ji-ki-painting-aur-murti",
+   "link": "hand-made week 1 (~/Downloads/Formless Stories/Dec-week-1)"
+  },
+  {
+   "date": "2026-12-02",
+   "guide": "car-dashboard-par-bhagwan-ki-murti",
+   "question": "कार डैशबोर्ड पर कौन से भगवान की मूर्ति रखें?",
+   "photo": "cat-car-dashboard-murti",
+   "link": "hand-made week 1 (~/Downloads/Formless Stories/Dec-week-1)"
+  },
+  {
+   "date": "2026-12-03",
+   "guide": "mahadev-painting-living-room-ke-liye-kaise-chune",
+   "question": "लिविंग रूम में महादेव की पेंटिंग कहाँ लगाएं?",
+   "photo": "shiva-painting-vastu-guide--v2",
+   "link": "hand-made week 1 (~/Downloads/Formless Stories/Dec-week-1)"
+  },
+  {
+   "date": "2026-12-04",
+   "guide": "car-dashboard-par-bhagwan-ki-murti",
+   "question": "कार में भगवान की मूर्ति किस तरफ़ रखनी चाहिए?",
+   "photo": "car-dashboard-par-bhagwan-ki-murti--v3",
+   "link": "hand-made week 1 (~/Downloads/Formless Stories/Dec-week-1)"
+  },
+  {
+   "date": "2026-12-05",
+   "guide": "shiv-ji-ki-painting-ghar-mein-kahan-lagaye",
+   "question": "क्या बेडरूम में शिव जी की पेंटिंग लगा सकते हैं?",
+   "photo": "shiv-ji-ki-painting-ghar-mein-kahan-lagaye--v2",
+   "link": "hand-made week 1 (~/Downloads/Formless Stories/Dec-week-1)"
+  },
+  {
+   "date": "2026-12-06",
+   "guide": "mahadev-painting-living-room-ke-liye-kaise-chune",
+   "question": "महादेव की पेंटिंग का साइज़ कितना होना चाहिए?",
+   "photo": "mahadev-painting-living-room-ke-liye-kaise-chune--v2",
+   "link": "hand-made week 1 (~/Downloads/Formless Stories/Dec-week-1)"
+  },
+  {
+   "date": "2026-12-07",
+   "guide": "shiv-ji-ki-painting-aur-murti",
+   "question": "घर के लिए शिव जी की पेंटिंग और मूर्ति: हमारी पसंद",
+   "photo": "shiv-ji-ki-painting-ghar-mein-kahan-lagaye",
+   "link": "hand-made week 1 (~/Downloads/Formless Stories/Dec-week-1)"
+  }
+ ],
+ "quora_sent": [
+  "q-e3a0036228",
+  "q-a71d15e0c7",
+  "q-8a742b6c2f",
+  "q-092f1cfb5f",
+  "q-c2887c8e03",
+  "q-9115554a51",
+  "q-0a2bba8df1",
+  "q-0d36daeb92",
+  "q-d9548280e4",
+  "q-d06bd9015d",
+  "q-28b6770be5",
+  "q-2581c40759",
+  "q-3368aad297",
+  "q-f8070fa3e3"
+ ]
+}

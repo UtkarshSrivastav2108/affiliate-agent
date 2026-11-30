@@ -118,7 +118,11 @@ def topic_for(g, d=None):
     for key, val in TOPICS.items():
         if re.search(rf"(^|-){re.escape(key)}(-|$)", slug):
             return val
-    return CATEGORY_TOPIC.get(g.get("link_from", ""), ([], [], ""))
+    lf = g.get("link_from") or ""
+    for page in (lf if isinstance(lf, (list, tuple)) else [lf]):   # some guides list several category pages
+        if page in CATEGORY_TOPIC:
+            return CATEGORY_TOPIC[page]
+    return ([], [], "")
 
 
 def search(query, opener=None):

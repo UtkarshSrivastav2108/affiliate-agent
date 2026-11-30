@@ -145,6 +145,10 @@ Operations:
   and Search Console. It writes data/seo/learning.json (category weights + product boosts) and reports/seo/<date>/learning.md.
   guide_writer (topic order among equals), pin_plan (category pin schedule, fixed once in data/seo/pin-schedule.json) and
   video_pipeline (Short ranking) read it. The SEO agent itself still keeps Lighthouse/structure at 100 and runs gsc_optimizer.
+- Owner pack (1 Dec 2026): scripts/story_pack.py (morning) sends the owner's private Telegram chat one ready Formless
+  Realm story (1080x1920: licensed checked photo, Hindi guide question, "#ad · affiliate link", arrow for the link sticker,
+  credit) with the sticker URL, plus 2 ready Quora answers. Nothing is sent until the owner sends /start to the bot.
+  Dec 1-7 were delivered by hand (~/Downloads/Formless Stories/Dec-week-1) and are marked in data/history/story-pack.json.
 - Reddit/Quora: drafts only. Reddit closed new API access (Oct 2026); Quora has no posting API (only Ads/Conversion APIs).
   Drafts never contain the word "commission" (validate_draft rejects it). Empty discovery days log what the agent said.
 - Analytics + private data: see `docs/analytics.md`.

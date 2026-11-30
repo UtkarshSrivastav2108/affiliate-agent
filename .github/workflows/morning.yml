@@ -35,6 +35,9 @@ jobs:
         # a real openly licensed topic photo for every planned Pinterest pin (scripts/pin_plan.py: 3 per guide + category pages) (Openverse CC0/PD/CC BY, checked by Claude
         # that it clearly shows the topic); pins go out through deals-site/feed.xml, which Pinterest reads daily
         if need optional; then timeout 1200 python3 scripts/guide_photos.py run --limit 10 || echo "warn: guide photos failed"; fi
+        # owner pack on Telegram: today's Formless story (licensed photo + Hindi question + link for the sticker) and 2 ready
+        # Quora answers; sends only after the owner has sent /start to the bot (scripts/story_pack.py)
+        python3 scripts/story_pack.py run || echo "warn: story pack failed"
         # Search Console learning loop: better titles for pages stuck at positions 8-20, measured and reverted if worse
         python3 scripts/gsc_optimizer.py run || echo "warn: gsc optimizer failed"
         # product notes: up to 20 product pages a day get a unique buying note and become indexable (scripts/product_notes.py)
