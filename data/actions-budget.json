@@ -208,8 +208,12 @@
   "46441355305": {
    "name": "Coupon refresh",
    "minutes": 3
+  },
+  "46444198151": {
+   "name": "Coupon refresh",
+   "minutes": 3
   }
  },
- "used": 215,
- "checked_at": "2026-11-30T20:25"
+ "used": 218,
+ "checked_at": "2026-11-30T20:49"
 }
