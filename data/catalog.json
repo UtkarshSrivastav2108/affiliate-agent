@@ -12349,29 +12349,42 @@
  },
  "B0GGRWS65G": {
   "key": "B0GGRWS65G",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "posted.json",
     "note": "posted before verification"
+   },
+   {
+    "status": "verified",
+    "at": "2026-11-30T18:24:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-11-30T18:24:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
   "channels": {
-   "telegram": "2026-11-29T01:59:57"
+   "telegram": "2026-11-29T01:59:57",
+   "site": "2026-11-30T18:24:15"
   },
-  "status_at": "2026-11-29T01:59:57",
-  "source": "posted.json",
-  "published_unverified": true,
+  "status_at": "2026-11-30T18:24:15",
+  "source": "build_site",
+  "published_unverified": false,
   "offer": {
    "offer_id": "amzn:B0GGRWS65G",
-   "name": null,
-   "category": null,
-   "retailer": null,
-   "affiliate_source": null,
-   "affiliate_url": null,
-   "source_url": null,
+   "name": "Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finish",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India (via Wishlink)",
+   "affiliate_source": "wishlink",
+   "affiliate_url": "https://www.wishlink.com/share/6er8xa",
+   "source_url": "https://www.amazon.in/dp/B0GGRWS65G",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
@@ -12379,47 +12392,71 @@
    "discount_pct": null,
    "rating": null,
    "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "availability": true,
+   "verified_at": "2026-11-30",
    "expiry": null,
-   "campaign_ids": [],
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "evergreen-car",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
    "content_status": {
-    "telegram": "published"
+    "telegram": "published",
+    "site": "published"
    },
    "last_published_at": {
-    "telegram": "2026-11-29T01:59:57"
+    "telegram": "2026-11-29T01:59:57",
+    "site": "2026-11-30T18:24:15"
    },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "title": "Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finish",
+  "category": "Car Dashboard Idols",
+  "store": "wishlink",
+  "verified_at": "2026-11-30"
  },
  "B0CWY34GHS": {
   "key": "B0CWY34GHS",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "posted.json",
     "note": "posted before verification"
+   },
+   {
+    "status": "verified",
+    "at": "2026-11-30T18:24:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-11-30T18:24:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
   "channels": {
-   "telegram": "2026-11-29T01:59:57"
+   "telegram": "2026-11-29T01:59:57",
+   "site": "2026-11-30T18:24:15"
   },
-  "status_at": "2026-11-29T01:59:57",
-  "source": "posted.json",
-  "published_unverified": true,
+  "status_at": "2026-11-30T18:24:15",
+  "source": "build_site",
+  "published_unverified": false,
   "offer": {
    "offer_id": "amzn:B0CWY34GHS",
-   "name": null,
-   "category": null,
-   "retailer": null,
-   "affiliate_source": null,
-   "affiliate_url": null,
-   "source_url": null,
+   "name": "SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.2 x 45 cm)",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India (via Wishlink)",
+   "affiliate_source": "wishlink",
+   "affiliate_url": "https://www.wishlink.com/share/6y8crd",
+   "source_url": "https://www.amazon.in/dp/B0CWY34GHS",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
@@ -12427,21 +12464,32 @@
    "discount_pct": null,
    "rating": null,
    "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "availability": true,
+   "verified_at": "2026-11-30",
    "expiry": null,
-   "campaign_ids": [],
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
    "content_status": {
-    "telegram": "published"
+    "telegram": "published",
+    "site": "published"
    },
    "last_published_at": {
-    "telegram": "2026-11-29T01:59:57"
+    "telegram": "2026-11-29T01:59:57",
+    "site": "2026-11-30T18:24:15"
    },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "title": "SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.2 x 45 cm)",
+  "category": "Shiva Paintings",
+  "store": "wishlink",
+  "verified_at": "2026-11-30"
  },
  "B0FN6BPW8J": {
   "key": "B0FN6BPW8J",
@@ -13513,7 +13561,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-11-30T18:24:15"
   },
   "title": "Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting",
   "category": "Home Decor",
@@ -13546,10 +13595,12 @@
     "evergreen-home-decor"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-11-30T18:24:15"
    },
    "clicks": null,
    "orders": null,
@@ -13557,7 +13608,8 @@
    "commission_note": null
   },
   "stars": 3.9,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0BJYTVS1N": {
   "key": "B0BJYTVS1N",
@@ -14061,7 +14113,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-11-30T18:24:15"
   },
   "title": "Incredible Gifts India Personalized Wedding Photo Frame Acrylic",
   "category": "Gifts & Decor",
@@ -14092,10 +14145,12 @@
     "evergreen-home-decor"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-11-30T18:24:15"
    },
    "clicks": null,
    "orders": null,
@@ -14103,7 +14158,8 @@
    "commission_note": null
   },
   "stars": 3.9,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0HBR7B2WZ": {
   "key": "B0HBR7B2WZ",
@@ -14193,7 +14249,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-11-30T18:24:15"
   },
   "title": "Nature Prime Celebration Pack Dry Fruits Gift Hamper 4 Jars 400g",
   "category": "Gifts & Decor",
@@ -14224,10 +14281,12 @@
     "evergreen-home-decor"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-11-30T18:24:15"
    },
    "clicks": null,
    "orders": null,
@@ -14235,7 +14294,8 @@
    "commission_note": null
   },
   "stars": 4.3,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0F9VY88W3": {
   "key": "B0F9VY88W3",
@@ -19802,6 +19862,1326 @@
    "offer_id": "amzn:B0G2LPTQC1",
    "name": "Ningen Winter Cherry Body Lotion, 24h Deep Moisture Care, 400g",
    "category": "Personal Care",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0CPJGLL9M": {
+  "key": "B0CPJGLL9M",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "The Castle Decor Lord Shiva Mahadev rising sun painting with frame (36x60)",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CPJGLL9M",
+   "name": "The Castle Decor Lord Shiva Mahadev rising sun painting with frame (36x60)",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0CPHXG9Y4": {
+  "key": "B0CPHXG9Y4",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "The Castle Decor Lord Shiva Mahadev rising sun painting with frame (27x48)",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CPHXG9Y4",
+   "name": "The Castle Decor Lord Shiva Mahadev rising sun painting with frame (27x48)",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0GPKX6QF1": {
+  "key": "B0GPKX6QF1",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Lord Shiva Neon Art Wall Painting",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GPKX6QF1",
+   "name": "Lord Shiva Neon Art Wall Painting",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0CTY66J6Q": {
+  "key": "B0CTY66J6Q",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "TenorArts Lord Shiva Mahadeva Abstract Modern Art Framed Aesthetic Wall Painting",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CTY66J6Q",
+   "name": "TenorArts Lord Shiva Mahadeva Abstract Modern Art Framed Aesthetic Wall Painting",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0G5LP4VR3": {
+  "key": "B0G5LP4VR3",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Modern Abstract Lord Shiva Wall Art - Vibrant Mahadev Painting with Trishul",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0G5LP4VR3",
+   "name": "Modern Abstract Lord Shiva Wall Art - Vibrant Mahadev Painting with Trishul",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0GNTGKHXG": {
+  "key": "B0GNTGKHXG",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Lord Shiva Wall Art Photo Frame",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GNTGKHXG",
+   "name": "Lord Shiva Wall Art Photo Frame",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0GPGZ3WP3": {
+  "key": "B0GPGZ3WP3",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Petalpop Lord Shiva Wall Art - Framed Mahadev Shiv Ji Meditation Painting",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GPGZ3WP3",
+   "name": "Petalpop Lord Shiva Wall Art - Framed Mahadev Shiv Ji Meditation Painting",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0FM3NXJP2": {
+  "key": "B0FM3NXJP2",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Lord Shiva Photo Framed Meditation",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FM3NXJP2",
+   "name": "Lord Shiva Photo Framed Meditation",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0DBZT6SL7": {
+  "key": "B0DBZT6SL7",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Masstone Radha Krishna Photo Frame Wall Painting, 20x14in",
+  "category": "Deity Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DBZT6SL7",
+   "name": "Masstone Radha Krishna Photo Frame Wall Painting, 20x14in",
+   "category": "Deity Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B07R6ZBQRW": {
+  "key": "B07R6ZBQRW",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Casperme Radha Krishna Wall Painting Framed Big Size 48 x 30 inches (set of 5)",
+  "category": "Deity Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B07R6ZBQRW",
+   "name": "Casperme Radha Krishna Wall Painting Framed Big Size 48 x 30 inches (set of 5)",
+   "category": "Deity Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0D4JYC81C": {
+  "key": "B0D4JYC81C",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Frame House's Beautiful Radha Krishna Art Photo Framed Painting 14X14 Inches",
+  "category": "Deity Paintings",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0D4JYC81C",
+   "name": "Frame House's Beautiful Radha Krishna Art Photo Framed Painting 14X14 Inches",
+   "category": "Deity Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0CL3FGHV4": {
+  "key": "B0CL3FGHV4",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "j.h Handicraft Brass Laxmi Ganesh Idol murti for Diwali puja Pooja Gift",
+  "category": "Devotional",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CL3FGHV4",
+   "name": "j.h Handicraft Brass Laxmi Ganesh Idol murti for Diwali puja Pooja Gift",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0D7CZPYT8": {
+  "key": "B0D7CZPYT8",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "KALARAMBH Brass Ganesh Laxmi/Lakshmi Idol Murti Statue for Home Pooja Puja Mandir",
+  "category": "Devotional",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0D7CZPYT8",
+   "name": "KALARAMBH Brass Ganesh Laxmi/Lakshmi Idol Murti Statue for Home Pooja Puja Mandir",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0DT1PCM7F": {
+  "key": "B0DT1PCM7F",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
+  "category": "Devotional",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DT1PCM7F",
+   "name": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0BCBY7VZ9": {
+  "key": "B0BCBY7VZ9",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "LABHCART Brass Laxmi Ganesh Idol murti for Diwali puja Pooja Gift Gifting",
+  "category": "Devotional",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0BCBY7VZ9",
+   "name": "LABHCART Brass Laxmi Ganesh Idol murti for Diwali puja Pooja Gift Gifting",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0DSJRQKNS": {
+  "key": "B0DSJRQKNS",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "BRIXUS Laxmi Ganesh Idol Set, Brass Religious Statue, Gold Finish, for Puja",
+  "category": "Devotional",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DSJRQKNS",
+   "name": "BRIXUS Laxmi Ganesh Idol Set, Brass Religious Statue, Gold Finish, for Puja",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0GBZ21K9R": {
+  "key": "B0GBZ21K9R",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "AARGKRAFT Handcrafted Brass Laxmi Ganesh Saraswati Idol Set",
+  "category": "Devotional",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GBZ21K9R",
+   "name": "AARGKRAFT Handcrafted Brass Laxmi Ganesh Saraswati Idol Set",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B09SY3LM9K": {
+  "key": "B09SY3LM9K",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Brass Ganesh Lakshmi Idol for Home puja",
+  "category": "Devotional",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B09SY3LM9K",
+   "name": "Brass Ganesh Lakshmi Idol for Home puja",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0F6BXM35X": {
+  "key": "B0F6BXM35X",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3",
+  "category": "Devotional",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0F6BXM35X",
+   "name": "SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0G2XK3YN4": {
+  "key": "B0G2XK3YN4",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Wreath for Home Decoration Hanging Door Berries Decorative",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0G2XK3YN4",
+   "name": "Christmas Wreath for Home Decoration Hanging Door Berries Decorative",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0GM33YLL2": {
+  "key": "B0GM33YLL2",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "4 Pcs Gift Hamper for Women (FAIRELITEZ handmade keychain, necklace, bracelet)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GM33YLL2",
+   "name": "4 Pcs Gift Hamper for Women (FAIRELITEZ handmade keychain, necklace, bracelet)",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0HGMVZL1P": {
+  "key": "B0HGMVZL1P",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Aalume Custom Wooden Photo Engraved Keychain Personalized Face Portrait Key Ring",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0HGMVZL1P",
+   "name": "Aalume Custom Wooden Photo Engraved Keychain Personalized Face Portrait Key Ring",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0CSZ3BMKD": {
+  "key": "B0CSZ3BMKD",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "StarLaser Customized Wooden Keychain for Friends and Couples",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CSZ3BMKD",
+   "name": "StarLaser Customized Wooden Keychain for Friends and Couples",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0D5VL68ZS": {
+  "key": "B0D5VL68ZS",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "MAKEPHOTOGIFTS Customized Keychain With Name Personalized Anniversary gift",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0D5VL68ZS",
+   "name": "MAKEPHOTOGIFTS Customized Keychain With Name Personalized Anniversary gift",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0D6KWDNGZ": {
+  "key": "B0D6KWDNGZ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "MAKEPHOTOGIFTS Personalized Calendar keychain Customised Date Highlighted",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0D6KWDNGZ",
+   "name": "MAKEPHOTOGIFTS Personalized Calendar keychain Customised Date Highlighted",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0D5VJK131": {
+  "key": "B0D5VJK131",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "MAKEPHOTOGIFTS Customized Photo Keychain Double side Personalized Keychain",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0D5VJK131",
+   "name": "MAKEPHOTOGIFTS Customized Photo Keychain Double side Personalized Keychain",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0H6XM8W6H": {
+  "key": "B0H6XM8W6H",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Amazon Basics Go Dash - Fiber Car Air Freshener for Car Dashboard & Cup Holder",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0H6XM8W6H",
+   "name": "Amazon Basics Go Dash - Fiber Car Air Freshener for Car Dashboard & Cup Holder",
+   "category": "Car Accessories",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0FLQKZKH2": {
+  "key": "B0FLQKZKH2",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Pretty Car Air Freshener - Blue Heaven Dashboard Perfume Air Freshener For Car",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FLQKZKH2",
+   "name": "Pretty Car Air Freshener - Blue Heaven Dashboard Perfume Air Freshener For Car",
+   "category": "Car Accessories",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B09DT76LTJ": {
+  "key": "B09DT76LTJ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "BKN Car Dashboard Solar Double Loop Air Freshener perfume Aromatherapy glass ball",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B09DT76LTJ",
+   "name": "BKN Car Dashboard Solar Double Loop Air Freshener perfume Aromatherapy glass ball",
+   "category": "Car Accessories",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0CYWRBXN1": {
+  "key": "B0CYWRBXN1",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-11-30T18:24:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "CSML Car Air Freshener Perfume Gel, Fragrance for Car Dashboard (180 Ml)",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "status_at": "2026-11-30T18:24:15",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CYWRBXN1",
+   "name": "CSML Car Air Freshener Perfume Gel, Fragrance for Car Dashboard (180 Ml)",
+   "category": "Car Accessories",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
    "affiliate_url": null,

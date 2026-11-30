@@ -3944,5 +3944,66 @@
   "description": "• Reviews & Unboxing\n• HyperOS\n• Themes \n• Android Tricks & More...\n• TechNews\n• Offtopic sometimes\n\nYT Channel\nhttps://youtube.com/@TechOfficee\n\n🔻🔺All channels and Groups link🔻🔺\nhttps://t.me/Techoffice_officiall\n\n\n#Tech #TechNews #Xiaomi #HyperOS",
   "chat_type": "channel",
   "qualified_at": "2026-11-30T08:44:32"
+ },
+ "home_loot_deals": {
+  "username": "home_loot_deals",
+  "link": "https://t.me/home_loot_deals",
+  "title": "Home Decoration 🪴 Kitchen Loot Deals | Mixer Washing Machine Refrigerator Fan",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-30T18:28:22",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-30T18:28:24",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 642,
+   "fetched_at": "2026-11-30T18:28:24",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, decor, home, kitchen, loot",
+    "India audience: English (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/home_loot_deals",
+  "topic": "Home & kitchen loot deals (Amazon links)",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_home_loot_deals",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-30T18:28:22",
+  "source": "discovery-agent",
+  "description": "🛍️ Welcome, Here you will get all Home & Kitchen Products Loot Deals and Offers. Follow & Save Money\n\nAffiliate Disclosure : t.me/Home_Loot_Deals/2\n\n🎊 Enjoy !!",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-30T18:28:24"
  }
 }

@@ -43,5 +43,569 @@
     "actor": "auto"
    }
   ]
+ },
+ "instagram:radhikazart": {
+  "key": "instagram:radhikazart",
+  "name": "Radhika Vaishnav",
+  "handle": "@radhikazart",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/radhikazart",
+  "niches": [
+   "diy home decor",
+   "crafts"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 76000,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "directory describes DIY home decor and whimsical crafts"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 60,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:kavita_kreative_arts": {
+  "key": "instagram:kavita_kreative_arts",
+  "name": "Kavita Kreative Arts",
+  "handle": "@kavita_kreative_arts",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/kavita_kreative_arts",
+  "niches": [
+   "resin art",
+   "lippan art",
+   "craft"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 66000,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "craft tutorials; weak fit for deals"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 30,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:the_chai_ladyyy": {
+  "key": "instagram:the_chai_ladyyy",
+  "name": "Namira Baig",
+  "handle": "@the_chai_ladyyy",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/the_chai_ladyyy",
+  "niches": [
+   "home decor",
+   "diy",
+   "miniature art"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 82700,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "textured art and DIY home decor"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 60,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:craftsymanisha13": {
+  "key": "instagram:craftsymanisha13",
+  "name": "Manisha",
+  "handle": "@craftsymanisha13",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/craftsymanisha13",
+  "niches": [
+   "diy",
+   "handmade crafts"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 64500,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "accessible DIY projects"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 30,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:aashuart_5": {
+  "key": "instagram:aashuart_5",
+  "name": "Aashu",
+  "handle": "@aashuart_5",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/aashuart_5",
+  "niches": [
+   "home decor",
+   "diy",
+   "crafts"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 56100,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "DIY home decor and artisanal crafts"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 60,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:crafty_akanksha": {
+  "key": "instagram:crafty_akanksha",
+  "name": "Akanksha Rajput",
+  "handle": "@crafty_akanksha",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/crafty_akanksha",
+  "niches": [
+   "diy",
+   "craft",
+   "lifestyle"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 67700,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "DIY and lifestyle"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 30,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:stop_n_paint": {
+  "key": "instagram:stop_n_paint",
+  "name": "Soni",
+  "handle": "@stop_n_paint",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/stop_n_paint",
+  "niches": [
+   "diy home projects"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 97300,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "hands-on DIY home projects and tool use; near upper size limit"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 30,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:growwithgrace97": {
+  "key": "instagram:growwithgrace97",
+  "name": "GrowWithGrace",
+  "handle": "@growwithgrace97",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/growwithgrace97",
+  "niches": [
+   "gardening",
+   "diy plant pots"
+  ],
+  "language": null,
+  "region": "Lucknow (per directory, from bio)",
+  "followers": {
+   "count": 86400,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "gardening/DIY; weak fit"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 35,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:civil_ka_adda": {
+  "key": "instagram:civil_ka_adda",
+  "name": "Civil Ka Adda",
+  "handle": "@civil_ka_adda",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/civil_ka_adda",
+  "niches": [
+   "home decor"
+  ],
+  "language": null,
+  "region": "Hyderabad (per directory)",
+  "followers": {
+   "count": 30700,
+   "source_url": "https://socialveins.com/find-influencers/all-home_decor-influencers-in-india-on-instagram",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "listed as home decor creator"
+  ],
+  "evidence_urls": [
+   "https://socialveins.com/find-influencers/all-home_decor-influencers-in-india-on-instagram"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:mahaak_arora": {
+  "key": "instagram:mahaak_arora",
+  "name": "Mahakar Arora",
+  "handle": "@mahaak_arora",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/mahaak_arora",
+  "niches": [
+   "home decor",
+   "fashion"
+  ],
+  "language": null,
+  "region": "Kolkata (per directory)",
+  "followers": {
+   "count": 25400,
+   "source_url": "https://socialveins.com/find-influencers/all-home_decor-influencers-in-india-on-instagram",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "home decor and fashion; fashion overlap fits accessories"
+  ],
+  "evidence_urls": [
+   "https://socialveins.com/find-influencers/all-home_decor-influencers-in-india-on-instagram"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:mohini_creations10": {
+  "key": "instagram:mohini_creations10",
+  "name": "Mohini Creations",
+  "handle": "@mohini_creations10",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/mohini_creations10",
+  "niches": [
+   "home decor"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 20100,
+   "source_url": "https://socialveins.com/find-influencers/all-home_decor-influencers-in-india-on-instagram",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "listed as home decor creator"
+  ],
+  "evidence_urls": [
+   "https://socialveins.com/find-influencers/all-home_decor-influencers-in-india-on-instagram"
+  ],
+  "score": 60,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "youtube:https://www.youtube.com/channel/ucn93ta3on7tcjntysnfo2_q": {
+  "key": "youtube:https://www.youtube.com/channel/ucn93ta3on7tcjntysnfo2_q",
+  "name": "NextGen Gadget",
+  "handle": null,
+  "platform": "youtube",
+  "profile_url": "https://www.youtube.com/channel/UCN93Ta3On7tCjnTySNfO2_Q",
+  "niches": [
+   "budget home gadgets",
+   "kitchen tools",
+   "amazon finds under ₹500"
+  ],
+  "language": "hinglish",
+  "region": null,
+  "followers": null,
+  "business_contact": null,
+  "content_signals": [
+   "channel description (via search snippet) is Hinglish about budget home gadgets and Amazon finds; size and activity unver"
+  ],
+  "evidence_urls": [
+   "https://www.youtube.com/channel/UCN93Ta3On7tCjnTySNfO2_Q"
+  ],
+  "score": 45,
+  "score_parts": {
+   "relevance": 40,
+   "audience": 0,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Electronics",
+   "Home & Kitchen",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "youtube:https://www.youtube.com/channel/ucz9o34gq1wjyfiw90krmsbw": {
+  "key": "youtube:https://www.youtube.com/channel/ucz9o34gq1wjyfiw90krmsbw",
+  "name": "Best Home Products India",
+  "handle": null,
+  "platform": "youtube",
+  "profile_url": "https://www.youtube.com/channel/UCz9O34gq1wJYFiW90krMsbw",
+  "niches": [
+   "amazon home products",
+   "kitchen appliances"
+  ],
+  "language": "en",
+  "region": null,
+  "followers": null,
+  "business_contact": null,
+  "content_signals": [
+   "Amazon Associate disclosure per search snippet; size and activity unverified"
+  ],
+  "evidence_urls": [
+   "https://www.youtube.com/channel/UCz9O34gq1wJYFiW90krMsbw"
+  ],
+  "score": 20,
+  "score_parts": {
+   "relevance": 15,
+   "audience": 0,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Home & Kitchen"
+  ],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-11-30T18:27",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
  }
 }
