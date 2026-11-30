@@ -491,14 +491,49 @@ def related_cats(current):
             f'<div class="gs-quick">{"".join(links)}<a href="/picks.html">All picks</a></div></div></section>') if links else ""
 
 
+FORMLESS_MAP = ROOT / "data" / "formless-wishlink-map.json"
+FORMLESS_PAGES = ("devotional.html", "shiv-ji-ki-painting-aur-murti.html")   # + /ig.html (the Formless bio pages)
+
+
+def formless_featured(products, tag, limit=4):
+    """'आज की कथा से जुड़ी चीज़': products mapped to the newest Formless Realm reels (data/formless-wishlink-map.json),
+    newest first, shown at the top of the Instagram bio pages. Real catalogue products only; each card keeps our
+    tagged store link and adds the owner's Wishlink link. No prices; '#ad · affiliate link' stays visible."""
+    try:
+        items = json.loads(FORMLESS_MAP.read_text(encoding="utf-8")).get("items", [])
+    except (OSError, ValueError):
+        return ""
+    by_asin = {str(p.get("asin", "")).upper(): p for p in products if p.get("asin")}
+    rows, seen = [], set()
+    for it in sorted(items, key=lambda x: x.get("added", ""), reverse=True):
+        p = by_asin.get(str(it.get("asin", "")).upper())
+        wl = str(it.get("wishlink", ""))
+        if not p or p["asin"] in seen or not re.match(r"^https://(www\.)?wishlink\.com/", wl):
+            continue
+        seen.add(p["asin"])
+        rows.append((p, wl, it.get("label_hi") or p["title"]))
+        if len(rows) >= limit:
+            break
+    if not rows:
+        return ""
+    cards = "".join(card(p, tag, placement="formless-today") for p, _, _ in rows)
+    wls = "".join(f'<li style="margin:8px 0"><a class="gs-btn" href="{e(wl)}" target="_blank" rel="sponsored nofollow noopener">'
+                  f'Wishlink पर देखें: {e(label)}</a></li>' for _, wl, label in rows)
+    return (f'<section class="gs-section ff-today" aria-labelledby="h-ff-today" lang="hi">'
+            f'<h2 id="h-ff-today">आज की कथा से जुड़ी चीज़</h2>'
+            f'<p class="gs-fine">Formless Realm की reels में दिखी चीज़ें। फोटो और आज की कीमत store पेज पर। #ad · affiliate link</p>'
+            f'<div class="pgrid">{cards}</div><ul class="ff-wl" style="list-style:none;padding:0">{wls}</ul></section>')
+
+
 def listing_page(items, tag, *, path, title, desc, h1, lede, crumb, nav, active=None, robots=None, kicker="Shop",
                  placement="listing", related=True, extra="", faq_html="", faq_ld=None, body_attrs="", lang="en-IN",
-                 home="Home", note=None):
+                 home="Home", note=None, top=""):
     items = [p for p in items if image_for(p)]
     crumbs = [(home, "/"), (crumb, None)]
     body = f"""<div class="gs-container">
   {L.crumbs(crumbs)}
   <div class="gs-pagehead"><p class="gs-kicker">{e(kicker)}</p><h1 class="gs-display">{h1}</h1><p>{e(lede)}</p>{extra}</div>
+  {top}
   {listing(items, tag, placement)}
   <p class="gs-note">{note or "Prices and availability are shown on the store page and change often. Tap “Amazon पर देखें” / “उत्पाद देखें” to see today’s price. We are not the seller."}</p>
   {faq_html}
@@ -1157,6 +1192,7 @@ def ig_page(products, nav):
     if not secs:
         blocks = '<p class="gs-empty">No devotional products are listed right now. Please check back soon.</p>'
     body = f"""<div class="gs-container ig">
+  {formless_featured(products, tag)}
   <div class="gs-pagehead"><p class="gs-kicker">From @formless.realm_</p><h1 class="gs-display">Devotional finds for your home &amp; car</h1>
     <p class="gs-pagehead__lede">Shiva paintings, idols and pooja essentials we picked from Amazon India. Tap a product to see photos and today’s price on the store.</p></div>
   <nav class="gs-quick" aria-label="Sections">{chips}</nav>
@@ -1547,7 +1583,8 @@ def main():
         target.write_text(listing_page(items, tag, path="/" + fname, title=f"{dyn} | {L.NAME}", desc=desc, h1=h1, extra=category_extra(fname),
                                        faq_html=fq_html, faq_ld=fq_ld, body_attrs=f' data-view-category="{e(fname[:-5])}"',
                                        lede=f"{intro} Most popular here: {type_txt[0].lower() + type_txt[1:]}. {len(items)} {'pick' if len(items) == 1 else 'picks'}, checked on the store.",
-                                       crumb=lbl, nav=NAV, kicker="Category", placement="category"))
+                                       crumb=lbl, nav=NAV, kicker="Category", placement="category",
+                                       top=formless_featured(products, tag) if fname in FORMLESS_PAGES else ""))
         pages.append(fname)
         print(f"{fname}: {len(items)} products")
     for hp in HINDI_CATEGORY_PAGES:  # Hindi landing pages (same products as the English category)
@@ -1566,7 +1603,8 @@ def main():
                                        lede=hp["lede"], crumb=hp["crumb"], nav=NAV, kicker="हिंदी", placement="category-hi", extra=extra,
                                        faq_html=fq_html, faq_ld=fq_ld, lang="hi-IN", home="होम", related=False,
                                        note="कीमत और स्टॉक store पेज पर दिखते हैं और बदलते रहते हैं। आज की कीमत के लिए “Amazon पर देखें” दबाएं। हम विक्रेता नहीं हैं।",
-                                       body_attrs=f' data-view-category="{e(hp["file"][:-5])}"'))
+                                       body_attrs=f' data-view-category="{e(hp["file"][:-5])}"',
+                                       top=formless_featured(products, tag) if hp["file"] in FORMLESS_PAGES else ""))
         pages.append(hp["file"])
         print(f"{hp['file']}: {len(items)} products (Hindi)")
     hindi_hub(NAV)  # after the Hindi category pages, so the hub lists them

@@ -1,0 +1,19 @@
+{
+ "_about": "Formless Realm reel -> product map (owner rule 1 Dec 2026: every new Formless post maps one of the owner's Wishlink products). build_site.py shows the newest entries at the TOP of the bio pages (/ig.html, /devotional.html, /shiv-ji-ki-painting-aur-murti.html) under 'आज की कथा से जुड़ी चीज़'. Add entries with scripts/formless_map.py add. Only products in the live catalogue are shown (honest card, no price).",
+ "items": [
+  {
+   "asin": "B0GGRWS65G",
+   "wishlink": "https://www.wishlink.com/share/6er8xa",
+   "reel": "T1 trial reel (1 Dec 13:07)",
+   "label_hi": "त्रिशूल · ॐ · डमरू वाली शिव मूर्ति, घर या गाड़ी के लिए",
+   "added": "2026-12-01"
+  },
+  {
+   "asin": "B0CWY34GHS",
+   "wishlink": "https://www.wishlink.com/share/6y8crd",
+   "reel": "Ravana / Markandeya reels",
+   "label_hi": "शिव जी की पेंटिंग: 5 पैनल, फ्रेम के साथ",
+   "added": "2026-12-01"
+  }
+ ]
+}
