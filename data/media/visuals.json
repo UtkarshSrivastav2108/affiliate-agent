@@ -4,9 +4,106 @@
   "source": "owner",
   "exact": true,
   "files": [
+   "clip.mp4",
    "photo-aac44527.jpg"
   ],
   "status": "READY",
-  "checked_at": "2026-11-30T14:20:17"
+  "checked_at": "2026-11-30T15:37:52"
+ },
+ "B07PNJGH6Q": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-11-30T15:35:03"
+ },
+ "B0CHN76Y2H": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-11-30T15:35:03"
+ },
+ "B0CHWFS59C": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-11-30T15:35:04"
+ },
+ "B0CHWD6M18": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-11-30T15:35:04"
+ },
+ "B0D9KB25P5": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-11-30T15:35:04"
+ },
+ "B0CFDWCYLQ": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-11-30T15:35:04"
+ },
+ "B0F2SJKH5J": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-11-30T15:35:04"
+ },
+ "B0DDY6MJGR": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-11-30T15:35:05"
+ },
+ "B0C5MT21KB": {
+  "source": "openverse",
+  "kind": "image",
+  "exact": false,
+  "sha256": "d5796e57ff4e1cbeb727b6dd2906de2ed204999da969776507a90ed92980d4a0",
+  "id": "ae7f70d1-7496-45d2-8214-5b5d34e0a390",
+  "url": "https://live.staticflickr.com/2610/3979402163_90254aa8b6_b.jpg",
+  "title": "Ganesha idol made by hand using wheet flour",
+  "creator": "outscribe",
+  "creator_url": "https://www.flickr.com/photos/96737640@N00",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "foreign_landing_url": "https://www.flickr.com/photos/96737640@N00/3979402163",
+  "provider": "flickr",
+  "tags": [
+   "ganesha",
+   "god",
+   "handmade",
+   "idol",
+   "niranjanpatil",
+   "outscribe",
+   "u0c97u0ca3u0cc7u0cb6",
+   "cooking",
+   "food",
+   "hand",
+   "indoors",
+   "one",
+   "people"
+  ],
+  "attribution": "Image: \"Ganesha idol made by hand using wheet flour\" by outscribe, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/96737640@N00/3979402163",
+  "confident": true,
+  "relevance": "title has 'ganesha', tags have 'ganesha', form 'idol'",
+  "query": "ganesha idol",
+  "status": "READY",
+  "checked_at": "2026-11-30T15:35:14"
+ },
+ "B0BGM5VH4S": {
+  "source": "openverse",
+  "kind": "image",
+  "exact": false,
+  "sha256": "64fc58a9384306f7c604c2d14e76e8970f211422899a0abb7eb84cc39db511e3",
+  "id": "d4258212-fc3f-49af-aa00-cebd10f76417",
+  "url": "https://live.staticflickr.com/3143/2643970889_d7fc1ce183_b.jpg",
+  "title": "incense stick",
+  "creator": "zackzen",
+  "creator_url": "https://www.flickr.com/photos/95151275@N00",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "foreign_landing_url": "https://www.flickr.com/photos/95151275@N00/2643970889",
+  "provider": "flickr",
+  "tags": [
+   "hand",
+   "incense",
+   "macro"
+  ],
+  "attribution": "Image: \"incense stick\" by zackzen, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/95151275@N00/2643970889",
+  "confident": true,
+  "relevance": "title has 'incense', tags have 'incense'",
+  "query": "incense sticks",
+  "status": "READY",
+  "checked_at": "2026-11-30T15:35:50"
  }
 }

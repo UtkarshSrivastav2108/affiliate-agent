@@ -140,18 +140,39 @@ def texts(p, platform, lang, lines, f, dest, aff, vis):
     if vis and not vis.get("exact"):
         credit = (f"{vs.SIMILAR['hi']} (similar product shown, not the exact item). " if lang == "hi" else
                   "Similar product shown, not the exact item. ") + (vis.get("attribution") or "")
+    # Search-friendly metadata (YouTube reads title + first description lines + tags): Hindi product noun + what it is
+    # for, the product's own listing title (English keywords people type), and where the link is. Links in a Shorts
+    # description are NOT clickable (YouTube rule), so the first line always says where the clickable link is.
+    profile = bool(gs.automation("youtube_profile_link_confirmed", False))
+    noun_tag = re.sub(r"[^a-z0-9]", "", f["noun_en"].lower())
+    cat_tag = re.sub(r"[^a-z0-9]", "", (p.get("category") or "").lower())
+    listing = (p.get("title") or "").strip()[:120]
     if lang == "hi":
-        title = f"{f['noun_hi']} | {f['store_hi']} पर देखें #shorts"
-        body = [lines[0]["text"], lines[3]["text"], "", f"वेबसाइट: {dest}", f"{f['store_en']}: {aff}", "", disc,
-                "Affiliate link: we may earn a commission at no extra cost to you.", credit, "#shorts #hindi #goingsocialdeals"]
+        why = f.get("why_hi") or f"{f['store_hi']} पर देखें"
+        title = f"{f['noun_hi']} – {why} #shorts"
+        if len(title) > 95:
+            title = f"{f['noun_hi']} | {f['store_hi']} पर देखें #shorts"
+        where = ("🔗 क्लिक करने वाला लिंक: ऊपर चैनल के नाम पर टैप करें → प्रोफाइल का लिंक खोलें।" if profile
+                 else "🔗 लिंक के लिए Telegram पर @goingsocial खोजें।")
+        body = [where, "", lines[0]["text"], lines[2]["text"], "", f"उत्पाद: {listing}",
+                f"वेबसाइट: {dest}", f"{f['store_en']}: {aff}", "", disc,
+                "Affiliate link: we may earn a commission at no extra cost to you.", credit,
+                f"#shorts #{noun_tag} #{cat_tag or 'deals'} #amazonfinds #hindi #goingsocialdeals"]
+        tags = [f["noun_hi"], f["noun_en"], f["query"], p.get("category") or "", "amazon finds india", "hindi", "shorts",
+                "going social deals"]
     else:
         title = f"{f['noun_en'].capitalize()} on {f['store_en']} #shorts"
-        body = [lines[0]["text"], lines[3]["text"], "", f"Website: {dest}", f"{f['store_en']}: {aff}", "", disc,
-                "Affiliate link: we may earn a commission at no extra cost to you.", credit, "#shorts #goingsocialdeals"]
+        where = ("🔗 Clickable link: tap the channel name above, then the link on the profile." if profile
+                 else "🔗 For the link, search @goingsocial on Telegram.")
+        body = [where, "", lines[0]["text"], lines[2]["text"], "", f"Product: {listing}",
+                f"Website: {dest}", f"{f['store_en']}: {aff}", "", disc,
+                "Affiliate link: we may earn a commission at no extra cost to you.", credit,
+                f"#shorts #{noun_tag} #{cat_tag or 'deals'} #amazonfinds #goingsocialdeals"]
+        tags = [f["noun_en"], f["query"], p.get("category") or "", "amazon finds india", "shorts", "going social deals"]
     desc = "\n".join(x for x in body if x is not None).strip()
     caption = "\n".join(x for x in [lines[0]["text"], lines[3]["text"], disc, credit, "#ad #affiliate #goingsocialdeals"] if x)
-    return {"title": title[:100], "description": desc[:4900], "tags": ["shorts", "hindi" if lang == "hi" else "english", "deals"],
-            "link": dest}, caption
+    tags = list(dict.fromkeys(t.strip()[:60] for t in tags if t and t.strip()))[:12]
+    return {"title": title[:100], "description": desc[:4900], "tags": tags, "link": dest}, caption
 
 
 # ------------------------------------------------------------------ generate one video
@@ -405,15 +426,16 @@ def clicks_by_product():
     return d if isinstance(d, dict) else {}
 
 
-def select(products, events=None, today=None, history=None):
-    """(ranked eligible products, skipped[(key, reason)])."""
+def select(products, events=None, today=None, history=None, can_upload=False):
+    """(ranked eligible products, skipped[(key, reason)]). A product whose video was made but never reached YouTube
+    (uploads were off, or the upload failed) is retried when this run can upload, instead of waiting 7 days."""
     today = today or dt.date.today()
     events = load_log()["events"] if events is None else events
     ok, rejected = gs.eligible_products(products)
     skipped = [(gs.product_key(p), why) for p, why in rejected]
     clicks = clicks_by_product()
     hist = history.items if history else gs.History("youtube").items
-    recent_pub, recent_gen, recent_blocked = set(), set(), set()
+    recent_pub, recent_gen, recent_blocked, unpublished = set(), set(), set(), set()
     for e in events:
         try:
             age = (today - dt.date.fromisoformat(str(e.get("at", ""))[:10])).days
@@ -423,6 +445,8 @@ def select(products, events=None, today=None, history=None):
             recent_pub.add(e.get("product"))
         if e.get("event") == "language" and age < 7:
             recent_gen.add(e.get("product"))
+        if e.get("platform") == "youtube" and e.get("event") in ("prepared", "publish_blocked") and age < 7:
+            unpublished.add(e.get("product"))
         if e.get("event") == "skipped" and e.get("status") == vr.B_VISUAL and age < 7:
             recent_blocked.add(e.get("product"))
     ranked = []
@@ -432,7 +456,7 @@ def select(products, events=None, today=None, history=None):
         if hist.get(f"{k}{HISTORY_SUFFIX}", {}).get("status") in DONE_STATES or k in recent_pub:
             skipped.append((k, "video already published recently"))
             continue
-        if k in recent_gen:
+        if k in recent_gen and not (can_upload and k in unpublished):
             skipped.append((k, "video generated in the last 7 days"))
             continue
         if k in recent_blocked and not owner:
@@ -478,15 +502,15 @@ def run(dry_run=False, upload=True, cap=None, max_attempts=None, today=None, ope
 
 def _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uploader, ig_publish, sleep, products, history, done):
     lang = choose_language()
-    ranked, skipped = select(products, today=today, history=history)
-    log_event("run", considered=len(products), eligible=len(ranked), language=lang, dry_run=dry_run, cap=cap)
-    for k, why in skipped:
-        log_event("skipped", product=k, reason=why, stage="selection")
     can_upload = upload and not dry_run and gs.production_enabled("YOUTUBE_UPLOAD")
     import auto_video_shorts as avs
     if can_upload and avs.BLOCK.exists():
         gs.log(NAME, f"YouTube uploads blocked: {gs.load_json(avs.BLOCK, {}).get('reason', '')}")
         can_upload = False
+    ranked, skipped = select(products, today=today, history=history, can_upload=can_upload)
+    log_event("run", considered=len(products), eligible=len(ranked), language=lang, dry_run=dry_run, cap=cap)
+    for k, why in skipped:
+        log_event("skipped", product=k, reason=why, stage="selection")
     auth, results, made = {}, [], 0
     for p in ranked[:max_attempts]:
         if done + made >= cap:

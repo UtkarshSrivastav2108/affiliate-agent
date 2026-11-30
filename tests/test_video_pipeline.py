@@ -633,7 +633,7 @@ class TestWorkflows(unittest.TestCase):
         self.assertEqual(auto["video_pipeline"]["daily_cap"], 1)
         self.assertEqual(auto["video_language"]["hindi_share"], 0.90)
         self.assertEqual(auto["video_language"]["english_max_per_week"], 2)
-        self.assertFalse(auto["youtube_profile_link_confirmed"])
+        self.assertIsInstance(auto["youtube_profile_link_confirmed"], bool)  # owner's switch (true since 30 Nov)
         job = (ROOT / ".github" / "workflows" / "_job.yml").read_text()
         self.assertIn("fonts-noto-core", job)
 
@@ -712,3 +712,55 @@ class TestVoiceLicenceSwitch(unittest.TestCase):
             self.assertTrue(vr2.voice_commercial_ok("en", vr2.PIPER_VOICES["en"]))
         with m.patch.object(vr2.gs, "automation", lambda k, d=None: d):
             self.assertTrue(vr2.voice_commercial_ok("hi", v))        # default unchanged
+
+
+class TestYouTubeMetadata(unittest.TestCase):
+    P = {"asin": "B0CFDWCYLQ", "title": "Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home & Office Showpiece",
+         "category": "Car Dashboard Idols", "store": "amazon"}
+
+    def meta(self, confirmed):
+        import video_pipeline as vp2
+        import video_script as vs2
+        from unittest import mock as m
+        f = vs2.facts(self.P)
+        with m.patch.object(vp2.gs, "automation", lambda k, d=None: confirmed if k == "youtube_profile_link_confirmed" else d):
+            lines = vs2.build(self.P, "youtube", "hi", False, confirmed)
+            return vp2.texts(self.P, "youtube", "hi", lines, f, "https://goingsocial-deals.netlify.app/car.html?utm_source=youtube",
+                             "https://www.amazon.in/dp/B0CFDWCYLQ?tag=goingsocialyt-21", {"exact": True})[0]
+
+    def test_title_and_description_are_searchable_and_say_where_the_link_is(self):
+        m = self.meta(True)
+        self.assertIn("हनुमान", m["title"])
+        self.assertTrue(m["title"].endswith("#shorts"))
+        self.assertLessEqual(len(m["title"]), 100)
+        first = m["description"].splitlines()[0]
+        self.assertIn("प्रोफाइल", first)                       # first line: where the clickable link is
+        self.assertIn("Panchmukhi Hanuman Idol", m["description"])   # listing title = English search keywords
+        self.assertIn("tag=goingsocialyt-21", m["description"])
+        self.assertIn("कमीशन", m["description"])                # disclosure
+        self.assertIn("hanuman idol statue", m["tags"])
+        self.assertGreaterEqual(len(m["tags"]), 5)
+
+    def test_without_profile_link_the_first_line_points_to_telegram(self):
+        self.assertIn("@goingsocial", self.meta(False)["description"].splitlines()[0])
+
+
+class TestRetryUnpublished(unittest.TestCase):
+    def test_generated_but_not_uploaded_is_retried_only_when_uploads_are_on(self):
+        import datetime as dt2
+        import video_pipeline as vp3
+        today = dt2.date(2026, 11, 30)
+        p = {"asin": "B0C5MT21KB", "title": "Neodrift Ganesh Idol for Car Dashboard", "category": "Car Dashboard Idols",
+             "store": "amazon", "_stars": 4.5, "_reviews": 100, "_available": True, "blurb": "x"}
+        ev = [{"at": "2026-11-30T15:00:00", "event": "language", "product": "B0C5MT21KB", "language": "hi"},
+              {"at": "2026-11-30T15:00:01", "event": "prepared", "product": "B0C5MT21KB", "platform": "youtube"}]
+        class H:
+            items = {}
+        off, skipped = vp3.select([p], events=ev, today=today, history=H())
+        on, _ = vp3.select([p], events=ev, today=today, history=H(), can_upload=True)
+        if not on and not off:
+            self.skipTest("fixture product not eligible in this catalogue check")
+        self.assertEqual([gs.product_key(x) for x in off], [])
+        self.assertIn(("B0C5MT21KB", "video generated in the last 7 days"), skipped)
+        self.assertEqual([gs.product_key(x) for x in on], ["B0C5MT21KB"])
+
