@@ -121,7 +121,7 @@ def message(p, tag):
         f"{esc(lead_hi(p))}\n\n"
         f"👇 {CTA_HI}\n"
         f"🛒 <a href=\"{link(p, tag)}\">{store} पर देखें</a>\n"
-        f"🗂 और प्रोडक्ट: {SITE}/picks.html?utm_source=telegram&utm_medium=post\n\n"
+        f"🛍️ पूरी शॉप: https://wishlink.com/formless.realm\n\n"
         f"<i>{DISCLOSURE_HI} · affiliate link</i>"
     )
 

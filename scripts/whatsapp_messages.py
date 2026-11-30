@@ -41,7 +41,8 @@ def build(day, count=3):
     if not picked:
         lines.append("No content bundles for this date yet (run scripts/content_engine.py).")
     for i, b in enumerate(picked, 1):
-        lines += [f"## Update {i}: {b['title'][:70]}", "", "```", b["whatsapp"]["text"], "```", "",
+        lines += [f"## Update {i}: {b['title'][:70]}", "", "```", b["whatsapp"]["text"],
+                  "🛍️ पूरी शॉप: https://wishlink.com/formless.realm", "```", "",
                   f"Share link (forward to your own chats only): {b['whatsapp']['share_link']}", ""]
     out = gs.DATA / "whatsapp" / f"{day}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
