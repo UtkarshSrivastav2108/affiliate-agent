@@ -188,8 +188,16 @@
   "46426902436": {
    "name": "Coupon refresh",
    "minutes": 3
+  },
+  "46434848613": {
+   "name": "Telegram posts",
+   "minutes": 1
+  },
+  "46430655720": {
+   "name": "Coupon refresh",
+   "minutes": 3
   }
  },
- "used": 202,
- "checked_at": "2026-11-30T19:10"
+ "used": 206,
+ "checked_at": "2026-11-30T20:01"
 }
