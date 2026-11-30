@@ -33,7 +33,8 @@ KEYWORDS = gs.DATA / "seo" / "keyword-map.json"
 SKIP_CLUSTERS = {"bluetooth-speaker"}            # audio: Amazon pays 0% under Rs 3,000; we do not promote it
 PRIORITY = {"high": 0, "medium": 1, "low": 2}
 BANNED = re.compile(r"₹|\brs\.?\s?\d|\binr\b|\bprice[sd]? (is|are|of)\b|\b\d+%\s*off\b|discount|commission|"
-                    r"\b\d(\.\d)?\s*(stars?|/\s*5)\b|\bratings?\b|\breviews?\b|guarantee|cure|disease|"
+                    r"\b\d(\.\d)?\s*(stars?|/\s*5)\b|\bratings\b|star rating|\brated \d|\bwell[- ]rated\b|\breviews\b|"
+                    r"\b(customer|buyer|user|verified) reviews?\b|guarantee|\bcure[sd]?\b|\bdisease|"
                     r"cheapest|lowest price|best price|कीमत \d|रुपये में|रेटिंग|कमीशन|गारंटी", re.I)
 NEGATED = re.compile(r"\b(not|no|never) (a |any )?guarantee[sd]?\b|गारंटी नहीं|कोई गारंटी", re.I)  # disclaimers are fine
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+){1,8}$")
@@ -103,6 +104,8 @@ Hard rules:
 - Never mention prices, discounts, ratings, stars, reviews, sales figures, stock, delivery, commission or guarantees.
   No medical or health claims. Vastu or religious customs are described as traditions, never as rules or results.
 - General buying advice (sizes, materials, safety, care) must be common, verifiable knowledge.
+- Answer first: the intro's first sentence directly answers the main search question; each FAQ answer starts with the
+  direct answer, then one or two sentences of detail (AI answer engines quote such self-contained passages).
 - title: at most 39 characters, no year. desc: 70 to 155 characters. 3-6 FAQs that match the searches above.
 - Answer with ONE JSON object only (no markdown fence), with exactly these keys, in the same shape as this example:
 {json.dumps(example(), ensure_ascii=False)}

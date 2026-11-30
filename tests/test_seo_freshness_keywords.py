@@ -53,5 +53,34 @@ class KeywordDiscover(unittest.TestCase):
             self.assertIn("room heater for bedroom", json.loads(ev.read_text())["suggestions"]["room heater for"])
 
 
+
+class BuiltSiteSeoFiles(unittest.TestCase):
+    """Checks on the committed build output (deals-site/)."""
+    SITE = ROOT / "deals-site"
+
+    def test_robots_allows_ai_answer_crawlers_and_lists_sitemap(self):
+        r = (self.SITE / "robots.txt").read_text()
+        for bot in ("OAI-SearchBot", "PerplexityBot", "ClaudeBot", "Bingbot", "Google-Extended"):
+            self.assertIn(f"User-agent: {bot}", r)
+        self.assertNotIn("Disallow: /\n", r)
+        self.assertIn("Sitemap: https://goingsocial-deals.netlify.app/sitemap.xml", r)
+
+    def test_llms_files_list_guides_without_prices(self):
+        short = (self.SITE / "llms.txt").read_text()
+        full = (self.SITE / "llms-full.txt").read_text()
+        self.assertIn("/guides/", short)
+        self.assertIn("URL: https://goingsocial-deals.netlify.app/guides/", full)
+        # buying guides never state product prices (the fake-discount explainer uses worked ₹ examples, which is fine)
+        for part in full.split("\n---\n"):
+            if "URL: https://goingsocial-deals.netlify.app/guides/" in part:
+                self.assertNotIn("₹", part, part[:120])
+        self.assertNotIn("commission", full.lower())
+
+    def test_sitemap_has_lastmod_and_guide_images(self):
+        sm = (self.SITE / "sitemap.xml").read_text()
+        self.assertEqual(sm.count("<url>"), sm.count("<lastmod>"))
+        self.assertIn("<image:loc>https://goingsocial-deals.netlify.app/assets/og/guides/", sm)
+
+
 if __name__ == "__main__":
     unittest.main()

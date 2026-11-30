@@ -36,6 +36,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import site_layout as L  # noqa: E402
 import gs_common as gs  # noqa: E402
 import guide_data  # noqa: E402
+import guide_images  # noqa: E402
 
 DEVOTIONAL = ["Shiva Paintings", "Deity Paintings", "Car Dashboard Idols", "Keychains", "Devotional"]
 ORDER = DEVOTIONAL + ["Electronics", "Home & Kitchen", "Personal Care", "Car Accessories",
@@ -53,6 +54,14 @@ FOOTER_EXTRA = ""  # kept for compatibility (under-299 link now lives in the hom
 PRICE_SOURCES = {"pa-api", "creators-api", "network-feed", "earnkaro"}
 FRESH_HOURS = 48
 INDEX_PRODUCT_PAGES = False  # product pages are noindex,follow until each has more than a one-line blurb
+# ...except pages with a product note (data/seo/product-notes.json, scripts/product_notes.py): those carry enough
+# unique text (about, good for, check before you buy, FAQ) to be indexed and listed in the sitemap.
+PRODUCT_NOTES = json.loads((Path(__file__).resolve().parent.parent / "data" / "seo" / "product-notes.json").read_text(encoding="utf-8")) \
+    if (Path(__file__).resolve().parent.parent / "data" / "seo" / "product-notes.json").exists() else {}
+
+
+def product_indexable(p):
+    return INDEX_PRODUCT_PAGES or bool(PRODUCT_NOTES.get(p.get("asin")))
 e = html.escape
 
 # (file, categories, <title>, h1, short label, intro)
@@ -108,6 +117,52 @@ CATEGORY_SEO_TITLE = {
     "fashion.html": "Winter Shawls & Stoles for Women",
 }
 HOME_TITLE = "Going Social Deals: Home Decor & Devotional Finds"
+# Category meta descriptions (what the search snippet says), same source as the titles.
+CATEGORY_SEO_DESC = {
+    "devotional.html": "Lord Shiva paintings, car dashboard idols, Mahadev keychains and pooja items from Amazon India, with tips on size, placement and care.",
+    "home-decor.html": "Home decor items for the living room: wall clocks, moon lamps, fairy lights, Buddha statues, vases and photo frames, with size and placement tips.",
+    "home-kitchen.html": "Mixer grinders, electric kettles, storage containers, tiffins and LED bulbs for Indian kitchens, with plain buying tips before you order.",
+    "electronics.html": "Budget smartwatches with calling, 10000mAh power banks, fast-charging cables and keyboard-mouse combos, with what to check before buying.",
+    "grooming.html": "Hair dryers, beard trimmers and makeup kits from Havells, Philips, Nova and more, with tips on wattage, settings and safe use.",
+    "car.html": "Car dashboard idols of Ganesh, Hanuman and Shiva: pick the size and material, and fix one safely away from the airbag. From Amazon India.",
+    "fashion.html": "Warm woollen shawls and pashmina-style stoles for women for winter, from Amazon India. Check size, fabric and care on the store page.",
+}
+# Hindi landing pages for our strongest categories (commercial Hindi searches: "ghar sajane ka saman",
+# "shiv ji ki murti", "car me hanuman ji ki murti" ... from data/seo/keyword-map.json). Same products as the English
+# category, Hindi intro + FAQ. FAQ answers: general advice; customs are described as traditions.
+HINDI_CATEGORY_PAGES = [
+    {"file": "shiv-ji-ki-painting-aur-murti.html", "en": "devotional.html",
+     "cats": ["Shiva Paintings", "Deity Paintings", "Devotional", "Keychains"],
+     "title": "शिव जी की पेंटिंग, मूर्ति और पूजा सामान", "crumb": "शिव जी की पेंटिंग और पूजा सामान",
+     "h1": "शिव जी की पेंटिंग, मूर्ति और पूजा का सामान",
+     "desc": "घर के लिए शिव जी की पेंटिंग, महादेव की मूर्ति, रुद्राक्ष माला, अगरबत्ती और महादेव कीचेन। साइज़, दिशा और देखभाल की आसान जानकारी के साथ।",
+     "lede": "महादेव की पेंटिंग, पूजा का सामान और भक्ति से जुड़े छोटे गिफ्ट, एक जगह। हर उत्पाद हमने store पर देखकर सूची में रखा है; आज की कीमत store पेज पर दिखती है।",
+     "faq": [("घर में शिव जी की पेंटिंग किस दिशा में लगानी चाहिए?", "वास्तु की ज़्यादातर किताबें उत्तर या उत्तर-पूर्व की दीवार बताती हैं। यह परंपरा है, नियम नहीं; अपने परिवार की मान्यता के अनुसार लगाएं।"),
+             ("पेंटिंग का साइज़ कैसे चुनें?", "सोफे या बेड के ऊपर पेंटिंग उसकी चौड़ाई की लगभग दो-तिहाई हो तो अच्छी लगती है। खरीदने से पहले दीवार नाप लें और store पेज पर साइज़ देखें।"),
+             ("फ्रेम वाली पेंटिंग लें या बिना फ्रेम की?", "फ्रेम वाली पेंटिंग सीधे टांग सकते हैं। बिना फ्रेम का कैनवास हल्का होता है, पर उसे टांगने के लिए फ्रेम या हुक अलग से चाहिए।"),
+             ("कैनवास पेंटिंग की सफाई कैसे करें?", "सूखे, मुलायम कपड़े से हल्के हाथ से धूल हटाएं। पानी या केमिकल न लगाएं और सीधी धूप से बचाएं।")]},
+    {"file": "car-dashboard-murti.html", "en": "car.html",
+     "cats": ["Car Dashboard Idols", "Car Accessories"],
+     "title": "कार डैशबोर्ड मूर्ति: गणेश, हनुमान, शिव", "crumb": "कार डैशबोर्ड मूर्ति",
+     "h1": "कार डैशबोर्ड के लिए भगवान की मूर्ति",
+     "desc": "कार डैशबोर्ड के लिए गणेश जी, हनुमान जी और महादेव की मूर्तियाँ। सही साइज़, मटेरियल और एयरबैग से दूर सुरक्षित तरीके से लगाने की जानकारी।",
+     "lede": "नई गाड़ी में सबसे पहले भगवान की छोटी मूर्ति लगाई जाती है। यहाँ गणेश जी, हनुमान जी और शिव जी की डैशबोर्ड मूर्तियाँ हैं; साइज़ और मटेरियल store पेज पर देखें।",
+     "faq": [("कार में भगवान की मूर्ति कहाँ रखें?", "डैशबोर्ड के बीच में या बगल वाली सीट की तरफ़, नीचे की ओर, जहाँ से सड़क का नज़ारा न रुके। एयरबैग के ढक्कन (SRS या AIRBAG लिखा) पर कभी न लगाएं।"),
+             ("मूर्ति को डैशबोर्ड पर कैसे चिपकाएं?", "जगह को सूखे कपड़े से साफ करें, टेप लगाकर लगभग 30 सेकंड दबाएं और गाड़ी चलाने से पहले कुछ घंटे जमने दें।"),
+             ("कार में कौन से भगवान की मूर्ति रखें?", "ज़्यादातर लोग गणेश जी या हनुमान जी रखते हैं, शिव भक्त महादेव। जिस रूप की आपका परिवार पूजा करता है, वही चुनें।"),
+             ("एक्रेलिक या धातु की मूर्ति, कौन सी बेहतर?", "एक्रेलिक हल्की होती है और टेप पर कम ज़ोर पड़ता है। धातु या सोने-चाँदी की परत वाली मूर्ति भारी होती है, उसे मज़बूत टेप चाहिए।")]},
+    {"file": "ghar-sajane-ka-saman.html", "en": "home-decor.html",
+     "cats": ["Home Decor", "Gifts & Decor"],
+     "title": "घर सजाने का सामान: लिविंग रूम डेकोर", "crumb": "घर सजाने का सामान",
+     "h1": "घर सजाने का सामान: दीवार घड़ी, लाइट, मूर्ति और गिफ्ट",
+     "desc": "घर सजाने का सामान: दीवार घड़ी, मून लैंप, फेयरी लाइट, बुद्ध की मूर्ति, फूलदान, फोटो फ्रेम और गिफ्ट। साइज़ और जगह चुनने की आसान जानकारी।",
+     "lede": "लिविंग रूम, बेडरूम और बालकनी को सुंदर बनाने वाले उत्पाद: दीवार घड़ी, लाइट, बुद्ध की मूर्ति, फूलदान, फोटो फ्रेम और गिफ्ट। आज की कीमत store पेज पर देखें।",
+     "faq": [("लिविंग रूम के लिए कितनी बड़ी दीवार घड़ी लें?", "आम दीवार के लिए 40-60 सेमी व्यास की घड़ी अच्छी लगती है। बड़ी खाली दीवार हो तो इससे बड़ी, छोटी दीवार हो तो 25-35 सेमी।"),
+             ("बुद्ध की मूर्ति घर में कहाँ रखें?", "लिविंग रूम, प्रवेश या ध्यान के कोने में, साफ़ और ऊँची जगह पर। वास्तु की किताबें पूर्व या उत्तर-पूर्व बताती हैं; यह परंपरा है, नियम नहीं।"),
+             ("फेयरी लाइट रात भर जला सकते हैं?", "LED लाइट कम गरम होती हैं, फिर भी सोते या बाहर जाते समय बंद करना अच्छा है। कटी हुई तार वाली लाइट इस्तेमाल न करें।"),
+             ("गृह प्रवेश पर कौन सा सजावटी गिफ्ट दें?", "मोमबत्ती, दीया या टी-लाइट होल्डर, फूलदान या फोटो फ्रेम जैसे सामान जो हर घर में काम आते हैं। बड़ी मूर्ति तभी दें जब घर में जगह का पता हो।")]},
+]
+
 # Questions shoppers ask before buying in each category. General, verifiable buying guidance only: no product claims,
 # prices, ratings or medical/legal advice. Rendered visibly on the category page + FAQPage JSON-LD (same text).
 CATEGORY_FAQ = {
@@ -188,11 +243,14 @@ def category_faq(fname):
 def category_extra(fname):
     """Buying guidance + links to our guides for a category page header ("" when there is nothing specific)."""
     tip = CATEGORY_COMPARE.get(fname, "")
+    hi_page = next((h["file"] for h in HINDI_CATEGORY_PAGES if h["en"] == fname), None)
     links = [(h, l) for h, l in CATEGORY_GUIDES.get(fname, []) + ALWAYS_GUIDES if (SITE / h.lstrip("/")).exists()]
     out = f'<p class="gs-pagehead__tip">{e(tip)}</p>' if tip else ""
     if links:
         out += ('<p class="gs-pagehead__guides">Read first: '
                 + " · ".join(f'<a href="{e(h)}">{e(l)}</a>' for h, l in links) + "</p>")
+    if hi_page:
+        out += f'<p class="gs-pagehead__guides"><a href="/{hi_page}" hreflang="hi" lang="hi">यह श्रेणी हिंदी में देखें →</a></p>'
     return out
 
 
@@ -434,14 +492,15 @@ def related_cats(current):
 
 
 def listing_page(items, tag, *, path, title, desc, h1, lede, crumb, nav, active=None, robots=None, kicker="Shop",
-                 placement="listing", related=True, extra="", faq_html="", faq_ld=None, body_attrs=""):
+                 placement="listing", related=True, extra="", faq_html="", faq_ld=None, body_attrs="", lang="en-IN",
+                 home="Home", note=None):
     items = [p for p in items if image_for(p)]
-    crumbs = [("Home", "/"), (crumb, None)]
+    crumbs = [(home, "/"), (crumb, None)]
     body = f"""<div class="gs-container">
   {L.crumbs(crumbs)}
   <div class="gs-pagehead"><p class="gs-kicker">{e(kicker)}</p><h1 class="gs-display">{h1}</h1><p>{e(lede)}</p>{extra}</div>
   {listing(items, tag, placement)}
-  <p class="gs-note">Prices and availability are shown on the store page and change often. Tap “Amazon पर देखें” / “उत्पाद देखें” to see today’s price. We are not the seller.</p>
+  <p class="gs-note">{note or "Prices and availability are shown on the store page and change often. Tap “Amazon पर देखें” / “उत्पाद देखें” to see today’s price. We are not the seller."}</p>
   {faq_html}
 </div>
 {related_cats(path.lstrip('/')) if related else ''}"""
@@ -456,7 +515,7 @@ def listing_page(items, tag, *, path, title, desc, h1, lede, crumb, nav, active=
     if faq_ld:
         lds.append(faq_ld)
     return L.page(title=title, desc=desc, path=path, body=body, nav=nav, active=active or path, robots=robots, lds=lds,
-                  body_attrs=body_attrs)
+                  body_attrs=body_attrs, lang=lang)
 
 
 def render(products, tag, title, desc, h1, lede):
@@ -504,7 +563,7 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
         ("No paid placements", "Brands can’t pay to appear here."),
         ("Prices from the store", "We never invent prices or discounts; the store shows today’s price.")])
     hero_copy = f"""<p class="gs-kicker">Hand-checked picks from Indian stores</p>
-    <h1 class="gs-display">Useful finds, <em>checked</em> before we list them.</h1>
+    <h1 class="gs-display">Home decor &amp; devotional finds, <em>checked</em> before we list them.</h1>
     <p class="gs-hero__lede">{total} well-rated products for your home, kitchen, car and daily life. Search, compare, and see today’s price on the store.</p>
     {L.search_form("hero", "Search products or brands", prefill=False)}
     <div class="gs-quick" aria-label="Popular categories">{quick}<a href="/trending.html">Trending today</a></div>"""
@@ -648,6 +707,19 @@ def detail_page(p, tag, related, nav):
         facts.append(("Listing checked", dt.date.fromisoformat(added[:10]).strftime("%-d %b %Y")))
     price = (f'<p class="pcard__price">₹{vp[0]:,}<small>verified {vp[2]:%-d %b, %H:%M}</small></p>' if vp else "")
     rel = "".join(card(r, tag, "detail-related") for r in related)
+    note = PRODUCT_NOTES.get(p.get("asin")) or {}
+    note_html = check_html = fq_html = ""
+    fq_ld = None
+    if note:
+        note_html = (f'<div class="pd__box"><h2>About this product</h2><p>{e(note["summary"])}</p>'
+                     '<h3 class="pd__sub">Good for</h3><ul class="pd__list">'
+                     + "".join(f"<li>{e(x)}</li>" for x in note["good_for"]) + "</ul></div>")
+        check_html = ('<div class="pd__box"><h2>Check before you buy</h2><ul class="pd__list">'
+                      + "".join(f"<li>{e(x)}</li>" for x in note["check"]) + "</ul></div>")
+        fq_html, fq_ld = faq_block(note["faq"], "Questions buyers ask")
+    guide_links = [(h, l) for h, l in CATEGORY_GUIDES.get(cf, []) if (SITE / h.lstrip("/")).exists()][:4]
+    guides_html = ('<div class="gs-container"><p class="gs-pagehead__guides">Before you buy, read: '
+                   + " · ".join(f'<a href="{e(h)}">{e(l)}</a>' for h, l in guide_links) + "</p></div>") if guide_links else ""
     abs_img = L.SITE_URL + img["image_url"] if img["image_url"].startswith("/") else img["image_url"]
     body = f"""<div class="gs-container">
   {L.crumbs(crumbs)}
@@ -663,13 +735,14 @@ def detail_page(p, tag, related, nav):
         <div class="pd__row"><button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-save="{e(k)}" aria-pressed="false">{L.I['heart']}Save</button>
           <button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-share="{L.SITE_URL}{ppath(k)}" data-title="{e(p['title'])}">{L.I['share']}Share</button></div>
       </div>
-      <div class="pd__box"><h2>Why it’s on our list</h2>{why}</div>
-      {f'<div class="pd__box"><h2>May suit</h2><p>{e(ed["best_for"])}.</p></div>' if ed.get('best_for') else ''}
+      {note_html}<div class="pd__box"><h2>Why it’s on our list</h2>{why}</div>
+      {f'<div class="pd__box"><h2>May suit</h2><p>{e(ed["best_for"])}.</p></div>' if ed.get('best_for') else ''}{check_html}
       <div class="pd__box"><h2>Details</h2><dl class="pd__facts">{''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a, b in facts)}</dl>
         <p class="pd__fine" style="margin-top:12px">Specifications, photos and reviews are on the store page.</p></div>
     </div>
   </div>
 </div>
+{f'<div class="gs-container">{fq_html}</div>' if fq_html else ''}{guides_html}
 {f'''<section class="gs-section gs-section--rule"><div class="gs-container rail-wrap">
   <div class="gs-section__head"><div><h2 class="gs-display">You may also like</h2></div><a class="gs-link-more" href="/{e(cf)}">More in {e(clbl)} {L.I['arrow']}</a></div>
   <div class="rail"><div class="rail__track" tabindex="0" aria-label="Related products">{rel}</div></div></div></section>''' if rel else ''}
@@ -682,8 +755,8 @@ def detail_page(p, tag, related, nav):
     title = f"{PAGE_TITLES.get(k) or short_title(p['title'], 38)} | {L.NAME}"  # <= 60 chars with the brand
     desc = clip(f"{short_title(p['title'], 60)}: {p.get('blurb', '')} Hand-checked on {store_label(p)}; see today’s price on the store.", 160)
     return L.page(title=title, desc=desc, path=ppath(k), body=body, nav=nav, active="/" + cf,
-                  robots=None if INDEX_PRODUCT_PAGES else "noindex, follow", og_image=OG.get(k) or abs_img, og_type="product",
-                  lds=[L.crumbs_ld(crumbs, ppath(k))],
+                  robots=None if product_indexable(p) else "noindex, follow", og_image=OG.get(k) or abs_img, og_type="product",
+                  lds=[L.crumbs_ld(crumbs, ppath(k))] + ([fq_ld] if fq_ld else []),
                   body_attrs=f' data-product="{e(k)}" data-category="{e(p["category"])}"')
 
 
@@ -738,10 +811,13 @@ def car_guide(products, tag, nav, site=None):
                    f'<td data-label="Why it\'s on the list">{e(w)}</td></tr>' for x, n, b, w in picks)
     cards = "".join(f'<div id="p-{e(pkey(x))}">{card(x, tag, "guide-car-idols")}</div>' for x, *_ in picks)
     fq_html, fq_ld = faq_block(CAR_GUIDE_FAQ, "Frequently asked questions")
+    banner = guide_images.banner_for("car-dashboard-idols", "Car dashboard idols: how to choose and fix one")
+    hero = (f'<img class="gs-guide-hero" src="{banner}" width="1200" height="675" alt="Car dashboard idols: how to choose and fix one" '
+            'decoding="async">' if banner else "")
     body = f"""<div class="gs-container">{L.crumbs(crumbs)}
   <div class="gs-pagehead"><p class="gs-kicker">Guide</p><h1 class="gs-display">Car dashboard idols: how to choose and fix one</h1>
     <p>A small idol on the dashboard is one of the first things many families add to a new car. The right one depends less on the design and more on your dashboard: how much flat space it has, where the airbag is, and how hot the car gets when parked.</p>
-    <p class="gs-pagehead__tip">Contains affiliate links. Prices change daily, so we link to the store for today's price.</p>{guide_pair_link('car-dashboard-idols', site)}</div>
+    <p class="gs-pagehead__tip">Contains affiliate links. Prices change daily, so we link to the store for today's price.</p>{guide_pair_link('car-dashboard-idols', site)}{hero}</div>
   <div class="gs-prose" style="max-width:none">
   <h2 id="quick-answer">Quick answer</h2>
   <div class="gs-table-wrap"><table class="gs-table qa-table"><caption>Our shortlist, from the idols we currently list</caption>
@@ -771,8 +847,11 @@ def car_guide(products, tag, nav, site=None):
                "description": desc, "author": org, "publisher": org, "mainEntityOfPage": L.SITE_URL + path,
                "datePublished": "2026-11-29", "inLanguage": "en-IN",
                "dateModified": content_date(path, [CAR_GUIDE_PICKS, CAR_GUIDE_FAQ, [pkey(x) for x, *_ in picks]])}
+    if banner:
+        article["image"] = [L.SITE_URL + banner]
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(L.page(title=title, desc=desc, path=path, body=body, nav=nav, active="/guides.html", og_type="article",
+                             og_image=(L.SITE_URL + banner) if banner else None,
                              lds=[L.crumbs_ld(crumbs, path), article, fq_ld]))
     return path
 
@@ -781,10 +860,12 @@ GUIDE_TEXT = {
     "en": {"lang": "en-IN", "home": "Home", "guides": "Guides", "kicker": "Guide", "quick": "Quick answer", "choose": "How to choose",
            "best": "Best for", "why": "Why it's on the list", "shortlist": "The products on our shortlist", "faq": "Frequently asked questions",
            "tip": "Contains affiliate links. Prices change daily, so we link to the store for today's price.",
+           "by": "By the Going Social Deals team", "updated": "Updated",
            "note": "Prices and availability change often; check the store page before buying. We are not the seller."},
     "hi": {"lang": "hi-IN", "home": "होम", "guides": "गाइड", "kicker": "गाइड · हिंदी", "quick": "छोटा जवाब", "choose": "कैसे चुनें",
            "best": "किसके लिए सही", "why": "सूची में क्यों", "shortlist": "हमारी सूची के उत्पाद", "faq": "अक्सर पूछे जाने वाले सवाल",
            "tip": "इस पेज पर affiliate links हैं। कीमत रोज़ बदलती है, इसलिए आज की कीमत के लिए हम store का link देते हैं।",
+           "by": "Going Social Deals टीम", "updated": "अपडेट",
            "note": "कीमत और स्टॉक बदलते रहते हैं; खरीदने से पहले store पेज देखें। हम विक्रेता नहीं हैं।"},
 }
 
@@ -820,6 +901,115 @@ def guide_pair_link(slug, site=None):
     return f'<p class="gs-pagehead__guides"><a href="/guides/{other[0]}.html" hreflang="{lang}" lang="{lang}">{label} →</a></p>'
 
 
+def llms_txt(pages, site=None):
+    """/llms.txt for AI search engines: what the site is + every indexable page with its own title/description."""
+    site = site or SITE
+    def meta(p):
+        try:
+            t = (site / (p or "index.html")).read_text(encoding="utf-8")
+        except OSError:
+            return None
+        ti = re.search(r"<title>(.*?)</title>", t, re.S)
+        d = re.search(r'<meta name="description" content="([^"]*)"', t)
+        name = html.unescape(ti.group(1)).replace(f" | {L.NAME}", "").strip() if ti else p
+        return f"- [{name}]({L.SITE_URL}/{p}): {html.unescape(d.group(1)) if d else ''}"
+    groups = {"Key pages": [], "Buying guides (English)": [], "Buying guides (Hindi / हिंदी)": [], "Product pages": [], "Other": []}
+    hindi = {f"guides/{x['slug']}.html" for x in guide_data.GUIDES if x.get("lang") == "hi"} | {"hindi-guides.html"}
+    for p in dict.fromkeys(pages):
+        line = meta(p)
+        if not line:
+            continue
+        if p in hindi:
+            groups["Buying guides (Hindi / हिंदी)"].append(line)
+        elif p.startswith("guides/") or p in ("guides.html", "fake-discount-guide.html", "bank-offer-calculator.html"):
+            groups["Buying guides (English)"].append(line)
+        elif p.startswith("p/"):
+            groups["Product pages"].append(line)
+        elif p in ("about.html", "affiliate-disclosure.html", "terms.html", "privacy.html"):
+            groups["Other"].append(line)
+        else:
+            groups["Key pages"].append(line)
+    head = (f"# {L.NAME}\n\n> Hand-picked Amazon India products for home, devotion, kitchen and car, with plain buying guides in "
+            "English and Hindi. We do not publish prices: prices change daily and are shown live on the store. "
+            "Links are affiliate links (as an Amazon Associate we earn from qualifying purchases).\n\n"
+            "We do not claim to have tested products; product facts come from the brands' listings, and buying advice is general. "
+            "Vastu and religious customs are described as traditions.\n")
+    return head + "".join(f"\n## {k}\n\n" + "\n".join(v) + "\n" for k, v in groups.items() if v)
+
+
+def llms_full_txt(pages, site=None):
+    """/llms-full.txt: the readable text of every guide (main content only), for AI answer engines."""
+    site = site or SITE
+    out = [f"# {L.NAME}: buying guides (full text)\n\nSource: {L.SITE_URL}/ . Product facts are as listed by sellers on "
+           "Amazon India; prices are never stated (they change daily). Links on the site are affiliate links.\n"]
+    for p in dict.fromkeys(pages):
+        if not (p.startswith("guides/") or p in ("fake-discount-guide.html",)):
+            continue
+        try:
+            t = (site / p).read_text(encoding="utf-8")
+        except OSError:
+            continue
+        m = re.search(r"<main\b.*?</main>", t, re.S)
+        body = m.group(0) if m else t
+        body = re.sub(r"<(script|style|nav|svg|button)[^>]*>.*?</\1>", " ", body, flags=re.S)
+        body = re.sub(r"<(h[1-3])[^>]*>", "\n\n## ", body)
+        body = re.sub(r"<li[^>]*>", "\n- ", body)
+        body = re.sub(r"<(p|tr|summary|details)[^>]*>", "\n", body)
+        body = html.unescape(re.sub(r"<[^>]+>", " ", body))
+        body = re.sub(r"[ \t]+", " ", body)
+        body = re.sub(r"\n\s*\n+", "\n\n", body).strip()
+        out.append(f"\n---\n\nURL: {L.SITE_URL}/{p}\n\n{body}\n")
+    return "".join(out)
+
+
+def related_guides(g, site=None, n=4):
+    """'More guides' cards: same category page first, then the same language, then the rest (existing pages only)."""
+    site = site or SITE
+    lang = g.get("lang", "en")
+    others = [x for x in guide_data.GUIDES if x["slug"] != g["slug"] and x["slug"] != g.get("pair")
+              and (site / "guides" / f"{x['slug']}.html").exists()]
+    others.sort(key=lambda x: (not set(x.get("link_from", [])) & set(g.get("link_from", [])), x.get("lang", "en") != lang))
+    pick = others[:n]
+    if not pick:
+        return ""
+    head = "और गाइड पढ़ें" if lang == "hi" else "More buying guides"
+    hi_attr = ' lang="hi"'
+    cards = "".join(f'<a class="coll" href="/guides/{e(x["slug"])}.html"{hi_attr if x.get("lang") == "hi" else ""}>'
+                    f'<small>{"गाइड" if x.get("lang") == "hi" else "Guide"}</small><b>{e(x["h1"])}</b><span>{e(x["desc"])}</span></a>' for x in pick)
+    return f'<section class="gs-related-guides"><h2 class="gs-display">{head}</h2><div class="coll-grid" style="max-width:none">{cards}</div></section>'
+
+
+def hindi_hub(nav, site=None):
+    """/hindi-guides.html: every Hindi guide on one indexable page (lang hi-IN). Returns the path or None."""
+    site = site or SITE
+    items = [x for x in guide_data.GUIDES if x.get("lang") == "hi" and (site / "guides" / f"{x['slug']}.html").exists()]
+    target = site / "hindi-guides.html"
+    if len(items) < 3:
+        if target.exists():
+            target.unlink()
+        return None
+    path = "/hindi-guides.html"
+    crumbs = [("होम", "/"), ("हिंदी गाइड", None)]
+    cards = "".join(f'<a class="coll" href="/guides/{e(x["slug"])}.html"><small>गाइड</small><b>{e(x["h1"])}</b><span>{e(x["desc"])}</span></a>' for x in items)
+    shops = [h for h in HINDI_CATEGORY_PAGES if (site / h["file"]).exists()]
+    shop_html = ('<h2 class="gs-display">हिंदी में खरीदें</h2><div class="coll-grid" style="max-width:none">'
+                 + "".join(f'<a class="coll" href="/{h["file"]}"><small>श्रेणी</small><b>{e(h["h1"])}</b><span>{e(h["desc"])}</span></a>' for h in shops)
+                 + "</div>") if shops else ""
+    body = f"""<div class="gs-container">{L.crumbs(crumbs)}
+  <div class="gs-pagehead"><p class="gs-kicker">हिंदी गाइड</p><h1 class="gs-display">खरीदारी से पहले: हिंदी गाइड</h1>
+    <p>घर, पूजा, रसोई और गाड़ी के सामान के लिए आसान हिंदी में गाइड: क्या देखें, कौन सा साइज़ लें, कहाँ लगाएं, और कौन से सवाल लोग सबसे ज़्यादा पूछते हैं।</p></div>
+  {shop_html}<h2 class="gs-display" style="margin-top:24px">गाइड</h2>
+  <div class="coll-grid" style="max-width:none">{cards}</div>
+  <p class="gs-note">हर गाइड में हमारी सूची के उत्पादों के लिंक हैं (affiliate links)। कीमत और स्टॉक store पेज पर देखें।</p>
+</div>"""
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "हिंदी गाइड", "inLanguage": "hi-IN",
+          "url": L.SITE_URL + path, "hasPart": [{"@type": "Article", "headline": x["h1"], "url": f"{L.SITE_URL}/guides/{x['slug']}.html"} for x in items]}
+    target.write_text(L.page(title=f"हिंदी खरीदारी गाइड: घर, पूजा, रसोई | {L.NAME}", path=path, body=body, nav=nav, lang="hi-IN",
+                             desc="घर, पूजा, रसोई और गाड़ी के सामान के लिए आसान हिंदी खरीदारी गाइड: क्या देखें, साइज़, दिशा और आम सवालों के जवाब।",
+                             active="/guides.html", lds=[L.crumbs_ld(crumbs, path), ld]))
+    return path
+
+
 def catalog_guide(g, products, tag, nav, site=None):
     """Write guides/<slug>.html for one scripts/guide_data.py entry. Returns the page path, or None (too few products)."""
     site = site or SITE
@@ -842,10 +1032,16 @@ def catalog_guide(g, products, tag, nav, site=None):
     if g.get("steps"):
         steps = f'<h2>{e(g["steps_h"])}</h2><ol>' + "".join(f"<li>{e(x)}</li>" for x in g["steps"]) + "</ol>"
     fq_html, fq_ld = faq_block(g["faq"], T["faq"])
+    updated = content_date(path, [g, [pkey(x) for x, *_ in picks]])
+    updated_txt = dt.date.fromisoformat(updated).strftime("%-d %b %Y")
+    banner = guide_images.banner_for(g["slug"], g["h1"], g.get("lang", "en"))
+    hero = (f'<img class="gs-guide-hero" src="{banner}" width="1200" height="675" alt="{e(g["h1"])}" decoding="async">'
+            if banner else "")
     body = f"""<div class="gs-container">{L.crumbs(crumbs)}
   <div class="gs-pagehead"><p class="gs-kicker">{T["kicker"]}</p><h1 class="gs-display">{e(g["h1"])}</h1>
     <p>{e(g["intro"])}</p>
-    <p class="gs-pagehead__tip">{T["tip"]}</p>{guide_pair_link(g["slug"], site)}</div>
+    <p class="gs-guide-byline">{T["by"]} · {T["updated"]} <time datetime="{updated}">{updated_txt}</time></p>
+    <p class="gs-pagehead__tip">{T["tip"]}</p>{guide_pair_link(g["slug"], site)}{hero}</div>
   <div class="gs-prose" style="max-width:none">
   <h2 id="quick-answer">{T["quick"]}</h2>
   <div class="gs-table-wrap"><table class="gs-table qa-table"><caption>{e(g["caption"])}</caption>
@@ -858,17 +1054,21 @@ def catalog_guide(g, products, tag, nav, site=None):
   <h2 class="gs-display" style="margin-top:32px">{T["shortlist"]}</h2>
   <div class="pgrid">{cards}</div>
   {fq_html}
+  {related_guides(g, site)}
   <p class="gs-note">{e(g["note"])} {T["note"]}</p>
 </div>"""
     org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/"}
     article = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["desc"],
                "author": org, "publisher": org, "mainEntityOfPage": L.SITE_URL + path,
                "datePublished": g["published"], "inLanguage": T["lang"],
-               "dateModified": content_date(path, [g, [pkey(x) for x, *_ in picks]])}
+               "dateModified": updated}
+    if banner:
+        article["image"] = [L.SITE_URL + banner]
     item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": g["caption"], "itemListElement": [
         {"@type": "ListItem", "position": i, "name": n, "url": L.SITE_URL + ppath(pkey(x))} for i, (x, n, *_) in enumerate(picks, 1)]}
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(L.page(title=f"{g['title']} | {L.NAME}", desc=g["desc"], path=path, body=body, nav=nav, lang=T["lang"],
+                             og_image=(L.SITE_URL + banner) if banner else None,
                              active="/guides.html", og_type="article", lds=[L.crumbs_ld(crumbs, path), article, item_list, fq_ld]))
     return path
 
@@ -1299,6 +1499,7 @@ def main():
         if len(dyn) > 39 and len(real) > 1:  # keep "<dyn> | Going Social Deals" <= 60 chars
             dyn = f"{lbl}: {real[0]} & more"
         dyn = CATEGORY_SEO_TITLE.get(fname, dyn)  # what people search (data/seo/keyword-map.json), not our internal labels
+        desc = CATEGORY_SEO_DESC.get(fname, desc)
         fq_html, fq_ld = category_faq(fname)
         target.write_text(listing_page(items, tag, path="/" + fname, title=f"{dyn} | {L.NAME}", desc=desc, h1=h1, extra=category_extra(fname),
                                        faq_html=fq_html, faq_ld=fq_ld, body_attrs=f' data-view-category="{e(fname[:-5])}"',
@@ -1306,6 +1507,26 @@ def main():
                                        crumb=lbl, nav=NAV, kicker="Category", placement="category"))
         pages.append(fname)
         print(f"{fname}: {len(items)} products")
+    for hp in HINDI_CATEGORY_PAGES:  # Hindi landing pages (same products as the English category)
+        items = [p for p in products if p["category"] in hp["cats"]]
+        target = SITE / hp["file"]
+        if len(items) < 3:
+            if target.exists():
+                target.unlink()
+            continue
+        fq_html, fq_ld = faq_block(hp["faq"], "अक्सर पूछे जाने वाले सवाल")
+        hi_guides = [x for x in guide_data.GUIDES if x.get("lang") == "hi" and hp["en"] in x.get("link_from", [])
+                     and (SITE / "guides" / f"{x['slug']}.html").exists()]
+        extra = ('<p class="gs-pagehead__guides">पहले पढ़ें: ' + " · ".join(f'<a href="/guides/{e(x["slug"])}.html">{e(x["crumb"])}</a>' for x in hi_guides)
+                 + "</p>" if hi_guides else "") + f'<p class="gs-pagehead__guides"><a href="/{hp["en"]}" hreflang="en" lang="en">View this category in English →</a></p>'
+        target.write_text(listing_page(items, tag, path="/" + hp["file"], title=f'{hp["title"]} | {L.NAME}', desc=hp["desc"], h1=e(hp["h1"]),
+                                       lede=hp["lede"], crumb=hp["crumb"], nav=NAV, kicker="हिंदी", placement="category-hi", extra=extra,
+                                       faq_html=fq_html, faq_ld=fq_ld, lang="hi-IN", home="होम", related=False,
+                                       note="कीमत और स्टॉक store पेज पर दिखते हैं और बदलते रहते हैं। आज की कीमत के लिए “Amazon पर देखें” दबाएं। हम विक्रेता नहीं हैं।",
+                                       body_attrs=f' data-view-category="{e(hp["file"][:-5])}"'))
+        pages.append(hp["file"])
+        print(f"{hp['file']}: {len(items)} products (Hindi)")
+    hindi_hub(NAV)  # after the Hindi category pages, so the hub lists them
 
     for c, items in camp_pages:
         sale, ev = c.get("sale") or {}, c.get("event") or {}
@@ -1387,7 +1608,8 @@ def main():
     for f in pdir.glob("*.html"):
         if f.name not in keep:
             f.unlink()
-    print(f"p/: {len(keep)} product pages ({'indexed' if INDEX_PRODUCT_PAGES else 'noindex,follow'})")
+    indexed_products = [ppath(pkey(p)).lstrip("/") for p in products if product_indexable(p)]
+    print(f"p/: {len(keep)} product pages ({len(indexed_products)} indexable with a product note, the rest noindex,follow)")
 
     # Search results, saved list, hubs and trust pages.
     (SITE / "search.html").write_text(listing_page(
@@ -1406,6 +1628,9 @@ def main():
                                             path="/saved.html", body=saved_body, nav=NAV, active="/saved.html", robots="noindex, follow"))
     gl = guides_list()
     hub = "".join(f'<a class="coll" href="/{e(r)}" data-collection="{e(r)}"><small>Guide</small><b>{e(t)}</b><span>{e(d)}</span></a>' for r, t, d in gl)
+    if (SITE / "hindi-guides.html").exists():
+        hub = ('<a class="coll" href="/hindi-guides.html" lang="hi"><small>हिंदी</small><b>सब हिंदी गाइड</b>'
+               '<span>घर, पूजा, रसोई और गाड़ी के सामान के लिए आसान हिंदी में खरीदारी गाइड।</span></a>') + hub
     hub += ('<a class="coll" href="/bank-offer-calculator.html" data-collection="calculator"><small>Tool</small><b>Bank offer calculator</b><span>Work out your real price after a card discount, with minimum spend and caps.</span></a>'
             '<a class="coll" href="/fake-discount-guide.html" data-collection="fake-discounts"><small>Guide</small><b>How to spot a fake discount</b><span>How inflated MRPs work during sales, and how to check a deal.</span></a>')
     (SITE / "guides.html").write_text(prose_page(
@@ -1447,6 +1672,9 @@ def main():
         if (SITE / extra).exists():
             pages.append(extra)
     pages += sorted(f"guides/{g.name}" for g in (SITE / "guides").glob("*.html"))
+    pages += sorted(indexed_products)  # product pages with a product note
+    if (SITE / "hindi-guides.html").exists():
+        pages.append("hindi-guides.html")
 
     (SITE / "search-index.json").write_text(json.dumps(search_index(products, tag), ensure_ascii=False, separators=(",", ":")) + "\n")
     print(f"search-index.json: {len(products)} products")
@@ -1488,10 +1716,24 @@ def main():
             return ""
         m = re.search(r"<main\b.*?</main>", t, re.S)
         return f"<lastmod>{content_date('sitemap:/' + p, m.group(0) if m else t)}</lastmod>"
-    urls = "".join(f"  <url><loc>{base}{p}</loc>{lastmod(p)}</url>\n" for p in dict.fromkeys(pages))
+    def image_tag(p):  # guide banners -> Google Images (image sitemap extension)
+        try:
+            m = re.search(r'class="gs-guide-hero" src="([^"]+)"', (SITE / (p or "index.html")).read_text(encoding="utf-8"))
+        except OSError:
+            return ""
+        return f"<image:image><image:loc>{L.SITE_URL}{m.group(1)}</image:loc></image:image>" if m else ""
+    urls = "".join(f"  <url><loc>{base}{p}</loc>{lastmod(p)}{image_tag(p)}</url>\n" for p in dict.fromkeys(pages))
     (SITE / "sitemap.xml").write_text(
-        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
-    (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        f'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n{urls}</urlset>\n')
+    (SITE / "llms.txt").write_text(llms_txt(pages), encoding="utf-8")
+    (SITE / "llms-full.txt").write_text(llms_full_txt(pages), encoding="utf-8")
+    # Search + AI-answer crawlers named explicitly (ChatGPT search = OAI-SearchBot/Bing, Perplexity, Claude, Gemini,
+    # Copilot = Bing): everything public is allowed; the private dashboard path is never linked or listed.
+    ai_bots = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot",
+               "Google-Extended", "Bingbot", "Applebot", "Applebot-Extended", "DuckDuckBot"]
+    (SITE / "robots.txt").write_text("User-agent: *\nAllow: /\n\n" + "".join(f"User-agent: {b}\n" for b in ai_bots)
+                                     + f"Allow: /\n\nSitemap: {base}sitemap.xml\n")
     print("sitemap.xml:", len(dict.fromkeys(pages)), "urls")
     print("_redirects:", write_redirects(SITE, extra=COUPON_RULES), "aliases -> .html,", len(COUPON_RULES), "coupon /go/ rules")
     print("web tracking ID on hand-written pages:", web_tag_pages(SITE), "page(s) updated")

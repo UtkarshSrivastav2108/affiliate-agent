@@ -646,3 +646,10 @@ footer.gs-footer .gs-footer__legal p { max-width: 90ch; margin: 0; }
 }
 /* long licence URLs in credits must wrap on phones */
 .pd__credit, .gs-prose li { overflow-wrap: anywhere; }
+
+.pd__sub { font-size: var(--fs-sm); margin: var(--sp-4) 0 var(--sp-2); }
+.pd__list { margin: 0; padding-left: 1.2em; }
+.pd__list li { margin: 4px 0; }
+.gs-guide-hero { display: block; width: 100%; max-width: 760px; height: auto; aspect-ratio: 16/9; border-radius: 16px; margin: var(--sp-4) 0; }
+.gs-related-guides { margin-top: var(--sp-8); }
+.gs-guide-byline { font-size: var(--fs-sm); color: var(--c-subtle, #6b6573); margin: var(--sp-2) 0; }

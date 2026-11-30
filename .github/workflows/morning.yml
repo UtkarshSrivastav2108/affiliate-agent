@@ -32,6 +32,8 @@ jobs:
         # each published only if it passes scripts/guide_writer.py checks
         python3 scripts/keyword_discover.py run --limit 20 || echo "warn: keyword discovery failed"
         if need optional; then timeout 1300 python3 scripts/guide_writer.py run || echo "warn: guide writer failed"; fi
+        # product notes: up to 20 product pages a day get a unique buying note and become indexable (scripts/product_notes.py)
+        if need optional; then timeout 900 python3 scripts/product_notes.py run --max 20 || echo "warn: product notes failed"; fi
         python3 scripts/daily_run.py --only content,revenue_prep,growth_content,images,build,deploy,growth_publish,newsletter_push,community,telegram_growth,seo_report,revenue_report
         python3 scripts/feed_check.py || echo "warn: feed check failed"
         # Hindi-first product-visual video (real product visual + Hindi voice + disclosure; cap data/automation.json video_pipeline.daily_cap = 1/day).

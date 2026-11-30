@@ -162,8 +162,16 @@ class TestBuiltSite(unittest.TestCase):
     def test_detail_pages_noindex_breadcrumbs_and_no_product_schema(self):
         pages = list((self.site / "p").glob("*.html"))
         self.assertEqual(len(pages), len(json.loads(self.read("search-index.json"))["items"]))
-        t = pages[0].read_text(encoding="utf-8")
-        self.assertIn('name="robots" content="noindex, follow"', t)
+        # pages without a product note stay noindex; with a note they are indexable (notes of the copy that was built)
+        nf = self.site.parent / "data" / "seo" / "product-notes.json"
+        noted = {a.lower() for a in (json.loads(nf.read_text()) if nf.exists() else {})}
+        plain = [p for p in pages if p.stem not in noted]
+        for p in pages:
+            if p.stem in noted:
+                self.assertNotIn('content="noindex', p.read_text(encoding="utf-8"))
+        t = (plain or pages)[0].read_text(encoding="utf-8")
+        if plain:
+            self.assertIn('name="robots" content="noindex, follow"', t)
         self.assertIn("Sold and shipped by the merchant", t)
         ld = [json.loads(b) for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)]
         # no Product item: without offers/review/rating it would be an invalid Product for Google
@@ -185,8 +193,11 @@ class TestBuiltSite(unittest.TestCase):
 
     def test_sitemap_excludes_noindex_pages_and_includes_trust_pages(self):
         sm = self.read("sitemap.xml")
-        for bad in ("search.html", "saved.html", "/p/"):
+        for bad in ("search.html", "saved.html"):
             self.assertNotIn(bad, sm)
+        # product pages: only those with a product note (indexable) are listed, never a noindex one
+        for loc in re.findall(r"<loc>[^<]*/p/([^<]+)\.html</loc>", sm):
+            self.assertNotIn('content="noindex', self.read(f"p/{loc}.html"))
         for good in ("about.html", "affiliate-disclosure.html", "terms.html", "privacy.html", "guides.html", "sale-amazon-black-friday.html"):
             self.assertIn(good, sm)
         self.assertIn('href="/sale-amazon-black-friday.html"', self.read("index.html"))  # campaign page not an orphan

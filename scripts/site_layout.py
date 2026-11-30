@@ -203,7 +203,13 @@ def hindi_guides_row():
     if not links:
         return ""
     items = " · ".join(f'<a href="/guides/{e(s)}.html">{e(c)}</a>' for s, c in links)
-    return f'<p class="gs-footer__hi" lang="hi"><strong>हिंदी गाइड:</strong> {items}</p>'
+    hub = ' · <a href="/hindi-guides.html"><strong>सब हिंदी गाइड →</strong></a>' if (SITE / "hindi-guides.html").exists() else ""
+    cats = [("shiv-ji-ki-painting-aur-murti.html", "शिव जी की पेंटिंग और मूर्ति"), ("car-dashboard-murti.html", "कार डैशबोर्ड मूर्ति"),
+            ("ghar-sajane-ka-saman.html", "घर सजाने का सामान")]
+    shop = " · ".join(f'<a href="/{f}">{e(n)}</a>' for f, n in cats if (SITE / f).exists())
+    if shop:
+        hub += f'<br><strong>हिंदी में खरीदें:</strong> {shop}'
+    return f'<p class="gs-footer__hi" lang="hi"><strong>हिंदी गाइड:</strong> {items}{hub}</p>'
 
 
 def footer(nav):
