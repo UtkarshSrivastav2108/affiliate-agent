@@ -764,6 +764,18 @@ def car_guide(products, tag, nav, site=None):
     return path
 
 
+GUIDE_TEXT = {
+    "en": {"lang": "en-IN", "home": "Home", "guides": "Guides", "kicker": "Guide", "quick": "Quick answer", "choose": "How to choose",
+           "best": "Best for", "why": "Why it's on the list", "shortlist": "The products on our shortlist", "faq": "Frequently asked questions",
+           "tip": "Contains affiliate links. Prices change daily, so we link to the store for today's price.",
+           "note": "Prices and availability change often; check the store page before buying. We are not the seller."},
+    "hi": {"lang": "hi-IN", "home": "होम", "guides": "गाइड", "kicker": "गाइड · हिंदी", "quick": "छोटा जवाब", "choose": "कैसे चुनें",
+           "best": "किसके लिए सही", "why": "सूची में क्यों", "shortlist": "हमारी सूची के उत्पाद", "faq": "अक्सर पूछे जाने वाले सवाल",
+           "tip": "इस पेज पर affiliate links हैं। कीमत रोज़ बदलती है, इसलिए आज की कीमत के लिए हम store का link देते हैं।",
+           "note": "कीमत और स्टॉक बदलते रहते हैं; खरीदने से पहले store पेज देखें। हम विक्रेता नहीं हैं।"},
+}
+
+
 def catalog_guide(g, products, tag, nav, site=None):
     """Write guides/<slug>.html for one scripts/guide_data.py entry. Returns the page path, or None (too few products)."""
     site = site or SITE
@@ -775,40 +787,41 @@ def catalog_guide(g, products, tag, nav, site=None):
             target.unlink()
         return None
     path = f"/guides/{g['slug']}.html"
-    crumbs = [("Home", "/"), ("Guides", "/guides.html"), (g["crumb"], None)]
+    T = GUIDE_TEXT[g.get("lang", "en")]
+    crumbs = [(T["home"], "/"), (T["guides"], "/guides.html"), (g["crumb"], None)]
     placement = "guide-" + g["slug"]
-    rows = "".join(f'<tr><th scope="row"><a href="#p-{e(pkey(x))}">{e(n)}</a></th><td data-label="Best for">{e(b)}</td>'
-                   f'<td data-label="Why it\'s on the list">{e(w)}</td></tr>' for x, n, b, w in picks)
+    rows = "".join(f'<tr><th scope="row"><a href="#p-{e(pkey(x))}">{e(n)}</a></th><td data-label="{e(T["best"])}">{e(b)}</td>'
+                   f'<td data-label="{e(T["why"])}">{e(w)}</td></tr>' for x, n, b, w in picks)
     cards = "".join(f'<div id="p-{e(pkey(x))}">{card(x, tag, placement)}</div>' for x, *_ in picks)
     choose = "".join(f"<li><strong>{e(lead)}</strong> {e(text)}</li>" for lead, text in g["choose"])
     steps = ""
     if g.get("steps"):
         steps = f'<h2>{e(g["steps_h"])}</h2><ol>' + "".join(f"<li>{e(x)}</li>" for x in g["steps"]) + "</ol>"
-    fq_html, fq_ld = faq_block(g["faq"], "Frequently asked questions")
+    fq_html, fq_ld = faq_block(g["faq"], T["faq"])
     body = f"""<div class="gs-container">{L.crumbs(crumbs)}
-  <div class="gs-pagehead"><p class="gs-kicker">Guide</p><h1 class="gs-display">{e(g["h1"])}</h1>
+  <div class="gs-pagehead"><p class="gs-kicker">{T["kicker"]}</p><h1 class="gs-display">{e(g["h1"])}</h1>
     <p>{e(g["intro"])}</p>
-    <p class="gs-pagehead__tip">Contains affiliate links. Prices change daily, so we link to the store for today's price.</p></div>
+    <p class="gs-pagehead__tip">{T["tip"]}</p></div>
   <div class="gs-prose" style="max-width:none">
-  <h2 id="quick-answer">Quick answer</h2>
+  <h2 id="quick-answer">{T["quick"]}</h2>
   <div class="gs-table-wrap"><table class="gs-table qa-table"><caption>{e(g["caption"])}</caption>
-    <thead><tr><th scope="col">{e(g["col"])}</th><th scope="col">Best for</th><th scope="col">Why it's on the list</th></tr></thead>
+    <thead><tr><th scope="col">{e(g["col"])}</th><th scope="col">{T["best"]}</th><th scope="col">{T["why"]}</th></tr></thead>
     <tbody>{rows}</tbody></table></div>
-  <h2>How to choose</h2>
+  <h2>{T["choose"]}</h2>
   <ul>{choose}</ul>
   {steps}
   </div>
-  <h2 class="gs-display" style="margin-top:32px">The products on our shortlist</h2>
+  <h2 class="gs-display" style="margin-top:32px">{T["shortlist"]}</h2>
   <div class="pgrid">{cards}</div>
   {fq_html}
-  <p class="gs-note">{e(g["note"])} Prices and availability change often; check the store page before buying. We are not the seller.</p>
+  <p class="gs-note">{e(g["note"])} {T["note"]}</p>
 </div>"""
     org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/"}
     article = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["desc"],
                "author": org, "publisher": org, "mainEntityOfPage": L.SITE_URL + path,
-               "datePublished": g["published"], "dateModified": dt.date.today().isoformat(), "inLanguage": "en-IN"}
+               "datePublished": g["published"], "dateModified": dt.date.today().isoformat(), "inLanguage": T["lang"]}
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(L.page(title=f"{g['title']} | {L.NAME}", desc=g["desc"], path=path, body=body, nav=nav,
+    target.write_text(L.page(title=f"{g['title']} | {L.NAME}", desc=g["desc"], path=path, body=body, nav=nav, lang=T["lang"],
                              active="/guides.html", og_type="article", lds=[L.crumbs_ld(crumbs, path), article, fq_ld]))
     return path
 

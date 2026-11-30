@@ -65,5 +65,17 @@ class CatalogGuides(unittest.TestCase):
             self.assertFalse((site / "guides" / f"{g['slug']}.html").exists())
 
 
+    def test_hindi_guide_marks_page_language(self):
+        g = next(x for x in guide_data.GUIDES if x.get("lang") == "hi")
+        want = [a for a, *_ in g["picks"]]
+        prods = [p for p in PRODUCTS if build_site.pkey(p) in want]
+        with tempfile.TemporaryDirectory() as d:
+            build_site.catalog_guide(g, prods, "tag-21", build_site.build_nav(prods), site=Path(d))
+            page = (Path(d) / "guides" / f"{g['slug']}.html").read_text()
+            self.assertIn('<html lang="hi-IN">', page)
+            self.assertIn('"inLanguage": "hi-IN"', page.replace('"inLanguage":"hi-IN"', '"inLanguage": "hi-IN"'))
+            self.assertIn("अक्सर पूछे जाने वाले सवाल", page)
+
+
 if __name__ == "__main__":
     unittest.main()

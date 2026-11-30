@@ -238,7 +238,7 @@ def ld(obj):
 
 
 def page(*, title, desc, path, body, nav, active="", robots=None, og_image=None, og_type="website",
-         lds=(), body_attrs="", head_more="", site=SITE):
+         lds=(), body_attrs="", head_more="", site=SITE, lang="en-IN"):
     canonical = SITE_URL + path
     img = og_image if og_image and not og_image.endswith(".svg") else DEFAULT_OG  # crawlers can't use SVG previews
     if not robots:
@@ -247,7 +247,7 @@ def page(*, title, desc, path, body, nav, active="", robots=None, og_image=None,
         robots = f"{robots}, {DISCOVER_ROBOTS}"
     rob = f'\n<meta name="robots" content="{robots}">'
     return f"""<!doctype html>
-<html lang="en-IN">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
