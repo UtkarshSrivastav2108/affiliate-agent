@@ -45,7 +45,7 @@ class Photos(unittest.TestCase):
     def test_topic_from_slug_override_and_category(self):
         self.assertEqual(gp.topic_for({"slug": "wall-clock-for-living-room"})[2], "a wall clock")
         self.assertIn("Shiva", gp.topic_for({"slug": "shiv-ji-ki-painting-ghar-mein-kahan-lagaye"})[2])
-        self.assertEqual(gp.topic_for({"slug": "xyz", "link_from": "home-kitchen.html"})[2], "a kitchen")
+        self.assertEqual(gp.topic_for({"slug": "xyz", "link_from": "home-kitchen.html"})[2], "a kitchen or kitchen utensils")
         self.assertEqual(gp.topic_for({"slug": "xyz"}, {"query": {"xyz": "brass diya"}})[0], ["brass diya"])
         self.assertEqual(gp.topic_for({"slug": "xyz"})[0], [])
 
@@ -99,6 +99,13 @@ class Photos(unittest.TestCase):
         gp.run(limit=5, guides=guides, search_fn=lambda q: calls.append(q) or [], sleep=lambda s: None)
         self.assertEqual(calls, [])  # not searched again within RETRY_DAYS
 
+    def test_storing_a_guide_photo_keeps_its_variant_photos(self):
+        a = gp.store(jpeg_bytes(), "wall-clock--v3", "aaaaaaaa-1")
+        b = gp.store(jpeg_bytes(), "wall-clock", "bbbbbbbb-2")
+        self.assertTrue(a.exists() and b.exists())
+        c = gp.store(jpeg_bytes(), "wall-clock", "cccccccc-3")   # a new photo for the same key replaces only its own
+        self.assertTrue(a.exists() and c.exists() and not b.exists())
+
     def test_credit_line(self):
         self.assertEqual(gp.credit({"title": "Clock", "creator": "Ann", "license": "by", "license_version": "2.0"}),
                          'Photo: "Clock" by Ann, CC BY 2.0')
@@ -148,6 +155,46 @@ class FeedGuides(unittest.TestCase):
             items, n_photo = bf.guide_items()
         self.assertEqual(items, [])
         self.assertFalse(old.exists())
+
+
+class PinPlan(unittest.TestCase):
+    def test_guide_gets_three_pins_days_apart_and_categories_one_per_day(self):
+        import pin_plan
+        g = {"slug": "wall-clock-for-living-room", "h1": "Wall clock guide", "desc": "d", "published": "2026-12-02",
+             "faq": [("Which size?", "Measure the wall."), ("Which wall?", "North or east."), ("Third?", "x")]}
+        ts = pin_plan.guide_targets([g])
+        self.assertEqual([t["key"] for t in ts], ["wall-clock-for-living-room", "wall-clock-for-living-room--v2",
+                                                  "wall-clock-for-living-room--v3"])
+        self.assertEqual([str(t["release"]) for t in ts], ["2026-12-02", "2026-12-05", "2026-12-08"])
+        self.assertEqual(ts[1]["image_title"], "Which size?")
+        self.assertTrue(all(t["path"] == "/guides/wall-clock-for-living-room.html" for t in ts))
+        cats = pin_plan.category_targets()
+        self.assertTrue(cats and cats[0]["key"] == "cat-shiv-ji-ki-painting-aur-murti" and cats[0]["lang"] == "hi")
+        self.assertEqual(len({t["release"] for t in cats}), len(cats))   # one category pin per day
+
+    def test_feed_holds_back_pins_until_their_day(self):
+        import build_feed as bf
+        import guide_images
+        tmp = Path(tempfile.mkdtemp())
+        (tmp / "guides").mkdir()
+        (tmp / "pins" / "g").mkdir(parents=True)
+        (tmp / "guides" / "a.html").write_text("<html></html>")
+
+        def draw(k, *a, **kw):   # stands in for guide_images.pin_for: draws the pin file on demand
+            f = tmp / "pins" / "g" / f"{k}-0123abcd.jpg"
+            f.write_bytes(jpeg_bytes(100, 150))
+            return f"/pins/g/{f.name}"
+        guide = {"slug": "a", "h1": "A", "desc": "d", "published": "2026-12-01", "faq": [("Q1?", "A1")]}
+        photo = {"id": "x", "title": "T", "creator": "", "license": "cc0", "checked": "YES"}
+        with mock.patch.object(bf, "SITE", tmp), mock.patch("guide_data.GUIDES", [guide]), \
+                mock.patch.object(guide_images, "pin_for", side_effect=draw), \
+                mock.patch.object(gp, "photo", return_value=photo):
+            early, _ = bf.guide_items(today=dt.date(2026, 12, 2))
+            later, _ = bf.guide_items(today=dt.date(2026, 12, 4))
+        self.assertEqual(len(early), 1)
+        self.assertEqual(len(later), 2)
+        self.assertIn("gs-pin-a--v2", later[0])
+        self.assertIn("<title>Q1?</title>", later[0])
 
 
 class NoTextOnlyVideos(unittest.TestCase):

@@ -22,5 +22,8 @@ jobs:
       run: |
         need optional || exit 0
         RUN=1; [ "$(date +%H)" -ge 12 ] && RUN=2
+        # learning loop first: read yesterday's YouTube / Telegram / GA4 / Pinterest / Search Console signals and steer
+        # guide topics, Pinterest category pins and Short ranking toward what worked (scripts/performance_learner.py)
+        python3 scripts/performance_learner.py run || echo "warn: learning loop failed"
         python3 scripts/seo_agent.py --run $RUN
     secrets: inherit

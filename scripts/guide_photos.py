@@ -40,20 +40,20 @@ BAD_HOSTS = ("amazon.", "media-amazon", "ssl-images-amazon", "flipkart", "meesho
 
 # per topic: (Openverse queries, words one of which the photo title must contain, what the photo must clearly show)
 TOPICS = {
-    "buddha": (["buddha statue", "buddha idol"], ["buddha"], "a Buddha statue or idol"),
-    "mixer-grinder": (["mixer grinder", "kitchen blender"], ["mixer", "grinder", "blender"], "an electric mixer grinder or blender"),
-    "kettle": (["electric kettle", "kettle"], ["kettle"], "an electric kettle"),
-    "hair-dryer": (["hair dryer", "hairdryer"], ["dryer", "hairdryer", "blow"], "a hair dryer"),
+    "buddha": (["buddha statue", "buddha idol", "buddha sculpture", "meditating buddha"], ["buddha"], "a Buddha statue or idol"),
+    "mixer-grinder": (["mixer grinder", "kitchen blender", "mixie", "food processor", "blender"], ["mixer", "grinder", "blender", "mixie", "processor"], "an electric mixer grinder or blender"),
+    "kettle": (["electric kettle", "kettle", "tea kettle", "kettle boiling water"], ["kettle"], "an electric kettle"),
+    "hair-dryer": (["hair dryer", "hairdryer", "blow dryer"], ["dryer", "hairdryer", "blow"], "a hair dryer"),
     "wall-clock": (["wall clock", "clock on wall"], ["clock"], "a wall clock"),
     "deewar-ghadi": (["wall clock", "clock on wall"], ["clock"], "a wall clock"),
     "housewarming": (["gift box", "wrapped gift"], ["gift", "present"], "a wrapped gift or gift box"),
-    "moon-lamp": (["moon lamp", "lunar lamp"], ["moon", "lunar"], "a moon-shaped lamp"),
-    "fairy-lights": (["fairy lights", "string lights", "led string lights"], ["lights", "fairy"], "decorative string or fairy lights"),
+    "moon-lamp": (["moon lamp", "lunar lamp", "moon light lamp", "night lamp"], ["moon", "lunar", "lamp"], "a moon-shaped lamp"),
+    "fairy-lights": (["fairy lights", "string lights", "led string lights", "christmas lights window", "diwali lights"], ["lights", "fairy"], "decorative string or fairy lights"),
     "keychains": (["keychain", "key chain", "keyring"], ["keychain", "key chain", "keyring", "key ring", "keys"], "a keychain or keyring"),
     "keychain": (["keychain", "key chain", "keyring"], ["keychain", "key chain", "keyring", "key ring", "keys"], "a keychain or keyring"),
-    "shiv": (["shiva statue", "shiva painting", "lord shiva"], ["shiva", "shiv", "mahadev"], "Lord Shiva (a statue, idol, painting or picture)"),
-    "shiva": (["shiva statue", "shiva painting", "lord shiva"], ["shiva", "shiv", "mahadev"], "Lord Shiva (a statue, idol, painting or picture)"),
-    "mahadev": (["shiva statue", "shiva painting", "lord shiva"], ["shiva", "shiv", "mahadev"], "Lord Shiva (a statue, idol, painting or picture)"),
+    "shiv": (["shiva statue", "shiva painting", "lord shiva", "shiva idol", "nataraja", "mahadev", "shiva temple sculpture"], ["shiva", "shiv", "mahadev", "nataraja", "nataraj"], "Lord Shiva (a statue, idol, painting or picture)"),
+    "shiva": (["shiva statue", "shiva painting", "lord shiva", "shiva idol", "nataraja", "mahadev", "shiva temple sculpture"], ["shiva", "shiv", "mahadev", "nataraja", "nataraj"], "Lord Shiva (a statue, idol, painting or picture)"),
+    "mahadev": (["shiva statue", "shiva painting", "lord shiva", "shiva idol", "nataraja", "mahadev", "shiva temple sculpture"], ["shiva", "shiv", "mahadev", "nataraja", "nataraj"], "Lord Shiva (a statue, idol, painting or picture)"),
     "car-dashboard": (["ganesha idol", "ganesha statue"], ["ganesha", "ganesh", "ganpati"], "a small Ganesha idol"),
     "christmas": (["christmas decorations", "christmas ornaments", "christmas tree"], ["christmas", "xmas"], "Christmas decorations"),
     "new-year": (["new year celebration", "fireworks"], ["new year", "fireworks"], "a New Year celebration or fireworks"),
@@ -71,13 +71,14 @@ TOPICS = {
 CATEGORY_TOPIC = {   # fallback by the guide's main category page
     "devotional.html": (["hindu idol", "ganesha idol"], ["idol", "murti", "statue", "ganesha", "shiva"], "a Hindu deity idol or statue"),
     "home-decor.html": (["living room decor", "home interior"], ["living room", "decor", "interior"], "a decorated living room"),
+    "ghar-sajane-ka-saman.html": (["living room decor", "home decor"], ["living room", "decor", "interior"], "a decorated living room"),
     "car.html": (["car dashboard", "car interior"], ["dashboard", "car"], "a car dashboard or interior"),
-    "home-kitchen.html": (["indian kitchen", "kitchen"], ["kitchen"], "a kitchen"),
+    "home-kitchen.html": (["indian kitchen", "kitchen", "kitchen utensils", "spice rack"], ["kitchen", "utensil", "spice"], "a kitchen or kitchen utensils"),
     "electronics.html": (["gadgets", "electronics"], ["gadget", "electronics", "phone", "earbuds"], "consumer gadgets"),
     "grooming.html": (["grooming kit", "trimmer"], ["grooming", "trimmer", "razor"], "grooming tools"),
     "fashion.html": (["handbag", "fashion accessories"], ["handbag", "bag", "fashion"], "a handbag or fashion accessory"),
 }
-MAX_VISION = 5   # photo checks per guide per run
+MAX_VISION = 6   # photo checks per pin per run
 VISION_PROMPT = ("Use the Read tool to look at photo.jpg in the current folder. Question: does the photo clearly show {subject} "
                  "as its main subject, in a way that is a fair and honest illustration for a shopping guide about it (not a "
                  "different object, not a landscape where it is tiny, not an old advertisement or text-heavy scan, no brand name, "
@@ -168,8 +169,9 @@ def store(raw, slug, rid):
         raise ValueError("image smaller than expected")
     im.thumbnail((MAX_SIDE, MAX_SIDE))
     DIR.mkdir(parents=True, exist_ok=True)
-    for old in DIR.glob(f"{slug}-*.jpg"):
-        old.unlink()
+    for old in DIR.glob(f"{slug}-*.jpg"):   # only this key's own file ("<key>-<8 hex>.jpg"), never "<key>--v2-…"
+        if re.fullmatch(rf"{re.escape(slug)}-[0-9A-Za-z_-]{{8}}\.jpg", old.name):
+            old.unlink()
     path = DIR / f"{slug}-{rid[:8]}.jpg"
     im.save(path, "JPEG", quality=88, optimize=True)  # re-encoded: no EXIF/GPS kept
     return path
@@ -209,12 +211,14 @@ def vision_check(path, subject, timeout=240):
 
 
 def find(g, d, search_fn=search, fetch=download, check=vision_check):
+    """g: a pin target from pin_plan (key, slug, topic) or a plain guide dict (slug)."""
+    key = g.get("key", g["slug"])
     if g["slug"] in d.get("text_only", []):
-        return None, "text-only pin (set in guide-photos.json)"
-    queries, must, subject = topic_for(g, d)
+        return None, "no photo wanted for this guide (text_only in guide-photos.json)"
+    queries, must, subject = topic_for(g.get("topic", g), d)
     if not queries:
         return None, "no topic words for this guide"
-    used = {p["id"] for s, p in d["photos"].items() if s != g["slug"]}
+    used = {p["id"] for s, p in d["photos"].items() if s != key}
     why, checks = [], 0
     for query in queries:
         try:
@@ -230,7 +234,7 @@ def find(g, d, search_fn=search, fetch=download, check=vision_check):
             if checks >= MAX_VISION:
                 return None, f"{MAX_VISION} photos checked, none clearly showed {subject}"
             try:
-                path = store(fetch(r["url"]), g["slug"], r["id"])
+                path = store(fetch(r["url"]), key, r["id"])
             except Exception as e:  # noqa: BLE001
                 why.append(f"download: {str(e)[:60]}")
                 continue
@@ -242,7 +246,7 @@ def find(g, d, search_fn=search, fetch=download, check=vision_check):
             if not seen:
                 path.unlink(missing_ok=True)
                 d["reject"].append(r["id"])
-                d.setdefault("reject_why", {})[r["id"]] = f"{g['slug']}: {note}"
+                d.setdefault("reject_why", {})[r["id"]] = f"{key}: {note}"
                 why.append("photo check said no")
                 continue
             return {"id": r["id"], "title": (r.get("title") or "untitled")[:120], "creator": r.get("creator") or "",
@@ -262,29 +266,37 @@ def photo(slug, d=None):
     return None
 
 
-def run(limit=8, guides=None, search_fn=search, fetch=download, sleep=time.sleep, check=vision_check):
-    import guide_data
+def run(limit=8, guides=None, search_fn=search, fetch=download, sleep=time.sleep, check=vision_check, today_=None):
+    """Find photos for pin targets (pin_plan) released within the next 7 days, earliest first."""
+    import pin_plan
     d = load()
-    guides = guides if guides is not None else guide_data.GUIDES
+    day = today_ or today()
+    if guides is not None and guides and "key" not in guides[0]:
+        targets = [dict(g, key=g["slug"], release=day) for g in guides]
+    else:
+        targets = guides if guides is not None else pin_plan.targets(save=True)
+    targets = sorted((t for t in targets if t["release"] <= day + dt.timedelta(days=7)), key=lambda t: t["release"])
     done, misses = 0, 0
-    for g in guides:
+    for t in targets:
         if done + misses >= limit:
             break
-        if photo(g["slug"], d):
+        key = t["key"]
+        if photo(key, d):
             continue
-        miss = d["misses"].get(g["slug"])
-        if miss and (today() - dt.date.fromisoformat(miss)).days < RETRY_DAYS:
+        miss = d["misses"].get(key)
+        if miss and (day - dt.date.fromisoformat(miss)).days < RETRY_DAYS:
             continue
-        entry, why = find(g, d, search_fn, fetch, check)
+        entry, why = find(t, d, search_fn, fetch, check)
         if entry:
-            d["photos"][g["slug"]] = entry
-            d["misses"].pop(g["slug"], None)
+            d["photos"][key] = entry
+            d["misses"].pop(key, None)
             done += 1
-            print(f"[guide-photos] {g['slug']}: {entry['title'][:50]} ({entry['license']})")
+            print(f"[guide-photos] {key}: {entry['title'][:50]} ({entry['license']})")
         else:
-            d["misses"][g["slug"]] = str(today())
+            d["misses"][key] = str(day)
             misses += 1
-            print(f"[guide-photos] {g['slug']}: {why}")
+            print(f"[guide-photos] {key}: {why}")
+        save(d)                      # keep progress if the job is stopped
         sleep(PAUSE_S)
     save(d)
     print(f"[guide-photos] found {done}, missed {misses}, with photo {sum(1 for s in d['photos'] if photo(s, d))}")

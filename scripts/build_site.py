@@ -686,7 +686,12 @@ def image_credits_page(products, nav):
     try:  # topic photos behind the buying guides' Pinterest pins (scripts/guide_photos.py)
         import guide_photos
         gp = guide_photos.load()
-        pins = [f'<li><a href="/guides/{e(s)}.html">{e(s.replace("-", " "))}</a>: {e(guide_photos.credit(p))} '
+        def pin_page(key):   # "<guide>--v2" -> the guide page, "cat-<page>" -> the category page
+            if key.startswith("cat-"):
+                return f"/{key[4:]}.html"
+            return f"/guides/{key.split('--v', 1)[0]}.html"
+        pins = [f'<li><a href="{e(pin_page(s))}">{e(s.split("--v", 1)[0].removeprefix("cat-").replace("-", " "))}</a>: '
+                f'{e(guide_photos.credit(p))} '
                 f'(<a href="{e(p["license_url"] or p["landing"])}" rel="nofollow">licence</a>, '
                 f'<a href="{e(p["landing"])}" rel="nofollow">source</a>), cropped, text added</li>'
                 for s, p in sorted(gp["photos"].items()) if guide_photos.photo(s, gp)]
@@ -1202,7 +1207,7 @@ def about_html():
 <h2>How products are ordered</h2>
 <p>Category and search pages are ordered by trend signals (what is seasonal or trending today) and how well buyers rate a product on the store. The daily “Trending” list and the homepage spotlight also give more space to categories that support this site through affiliate links; many electronics do not, so they appear less often there. Brands cannot pay for a place, and every store link is marked as an affiliate link.</p>
 <h2>About our images</h2>
-<p>Until the store’s official product data is available to us, product images on this site are illustrations of the product type, labelled as such. Real photos, specifications and reviews are on the store page.</p>
+<p>Until the store’s official product data is available to us, most product cards show no photo; a few show an openly licensed photo of a similar item, always labelled “Similar item”. Guide images and Pinterest pins use openly licensed photos of the guide’s topic, not of a specific product. Real product photos, specifications and reviews are on the store page.</p>
 <h2 id="contact">Contact</h2>
 <p>The quickest way to reach us is our Telegram channel, <a href="{L.TELEGRAM}" target="_blank" rel="noopener">@goingsocial</a>. You can also send a short note below.</p>
 <form class="gs-form" name="contact" method="POST" action="/about.html?sent=1#contact" data-netlify="true" netlify-honeypot="bot-field">

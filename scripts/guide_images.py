@@ -220,12 +220,12 @@ def draw_pin(title, kicker, sub, cta, path):
     return True
 
 
-def pin_for(slug, title, lang="en", sub="", photo=None):
-    """Site path of the guide's Pinterest pin ("/pins/g/<slug>-<hash>.jpg"), drawing it if needed; None if no image.
-    photo: a guide_photos entry ({"id", "file"}) -> photo pin; otherwise the text-only design."""
+def pin_for(slug, title, lang="en", sub="", photo=None, kicker=None, cta=None):
+    """Site path of a Pinterest pin ("/pins/g/<slug>-<hash>.jpg"), drawing it if needed; None if no image.
+    slug is the pin key (guide slug, "<slug>--v2", "cat-<page>"); photo: a guide_photos entry -> photo pin."""
     hi = lang == "hi"
-    kicker = "हिंदी गाइड" if hi else "Buying guide"
-    cta = "पूरी गाइड पढ़ें" if hi else "Read the full guide"
+    kicker = kicker or ("हिंदी गाइड" if hi else "Buying guide")
+    cta = cta or ("पूरी गाइड पढ़ें" if hi else "Read the full guide")
     pid = (photo or {}).get("id", "")
     h = hashlib.sha256(f"{title}|{sub}|{kicker}|{cta}|{pid}|pin2".encode()).hexdigest()[:8]
     name = f"{slug}-{h}.jpg"
@@ -234,10 +234,10 @@ def pin_for(slug, title, lang="en", sub="", photo=None):
         ok = (draw_photo_pin(title, kicker, cta, ROOT / photo["file"], path) if photo
               else draw_pin(title, kicker, sub, cta, path))
         if not ok:
-            old = sorted(PIN_OUT.glob(f"{slug}-*.jpg"))
+            old = sorted(f for f in PIN_OUT.glob(f"{slug}-*.jpg") if re.fullmatch(rf"{re.escape(slug)}-[0-9a-f]{{8}}\.jpg", f.name))
             return f"/pins/g/{old[-1].name}" if old else None
         for f in PIN_OUT.glob(f"{slug}-*.jpg"):
-            if f.name != name:
+            if f.name != name and re.fullmatch(rf"{re.escape(slug)}-[0-9a-f]{{8}}\.jpg", f.name):
                 f.unlink()
     return f"/pins/g/{name}"
 

@@ -9,8 +9,9 @@ available, not 0% commission, valid affiliate link, no duplicates). Each item ha
   (deals-site/pins/p/<id>.png). Amazon product images are NOT used (allowed only via PA-API).
 Items whose category page or card anchor is missing are skipped. Feed is validated as XML.
 
-Buying guides come first: one item per guide (English and Hindi) linking to the guide page, with a portrait pin that
-carries a real openly licensed topic photo found by scripts/guide_photos.py (passed the photo check). OWNER RULE
+Pins from scripts/pin_plan.py come first: up to 3 per buying guide (title, then its FAQ questions, days apart) and
+one per category/Hindi landing page, each with a real openly licensed topic photo found by scripts/guide_photos.py
+(passed the photo check) and released on its own day, so Pinterest gets fresh pins daily. OWNER RULE
 (1 Dec 2026): no pin without a real image, so guides without a photo wait until one is found, and product/coupon
 text cards are never sent to Pinterest (their images are still drawn for other uses).
 Usage: python3 scripts/build_feed.py
@@ -144,44 +145,47 @@ def coupon_items(base_img, logo, now, wanted):
     return out
 
 
-def guide_items():
-    """Feed items for the buying guides, newest first: (items, count with a photo)."""
-    import guide_data
+def guide_items(today=None):
+    """Feed items for the Pinterest pin plan (scripts/pin_plan.py: up to 3 pins per guide + category pages), each
+    released on its own day and only with a real checked photo. Returns (items, count)."""
     import guide_images
     import guide_photos
+    import pin_plan
     photos = guide_photos.load()
-    out, with_photo = [], 0
-    guides = sorted(guide_data.GUIDES, key=lambda g: g.get("published", ""), reverse=True)
-    for g in guides:
-        slug, hi = g["slug"], g.get("lang") == "hi"
-        if not (SITE / "guides" / f"{slug}.html").exists():
+    day = today or dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date()
+    out = []
+    for t in sorted(pin_plan.targets(site=SITE, save=SITE == pin_plan.SITE), key=lambda t: (t["release"], t["key"]), reverse=True):
+        if t["release"] > day or not (SITE / t["path"].lstrip("/")).exists():
             continue
-        photo = guide_photos.photo(slug, photos)
+        photo = guide_photos.photo(t["key"], photos)
         if not photo:
             continue  # owner rule: no text-only pins
-        rel = guide_images.pin_for(slug, g["h1"], g.get("lang", "en"), g["desc"], photo)
+        rel = guide_images.pin_for(t["key"], t["image_title"], t["lang"], t["desc"], photo, t.get("kicker"), t.get("cta"))
         if not rel:
             continue
         img = SITE / rel.lstrip("/")
         if not img.exists():
             continue
-        with_photo += bool(photo)
-        link = f"{BASE}/guides/{slug}.html?utm_source=pinterest&utm_medium=rss&utm_campaign=guide-{slug}"
-        desc = g["desc"].strip() + (" पूरी गाइड Going Social Deals पर।" if hi else " Full guide on Going Social Deals.")
-        if photo:
-            desc += f" {guide_photos.credit(photo)}, cropped, text added."
-        day = dt.datetime.fromisoformat((g.get("published") or "2026-11-30") + "T06:00:00+05:30")
+        hi = t["lang"] == "hi"
+        link = f"{BASE}{t['path']}?utm_source=pinterest&utm_medium=rss&utm_campaign=pin-{t['key']}"
+        tail = (" पूरी गाइड Going Social Deals पर।" if hi else " Full guide on Going Social Deals.") if t["kind"] == "guide" \
+            else (" Going Social Deals पर देखें।" if hi else " See the picks on Going Social Deals.")
+        desc = t["desc"].strip() + tail + f" {guide_photos.credit(photo)}, cropped, text added."
+        guid = f"gs-guide-{t['slug']}" if (t["kind"] == "guide" and t["variant"] == 1) else f"gs-pin-{t['key']}"
+        when = dt.datetime.combine(t["release"], dt.time(6, 0), dt.timezone(dt.timedelta(hours=5, minutes=30)))
+        cat = ("हिंदी गाइड" if hi else "Buying guides") if t["kind"] == "guide" else ("हमारी पसंद" if hi else "Our picks")
         out.append(
-            f"  <item>\n    <title>{html.escape(g['h1'][:100])}</title>\n    <link>{html.escape(link)}</link>\n"
-            f"    <guid isPermaLink=\"false\">gs-guide-{slug}</guid>\n    <description>{html.escape(desc[:500])}</description>\n"
-            f"    <category>{'हिंदी गाइड' if hi else 'Buying guides'}</category>\n    <pubDate>{format_datetime(day)}</pubDate>\n"
+            f"  <item>\n    <title>{html.escape(t['title'][:100])}</title>\n    <link>{html.escape(link)}</link>\n"
+            f"    <guid isPermaLink=\"false\">{guid}</guid>\n    <description>{html.escape(desc[:500])}</description>\n"
+            f"    <category>{cat}</category>\n    <pubDate>{format_datetime(when)}</pubDate>\n"
             f"    <enclosure url=\"{BASE}{rel}\" length=\"{img.stat().st_size}\" type=\"image/jpeg\"/>\n"
             f"    <media:content url=\"{BASE}{rel}\" medium=\"image\" type=\"image/jpeg\" width=\"1000\" height=\"1500\"/>\n  </item>")
     used = {Path(x.split('<enclosure url="', 1)[1].split('"', 1)[0]).name for x in out}
-    for f in (SITE / "pins" / "g").glob("*.jpg"):   # pins no longer in the feed (e.g. old text-only designs)
-        if f.name not in used:
+    keep_ahead = {k for k in photos.get("photos", {})}   # pins drawn for later release stay until their day
+    for f in (SITE / "pins" / "g").glob("*.jpg"):
+        if f.name not in used and not any(f.name.startswith(k + "-") and len(f.name) == len(k) + 13 for k in keep_ahead):
             f.unlink()
-    return out, with_photo
+    return out, len(out)
 
 
 def main():

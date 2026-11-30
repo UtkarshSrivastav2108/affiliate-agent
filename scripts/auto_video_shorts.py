@@ -228,7 +228,7 @@ def validate_meta(meta):
         return "title empty, over 100 chars or missing #shorts"
     if len(d) > 5000:
         return "description over 5000 chars"
-    if "Affiliate link" not in d:
+    if "affiliate link" not in d.lower():   # owner wording: "#ad · affiliate link" (never "commission")
         return "affiliate disclosure missing from description"
     if not str(meta.get("link", "")).startswith(gs.SITE_URL):
         return "destination link is not our site"

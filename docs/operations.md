@@ -131,13 +131,20 @@ Operations:
   without rendering or uploading; workflows keep the step. Resume: set it to false (or env `SHORTS_PAUSED=0`).
   Nothing was deleted.
 - Pinterest (1 Dec 2026): profile pinterest.com/infogoingsocial reads deals-site/feed.xml daily and creates a pin for each
-  NEW item. Text-only product/coupon cards got 0 views, so the feed now carries the buying guides only (EN + HI, newest
-  first, 1000x1500 pins in deals-site/pins/g). scripts/guide_photos.py (morning) finds an openly licensed TOPIC photo per
+  NEW item. Text-only product/coupon cards got 0 views, so the feed now carries photo pins from scripts/pin_plan.py:
+  up to 3 per buying guide (title on publish day, FAQ question 1 three days later, FAQ question 2 six days later) and one
+  per category / Hindi landing page (one a day from 1 Dec), 1000x1500 pins in deals-site/pins/g, each released on its
+  own day so Pinterest gets fresh pins daily. scripts/guide_photos.py (morning) finds an openly licensed TOPIC photo per
   guide on Openverse (CC0/PD/CC BY; never a photo presented as the product) and Claude must confirm the photo clearly shows
   the topic. OWNER RULE (1 Dec 2026): every pin, reel and Short must have a real image, never text-only, so a guide
   without a photo is simply not pinned yet, product/coupon text cards are never in the feed, and auto_video_shorts.py
   refuses --mode branded. Credits: pin description + /image-credits.html. feed_check.py reads the profile's public RSS
   and warns when no new pin appears for 3 days although the feed has newer items.
+- Learning loop (1 Dec 2026): scripts/performance_learner.py runs before every SEO agent run. It reads YouTube views per
+  Short (public channel feed), Telegram views per post (t.me/s/goingsocial), GA4 store clicks and sessions, Pinterest pins,
+  and Search Console. It writes data/seo/learning.json (category weights + product boosts) and reports/seo/<date>/learning.md.
+  guide_writer (topic order among equals), pin_plan (category pin schedule, fixed once in data/seo/pin-schedule.json) and
+  video_pipeline (Short ranking) read it. The SEO agent itself still keeps Lighthouse/structure at 100 and runs gsc_optimizer.
 - Reddit/Quora: drafts only. Reddit closed new API access (Oct 2026); Quora has no posting API (only Ads/Conversion APIs).
   Drafts never contain the word "commission" (validate_draft rejects it). Empty discovery days log what the agent said.
 - Analytics + private data: see `docs/analytics.md`.

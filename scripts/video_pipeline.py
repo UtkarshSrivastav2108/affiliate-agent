@@ -157,7 +157,7 @@ def texts(p, platform, lang, lines, f, dest, aff, vis):
             title = f"{f['noun_hi']} | {f['store_hi']} पर देखें #shorts"
         where = ("🔗 उत्पाद का लिंक: ऊपर चैनल के नाम पर टैप करें → प्रोफाइल में दिया लिंक खोलें।" if profile
                  else "🔗 उत्पाद के लिंक के लिए Telegram पर @goingsocial खोजें।")
-        body = [where, f"या ब्राउज़र में लिखें: {short_site}", "", lines[0]["text"], lines[2]["text"], "",
+        body = [where, f"या ब्राउज़र में लिखें: {short_site}", "#ad · affiliate link", "", lines[0]["text"], lines[2]["text"], "",
                 f"उत्पाद: {listing}", "", credit,
                 f"#ad #shorts #{noun_tag} #{cat_tag or 'deals'} #amazonfinds #hindi #goingsocialdeals"]
         tags = [f["noun_hi"], f["noun_en"], f["query"], p.get("category") or "", "amazon finds india", "hindi", "shorts",
@@ -166,7 +166,7 @@ def texts(p, platform, lang, lines, f, dest, aff, vis):
         title = f"{f['noun_en'].capitalize()} on {f['store_en']} #shorts"
         where = ("🔗 Clickable link: tap the channel name above, then the link on the profile." if profile
                  else "🔗 For the link, search @goingsocial on Telegram.")
-        body = [where, f"Or type in your browser: {short_site}", "", lines[0]["text"], lines[2]["text"], "",
+        body = [where, f"Or type in your browser: {short_site}", "#ad · affiliate link", "", lines[0]["text"], lines[2]["text"], "",
                 f"Product: {listing}", "", credit,
                 f"#ad #shorts #{noun_tag} #{cat_tag or 'deals'} #amazonfinds #goingsocialdeals"]
         tags = [f["noun_en"], f["query"], p.get("category") or "", "amazon finds india", "shorts", "going social deals"]
@@ -435,6 +435,12 @@ def select(products, events=None, today=None, history=None, can_upload=False):
     ok, rejected = gs.eligible_products(products)
     skipped = [(gs.product_key(p), why) for p, why in rejected]
     clicks = clicks_by_product()
+    try:  # what worked yesterday (scripts/performance_learner.py)
+        import performance_learner as pl
+        learning = pl.load()
+    except Exception:  # noqa: BLE001
+        learning = {}
+    boosts, weights = learning.get("product_boost") or {}, learning.get("category_weight") or {}
     hist = history.items if history else gs.History("youtube").items
     recent_pub, recent_gen, recent_blocked, unpublished = set(), set(), set(), set()
     for e in events:
@@ -468,7 +474,8 @@ def select(products, events=None, today=None, history=None, can_upload=False):
             continue
         c = clicks.get(k) or {}
         score = (3 if owner else 0) + (2 if str(k) in gs.load_json(gs.DATA / "brand-images.json", {}) else 0) \
-            + AUDIENCE.get(p.get("category"), 0) + min(float(c.get("clicks") or 0), 20) / 10 + (2 if c.get("commission") else 0)
+            + AUDIENCE.get(p.get("category"), 0) + min(float(c.get("clicks") or 0), 20) / 10 + (2 if c.get("commission") else 0) \
+            + float(boosts.get(str(k), 0) or 0) + 2 * float(weights.get(gs.CATEGORY_PAGE.get(p.get("category"), ""), 0) or 0)
         ranked.append((-score, i, p))
     return [p for _, _, p in sorted(ranked, key=lambda x: (x[0], x[1]))], skipped
 

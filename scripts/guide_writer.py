@@ -85,10 +85,22 @@ def next_topic(today=None, log=None, lang=None):
         order = [lang]
     have = covered()
     day = today or dt.date.today()
+    try:  # what worked yesterday (scripts/performance_learner.py): heavier categories are written first among equals
+        import performance_learner as pl
+        weights = pl.load().get("category_weight") or {}
+    except Exception:  # noqa: BLE001
+        pl, weights = None, {}
+
+    def learned(c):
+        if not pl:
+            return 0.0
+        page = pl.topic_category(" ".join([c["id"], *(c.get("seeds") or []), *(c.get("keywords") or [])][:20]))
+        return float(weights.get(page, 0) or 0)
+
     def rank(c):
         days = festival_days(c, day)
         devotional = 0 if DEVOTIONAL_TOPIC.search(c["id"]) else 1   # our strongest niche first among equals
-        return (0, days, 0) if days is not None else (1, PRIORITY.get(c.get("priority"), 3), devotional)
+        return (0, days, 0, 0) if days is not None else (1, PRIORITY.get(c.get("priority"), 3), -learned(c), devotional)
     def in_window(c):  # festival clusters only while the festival is 0-LEAD_DAYS away; others always
         if not c.get("festival"):
             return True

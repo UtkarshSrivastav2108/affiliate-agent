@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-01",
+ "category_weight": {
+  "devotional.html": 0.453,
+  "car.html": 0.101,
+  "home-kitchen.html": 0.019,
+  "electronics.html": 0.017,
+  "fashion.html": 0.005,
+  "home-decor.html": 0.005
+ },
+ "product_boost": {
+  "B0BGM5VH4S": 3.0,
+  "B0CFDWCYLQ": 0.13,
+  "B0D9KB25P5": 0.2,
+  "B0CHWD6M18": 0.06,
+  "B07PNJGH6Q": 0.04,
+  "B0C5MT21KB": 0.02,
+  "B0DDY6MJGR": 0.02,
+  "B0FN6BPW8J": 0.02,
+  "B0CWLPD8VP": 0.02,
+  "B0CLHWY2WN": 0.02,
+  "B0DH2BX11X": 0.02,
+  "B0HLSSVFM1": 0.01,
+  "B0FWKK76M1": 0.01,
+  "B0CR1851X8": 0.01,
+  "B0FMRKSLJY": 0.12
+ },
+ "winners": [
+  {
+   "product": "B0BGM5VH4S",
+   "title": "Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chan",
+   "youtube_views": 512,
+   "telegram_views": 3,
+   "site_clicks": 0
+  },
+  {
+   "product": "B0D9KB25P5",
+   "title": "Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev",
+   "youtube_views": 34,
+   "telegram_views": 0,
+   "site_clicks": 0
+  },
+  {
+   "product": "B0CFDWCYLQ",
+   "title": "Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home &",
+   "youtube_views": 22,
+   "telegram_views": 0,
+   "site_clicks": 0
+  },
+  {
+   "product": "B0FMRKSLJY",
+   "title": "boAt Type C to C 65W Fast Charging Cable, Nylon Braided",
+   "youtube_views": 0,
+   "telegram_views": 0,
+   "site_clicks": 1
+  },
+  {
+   "product": "B0CHWD6M18",
+   "title": "SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272",
+   "youtube_views": 10,
+   "telegram_views": 0,
+   "site_clicks": 0
+  }
+ ],
+ "sources": {
+  "youtube_videos": 7,
+  "youtube_views_total": 595,
+  "telegram_posts": 20,
+  "telegram_views_total": 48,
+  "site_outbound_clicks_7d": 7,
+  "site_sessions_7d": 6,
+  "sessions_by_source_7d": {
+   "(direct)": 4,
+   "goingsocial-deals.netlify.app": 2
+  },
+  "pinterest_pins_listed": 24,
+  "search_console": {
+   "file": "gsc-2026-11-29.json",
+   "impressions": 0,
+   "clicks": 0
+  }
+ },
+ "notes": []
+}
