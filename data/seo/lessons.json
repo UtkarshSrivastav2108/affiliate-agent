@@ -2,9 +2,9 @@
  "failed_fixes": {},
  "worked": [],
  "recurring": {
-  "broken-link": 3,
-  "canonical": 3,
-  "meta-description": 3
+  "broken-link": 4,
+  "canonical": 4,
+  "meta-description": 4
  },
  "notes": []
 }
