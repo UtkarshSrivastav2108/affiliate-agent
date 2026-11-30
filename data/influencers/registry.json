@@ -1,0 +1,47 @@
+{
+ "instagram:chandnis_diy_decor": {
+  "key": "instagram:chandnis_diy_decor",
+  "name": "Chandni Singh",
+  "handle": "@chandnis_diy_decor",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/chandnis_diy_decor/",
+  "niches": [
+   "home decor",
+   "diy"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 41000,
+   "source_url": "https://influencers.club/top-affiliates/amazon/india/",
+   "seen_at": "2026-11-30"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "listed as an Amazon affiliate creator in DIY and home decor on a third-party directory (not verified on the profile)"
+  ],
+  "evidence_urls": [
+   "https://influencers.club/top-affiliates/amazon/india/"
+  ],
+  "score": 60,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-11-30T08:43",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "date": "2026-11-30",
+ "size": 15,
+ "mix": {
+  "trending": 5,
+  "deal": 0,
+  "evergreen": 10
+ },
+ "note": "",
+ "items": [
+  {
+   "key": "B0HLSSVFM1",
+   "title": "Nature Prime Celebration Pack Dry Fruits Gift Hamper 4 Jars 400g",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 60.9,
+   "focus": false,
+   "final": 47.2,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Post-Diwali corporate gifting tail and November wedding season drive dry fruit hamper demand in India",
+    "evidence_url": "https://www.amazon.in/diwali-dryfruit-gift-hamper/s?k=diwali+dryfruit+gift+hamper"
+   }
+  },
+  {
+   "key": "B0FWKK76M1",
+   "title": "Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 59.9,
+   "focus": false,
+   "final": 46.8,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Diwali/Dhanteras décor and gifting season drives strong demand for diya stands and tealight holders",
+    "evidence_url": "https://www.amazon.in/diwali-decor-2026/s?k=diwali+decor+2026"
+   }
+  },
+  {
+   "key": "B0CR1851X8",
+   "title": "Incredible Gifts India Personalized Wedding Photo Frame Acrylic",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 58.1,
+   "focus": false,
+   "final": 41.9,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "November–December peak wedding season in India creates high demand for personalized couple gifts",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0756K5DYZ",
+   "title": "Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 53.5,
+   "focus": true,
+   "final": 41.8,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0B18R54LD",
+   "title": "Panchmukhi Rudraksha Mala, 108 Beads",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 79.0,
+   "focus": false,
+   "final": 39.5,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B084FFQK38",
+   "title": "U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 77.1,
+   "focus": false,
+   "final": 38.5,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0CYHG36QS",
+   "title": "House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 73.6,
+   "focus": false,
+   "final": 36.8,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0DPVCGGXJ",
+   "title": "Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 47.5,
+   "focus": false,
+   "final": 36.5,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "November–December winter season in India drives sharp surge in room heater demand across households",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0G1YBM73M",
+   "title": "Livin'luxe Nataraja Round Embossed Wall Art",
+   "category": "Shiva Paintings",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 72.4,
+   "focus": false,
+   "final": 36.2,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0HDXVTY9V",
+   "title": "Aroma Diffuser Wooden Finish Ultrasonic Essential Oil Humidifier LED Night",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 46.5,
+   "focus": false,
+   "final": 36.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Winter gifting season and home wellness trend drive aromatherapy diffuser demand across India in November",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0FSSTXTX9",
+   "title": "Hastcraft Gold Metal African Elephant Showpiece",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 71.7,
+   "focus": false,
+   "final": 35.9,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B09MMFCCX2",
+   "title": "Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain",
+   "category": "Keychains",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 71.4,
+   "focus": false,
+   "final": 35.7,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B08PDH9PWZ",
+   "title": "ARTSY Artificial Rose Bunch, Cream, 2 Piece, 35 cm",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 70.4,
+   "focus": false,
+   "final": 35.2,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0D1R4P5JH",
+   "title": "M Men Style Lord Shiv Mahadev Bronze Keychain",
+   "category": "Keychains",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 69.9,
+   "focus": false,
+   "final": 35.0,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0D7MM7SLT",
+   "title": "ARUM HANDICRAFT Brass Trishul, Om & Swastik Wall Art",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 69.4,
+   "focus": false,
+   "final": 34.7,
+   "kind": "evergreen",
+   "trend": null
+  }
+ ]
+}

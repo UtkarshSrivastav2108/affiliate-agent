@@ -1,0 +1,4 @@
+{
+ "_about": "Amazon Creators API image URLs, cached at most 24 h then refreshed (scripts/amazon_creators.py). URLs only; no image files are stored.",
+ "items": {}
+}

@@ -1652,5 +1652,31 @@
   "image_fallback_type": "photo_unavailable_panel",
   "image_alt": "House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in",
   "verified_at": "2026-11-29T12:21"
+ },
+ "B0GGRWS65G": {
+  "asin": "B0GGRWS65G",
+  "image_url": "/img/p/B0GGRWS65G.svg",
+  "image_source": "goingsocial-tile",
+  "kind": "tile",
+  "fallbacks": [],
+  "verified": true,
+  "matched_by": "asin",
+  "image_status": "unavailable",
+  "image_fallback_type": "photo_unavailable_panel",
+  "image_alt": "Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finish",
+  "verified_at": "2026-11-30T08:41"
+ },
+ "B0CWY34GHS": {
+  "asin": "B0CWY34GHS",
+  "image_url": "/img/p/B0CWY34GHS.svg",
+  "image_source": "goingsocial-tile",
+  "kind": "tile",
+  "fallbacks": [],
+  "verified": true,
+  "matched_by": "asin",
+  "image_status": "unavailable",
+  "image_fallback_type": "photo_unavailable_panel",
+  "image_alt": "SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.2 x 45 cm)",
+  "verified_at": "2026-11-30T08:41"
  }
 }

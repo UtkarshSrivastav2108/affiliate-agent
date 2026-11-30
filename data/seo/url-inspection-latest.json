@@ -1,0 +1,218 @@
+{
+ "date": "2026-11-30",
+ "status": "ok",
+ "checked": 25,
+ "results": {
+  "https://goingsocial-deals.netlify.app/": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T20:31:05Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/picks.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T20:44:46Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/picks.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/devotional.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T07:45:45Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/devotional.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/home-decor.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T21:49:07Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/home-decor.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/home-kitchen.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T18:54:38Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/home-kitchen.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/electronics.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T22:51:44Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/electronics.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/grooming.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/car.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/fashion.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T10:14:19Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/fashion.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/sale-amazon-black-friday.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T17:40:43Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/sale-amazon-black-friday.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/trending.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T20:54:27Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/trending.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/coupons.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T20:50:46Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/coupons.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/coupons/acer.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/coupons/electronics.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/guides.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T23:21:24Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/about.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T13:24:46Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/about.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/affiliate-disclosure.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T20:21:39Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/affiliate-disclosure.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/terms.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T18:14:36Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/terms.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/privacy.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/bank-offer-calculator.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T20:19:43Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/bank-offer-calculator.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/fake-discount-guide.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T20:45:51Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/fake-discount-guide.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/budget-earbuds-smartwatches-power-banks.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T07:18:49Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/budget-earbuds-smartwatches-power-banks.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/car-dashboard-idols.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/kitchen-essentials-for-new-homes.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-29T20:54:53Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/kitchen-essentials-for-new-homes.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/shiva-paintings-for-home.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-11-28T22:11:18Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/shiva-paintings-for-home.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
+  }
+ },
+ "errors": {},
+ "sitemaps": [
+  {
+   "path": "https://goingsocial-deals.netlify.app/sitemap.xml",
+   "lastSubmitted": "2026-11-28T19:41:51.651Z",
+   "lastDownloaded": "2026-11-28T19:41:53.230Z",
+   "isPending": false,
+   "errors": "0",
+   "warnings": "0"
+  }
+ ]
+}

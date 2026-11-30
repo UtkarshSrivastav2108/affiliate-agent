@@ -1,21 +1,21 @@
 # Product images (2026-11-30)
 
-- Products: 108
+- Products: 110
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 25
-- Photo not available (compact panel, title + store button shown): 83
+- Photo not available (compact panel, title + store button shown): 85
 - Stored locally: 25 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 3 (B0G1BS4QF4 = B07WMS7TWB; B0CJTKBMK7 = B07WMS7TWB; B0GSWKP9Q5 = B08QNDMG8V)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 108 (25 representative, 83 tile)
+- Products with a verified image: 110 (25 representative, 85 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 25 representative, 83 unavailable
+- By status: 25 representative, 85 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (83)
+## Products still needing an exact photo (85)
 
 - B0123G8CZ8 Nova NHP 8100 1200W Foldable Hair Dryer
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
@@ -76,6 +76,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CTQ9CZ1N Ambrane 10000mAh Power Bank, 22.5W Fast Charging, USB Type-C
 - B0CVRXDBFN Ambrane 10000mAh Slim Power Bank, 22.5W, with Type-C Cable (Stylo 10)
 - B0CWLPD8VP THE DECOR COMPANY Metal Analog Wall Clock Floral Design
+- B0CWY34GHS SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.2 x 45 cm)
 - B0CYHG36QS House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in
 - B0D1R4P5JH M Men Style Lord Shiv Mahadev Bronze Keychain
 - B0D25C6QP2 Amazon Basics Artificial Plants with Pot, Pack of 8
@@ -98,6 +99,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0G1YBM73M Livin'luxe Nataraja Round Embossed Wall Art
 - B0G5FQJDP2 3D Moon Crystal Globe Night Light with Wooden Base
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
+- B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable
 - B0H6G1TFF6 Art Street Collage Photo Frames, Set of 10
 

@@ -129,11 +129,15 @@
    "name": "Evening run",
    "minutes": 11
   },
+  "46344320036": {
+   "name": "SEO agent",
+   "minutes": 11
+  },
   "46330299233": {
    "name": "Coupon refresh",
    "minutes": 2
   }
  },
- "used": 129,
- "checked_at": "2026-11-30T08:31"
+ "used": 140,
+ "checked_at": "2026-11-30T08:47"
 }

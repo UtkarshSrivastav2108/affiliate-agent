@@ -3884,5 +3884,65 @@
   "description": "Daily best deals and offers from Amazon, Flipkart, and Myntra.\n\nDisclosure: As an Amazon Associate, I earn from qualifying purchases made through links on this channel.",
   "chat_type": "channel",
   "qualified_at": "2026-11-29T17:00:57"
+ },
+ "techofficeupdate": {
+  "username": "techofficeupdate",
+  "link": "https://t.me/techofficeupdate",
+  "title": "Tech Office : Updates & Tech News ~1",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-11-30T08:44:31",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-11-30T08:44:32",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 16701,
+   "fetched_at": "2026-11-30T08:44:32",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 22,
+   "reasons": [
+    "topic: deal",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/TechOfficeUpdate",
+  "topic": "Tech news and deals (forwards deal posts)",
+  "language": "English",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_techofficeupdate",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-11-30T08:44:31",
+  "source": "discovery-agent",
+  "description": "• Reviews & Unboxing\n• HyperOS\n• Themes \n• Android Tricks & More...\n• TechNews\n• Offtopic sometimes\n\nYT Channel\nhttps://youtube.com/@TechOfficee\n\n🔻🔺All channels and Groups link🔻🔺\nhttps://t.me/Techoffice_officiall\n\n\n#Tech #TechNews #Xiaomi #HyperOS",
+  "chat_type": "channel",
+  "qualified_at": "2026-11-30T08:44:32"
  }
 }

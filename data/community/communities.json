@@ -390,9 +390,84 @@
      "note": "no public rules quoted yet"
     }
    ]
+  },
+  "c-techenclave-com-forums-list": {
+   "id": "c-techenclave-com-forums-list",
+   "name": "TechEnclave (Hot Deals section)",
+   "url": "https://techenclave.com/forums/-/list",
+   "platform": "forum",
+   "topic": "Indian tech/gadget enthusiast forum with a hot deals section and marketplace",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://techenclave.com/forums/-/list",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "allowed",
+   "submission_method": "thread",
+   "required_fields": [],
+   "format_notes": "",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 67,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus",
+    "matches our categories: Electronics"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-11-30T08:43:57",
+   "updated_at": "2026-11-30T08:43:57",
+   "history": [
+    {
+     "at": "2026-11-30T08:43:57",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-xenforo-com-community-threads-dealschintu-deal-hunting-forums-107014": {
+   "id": "c-xenforo-com-community-threads-dealschintu-deal-hunting-forums-107014",
+   "name": "Dealschintu (deal hunting forum)",
+   "url": "https://xenforo.com/community/threads/dealschintu-deal-hunting-forums.107014",
+   "platform": "forum",
+   "topic": "India-based deal-hunting forum that, per its xenforo showcase thread, pays users for posting deals from Indian e-commerce sites. The URL is the showcase thread, not the forum itself.",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "allowed",
+   "submission_method": "thread",
+   "required_fields": [],
+   "format_notes": "",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-11-30T08:43:57",
+   "updated_at": "2026-11-30T08:43:57",
+   "history": [
+    {
+     "at": "2026-11-30T08:43:57",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
   }
  },
- "updated_at": "2026-11-29T04:02:05",
+ "updated_at": "2026-11-30T08:43:57",
  "telegram_refs": [
   "https://t.me/DealsBaba_Best_Loot_Deals_Offers",
   "https://t.me/GrabOnIndiaOfficial",
