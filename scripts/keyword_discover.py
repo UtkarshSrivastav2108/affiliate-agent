@@ -27,7 +27,7 @@ NAME = "keyword-discover"
 MAP = gs.DATA / "seo" / "keyword-map.json"
 MIN_QUERIES = 3
 DROP = re.compile(r"\b20\d\d\b|kab hai|date\b|price|prise|rate|\bunder\b|\brs\b|₹|\d{3,}|amazon|flipkart|meesho|myntra|ajio|photo|image|wallpaper|"
-                  r"\bdp\b|png|drawing|sketch|diy|recipe|workshop|benefit|meaning|song|status|video|near me|wholesale|"
+                  r"\bdp\b|dikha|png|drawing|sketch|diy|recipe|workshop|benefit|meaning|song|status|video|near me|wholesale|"
                   r"दिखाएं|फोटो|प्राइस|रेट|डिजाइन फोटो|ऑनलाइन", re.I)
 # (cluster id, priority, [seeds]) — product types we list today. Hindi (Devanagari) seeds are fetched with hl=hi.
 SEEDS = [
@@ -68,6 +68,12 @@ SEEDS = [
     ("lohri-sankranti-gifts", "high", ["lohri gift ideas", "makar sankranti gift ideas"], "makar-sankranti"),
     ("valentine-gifts", "high", ["valentine gift for", "valentine day gift ideas"], "valentines"),
     ("mahashivratri-gifts", "high", ["mahashivratri gift", "mahashivratri puja", "महाशिवरात्रि"], "maha-shivratri"),
+    # Devotional / Vastu questions in Hindi (30 Nov research: these results are seller blogs and Hindi news, room for us)
+    ("ghar-mein-murti-niyam", "high", ["ghar me kaun si murti nahi rakhni chahiye", "ghar ke mandir me"]),
+    ("shiv-parivar-murti", "high", ["shiv parivar ki murti"]),
+    ("shiv-photo-ghar-mein", "high", ["ghar me shiv ji ki photo", "shiv ji ki photo ghar me"]),
+    ("puja-ghar-disha", "high", ["mandir kis disha mein", "पूजा घर"]),
+    ("shivling-ghar-mein", "medium", ["shivling ghar me"]),
 ]
 
 
@@ -78,8 +84,18 @@ def suggest(q, opener=urllib.request.urlopen):
         return [s for s in json.loads(r.read().decode("utf-8", "ignore"))[1] if isinstance(s, str)]
 
 
+PLACEMENT = re.compile(r"kaha|kahan|rakh|lag[aā]|disha|direction|where|कहाँ|कहां|रख|लगा|दिशा", re.I)
+
+
 def keep(q):
-    return len(q.split()) >= 2 and not DROP.search(q)
+    """Real shopping/advice queries only. "photo" is dropped unless the query asks where to place one (wall picture)."""
+    if len(q.split()) < 2:
+        return False
+    m = DROP.search(q)
+    if m and m.group(0).lower() == "photo" and PLACEMENT.search(q) and not re.search(r"dikha|download|wallpaper|\bdp\b|hd\b", q, re.I):
+        rest = DROP.sub(lambda x: "" if x.group(0).lower() == "photo" else x.group(0), q)
+        return not DROP.search(rest)
+    return not m
 
 
 def run(limit=40, opener=urllib.request.urlopen, sleep=time.sleep, today=None):

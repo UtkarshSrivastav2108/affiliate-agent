@@ -634,6 +634,7 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
   <a class="gs-btn" href="{L.TELEGRAM}" target="_blank" rel="noopener">{L.I['tg']}Join @goingsocial</a>
 </div></div></section>"""
     lds = [{"@context": "https://schema.org", "@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/",
+            "publishingPrinciples": L.SITE_URL + "/how-we-write-guides.html",
             "logo": L.SITE_URL + "/icon.png", "sameAs": L.same_as()},
            {"@context": "https://schema.org", "@type": "WebSite", "name": L.NAME, "url": L.SITE_URL + "/", "inLanguage": "en-IN",
             "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": L.SITE_URL + "/search.html?q={search_term_string}"},
@@ -842,7 +843,7 @@ def car_guide(products, tag, nav, site=None):
   {fq_html}
   <p class="gs-note">Sizes and materials are as listed by the sellers on Amazon India. Prices and availability change often; check the store page before buying. We are not the seller.</p>
 </div>"""
-    org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/"}
+    org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/", "publishingPrinciples": L.SITE_URL + "/how-we-write-guides.html"}
     article = {"@context": "https://schema.org", "@type": "Article", "headline": "Car dashboard idols: how to choose and fix one",
                "description": desc, "author": org, "publisher": org, "mainEntityOfPage": L.SITE_URL + path,
                "datePublished": "2026-11-29", "inLanguage": "en-IN",
@@ -860,12 +861,12 @@ GUIDE_TEXT = {
     "en": {"lang": "en-IN", "home": "Home", "guides": "Guides", "kicker": "Guide", "quick": "Quick answer", "choose": "How to choose",
            "best": "Best for", "why": "Why it's on the list", "shortlist": "The products on our shortlist", "faq": "Frequently asked questions",
            "tip": "Contains affiliate links. Prices change daily, so we link to the store for today's price.",
-           "by": "By the Going Social Deals team", "updated": "Updated",
+           "by": "By the Going Social Deals team", "updated": "Updated", "how": "How we write guides",
            "note": "Prices and availability change often; check the store page before buying. We are not the seller."},
     "hi": {"lang": "hi-IN", "home": "होम", "guides": "गाइड", "kicker": "गाइड · हिंदी", "quick": "छोटा जवाब", "choose": "कैसे चुनें",
            "best": "किसके लिए सही", "why": "सूची में क्यों", "shortlist": "हमारी सूची के उत्पाद", "faq": "अक्सर पूछे जाने वाले सवाल",
            "tip": "इस पेज पर affiliate links हैं। कीमत रोज़ बदलती है, इसलिए आज की कीमत के लिए हम store का link देते हैं।",
-           "by": "Going Social Deals टीम", "updated": "अपडेट",
+           "by": "Going Social Deals टीम", "updated": "अपडेट", "how": "हम गाइड कैसे लिखते हैं",
            "note": "कीमत और स्टॉक बदलते रहते हैं; खरीदने से पहले store पेज देखें। हम विक्रेता नहीं हैं।"},
 }
 
@@ -925,7 +926,7 @@ def llms_txt(pages, site=None):
             groups["Buying guides (English)"].append(line)
         elif p.startswith("p/"):
             groups["Product pages"].append(line)
-        elif p in ("about.html", "affiliate-disclosure.html", "terms.html", "privacy.html"):
+        elif p in ("about.html", "how-we-write-guides.html", "affiliate-disclosure.html", "terms.html", "privacy.html"):
             groups["Other"].append(line)
         else:
             groups["Key pages"].append(line)
@@ -1040,7 +1041,7 @@ def catalog_guide(g, products, tag, nav, site=None):
     body = f"""<div class="gs-container">{L.crumbs(crumbs)}
   <div class="gs-pagehead"><p class="gs-kicker">{T["kicker"]}</p><h1 class="gs-display">{e(g["h1"])}</h1>
     <p>{e(g["intro"])}</p>
-    <p class="gs-guide-byline">{T["by"]} · {T["updated"]} <time datetime="{updated}">{updated_txt}</time></p>
+    <p class="gs-guide-byline">{T["by"]} · {T["updated"]} <time datetime="{updated}">{updated_txt}</time> · <a href="/how-we-write-guides.html">{T["how"]}</a></p>
     <p class="gs-pagehead__tip">{T["tip"]}</p>{guide_pair_link(g["slug"], site)}{hero}</div>
   <div class="gs-prose" style="max-width:none">
   <h2 id="quick-answer">{T["quick"]}</h2>
@@ -1057,7 +1058,7 @@ def catalog_guide(g, products, tag, nav, site=None):
   {related_guides(g, site)}
   <p class="gs-note">{e(g["note"])} {T["note"]}</p>
 </div>"""
-    org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/"}
+    org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/", "publishingPrinciples": L.SITE_URL + "/how-we-write-guides.html"}
     article = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["desc"],
                "author": org, "publisher": org, "mainEntityOfPage": L.SITE_URL + path,
                "datePublished": g["published"], "inLanguage": T["lang"],
@@ -1150,6 +1151,30 @@ def ig_page(products, nav):
                   desc="Shiva paintings, car dashboard idols and pooja essentials picked from Amazon India: the link-in-bio page for @formless.realm_.",
                   path="/ig.html", body=body, nav=nav, active="/devotional.html", robots="noindex, follow",
                   body_attrs=' data-ig-landing="1"')
+
+
+def editorial_html():
+    """How our buying guides and product notes are made (E-E-A-T: who, how, why). Honest about AI-assisted drafting."""
+    return """
+<p class="pd__lede">Our buying guides answer questions Indian shoppers really search for. Here is exactly how they are made, so you can judge how much to rely on them.</p>
+<h2>Who writes them</h2>
+<p>Going Social Deals is a small, independent site run from India. We are not a brand or a seller, and brands cannot pay to appear in a guide. See <a href="/about.html">About &amp; how we pick</a> and our <a href="/affiliate-disclosure.html">affiliate disclosure</a>.</p>
+<h2>How a guide is made</h2>
+<ol>
+<li><strong>The topic comes from real searches.</strong> We collect the questions people type into Google in India (from Google's search suggestions), in English and Hindi, and only write a guide when we list at least three products that genuinely fit.</li>
+<li><strong>The draft is written with the help of an AI writing tool.</strong> It is given only the facts from each product's own store listing (size, material, wattage, what is in the box) plus general, well-known buying advice.</li>
+<li><strong>Every draft passes automatic checks before it is published.</strong> Product facts must come from the listing and are marked "as listed". The draft may not state prices, discounts, ratings, reviews or sales numbers, and may not make medical claims or promise results. Vastu and religious customs are described as traditions, not rules. A draft that fails a check is rewritten once and otherwise not published.</li>
+<li><strong>Guides change with the catalogue.</strong> When a product is no longer listed it drops out of the guide automatically. The "Updated" date on a guide changes only when its content actually changes.</li>
+</ol>
+<h2>What we do not claim</h2>
+<ul>
+<li>Unless a guide says so, we have <strong>not tested the products ourselves</strong>. Our guides help you decide what to check; the store page shows the full specifications, photos, today's price and buyer feedback.</li>
+<li>We do not invent prices, discounts or ratings, and we never show prices that we cannot verify.</li>
+</ul>
+<h2>Corrections</h2>
+<p>If something in a guide is wrong or out of date, tell us on <a href="https://t.me/goingsocial" target="_blank" rel="noopener">Telegram (@goingsocial)</a> or through the <a href="/about.html#contact">contact details on our About page</a>, and we will fix it.</p>
+<h2 lang="hi">हम गाइड कैसे लिखते हैं (संक्षेप में)</h2>
+<p lang="hi">विषय उन सवालों से आते हैं जो लोग Google पर सच में खोजते हैं। ड्राफ्ट AI टूल की मदद से सिर्फ़ store listing की जानकारी और आम खरीदारी सलाह से बनता है, फिर हर ड्राफ्ट अपने-आप जाँचा जाता है: कोई कीमत, रेटिंग या गारंटी नहीं, और वास्तु को परंपरा के रूप में बताया जाता है। हमने उत्पाद खुद टेस्ट नहीं किए हैं, जब तक गाइड में ऐसा न लिखा हो। गलती दिखे तो Telegram पर बताएं।</p>"""
 
 
 def about_html():
@@ -1637,6 +1662,10 @@ def main():
         "/guides.html", f"Buying guides & tools | {L.NAME}",
         "Short, practical buying guides and tools: Shiva paintings, Buddha statues, kitchen appliances, home decor, gifts, bank offers and fake discounts.",
         "Guides &amp; tools", "Before you buy", f'<div class="coll-grid" style="max-width:none">{hub}</div>', NAV).replace('class="gs-prose"', 'class="gs-prose" style="max-width:none"'))
+    (SITE / "how-we-write-guides.html").write_text(prose_page(
+        "/how-we-write-guides.html", f"How we write our buying guides | {L.NAME}",
+        "Where our guide topics come from, how drafts are written with an AI tool from listing facts, the checks every guide passes, and what we do not claim.",
+        "How we write our buying guides", "Editorial policy", editorial_html(), NAV))
     (SITE / "about.html").write_text(prose_page("/about.html", f"About us and how we pick products | {L.NAME}",
                                                 "Who runs Going Social Deals, how products are checked before they are listed, how they are ordered, and how to contact us.",
                                                 "About &amp; how we pick", "About", about_html(), NAV))
@@ -1667,7 +1696,7 @@ def main():
     (SITE / "ig.html").write_text(ig_page(products, NAV))
     (SITE / "image-credits.html").write_text(image_credits_page(products, NAV))
     print(f"ig.html: {sum(len(i) for _, _, i in ig_sections(products))} devotional products (tag {gs.amazon_tag('instagram')})")
-    pages += ["guides.html", "about.html", "affiliate-disclosure.html", "terms.html", "privacy.html"]
+    pages += ["guides.html", "about.html", "how-we-write-guides.html", "affiliate-disclosure.html", "terms.html", "privacy.html"]
     for extra in ["bank-offer-calculator.html", "fake-discount-guide.html"]:
         if (SITE / extra).exists():
             pages.append(extra)

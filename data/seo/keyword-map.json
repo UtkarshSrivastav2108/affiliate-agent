@@ -1222,6 +1222,94 @@
    "source": "keyword_discover.py",
    "added": "2026-11-30",
    "festival": "maha-shivratri"
+  },
+  {
+   "id": "ghar-mein-murti-niyam",
+   "intent": "informational",
+   "priority": "high",
+   "queries": [
+    "घर में कौन सी मूर्ति नहीं रखनी चाहिए",
+    "पूजा घर में कौन सी मूर्ति नहीं रखनी चाहिए",
+    "घर के मंदिर में कौन सी मूर्ति नहीं रखनी चाहिए",
+    "ghar ke mandir mein",
+    "ghar ke mandir mein shivling rakh sakte hain",
+    "ghar ke mandir me chipkali ka aana",
+    "ghar ke mandir me kitni murti rakhni chahiye",
+    "ghar ke mandir mein shankh kaise rakhe",
+    "ghar ke mandir me shivling rakh sakte hai",
+    "ghar ke mandir me aag lagna",
+    "ghar ke mandir mein konsi murti rakhni chahiye",
+    "ghar ke mandir me shankh kaise rakhe"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "shiv-parivar-murti",
+   "intent": "informational",
+   "priority": "high",
+   "queries": [
+    "shiv parivar ki murti",
+    "shiv parivar ki murti kaisi honi chahiye",
+    "shiv parivar ki murti ghar mein rakh sakte hain",
+    "shiv parivar ki murti ghar mein rakhna chahiye",
+    "shiv parivar ki murti kaise saaf karen",
+    "shiv parivar ki murti sthapna"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "shiv-photo-ghar-mein",
+   "intent": "informational",
+   "priority": "high",
+   "queries": [
+    "shiv ji ki photo ghar me rakhna chahiye ya nahi",
+    "shiv ji ki photo ghar me kaha lagaye",
+    "shiv ji ki photo ghar mein rakhna chahiye ya nahi"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "puja-ghar-disha",
+   "intent": "informational",
+   "priority": "high",
+   "queries": [
+    "mandir kis disha mein hona chahie",
+    "mandir kis disha mein rakhna chahie",
+    "mandir kis disha mein lagana chahie",
+    "mandir kis disha mein lagaen",
+    "mandir kis disha mein hona chahie ghar mein",
+    "mandir kis disha mein hota hai",
+    "mandir kis disha mein rakhni chahie",
+    "mandir kis disha mein nahin hona chahie",
+    "mandir kis disha mein shubh mana jata hai",
+    "मंदिर किस दिशा में लगाना चाहिए",
+    "पूजा घर कहाँ होना चाहिए",
+    "पूजा घर होम मंदिर डिजाइन"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "shivling-ghar-mein",
+   "intent": "informational",
+   "priority": "medium",
+   "queries": [
+    "shivling ghar me rakhna chahiye",
+    "shivling ghar me kaise rakhe",
+    "shivling ghar me rakhne ke niyam",
+    "shivling ghar me rakh sakte hai",
+    "shivling ghar mein rakh sakte hain",
+    "shivling ghar me rakhe ya nahi",
+    "shivling ghar me kaha rakhna chahiye",
+    "shivling ghar me kaha rakhe",
+    "shivling ghar mein rakh sakte hai",
+    "shivling ghar mein nahin rakhna chahiye"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30"
   }
  ],
  "excluded": [

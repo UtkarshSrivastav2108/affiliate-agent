@@ -170,6 +170,7 @@ We do not claim to have tested products; product facts come from the brands' lis
 ## Other
 
 - [About us and how we pick products](https://goingsocial-deals.netlify.app/about.html): Who runs Going Social Deals, how products are checked before they are listed, how they are ordered, and how to contact us.
+- [How we write our buying guides](https://goingsocial-deals.netlify.app/how-we-write-guides.html): Where our guide topics come from, how drafts are written with an AI tool from listing facts, the checks every guide passes, and what we do not claim.
 - [Affiliate disclosure](https://goingsocial-deals.netlify.app/affiliate-disclosure.html): How Going Social Deals earns money: Amazon Associates and other affiliate networks, how links are marked, and what we never do.
 - [Terms of use](https://goingsocial-deals.netlify.app/terms.html): Terms for using Going Social Deals: we link to stores and do not sell products; prices and availability are set by the store.
 - [Privacy Policy](https://goingsocial-deals.netlify.app/privacy.html): What Going Social Deals collects (almost nothing), what stays on your device, affiliate links and cookies set by stores.

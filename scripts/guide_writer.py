@@ -32,7 +32,8 @@ LOG = gs.DATA / "seo" / "guide-writer-log.json"
 KEYWORDS = gs.DATA / "seo" / "keyword-map.json"
 SKIP_CLUSTERS = {"bluetooth-speaker"}            # audio: Amazon pays 0% under Rs 3,000; we do not promote it
 HINDI_MIN = 0.45  # Hindi guides may keep everyday English words (Christmas, LED, canvas) as people search them
-LEAD_DAYS = 55   # festival guides are written first while the festival is 0-55 days away (time to get indexed)
+LEAD_DAYS = 55
+DEVOTIONAL_TOPIC = re.compile(r"shiv|mahadev|murti|puja|mandir|ganesh|hanuman|agarbatti|rudraksha|trishul|radha|car-dashboard")   # festival guides are written first while the festival is 0-55 days away (time to get indexed)
 
 
 def festival_days(cluster, today):
@@ -86,7 +87,8 @@ def next_topic(today=None, log=None, lang=None):
     day = today or dt.date.today()
     def rank(c):
         days = festival_days(c, day)
-        return (0, days) if days is not None else (1, PRIORITY.get(c.get("priority"), 3))
+        devotional = 0 if DEVOTIONAL_TOPIC.search(c["id"]) else 1   # our strongest niche first among equals
+        return (0, days, 0) if days is not None else (1, PRIORITY.get(c.get("priority"), 3), devotional)
     def in_window(c):  # festival clusters only while the festival is 0-LEAD_DAYS away; others always
         if not c.get("festival"):
             return True
