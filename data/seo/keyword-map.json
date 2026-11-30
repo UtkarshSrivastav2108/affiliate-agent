@@ -1093,6 +1093,135 @@
    ],
    "source": "keyword_discover.py",
    "added": "2026-11-30"
+  },
+  {
+   "id": "christmas-decor",
+   "intent": "informational",
+   "priority": "high",
+   "queries": [
+    "christmas decoration items for home",
+    "christmas decoration items for church",
+    "christmas decoration items for office",
+    "christmas decoration items for school",
+    "christmas decoration items for kids",
+    "christmas decoration items for tree",
+    "christmas decoration items for door",
+    "christmas decoration items for wall",
+    "christmas decoration ideas for home",
+    "christmas gift ideas",
+    "christmas gift ideas for kids",
+    "christmas gift ideas for him"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30",
+   "festival": "christmas"
+  },
+  {
+   "id": "new-year-gifts",
+   "intent": "informational",
+   "priority": "high",
+   "queries": [
+    "new year gift for girlfriend",
+    "new year gift for husband",
+    "new year gift for employees",
+    "new year gift for him",
+    "new year gift for boyfriend",
+    "new year gift for clients",
+    "new year gift for customers",
+    "new year gift for doctors",
+    "new year gift for best friend girl",
+    "new year gift ideas",
+    "new year gift ideas for customers",
+    "new year gift ideas for friends"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30",
+   "festival": "new-year"
+  },
+  {
+   "id": "winter-gifts",
+   "intent": "informational",
+   "priority": "medium",
+   "queries": [
+    "winter gift for women",
+    "winter gift for men",
+    "winter gift for girlfriend",
+    "winter gift for girls",
+    "winter gift for gf",
+    "winter gift for baby girl",
+    "winter gift for mom",
+    "winter gift for her",
+    "winter gift for him",
+    "winter gift for wife"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "lohri-sankranti-gifts",
+   "intent": "informational",
+   "priority": "high",
+   "queries": [
+    "lohri gift ideas",
+    "lohri gift for baby boy",
+    "lohri gift for baby girl",
+    "lohri gift for newly married couple",
+    "lohri gift for wife",
+    "lohri gift for kids",
+    "lohri gift for couple",
+    "lohri gift for sister",
+    "lohri gift for husband",
+    "lohri gift for new born",
+    "makar sankranti gift ideas for ladies",
+    "makar sankranti gift ideas"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30",
+   "festival": "makar-sankranti"
+  },
+  {
+   "id": "valentine-gifts",
+   "intent": "informational",
+   "priority": "high",
+   "queries": [
+    "valentine gift for wife",
+    "valentine gift for girlfriend",
+    "valentine gift for boyfriend",
+    "valentine gift for him",
+    "valentine gift for husband",
+    "valentine gift for her",
+    "valentine gift for men",
+    "valentine gift for kids",
+    "valentine gift for boys",
+    "valentine gift for daughter",
+    "valentine's day gift ideas",
+    "valentine's day gift ideas men"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30",
+   "festival": "valentines"
+  },
+  {
+   "id": "mahashivratri-gifts",
+   "intent": "informational",
+   "priority": "high",
+   "queries": [
+    "mahashivratri gift for wife",
+    "mahashivratri gift",
+    "mahashivratri gift for husband",
+    "mahashivratri gift ideas",
+    "mahashivratri gift for girlfriend",
+    "maha shivaratri gifts",
+    "mahashivratri special gift",
+    "happy mahashivratri gif",
+    "mahashivratri puja",
+    "mahashivratri puja samagri",
+    "mahashivratri puja vidhi",
+    "mahashivratri puja time"
+   ],
+   "source": "keyword_discover.py",
+   "added": "2026-11-30",
+   "festival": "maha-shivratri"
   }
  ],
  "excluded": [

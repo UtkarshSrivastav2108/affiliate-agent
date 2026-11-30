@@ -85,6 +85,18 @@ class Writer(unittest.TestCase):
         self.assertEqual(seen, ["en", "hi"])
         self.assertEqual([g.get("lang", "en") for g in json.loads(w.AUTO.read_text())], ["en", "hi"])
 
+    def test_festival_topics_come_first_only_inside_the_lead_window(self):
+        clusters = [{"id": "evergreen-high", "priority": "high", "queries": ["x"]},
+                    {"id": "xmas", "priority": "low", "queries": ["x"], "festival": "christmas"},
+                    {"id": "valentine", "priority": "high", "queries": ["x"], "festival": "valentines"}]
+        real = w.gs.load_json
+        fake = lambda p, default=None: ({"clusters": clusters} if str(p).endswith("keyword-map.json")
+                                        else [] if str(p).endswith(("guides-auto.json", "guide-writer-log.json")) else real(p, default))
+        with mock.patch.object(w.gs, "load_json", side_effect=fake), mock.patch.object(w, "covered", return_value=set()):
+            self.assertEqual(w.next_topic(today=dt.date(2026, 12, 1), log=[], lang="en")[0]["id"], "xmas")       # 24 days away
+            self.assertEqual(w.next_topic(today=dt.date(2027, 1, 20), log=[], lang="en")[0]["id"], "valentine")  # 25 days away
+            self.assertEqual(w.next_topic(today=dt.date(2026, 4, 1), log=[], lang="en")[0]["id"], "evergreen-high")  # none near
+
     def test_next_topic_skips_covered_and_audio(self):
         c, lang = w.next_topic(today=dt.date(2026, 12, 1), log=[])
         self.assertNotEqual(c["id"], "bluetooth-speaker")

@@ -12,5 +12,26 @@
   "lang": "hi",
   "status": "published",
   "slug": "mahadev-painting-living-room-ke-liye-kaise-chune"
+ },
+ {
+  "date": "2026-11-30",
+  "cluster": "christmas-decor",
+  "lang": "en",
+  "status": "published",
+  "slug": "christmas-decoration-items-india"
+ },
+ {
+  "date": "2026-11-30",
+  "cluster": "christmas-decor",
+  "lang": "hi",
+  "status": "rejected",
+  "reason": "not mostly Hindi"
+ },
+ {
+  "date": "2026-11-30",
+  "cluster": "christmas-decor",
+  "lang": "hi",
+  "status": "published",
+  "slug": "christmas-sajavat-ka-saman"
  }
 ]

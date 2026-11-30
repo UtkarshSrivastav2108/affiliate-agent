@@ -31,6 +31,21 @@ AUTO = guide_data.AUTO_FILE
 LOG = gs.DATA / "seo" / "guide-writer-log.json"
 KEYWORDS = gs.DATA / "seo" / "keyword-map.json"
 SKIP_CLUSTERS = {"bluetooth-speaker"}            # audio: Amazon pays 0% under Rs 3,000; we do not promote it
+HINDI_MIN = 0.45  # Hindi guides may keep everyday English words (Christmas, LED, canvas) as people search them
+LEAD_DAYS = 55   # festival guides are written first while the festival is 0-55 days away (time to get indexed)
+
+
+def festival_days(cluster, today):
+    """Days until the cluster's festival (data/festivals.json), None if the cluster has no festival or no known date."""
+    fid = cluster.get("festival")
+    if not fid:
+        return None
+    import campaigns
+    for y in (today.year, today.year + 1):
+        ev = campaigns.find_event(fid, y)
+        if ev and ev["date"] >= today:
+            return (ev["date"] - today).days
+    return None
 PRIORITY = {"high": 0, "medium": 1, "low": 2}
 BANNED = re.compile(r"₹|\brs\.?\s?\d|\binr\b|\bprice[sd]? (is|are|of)\b|\b\d+%\s*off\b|discount|commission|"
                     r"\b\d(\.\d)?\s*(stars?|/\s*5)\b|\bratings\b|star rating|\brated \d|\bwell[- ]rated\b|\breviews\b|"
@@ -59,16 +74,27 @@ def next_topic(today=None, log=None, lang=None):
     """(cluster dict, lang) for the next guide (only `lang` when given), or (None, None) when everything is covered."""
     log = log if log is not None else load_log()
     clusters = [c for c in gs.load_json(KEYWORDS, {}).get("clusters", []) if c["id"] not in SKIP_CLUSTERS]
-    failed_recent = {(x["cluster"], x["lang"]) for x in log[-20:] if x.get("status") != "published"
-                     and x.get("date", "") >= str((today or dt.date.today()) - dt.timedelta(days=7))}
+    day0 = today or dt.date.today()
+    festival_ids = {c["id"] for c in clusters if c.get("festival")}
+    failed_recent = {(x["cluster"], x["lang"]) for x in log[-40:] if x.get("status") != "published"
+                     and x.get("date", "") >= str(day0 - dt.timedelta(days=1 if x["cluster"] in festival_ids else 7))}
     last = next((g.get("lang", "en") for g in reversed(gs.load_json(AUTO, []))), "hi")
     order = ["hi", "en"] if last == "en" else ["en", "hi"]
     if lang:
         order = [lang]
     have = covered()
+    day = today or dt.date.today()
+    def rank(c):
+        days = festival_days(c, day)
+        return (0, days) if days is not None else (1, PRIORITY.get(c.get("priority"), 3))
+    def in_window(c):  # festival clusters only while the festival is 0-LEAD_DAYS away; others always
+        if not c.get("festival"):
+            return True
+        days = festival_days(c, day)
+        return days is not None and days <= LEAD_DAYS
     for lang in order:
-        todo = [c for c in clusters if (c["id"], lang) not in have and (c["id"], lang) not in failed_recent]
-        todo.sort(key=lambda c: PRIORITY.get(c.get("priority"), 3))
+        todo = [c for c in clusters if (c["id"], lang) not in have and (c["id"], lang) not in failed_recent and in_window(c)]
+        todo.sort(key=rank)
         if todo:
             return todo[0], lang
     return None, None
@@ -84,10 +110,15 @@ def example():
 
 
 def prompt(cluster, lang, products, today):
+    days = festival_days(cluster, dt.date.fromisoformat(str(today))) if cluster.get("festival") else None
+    festival_note = (f" The occasion ({cluster['festival']}) is coming up: advise ordering a week or two before it so items "
+                     "arrive in time. Never state how many days are left or promise delivery dates (the page stays up for "
+                     "years)." if days is not None else "")
     cat = "\n".join(f'{p["asin"]} | {p.get("category", "")} | {p["title"]} | {p.get("blurb", "")}' for p in products)
     lang_rule = ("Write every visible text field in simple, natural HINDI (Devanagari script), the way a person in a Tier 2 "
                  "Indian town talks. Brand names and units may stay in English. The slug is romanised Hindi of the H1, "
-                 "e.g. 'tiffin-box-kaise-chune'." if lang == "hi" else
+                 "e.g. 'tiffin-box-kaise-chune'. title, crumb and link_label are in Hindi too, and the slug must differ from any English guide. Keep English words to brand/product names and words people really search in English; the intro, description and every FAQ "
+                 "answer must be mostly Devanagari." if lang == "hi" else
                  "Write in plain Indian English for a first-time online shopper. Short sentences.")
     return f"""You write one buying guide for an Indian shopping site that links to Amazon India.
 
@@ -110,7 +141,7 @@ Hard rules:
 - Answer with ONE JSON object only (no markdown fence), with exactly these keys, in the same shape as this example:
 {json.dumps(example(), ensure_ascii=False)}
 "steps_h"/"steps" are optional. "picks" items are [ASIN, short name, best for, why]; "choose" items are [bold lead, text].
-Today is {today}."""
+Today is {today}.{festival_note}"""
 
 
 TOOLS_OFF = ["--model", "sonnet", "--permission-mode", "dontAsk", "--tools", "",
@@ -175,7 +206,7 @@ def validate(g, lang, products, existing_slugs, site_name="Going Social Deals"):
     hit = BANNED.search(text)
     if hit:
         errs.append(f"banned wording: {hit.group(0)!r}")
-    if lang == "hi" and devanagari_share(" ".join([g["h1"], g["intro"], g["desc"]] + [a for _, a in g["faq"]])) < 0.6:
+    if lang == "hi" and devanagari_share(" ".join([g["h1"], g["intro"], g["desc"]] + [a for _, a in g["faq"]])) < HINDI_MIN:
         errs.append("not mostly Hindi")
     return errs
 

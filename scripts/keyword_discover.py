@@ -26,7 +26,7 @@ import gs_common as gs  # noqa: E402
 NAME = "keyword-discover"
 MAP = gs.DATA / "seo" / "keyword-map.json"
 MIN_QUERIES = 3
-DROP = re.compile(r"price|prise|rate|\bunder\b|\brs\b|₹|\d{3,}|amazon|flipkart|meesho|myntra|ajio|photo|image|wallpaper|"
+DROP = re.compile(r"\b20\d\d\b|kab hai|date\b|price|prise|rate|\bunder\b|\brs\b|₹|\d{3,}|amazon|flipkart|meesho|myntra|ajio|photo|image|wallpaper|"
                   r"\bdp\b|png|drawing|sketch|diy|recipe|workshop|benefit|meaning|song|status|video|near me|wholesale|"
                   r"दिखाएं|फोटो|प्राइस|रेट|डिजाइन फोटो|ऑनलाइन", re.I)
 # (cluster id, priority, [seeds]) — product types we list today. Hindi (Devanagari) seeds are fetched with hl=hi.
@@ -60,6 +60,14 @@ SEEDS = [
     ("keyboard-mouse", "low", ["wireless keyboard and mouse for"]),
     ("anniversary-gifts", "medium", ["anniversary gift for", "anniversary gift for parents"]),
     ("diwali-decor", "low", ["home decoration items for", "living room decor items"]),
+    # Seasonal: 4th field = festival id in data/festivals.json. The guide writer writes these first while the festival
+    # is 0-LEAD_DAYS away (scripts/guide_writer.py), so the page has weeks to get indexed before people shop.
+    ("christmas-decor", "high", ["christmas decoration items for", "christmas gift ideas"], "christmas"),
+    ("new-year-gifts", "high", ["new year gift for", "new year gift ideas"], "new-year"),
+    ("winter-gifts", "medium", ["winter gift for"], None),
+    ("lohri-sankranti-gifts", "high", ["lohri gift ideas", "makar sankranti gift ideas"], "makar-sankranti"),
+    ("valentine-gifts", "high", ["valentine gift for", "valentine day gift ideas"], "valentines"),
+    ("mahashivratri-gifts", "high", ["mahashivratri gift", "mahashivratri puja", "महाशिवरात्रि"], "maha-shivratri"),
 ]
 
 
@@ -82,7 +90,8 @@ def run(limit=40, opener=urllib.request.urlopen, sleep=time.sleep, today=None):
     ev.setdefault("fetched_extra", {})
     have = {c["id"] for c in km["clusters"]}
     added, fetched = [], 0
-    for cid, prio, seeds in SEEDS:
+    for cid, prio, seeds, *rest in SEEDS:
+        festival = rest[0] if rest else None
         if cid in have:
             continue
         queries = []
@@ -101,8 +110,11 @@ def run(limit=40, opener=urllib.request.urlopen, sleep=time.sleep, today=None):
             queries += [q for q in ev["suggestions"].get(s, []) if keep(q)]
         queries = list(dict.fromkeys(q.lower() for q in queries))[:12]
         if len(queries) >= MIN_QUERIES and all(s in ev["suggestions"] for s in seeds):
-            km["clusters"].append({"id": cid, "intent": "informational", "priority": prio, "queries": queries,
-                                   "source": "keyword_discover.py", "added": str(today or dt.date.today())})
+            c = {"id": cid, "intent": "informational", "priority": prio, "queries": queries,
+                 "source": "keyword_discover.py", "added": str(today or dt.date.today())}
+            if festival:
+                c["festival"] = festival
+            km["clusters"].append(c)
             added.append(cid)
     gs.save_json(ev_path, ev)
     gs.save_json(MAP, km)
