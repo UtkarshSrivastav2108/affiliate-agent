@@ -149,7 +149,7 @@ def metadata(p, branded=False):
     price_line = "" if branded else (f"Price when this video was made: ₹{p['price_inr']:,} "
                                      f"(prices change; check the current price).\n\n")
     desc = (f"{p['title']}\n\n{p.get('blurb', '')}\n\n{price_line}Link to all picks is on the channel profile. Full page: {link}\n"
-            f"More picks: {gs.SITE_URL}\n\nAffiliate link: I may earn a small commission at no extra cost to you.\n"
+            f"More picks: {gs.SITE_URL}\n\n#ad · Affiliate link\n"
             f"#shorts #homedecor #india")
     return {"title": title, "description": desc, "tags": ["shorts", "home decor", "india"], "link": link}
 

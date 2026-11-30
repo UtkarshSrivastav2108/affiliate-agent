@@ -1,0 +1,28 @@
+name: Video check
+
+# Manual only (no schedule): render one Hindi product video in the cloud to prove the voice + render tools work there.
+# upload=false (default) renders and validates without publishing; the prepared video is published by the next
+# scheduled run. upload=true publishes it now (still limited by --cap 2 for the day).
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Publish to YouTube now"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: read
+concurrency: { group: gs-video, cancel-in-progress: false }
+jobs:
+  video:
+    uses: ./.github/workflows/_job.yml
+    with:
+      name: Video check
+      timeout: 25
+      fonts: true
+      ffmpeg: true
+      run: |
+        if [ "${{ inputs.upload }}" = "true" ]; then timeout 900 python3 scripts/video_pipeline.py run --cap 2; else timeout 900 python3 scripts/video_pipeline.py run --cap 2 --no-upload; fi
+        python3 scripts/video_pipeline.py status
+    secrets: inherit

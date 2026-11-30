@@ -35,6 +35,7 @@ SITE = ROOT / "deals-site"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import site_layout as L  # noqa: E402
 import gs_common as gs  # noqa: E402
+import guide_data  # noqa: E402
 
 DEVOTIONAL = ["Shiva Paintings", "Deity Paintings", "Car Dashboard Idols", "Keychains", "Devotional"]
 ORDER = DEVOTIONAL + ["Electronics", "Home & Kitchen", "Personal Care", "Car Accessories",
@@ -92,6 +93,9 @@ ALWAYS_GUIDES = [("/fake-discount-guide.html", "How to spot a fake discount")]
 CAR_GUIDE = ("/guides/car-dashboard-idols.html", "Car dashboard idols: how to choose and fix one")
 CATEGORY_GUIDES["car.html"] = [CAR_GUIDE]
 CATEGORY_GUIDES["devotional.html"] = CATEGORY_GUIDES["devotional.html"] + [CAR_GUIDE]
+for _g in guide_data.GUIDES:  # catalogue guides link from their category page (only shown once the page exists)
+    for _page in _g.get("link_from", []):
+        CATEGORY_GUIDES[_page] = CATEGORY_GUIDES.get(_page, []) + [(f"/guides/{_g['slug']}.html", _g["link_label"])]
 # Questions shoppers ask before buying in each category. General, verifiable buying guidance only: no product claims,
 # prices, ratings or medical/legal advice. Rendered visibly on the category page + FAQPage JSON-LD (same text).
 CATEGORY_FAQ = {
@@ -493,7 +497,7 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
     {L.search_form("hero", "Search products or brands", prefill=False)}
     <div class="gs-quick" aria-label="Popular categories">{quick}<a href="/trending.html">Trending today</a></div>"""
     trust_box = f"""<aside class="gs-trust" aria-label="How we pick"><h2>Why trust these picks</h2><ul>{trust}</ul>
-    <p class="gs-trust__about">Going Social Deals is an independent site that picks useful home, kitchen, devotional and lifestyle products from Amazon India. We are not the seller: every link opens the store, and we may earn a commission. <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
+    <p class="gs-trust__about">Going Social Deals is an independent site that picks useful home, kitchen, devotional and lifestyle products from Amazon India. We are not the seller: every store link is an affiliate link that opens the store. <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
     <a class="gs-link-more" href="/about.html#how-we-pick">How we pick {L.I['arrow']}</a></aside>"""
     if hero_pic:  # owner's banner: image hero (text on the calm left side; on phones the image sits above the text)
         hero_html = f"""<section class="gs-hero gs-hero--image">{hero_pic}
@@ -760,6 +764,60 @@ def car_guide(products, tag, nav, site=None):
     return path
 
 
+def catalog_guide(g, products, tag, nav, site=None):
+    """Write guides/<slug>.html for one scripts/guide_data.py entry. Returns the page path, or None (too few products)."""
+    site = site or SITE
+    target = site / "guides" / f"{g['slug']}.html"
+    by_asin = {pkey(x): x for x in products}
+    picks = [(by_asin[a], name, best, why) for a, name, best, why in g["picks"] if a in by_asin]
+    if len(picks) < guide_data.MIN_PICKS:
+        if target.exists():
+            target.unlink()
+        return None
+    path = f"/guides/{g['slug']}.html"
+    crumbs = [("Home", "/"), ("Guides", "/guides.html"), (g["crumb"], None)]
+    placement = "guide-" + g["slug"]
+    rows = "".join(f'<tr><th scope="row"><a href="#p-{e(pkey(x))}">{e(n)}</a></th><td data-label="Best for">{e(b)}</td>'
+                   f'<td data-label="Why it\'s on the list">{e(w)}</td></tr>' for x, n, b, w in picks)
+    cards = "".join(f'<div id="p-{e(pkey(x))}">{card(x, tag, placement)}</div>' for x, *_ in picks)
+    choose = "".join(f"<li><strong>{e(lead)}</strong> {e(text)}</li>" for lead, text in g["choose"])
+    steps = ""
+    if g.get("steps"):
+        steps = f'<h2>{e(g["steps_h"])}</h2><ol>' + "".join(f"<li>{e(x)}</li>" for x in g["steps"]) + "</ol>"
+    fq_html, fq_ld = faq_block(g["faq"], "Frequently asked questions")
+    body = f"""<div class="gs-container">{L.crumbs(crumbs)}
+  <div class="gs-pagehead"><p class="gs-kicker">Guide</p><h1 class="gs-display">{e(g["h1"])}</h1>
+    <p>{e(g["intro"])}</p>
+    <p class="gs-pagehead__tip">Contains affiliate links. Prices change daily, so we link to the store for today's price.</p></div>
+  <div class="gs-prose" style="max-width:none">
+  <h2 id="quick-answer">Quick answer</h2>
+  <div class="gs-table-wrap"><table class="gs-table qa-table"><caption>{e(g["caption"])}</caption>
+    <thead><tr><th scope="col">{e(g["col"])}</th><th scope="col">Best for</th><th scope="col">Why it's on the list</th></tr></thead>
+    <tbody>{rows}</tbody></table></div>
+  <h2>How to choose</h2>
+  <ul>{choose}</ul>
+  {steps}
+  </div>
+  <h2 class="gs-display" style="margin-top:32px">The products on our shortlist</h2>
+  <div class="pgrid">{cards}</div>
+  {fq_html}
+  <p class="gs-note">{e(g["note"])} Prices and availability change often; check the store page before buying. We are not the seller.</p>
+</div>"""
+    org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/"}
+    article = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["desc"],
+               "author": org, "publisher": org, "mainEntityOfPage": L.SITE_URL + path,
+               "datePublished": g["published"], "dateModified": dt.date.today().isoformat(), "inLanguage": "en-IN"}
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(L.page(title=f"{g['title']} | {L.NAME}", desc=g["desc"], path=path, body=body, nav=nav,
+                             active="/guides.html", og_type="article", lds=[L.crumbs_ld(crumbs, path), article, fq_ld]))
+    return path
+
+
+def catalog_guides(products, tag, nav, site=None):
+    """Write every guide in scripts/guide_data.py that has enough listed products. Returns the written paths."""
+    return [p for p in (catalog_guide(g, products, tag, nav, site) for g in guide_data.GUIDES) if p]
+
+
 # ------------------------------------------------------------------ simple pages
 
 def prose_page(path, title, desc, h1, kicker, inner, nav, robots=None):
@@ -845,7 +903,7 @@ def about_html():
   <li><strong>No invented numbers.</strong> We don’t publish prices, discounts or star ratings unless they come from the store’s official data feed with a time stamp. Today the store shows the price; we link you there.</li>
 </ol>
 <h2>How products are ordered</h2>
-<p>Category and search pages are ordered by trend signals (what is seasonal or trending today) and how well buyers rate a product on the store. The daily “Trending” list and the homepage spotlight also give more space to categories where we can earn a commission; for example, many electronics pay us nothing on Amazon India, so they appear less often there. Brands cannot pay for a place, and every store link is marked as an affiliate link.</p>
+<p>Category and search pages are ordered by trend signals (what is seasonal or trending today) and how well buyers rate a product on the store. The daily “Trending” list and the homepage spotlight also give more space to categories that support this site through affiliate links; many electronics do not, so they appear less often there. Brands cannot pay for a place, and every store link is marked as an affiliate link.</p>
 <h2>About our images</h2>
 <p>Until the store’s official product data is available to us, product images on this site are illustrations of the product type, labelled as such. Real photos, specifications and reviews are on the store page.</p>
 <h2 id="contact">Contact</h2>
@@ -864,9 +922,9 @@ def disclosure_html():
     return """
 <p class="pd__lede">Going Social Deals earns money through affiliate links. Here is exactly what that means.</p>
 <h2>Amazon Associates</h2>
-<p><strong>As an Amazon Associate we earn from qualifying purchases.</strong> When you tap “Amazon पर देखें” and buy something, Amazon may pay us a small commission. Your price is the same.</p>
+<p><strong>As an Amazon Associate we earn from qualifying purchases.</strong> This applies when you tap “Amazon पर देखें” and buy something. Your price is the same.</p>
 <h2>Other stores and networks</h2>
-<p>Some links (for example to Flipkart or Meesho, when we list them) go through affiliate networks such as EarnKaro, Cuelinks or Wishlink. They work the same way: a possible commission for us, no extra cost for you.</p>
+<p>Some links (for example to Flipkart or Meesho, when we list them) go through affiliate networks such as EarnKaro, Cuelinks or Wishlink. They work the same way, at no extra cost for you.</p>
 <h2>How we mark affiliate links</h2>
 <ul><li>Store buttons on this site (“Amazon पर देखें”, “उत्पाद देखें”, “डील देखें”) are affiliate links and are marked <code>rel="sponsored"</code> for search engines.</li>
 <li>Posts on our Telegram channel that contain store links are marked <strong>#ad · affiliate link</strong>.</li>
@@ -1150,6 +1208,8 @@ def main():
     NAV = build_nav(products, collections_nav)
     if car_guide(products, tag, NAV):  # written before guides_list()/editorial are read below
         print("guides/car-dashboard-idols.html: written from the live catalogue")
+    written = catalog_guides(products, tag, NAV)
+    print(f"catalogue guides: {len(written)} written ({', '.join(x.rsplit('/', 1)[-1] for x in written)})")
     EDITORIAL = load_editorial()
     L.OFFERS[:] = offer_items(products, camp_pages, coupons=live_coupons, coupon_db=coupon_db)
     print(f"offer stripe: {len(L.OFFERS)} items")
@@ -1289,7 +1349,7 @@ def main():
             '<a class="coll" href="/fake-discount-guide.html" data-collection="fake-discounts"><small>Guide</small><b>How to spot a fake discount</b><span>How inflated MRPs work during sales, and how to check a deal.</span></a>')
     (SITE / "guides.html").write_text(prose_page(
         "/guides.html", f"Buying guides & tools | {L.NAME}",
-        "Short, practical buying guides and tools: choosing a Shiva painting, kitchen essentials, budget gadgets, bank offers and fake discounts.",
+        "Short, practical buying guides and tools: Shiva paintings, Buddha statues, kitchen appliances, home decor, gifts, bank offers and fake discounts.",
         "Guides &amp; tools", "Before you buy", f'<div class="coll-grid" style="max-width:none">{hub}</div>', NAV).replace('class="gs-prose"', 'class="gs-prose" style="max-width:none"'))
     (SITE / "about.html").write_text(prose_page("/about.html", f"About us and how we pick products | {L.NAME}",
                                                 "Who runs Going Social Deals, how products are checked before they are listed, how they are ordered, and how to contact us.",

@@ -26,7 +26,7 @@ DESCRIPTION = ("Hand-picked, well-rated finds from Amazon India for your home, c
                "Shiva paintings, dashboard idols, home decor and more.\n\n"
                "All picks: https://goingsocial-deals.netlify.app\n"
                "Daily picks on Telegram: https://t.me/goingsocial\n\n"
-               "Links are affiliate links: I may earn a small commission at no extra cost to you.")
+               "#ad · Links are affiliate links.")
 KEYWORDS = '"home decor" "shiva painting" "car dashboard idol" "amazon finds india" "going social deals"'
 
 

@@ -47,8 +47,8 @@ ITEMS = DIR / "items.json"
 DRAFTS = DIR / "drafts.json"          # legacy (migrated into items.json)
 HISTORY = DIR / "history.json"        # legacy (migrated into items.json)
 
-DISCLOSURE_LINK = "Disclosure: I run Going Social Deals and may earn a commission if you buy through this link."
-DISCLOSURE = "Disclosure: I run Going Social Deals and may earn a commission from purchases."   # product named, no link
+DISCLOSURE_LINK = "Disclosure: I run Going Social Deals and this is an affiliate link."
+DISCLOSURE = "Disclosure: I run Going Social Deals, which uses affiliate links."   # product named, no link
 MAX_LINKS = 2
 MAX_PRODUCTS = 2
 SUITS = {  # "who it suits", by catalog category (our wording, no product claims)

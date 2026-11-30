@@ -139,7 +139,7 @@ CSS = r"""
 
 FOOTER = """<footer>
   <div class="wrap">
-    <p>Links on this page are affiliate links. We may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Prices and availability change often; always check the store page before buying.</p>
+    <p>Links on this page are affiliate links. As an Amazon Associate we earn from qualifying purchases. Prices and availability change often; always check the store page before buying.</p>
     <p>© 2026 Going Social · <a href="/">Home</a> · <a href="/picks.html">All picks</a> · <a href="/devotional.html">Devotional</a> · <a href="/home-decor.html">Home decor</a> · <a href="/electronics.html">Electronics</a> · <a href="/home-kitchen.html">Home &amp; kitchen</a> · <a href="/grooming.html">Grooming</a> · <a href="/car.html">Car</a> · <a href="/privacy.html">Privacy policy</a></p>
     <p>Guides &amp; tools: <a href="/guides/shiva-paintings-for-home.html">Shiva paintings</a> · <a href="/guides/budget-earbuds-smartwatches-power-banks.html">Earbuds, watches &amp; power banks</a> · <a href="/guides/kitchen-essentials-for-new-homes.html">New-home kitchen</a> · <a href="/fake-discount-guide.html">Spot fake discounts</a> · <a href="/bank-offer-calculator.html">Bank offer calculator</a></p>
   </div>

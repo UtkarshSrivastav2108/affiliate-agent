@@ -230,7 +230,7 @@ def render(items, now, indexable):
 </main>
 <footer>
   <div class="wrap">
-    <p>Links on this page are affiliate links. We may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Prices and availability change often; always check the store page before buying.</p>
+    <p>Links on this page are affiliate links. As an Amazon Associate we earn from qualifying purchases. Prices and availability change often; always check the store page before buying.</p>
     <p>© 2026 Going Social · <a href="/">Home</a> · <a href="/picks.html">All picks</a> · <a href="/privacy.html">Privacy policy</a></p>
   </div>
 </footer>

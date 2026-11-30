@@ -28,8 +28,7 @@ TYPE_LABEL = {"instant": "Instant discount", "cashback": "Cashback (credited lat
               "EMI": "Instant discount on EMI only", "reward": "Reward points"}
 TYPE_ORDER = {"instant": 0, "EMI": 1, "cashback": 2, "reward": 3}  # tie-break only: money at checkout first
 START, END = "<!-- BANK_OFFERS:START -->", "<!-- BANK_OFFERS:END -->"
-DISCLOSURE = ("Some links on this page may be affiliate links. We may earn a commission if you apply or purchase "
-              "through them, at no additional cost to you.")
+DISCLOSURE = "Some links on this page may be affiliate links, at no additional cost to you."
 
 
 def path():
@@ -174,7 +173,7 @@ def render_block(offers, today):
             f'      <div class="input"><span aria-hidden="true">₹</span><input id="cmp-amount" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 5000"></div></div>\n'
             f'    <div class="field"><label for="cmp-store">Store</label>\n'
             f'      <select id="cmp-store" class="select"><option value="">All stores</option><option value="amazon">Amazon</option><option value="flipkart">Flipkart</option></select></div>\n'
-            f'    <div class="table-wrap"><table class="qa-table cmp-table"><caption>Best saving first. Ranked only by what you save, never by commission.</caption>\n'
+            f'    <div class="table-wrap"><table class="qa-table cmp-table"><caption>Best saving first. Ranked only by what you save.</caption>\n'
             f'      <thead><tr><th scope="col">Offer</th><th scope="col">Advertised</th><th scope="col">You save</th><th scope="col">You pay</th></tr></thead>\n'
             f'      <tbody id="cmp-rows"><tr><td colspan="4">Enter an amount to compare.</td></tr></tbody></table></div>\n'
             f'  </div>\n  {listing}\n'

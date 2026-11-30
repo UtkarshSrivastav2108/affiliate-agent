@@ -19,8 +19,8 @@ import site_layout as L  # noqa: E402
 
 e = html.escape
 MIN_INDEXABLE = 2
-DISCLOSURE = ("Affiliate links: when you use a coupon or deal from this page we may earn a commission from the brand "
-              "or network, at no extra cost to you. Codes are supplied by the brand or affiliate network; terms are set by the brand.")
+DISCLOSURE = ("Links on this page are affiliate links, at no extra cost to you. Codes are supplied by the brand or affiliate "
+              "network; terms are set by the brand.")
 
 
 def asset_v(site):
