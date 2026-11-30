@@ -643,7 +643,10 @@ class TestWorkflows(unittest.TestCase):
         with mock.patch.object(gs, "shorts_paused", lambda env_fn=None: True), mock.patch.object(gs, "log") as lg, \
                 mock.patch.object(avs, "ffmpeg_path", side_effect=AssertionError("must not render")):
             self.assertEqual(avs.main(["--mode", "branded", "--upload"]), 0)
-        self.assertIn("PAUSED", lg.call_args[0][1])
+            self.assertEqual(avs.main(["--mode", "product", "--upload"]), 0)
+        msgs = [c[0][1] for c in lg.call_args_list]
+        self.assertTrue(any("REFUSED" in m for m in msgs))   # text cards: never (owner rule 1 Dec 2026)
+        self.assertTrue(any("PAUSED" in m for m in msgs))    # product-image Shorts: still paused
 
     def test_previews_are_gitignored(self):
         gi = (ROOT / ".gitignore").read_text()

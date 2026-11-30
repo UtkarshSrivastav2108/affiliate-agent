@@ -134,8 +134,9 @@ Operations:
   NEW item. Text-only product/coupon cards got 0 views, so the feed now carries the buying guides only (EN + HI, newest
   first, 1000x1500 pins in deals-site/pins/g). scripts/guide_photos.py (morning) finds an openly licensed TOPIC photo per
   guide on Openverse (CC0/PD/CC BY; never a photo presented as the product) and Claude must confirm the photo clearly shows
-  the topic; misses fall back to a clean title pin. Credits: pin description + /image-credits.html. Turn product/coupon
-  text cards back on with data/automation.json "pinterest_text_cards": true. feed_check.py reads the profile's public RSS
+  the topic. OWNER RULE (1 Dec 2026): every pin, reel and Short must have a real image, never text-only, so a guide
+  without a photo is simply not pinned yet, product/coupon text cards are never in the feed, and auto_video_shorts.py
+  refuses --mode branded. Credits: pin description + /image-credits.html. feed_check.py reads the profile's public RSS
   and warns when no new pin appears for 3 days although the feed has newer items.
 - Reddit/Quora: drafts only. Reddit closed new API access (Oct 2026); Quora has no posting API (only Ads/Conversion APIs).
   Drafts never contain the word "commission" (validate_draft rejects it). Empty discovery days log what the agent said.

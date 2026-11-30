@@ -132,6 +132,35 @@ class FeedGuides(unittest.TestCase):
         self.assertEqual(doc.getElementsByTagName("enclosure")[0].getAttribute("type"), "image/jpeg")
 
 
+    def test_guide_without_photo_is_not_pinned(self):
+        import build_feed as bf
+        import guide_images
+        tmp = Path(tempfile.mkdtemp())
+        (tmp / "guides").mkdir()
+        (tmp / "pins" / "g").mkdir(parents=True)
+        (tmp / "guides" / "a.html").write_text("<html></html>")
+        old = tmp / "pins" / "g" / "a-text.jpg"
+        old.write_bytes(jpeg_bytes(100, 150))
+        guide = {"slug": "a", "h1": "A", "desc": "d", "published": "2026-11-30"}
+        with mock.patch.object(bf, "SITE", tmp), mock.patch("guide_data.GUIDES", [guide]), \
+                mock.patch.object(guide_images, "pin_for", return_value="/pins/g/a-text.jpg"), \
+                mock.patch.object(gp, "photo", return_value=None):
+            items, n_photo = bf.guide_items()
+        self.assertEqual(items, [])
+        self.assertFalse(old.exists())
+
+
+class NoTextOnlyVideos(unittest.TestCase):
+    def test_branded_text_card_shorts_are_refused_even_when_unpaused(self):
+        import auto_video_shorts as avs
+        import gs_common as gs
+        with mock.patch.object(gs, "shorts_paused", lambda env_fn=None: False), \
+                mock.patch.object(avs, "ffmpeg_path", side_effect=AssertionError("must not render")):
+            self.assertEqual(avs.main(["--mode", "branded", "--limit", "1", "--upload"]), 0)
+        wf = (ROOT / ".github" / "workflows" / "summary.yml").read_text()
+        self.assertNotIn("--mode branded", wf)
+
+
 class PinActivity(unittest.TestCase):
     RSS = ("<rss><channel><item><title>Pin A</title><pubDate>Mon, 30 Nov 2026 13:45:38 GMT</pubDate></item>"
            "<item><title>Pin B</title><pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate></item></channel></rss>")

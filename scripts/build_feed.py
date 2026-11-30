@@ -10,9 +10,9 @@ available, not 0% commission, valid affiliate link, no duplicates). Each item ha
 Items whose category page or card anchor is missing are skipped. Feed is validated as XML.
 
 Buying guides come first: one item per guide (English and Hindi) linking to the guide page, with a portrait pin that
-carries a real openly licensed topic photo when scripts/guide_photos.py found one that passed the photo check (else a
-clean title design). Pinterest gets ~0 views on text-only cards, so product and coupon text cards are left out of the
-feed unless data/automation.json "pinterest_text_cards" is true (their images are still drawn for other uses).
+carries a real openly licensed topic photo found by scripts/guide_photos.py (passed the photo check). OWNER RULE
+(1 Dec 2026): no pin without a real image, so guides without a photo wait until one is found, and product/coupon
+text cards are never sent to Pinterest (their images are still drawn for other uses).
 Usage: python3 scripts/build_feed.py
 """
 import datetime as dt
@@ -157,6 +157,8 @@ def guide_items():
         if not (SITE / "guides" / f"{slug}.html").exists():
             continue
         photo = guide_photos.photo(slug, photos)
+        if not photo:
+            continue  # owner rule: no text-only pins
         rel = guide_images.pin_for(slug, g["h1"], g.get("lang", "en"), g["desc"], photo)
         if not rel:
             continue
@@ -175,6 +177,10 @@ def guide_items():
             f"    <category>{'हिंदी गाइड' if hi else 'Buying guides'}</category>\n    <pubDate>{format_datetime(day)}</pubDate>\n"
             f"    <enclosure url=\"{BASE}{rel}\" length=\"{img.stat().st_size}\" type=\"image/jpeg\"/>\n"
             f"    <media:content url=\"{BASE}{rel}\" medium=\"image\" type=\"image/jpeg\" width=\"1000\" height=\"1500\"/>\n  </item>")
+    used = {Path(x.split('<enclosure url="', 1)[1].split('"', 1)[0]).name for x in out}
+    for f in (SITE / "pins" / "g").glob("*.jpg"):   # pins no longer in the feed (e.g. old text-only designs)
+        if f.name not in used:
+            f.unlink()
     return out, with_photo
 
 
@@ -191,7 +197,7 @@ def main():
     logo_path = gs.ROOT / "brand" / "gs-square-transparent.png"
     logo = Image.open(logo_path).convert("RGBA").resize((120, 120)) if logo_path.exists() else None
     now = format_datetime(dt.datetime.now(dt.timezone.utc))
-    text_cards = bool(gs.load_json(gs.DATA / "automation.json", {}).get("pinterest_text_cards"))
+    text_cards = False  # owner rule (1 Dec 2026): text-only cards never go to Pinterest
     items, skipped, wanted = [], [], set()
     for p in ok:
         key = gs.product_key(p)

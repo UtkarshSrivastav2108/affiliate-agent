@@ -324,6 +324,11 @@ def main(argv=None):
         video_pipeline.run(dry_run=a.dry_run, upload=a.upload, cap=a.limit)
         return 0
 
+    if a.mode == "branded":  # OWNER RULE (1 Dec 2026): no pin, reel or Short without a real image; never text cards
+        gs.log(NAME, "REFUSED: text-card (branded) Shorts are not allowed (owner rule: every video needs a real image). "
+                     "Use --mode hindi (product-visual pipeline). Nothing rendered or uploaded.")
+        return 0
+
     if gs.shorts_paused():
         gs.log(NAME, "PAUSED: static Shorts are paused (data/automation.json shorts_paused; SHORTS_PAUSED=0 resumes). "
                      "Nothing rendered or uploaded.")
