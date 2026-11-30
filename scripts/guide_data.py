@@ -9,14 +9,15 @@ Each guide answers search phrases recorded in data/seo/keyword-map.json (Google 
   products is not written (and is removed if it existed).
 Fields: slug, h1, title (<= 60 chars with the site name), crumb, desc (70-155 chars), intro, col (first table column),
 caption, picks [(asin, name, best_for, why)], choose [(bold lead, text)], steps_h + steps (optional), faq [(q, a)],
-note, link_from [category page], link_label, published (ISO date).
+note, link_from [category page], link_label, published (ISO date), lang ("hi" for Hindi), pair (slug of the
+same topic in the other language; linked both ways).
 """
 
 MIN_PICKS = 3
 
 GUIDES = [
     {
-        "slug": "buddha-statue-for-home",
+        "slug": "buddha-statue-for-home", "cluster": "buddha-statue-home",
         "h1": "Buddha statue for home: which pose, what size and where to place it",
         "title": "Buddha statue for home: where to place",
         "crumb": "Buddha statues",
@@ -53,7 +54,7 @@ GUIDES = [
         "published": "2026-11-30",
     },
     {
-        "slug": "how-to-choose-mixer-grinder",
+        "slug": "how-to-choose-mixer-grinder", "cluster": "mixer-grinder",
         "h1": "How to choose a mixer grinder for an Indian kitchen",
         "title": "How to choose a mixer grinder (India)",
         "crumb": "Mixer grinders",
@@ -98,7 +99,7 @@ GUIDES = [
         "published": "2026-11-30",
     },
     {
-        "slug": "electric-kettle-buying-guide",
+        "slug": "electric-kettle-buying-guide", "cluster": "electric-kettle",
         "h1": "Electric kettle buying guide: size, wattage and safety",
         "title": "Electric kettle buying guide for India",
         "crumb": "Electric kettles",
@@ -142,7 +143,7 @@ GUIDES = [
         "published": "2026-11-30",
     },
     {
-        "slug": "hair-dryer-buying-guide",
+        "slug": "hair-dryer-buying-guide", "cluster": "hair-dryer",
         "h1": "Hair dryer buying guide: wattage, heat settings and safe use",
         "title": "Hair dryer buying guide for home use",
         "crumb": "Hair dryers",
@@ -187,7 +188,7 @@ GUIDES = [
         "published": "2026-11-30",
     },
     {
-        "slug": "wall-clock-for-living-room",
+        "slug": "wall-clock-for-living-room", "cluster": "living-room-wall-decor",
         "h1": "Wall clock for the living room: size, style and where to hang it",
         "title": "Wall clock for living room: size guide",
         "crumb": "Wall clocks",
@@ -227,7 +228,7 @@ GUIDES = [
         "published": "2026-11-30",
     },
     {
-        "slug": "housewarming-gift-ideas",
+        "slug": "housewarming-gift-ideas", "cluster": "housewarming-gifts",
         "h1": "Housewarming gift ideas for an Indian family",
         "title": "Housewarming gift ideas (griha pravesh)",
         "crumb": "Housewarming gifts",
@@ -272,7 +273,7 @@ GUIDES = [
         "published": "2026-11-30",
     },
     {
-        "slug": "moon-lamp-buying-guide",
+        "slug": "moon-lamp-buying-guide", "cluster": "moon-lamp",
         "h1": "3D moon lamp buying guide: size, colours and charging",
         "title": "3D moon lamp buying guide",
         "crumb": "Moon lamps",
@@ -310,7 +311,7 @@ GUIDES = [
         "published": "2026-11-30",
     },
     {
-        "slug": "curtain-fairy-lights-guide",
+        "slug": "curtain-fairy-lights-guide", "cluster": "curtain-lights",
         "h1": "Curtain and fairy lights: how to choose the right size and type",
         "title": "Curtain & fairy lights buying guide",
         "crumb": "Curtain lights",
@@ -360,7 +361,7 @@ GUIDES = [
         "published": "2026-11-30",
     },
     {
-        "slug": "mahadev-keychains",
+        "slug": "mahadev-keychains", "cluster": "mahadev-keychain",
         "h1": "Mahadev keychains for bike and car keys: what to check",
         "title": "Mahadev keychain for bike & car keys",
         "crumb": "Mahadev keychains",
@@ -404,7 +405,7 @@ GUIDES = [
 GUIDES += [
     {
         "lang": "hi",
-        "slug": "shiv-ji-ki-painting-ghar-mein-kahan-lagaye",
+        "slug": "shiv-ji-ki-painting-ghar-mein-kahan-lagaye", "cluster": "shiva-painting-vastu", "pair": "shiva-paintings-for-home",
         "h1": "शिव जी की पेंटिंग घर में कहाँ लगाएं: दिशा, साइज़ और फ्रेम",
         "title": "शिव जी की पेंटिंग घर में कहाँ लगाएं",
         "crumb": "शिव पेंटिंग",
@@ -444,7 +445,7 @@ GUIDES += [
     },
     {
         "lang": "hi",
-        "slug": "car-dashboard-par-bhagwan-ki-murti",
+        "slug": "car-dashboard-par-bhagwan-ki-murti", "cluster": "car-dashboard-idols", "pair": "car-dashboard-idols",
         "h1": "कार डैशबोर्ड पर भगवान की मूर्ति: कौन सी लें और कैसे लगाएं",
         "title": "कार डैशबोर्ड पर भगवान की मूर्ति",
         "crumb": "कार डैशबोर्ड मूर्ति",
@@ -492,7 +493,7 @@ GUIDES += [
     },
     {
         "lang": "hi",
-        "slug": "mixer-grinder-kaise-chune",
+        "slug": "mixer-grinder-kaise-chune", "cluster": "mixer-grinder", "pair": "how-to-choose-mixer-grinder",
         "h1": "मिक्सर ग्राइंडर कैसे चुनें: वॉट, जार और मोटर की सुरक्षा",
         "title": "मिक्सर ग्राइंडर कैसे चुनें",
         "crumb": "मिक्सर ग्राइंडर",
@@ -538,7 +539,7 @@ GUIDES += [
     },
     {
         "lang": "hi",
-        "slug": "buddha-ki-murti-ghar-mein-kahan-rakhe",
+        "slug": "buddha-ki-murti-ghar-mein-kahan-rakhe", "cluster": "buddha-vastu", "pair": "buddha-statue-for-home",
         "h1": "बुद्ध की मूर्ति घर में कहाँ रखें: दिशा, मुद्रा और साइज़",
         "title": "बुद्ध की मूर्ति घर में कहाँ रखें",
         "crumb": "बुद्ध की मूर्ति",
@@ -576,7 +577,7 @@ GUIDES += [
     },
     {
         "lang": "hi",
-        "slug": "deewar-ghadi-kis-disha-mein-lagaye",
+        "slug": "deewar-ghadi-kis-disha-mein-lagaye", "cluster": "living-room-wall-decor", "pair": "wall-clock-for-living-room",
         "h1": "दीवार घड़ी किस दिशा में लगाएं: साइज़, ऊँचाई और वास्तु",
         "title": "दीवार घड़ी किस दिशा में लगाएं",
         "crumb": "दीवार घड़ी",
@@ -615,3 +616,14 @@ GUIDES += [
         "published": "2026-11-30",
     },
 ]
+
+
+# Guides written by the daily guide writer (scripts/guide_writer.py) after passing its checks; same format and rules.
+# Hand-written pages that already cover a keyword cluster (so the writer does not repeat them):
+HANDWRITTEN_COVERAGE = [("shiva-painting-living-room", "en"), ("car-dashboard-idols", "en"), ("new-home-kitchen", "en"),
+                        ("smartwatch-calling", "en"), ("power-bank", "en")]
+AUTO_FILE = __import__("pathlib").Path(__file__).resolve().parent.parent / "data" / "seo" / "guides-auto.json"
+try:
+    GUIDES += __import__("json").loads(AUTO_FILE.read_text(encoding="utf-8"))
+except (OSError, ValueError):
+    pass

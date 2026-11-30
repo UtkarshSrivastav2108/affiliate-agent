@@ -41,6 +41,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Skip a late duplicate of a slot that already ran
+        if: ${{ github.event_name == 'schedule' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          d=$(python3 scripts/schedule_guard.py "${{ github.event.schedule }}")
+          echo "schedule guard: $d"
+          if [ "$d" = "skip" ]; then echo "GS_SKIP=1" >> "$GITHUB_ENV"; fi
       - name: Secrets -> .env (never printed, never committed)
         env:
           DOTENV: ${{ secrets.DOTENV }}
@@ -88,6 +96,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # free-minutes guard (scripts/actions_budget.py): `need essential || exit 0`, `need optional && ...`
           need() { python3 scripts/actions_budget.py --need "$1"; }
+          if [ "${GS_SKIP:-0}" = 1 ]; then echo "this slot already ran (late GitHub cron); nothing to do"; exit 0; fi
           ${{ inputs.run }}
       - name: Save state back to the repo
         if: always()

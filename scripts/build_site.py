@@ -96,6 +96,18 @@ CATEGORY_GUIDES["devotional.html"] = CATEGORY_GUIDES["devotional.html"] + [CAR_G
 for _g in guide_data.GUIDES:  # catalogue guides link from their category page (only shown once the page exists)
     for _page in _g.get("link_from", []):
         CATEGORY_GUIDES[_page] = CATEGORY_GUIDES.get(_page, []) + [(f"/guides/{_g['slug']}.html", _g["link_label"])]
+# Category <title>s phrased the way people search (Google autocomplete clusters in data/seo/keyword-map.json).
+# Each stays <= 39 chars so "<title> | Going Social Deals" fits in 60. A category page only uses it while it exists.
+CATEGORY_SEO_TITLE = {
+    "devotional.html": "Shiva Paintings, Idols & Pooja Items",
+    "home-decor.html": "Home Decor Items for Living Room",
+    "home-kitchen.html": "Mixer Grinders, Kettles & Kitchen Items",
+    "electronics.html": "Smartwatches & Power Banks on Budget",
+    "grooming.html": "Hair Dryers & Beard Trimmers",
+    "car.html": "Car Dashboard Idols: Ganesh & Hanuman",
+    "fashion.html": "Winter Shawls & Stoles for Women",
+}
+HOME_TITLE = "Going Social Deals: Home Decor & Devotional Finds"
 # Questions shoppers ask before buying in each category. General, verifiable buying guidance only: no product claims,
 # prices, ratings or medical/legal advice. Rendered visibly on the category page + FAQPage JSON-LD (same text).
 CATEGORY_FAQ = {
@@ -567,7 +579,7 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
            {"@context": "https://schema.org", "@type": "WebSite", "name": L.NAME, "url": L.SITE_URL + "/", "inLanguage": "en-IN",
             "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": L.SITE_URL + "/search.html?q={search_term_string}"},
                                 "query-input": "required name=search_term_string"}}]
-    return L.page(title="Handpicked Home & Lifestyle Finds | Going Social Deals",
+    return L.page(title=HOME_TITLE,
                   desc="Handpicked home, kitchen, devotional and lifestyle finds from Amazon India, checked before we list them. Compare picks and see today’s price on the store.",
                   path="/", body=body, nav=nav, active="/", lds=lds,
                   head_more='\n<meta name="p:domain_verify" content="473f9920ff0e4c8be7f17c556f524c86"/>' + banners.hero_preload())
@@ -729,7 +741,7 @@ def car_guide(products, tag, nav, site=None):
     body = f"""<div class="gs-container">{L.crumbs(crumbs)}
   <div class="gs-pagehead"><p class="gs-kicker">Guide</p><h1 class="gs-display">Car dashboard idols: how to choose and fix one</h1>
     <p>A small idol on the dashboard is one of the first things many families add to a new car. The right one depends less on the design and more on your dashboard: how much flat space it has, where the airbag is, and how hot the car gets when parked.</p>
-    <p class="gs-pagehead__tip">Contains affiliate links. Prices change daily, so we link to the store for today's price.</p></div>
+    <p class="gs-pagehead__tip">Contains affiliate links. Prices change daily, so we link to the store for today's price.</p>{guide_pair_link('car-dashboard-idols', site)}</div>
   <div class="gs-prose" style="max-width:none">
   <h2 id="quick-answer">Quick answer</h2>
   <div class="gs-table-wrap"><table class="gs-table qa-table"><caption>Our shortlist, from the idols we currently list</caption>
@@ -776,6 +788,22 @@ GUIDE_TEXT = {
 }
 
 
+def guide_pair_link(slug, site=None):
+    """'Read this in Hindi/English' line for a guide that has the same topic in the other language ("" otherwise)."""
+    site = site or SITE
+    other = None
+    for x in guide_data.GUIDES:
+        if x["slug"] == slug and x.get("pair"):
+            other = (x["pair"], "en")
+        elif x.get("pair") == slug:
+            other = (x["slug"], "hi")
+    if not other or not (site / "guides" / f"{other[0]}.html").exists():
+        return ""
+    label = "यह गाइड हिंदी में पढ़ें" if other[1] == "hi" else "Read this guide in English"
+    lang = "hi" if other[1] == "hi" else "en"
+    return f'<p class="gs-pagehead__guides"><a href="/guides/{other[0]}.html" hreflang="{lang}" lang="{lang}">{label} →</a></p>'
+
+
 def catalog_guide(g, products, tag, nav, site=None):
     """Write guides/<slug>.html for one scripts/guide_data.py entry. Returns the page path, or None (too few products)."""
     site = site or SITE
@@ -801,7 +829,7 @@ def catalog_guide(g, products, tag, nav, site=None):
     body = f"""<div class="gs-container">{L.crumbs(crumbs)}
   <div class="gs-pagehead"><p class="gs-kicker">{T["kicker"]}</p><h1 class="gs-display">{e(g["h1"])}</h1>
     <p>{e(g["intro"])}</p>
-    <p class="gs-pagehead__tip">{T["tip"]}</p></div>
+    <p class="gs-pagehead__tip">{T["tip"]}</p>{guide_pair_link(g["slug"], site)}</div>
   <div class="gs-prose" style="max-width:none">
   <h2 id="quick-answer">{T["quick"]}</h2>
   <div class="gs-table-wrap"><table class="gs-table qa-table"><caption>{e(g["caption"])}</caption>
@@ -1251,6 +1279,7 @@ def main():
         dyn = f"{lbl}: {' & '.join(real)}" if real else title
         if len(dyn) > 39 and len(real) > 1:  # keep "<dyn> | Going Social Deals" <= 60 chars
             dyn = f"{lbl}: {real[0]} & more"
+        dyn = CATEGORY_SEO_TITLE.get(fname, dyn)  # what people search (data/seo/keyword-map.json), not our internal labels
         fq_html, fq_ld = category_faq(fname)
         target.write_text(listing_page(items, tag, path="/" + fname, title=f"{dyn} | {L.NAME}", desc=desc, h1=h1, extra=category_extra(fname),
                                        faq_html=fq_html, faq_ld=fq_ld, body_attrs=f' data-view-category="{e(fname[:-5])}"',

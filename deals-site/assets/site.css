@@ -462,6 +462,8 @@ footer.gs-footer { margin-top: var(--sp-16); padding: var(--sp-12) 0 var(--sp-10
 .gs-footer a { color: var(--c-muted); text-decoration: none; }
 .gs-footer a:hover { color: var(--c-accent); text-decoration: underline; }
 footer.gs-footer p { margin: 0 0 var(--sp-3); max-width: 46ch; }
+.gs-footer__hi { margin: var(--sp-6) 0 0; font-size: var(--fs-sm); line-height: 1.9; overflow-wrap: anywhere; }
+.gs-footer__hi a { white-space: nowrap; }
 .gs-footer__legal { margin-top: var(--sp-8); padding-top: var(--sp-5); border-top: 1px solid var(--c-border); display: flex; flex-wrap: wrap; gap: var(--sp-3) var(--sp-6); justify-content: space-between; font-size: var(--fs-xs); }
 footer.gs-footer .gs-footer__legal p { max-width: 90ch; margin: 0; }
 .gs-footer__theme { border: 0; background: none; color: var(--c-accent); cursor: pointer; padding: 0; font-size: var(--fs-xs); font-weight: var(--fw-bold); }

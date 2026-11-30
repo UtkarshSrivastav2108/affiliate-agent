@@ -28,6 +28,8 @@ jobs:
       run: |
         need essential || exit 0
         python3 scripts/daily_run.py --only catalog,merge,wishlink,verify,pool,coupons || echo "warn: discovery had errors"
+        # one new buying guide a day (English/Hindi alternating), published only if it passes scripts/guide_writer.py checks
+        if need optional; then timeout 700 python3 scripts/guide_writer.py run || echo "warn: guide writer failed"; fi
         python3 scripts/daily_run.py --only content,revenue_prep,growth_content,images,build,deploy,growth_publish,newsletter_push,community,telegram_growth,seo_report,revenue_report
         python3 scripts/feed_check.py || echo "warn: feed check failed"
         # Hindi-first product-visual video (real product visual + Hindi voice + disclosure; cap data/automation.json video_pipeline.daily_cap = 1/day).

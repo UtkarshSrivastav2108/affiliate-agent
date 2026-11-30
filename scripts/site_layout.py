@@ -192,6 +192,20 @@ def header(nav, active=""):
 <!-- GSHEADER:END -->"""
 
 
+def hindi_guides_row():
+    """Footer row linking the Hindi guides that exist (internal links from every page help them get crawled)."""
+    try:
+        import guide_data
+    except ImportError:
+        return ""
+    links = [(g["slug"], g["crumb"]) for g in guide_data.GUIDES
+             if g.get("lang") == "hi" and (SITE / "guides" / f"{g['slug']}.html").exists()]
+    if not links:
+        return ""
+    items = " · ".join(f'<a href="/guides/{e(s)}.html">{e(c)}</a>' for s, c in links)
+    return f'<p class="gs-footer__hi" lang="hi"><strong>हिंदी गाइड:</strong> {items}</p>'
+
+
 def footer(nav):
     cats = "".join(f'<li><a href="{e(h)}">{e(l)}</a></li>' for l, h, _ in nav["cats"])
     return f"""<!-- GSFOOTER:START -->
@@ -210,6 +224,7 @@ def footer(nav):
       <div><h2>Company</h2><ul><li><a href="/about.html">About &amp; how we pick</a></li><li><a href="/affiliate-disclosure.html">Affiliate disclosure</a></li>
         <li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms of use</a></li><li><a href="/about.html#contact">Contact</a></li></ul></div>
     </div>
+    {hindi_guides_row()}
     <div class="gs-footer__legal">
       <p>{e(DISCLOSURE)}</p>
       <p>© 2026 Going Social · <button class="gs-footer__theme" type="button" data-theme-reset>Use device theme</button></p>
