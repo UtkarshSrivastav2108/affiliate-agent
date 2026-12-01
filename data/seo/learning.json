@@ -1,76 +1,89 @@
 {
  "date": "2026-12-01",
  "category_weight": {
-  "devotional.html": 0.708,
-  "car.html": 0.207,
-  "home-kitchen.html": 0.024,
-  "electronics.html": 0.021,
-  "home-decor.html": 0.008,
-  "fashion.html": 0.006
+  "devotional.html": 0.668,
+  "car.html": 0.293,
+  "home-kitchen.html": 0.011,
+  "electronics.html": 0.01,
+  "home-decor.html": 0.004,
+  "fashion.html": 0.003
  },
  "product_boost": {
+  "B0CP9VC4TY": 1.34,
   "B0BGM5VH4S": 3.0,
-  "B0CFDWCYLQ": 0.13,
-  "B0D9KB25P5": 0.2,
-  "B0CHWD6M18": 0.06,
-  "B07PNJGH6Q": 0.04,
-  "B0C5MT21KB": 0.02,
-  "B0DDY6MJGR": 0.02,
-  "B0FN6BPW8J": 0.02,
-  "B0CWLPD8VP": 0.02,
-  "B0CLHWY2WN": 0.02,
-  "B0DH2BX11X": 0.02,
+  "B0CFDWCYLQ": 1.87,
+  "B0D9KB25P5": 1.91,
+  "B0CHWD6M18": 0.04,
+  "B07PNJGH6Q": 0.03,
+  "B0C5MT21KB": 0.01,
+  "B0DDY6MJGR": 0.01,
+  "B0FN6BPW8J": 0.01,
+  "B0CWLPD8VP": 0.01,
+  "B0CLHWY2WN": 0.01,
+  "B0DH2BX11X": 0.01,
   "B0HLSSVFM1": 0.01,
   "B0FWKK76M1": 0.01,
   "B0CR1851X8": 0.01,
-  "B0CHWFS59C": 0.01,
-  "B0F2SJKH5J": 0.01,
-  "B0FMRKSLJY": 0.12,
-  "B0GGRWS65G": 0.46,
-  "B0CWY34GHS": 0.81
+  "B0CHWFS59C": 0.97,
+  "B0F2SJKH5J": 0.75,
+  "B0FMRKSLJY": 0.07,
+  "B0CWY34GHS": 2.3,
+  "B0GGRWS65G": 2.07,
+  "B0DF5D9241": 1.04,
+  "B0D7MM7SLT": 1.04,
+  "B0B18R54LD": 1.04,
+  "B09MMFCCX2": 0.96,
+  "B0D1R4P5JH": 0.96,
+  "B09WK9BG2J": 0.96,
+  "B0G1YBM73M": 0.96,
+  "B0CPYHZLV5": 0.96,
+  "B0CHN76Y2H": 0.96,
+  "B07XJYFM5V": 0.74,
+  "B0CYHG36QS": 0.74,
+  "B084FFQK38": 0.74
  },
  "winners": [
   {
    "product": "B0BGM5VH4S",
    "title": "Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chan",
-   "youtube_views": 516,
+   "youtube_views": 547,
    "telegram_views": 3,
-   "site_clicks": 0
+   "site_clicks": 13
   },
   {
    "product": "B0CWY34GHS",
    "title": "SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.",
    "youtube_views": 0,
    "telegram_views": 0,
-   "site_clicks": 7
+   "site_clicks": 31
   },
   {
    "product": "B0GGRWS65G",
    "title": "Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), ",
    "youtube_views": 0,
    "telegram_views": 0,
-   "site_clicks": 4
+   "site_clicks": 28
   },
   {
    "product": "B0D9KB25P5",
    "title": "Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev",
    "youtube_views": 35,
    "telegram_views": 0,
-   "site_clicks": 0
+   "site_clicks": 24
   },
   {
    "product": "B0CFDWCYLQ",
    "title": "Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home &",
-   "youtube_views": 22,
-   "telegram_views": 0,
-   "site_clicks": 0
+   "youtube_views": 23,
+   "telegram_views": 1,
+   "site_clicks": 24
   }
  ],
  "sources": {
   "youtube_videos": 8,
-  "youtube_views_total": 600,
+  "youtube_views_total": 715,
   "telegram_posts": 20,
-  "telegram_views_total": 51,
+  "telegram_views_total": 49,
   "site_outbound_clicks_7d": 7,
   "site_sessions_7d": 10,
   "sessions_by_source_7d": {

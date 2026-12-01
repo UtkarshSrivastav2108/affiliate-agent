@@ -1,9 +1,60 @@
 {
  "_about": "Numbers the owner shared from tools without an API; read by scripts/performance_learner.py as store clicks.",
- "source": "Wishlink shop wishlink.com/formless.realm (owner screenshot, all time)",
+ "source": "Wishlink creator analytics (owner screenshots): all-time shop clicks + 1 Dec post clicks (Facebook reel cross-posts), split evenly over each post's products",
  "date": "2026-12-01",
  "clicks": {
-  "B0GGRWS65G": 4,
-  "B0CWY34GHS": 7
- }
+  "B0CWY34GHS": 31,
+  "B0GGRWS65G": 28,
+  "B0D9KB25P5": 24,
+  "B0CFDWCYLQ": 24,
+  "B0DF5D9241": 14,
+  "B0D7MM7SLT": 14,
+  "B0CP9VC4TY": 14,
+  "B0B18R54LD": 14,
+  "B09MMFCCX2": 13,
+  "B0D1R4P5JH": 13,
+  "B09WK9BG2J": 13,
+  "B0BGM5VH4S": 13,
+  "B0G1YBM73M": 13,
+  "B0CPYHZLV5": 13,
+  "B0CHWFS59C": 13,
+  "B0CHN76Y2H": 13,
+  "B07XJYFM5V": 10,
+  "B0F2SJKH5J": 10,
+  "B0CYHG36QS": 10,
+  "B084FFQK38": 10
+ },
+ "posts_1dec": {
+  "11325033": {
+   "title": "महादेव की पेंटिंग और मूर्ति | Mahadev Painting & Idol",
+   "clicks": 53,
+   "channel": "facebook reel (cross-posted)"
+  },
+  "11325031": {
+   "title": "शिव भक्तों के लिए | For Shiva Devotees",
+   "clicks": 42,
+   "channel": "facebook reel (cross-posted)"
+  },
+  "11325029": {
+   "title": "महाशिवरात्रि गिफ्ट | Mahashivratri Gifts",
+   "clicks": 52,
+   "channel": "facebook reel (cross-posted)"
+  },
+  "11325026": {
+   "title": "शिव जी की मूर्ति ऑफिस डेस्क के लिए | Shiva Idol for Desk",
+   "clicks": 38,
+   "channel": "facebook reel (cross-posted)"
+  },
+  "11325023": {
+   "title": "नंदी और महादेव | Nandi & Mahadev Decor",
+   "clicks": 54,
+   "channel": "facebook reel (cross-posted)"
+  },
+  "11325021": {
+   "title": "पूजा के लिए अगरबत्ती और दीया | Pooja Agarbatti & Diya",
+   "clicks": 52,
+   "channel": "facebook reel (cross-posted)"
+  }
+ },
+ "wishlink_today_total_clicks": 479
 }
