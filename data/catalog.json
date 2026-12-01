@@ -145,7 +145,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-01T22:01:46"
   },
   "title": "SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273",
   "category": "Shiva Paintings",
@@ -187,7 +188,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0CHWD6M18": {
   "key": "B0CHWD6M18",
@@ -335,7 +337,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-01T22:01:46"
   },
   "title": "Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home & Office Showpiece",
   "category": "Car Dashboard Idols",
@@ -377,7 +380,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0F2SJKH5J": {
   "key": "B0F2SJKH5J",
@@ -397,7 +401,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-01T22:01:46"
   },
   "title": "Hanuman Ji & Ganesha Idol for Car Dashboard Blessing Showpiece",
   "category": "Car Dashboard Idols",
@@ -439,7 +444,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B09MMFCCX2": {
   "key": "B09MMFCCX2",
@@ -19887,21 +19893,27 @@
  },
  "B0CPJGLL9M": {
   "key": "B0CPJGLL9M",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-01T22:01:46",
+    "source": "verified-auto-2026-12-01-rejected.json",
+    "note": "rating 3.3 below 3.5"
    }
   ],
   "channels": {},
   "title": "The Castle Decor Lord Shiva Mahadev rising sun painting with frame (36x60)",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "verified-auto-2026-12-01-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CPJGLL9M",
    "name": "The Castle Decor Lord Shiva Mahadev rising sun painting with frame (36x60)",
@@ -21204,5 +21216,473 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B0D4ZCPZ4S": {
+  "key": "B0D4ZCPZ4S",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "STYLE SUTRA Festival Christmas Tree LED Fairy Lights Red 12x12x45cm",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B08QRNZRLF": {
+  "key": "B08QRNZRLF",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Collectible India Christmas Mini Santa Claus Ornaments Decoration Set, Pack of 12",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0822SB8ND": {
+  "key": "B0822SB8ND",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Collectible India Christmas Mini Santa Claus Ornaments Decoration Set (72 Pcs)",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B09N8ZHNVH": {
+  "key": "B09N8ZHNVH",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Collectible India 100 Pcs Christmas Mini Ornaments Decoration Set (Bells, Santa, Gifts)",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0DQCLBGK5": {
+  "key": "B0DQCLBGK5",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Polystone Santa Claus Ornament Set (Pack of 4) Hand Painted Miniature",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0G4HH5TYB": {
+  "key": "B0G4HH5TYB",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Tree Ornament Set, Santa Claus with Sleigh, Reindeer, Snowman, 5 Pieces",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0FXXLKRWV": {
+  "key": "B0FXXLKRWV",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "12 Pcs Red Mini Santa Ornaments for Christmas Tree Decorations",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0FZKW9S9P": {
+  "key": "B0FZKW9S9P",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "HashWOW 6FT Christmas Tree with Sturdy Stand for Home Decor",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0D8W8HW6C": {
+  "key": "B0D8W8HW6C",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "fizzytech 6 Feet Premium PE & PVC Pine Artificial Christmas Tree with 1256 Tips",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B08FXMLNRD": {
+  "key": "B08FXMLNRD",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "GENERIC Artificial 6 feet Christmas Tree Xmas Pine Tree with Solid Plastic Legs",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0FM8VC3FD": {
+  "key": "B0FM8VC3FD",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "KUNJ CART Lord Shiva Wall Painting",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0CBTY5C34": {
+  "key": "B0CBTY5C34",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Lord Shiva (shiv ling) multi coloured modern art painting on canvas, hand painted",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0FPKGK329": {
+  "key": "B0FPKGK329",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Luxury Brass Pooja Thali Set with Decorative Box, Gold Plated, 7-Piece Set",
+  "category": "Devotional",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B08KQF1N6L": {
+  "key": "B08KQF1N6L",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "KBB Brass Deepak THALI - Diya THALI - Pooja THALI",
+  "category": "Devotional",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0CJRN3S86": {
+  "key": "B0CJRN3S86",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Confetti Gifts Bride to be Wedding Bridal gift hamper for Friends Sister, Pack of 4",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0FDGW7G2J": {
+  "key": "B0FDGW7G2J",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "SURPRISE IN A BOX Bridesmaid Gift Box for Women",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0FJ6DFJ9V": {
+  "key": "B0FJ6DFJ9V",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Gift Hamper Baskets for Wedding",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B09MKQ3JP7": {
+  "key": "B09MKQ3JP7",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Women's Winter Wear Woolen Muffler (Color & Design Varies) - Lines (Pack of 2)",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B07ZKDTKW2": {
+  "key": "B07ZKDTKW2",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "BOXO Winter Accessories Woolen Muffler With Military Gloves For Men And Women",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B07L5JGCCC": {
+  "key": "B07L5JGCCC",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Stylathon Winter Combo Self Design Muffler + Woolen Thermal Gloves & Winter Cap",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B01N4EHKLK": {
+  "key": "B01N4EHKLK",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Lotus Herbals Winter Pack AloeSoft SPF 20 Body Lotion 250 ml and Raspberry Lip Balm",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0DPWWFHCQ": {
+  "key": "B0DPWWFHCQ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Lotus Herbals Winter Kit Almondnourish Body Lotion 250ml + Cherry Lip Therapy 3.5g",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0DFGDMZ6M": {
+  "key": "B0DFGDMZ6M",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Dabur Gulabari Moisturizing Cold Cream 100gm + Lip Balm 8gm (Free)",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B09RV2FDF5": {
+  "key": "B09RV2FDF5",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Candes 2 Rod Carbon Room Heater for Winter, 500W/1000W, 180 Degree Oscillating",
+  "category": "Electronics",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B081SRJVNH": {
+  "key": "B081SRJVNH",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Nr Retail Water Heater Immersion 1500W Rod for Winter - Black",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
+ },
+ "B0GVK5F2DW": {
+  "key": "B0GVK5F2DW",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-01T22:01:46",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Padded Car Seat Covers Full Set with Storage Organizer, Anti Slip, Breathable Leather",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "status_at": "2026-12-01T22:01:46",
+  "source": "research-agent"
  }
 }

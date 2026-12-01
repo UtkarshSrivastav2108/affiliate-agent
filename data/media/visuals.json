@@ -140,5 +140,53 @@
  "B0GGRWS65G": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
   "checked_at": "2026-12-01T08:53:21"
+ },
+ "B0DF5D9241": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-01T22:00:45"
+ },
+ "B0B18R54LD": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-01T22:00:48"
+ },
+ "B0D7MM7SLT": {
+  "source": "openverse",
+  "kind": "image",
+  "exact": false,
+  "sha256": "7919b8bb534b1e7e04b4f83cc749202cdd245b11b5b427974f04fd3bb409f626",
+  "id": "ed719a05-2649-460e-bcbe-cf3405f55f66",
+  "url": "https://live.staticflickr.com/3335/3308013719_0915e2acff_b.jpg",
+  "title": "Lord Shiva's Trishul",
+  "creator": "Mike Prince",
+  "creator_url": "https://www.flickr.com/photos/70804987@N00",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "foreign_landing_url": "https://www.flickr.com/photos/70804987@N00/3308013719",
+  "provider": "flickr",
+  "tags": [
+   "architectureandbuildings",
+   "artandarchitecture",
+   "bangalore",
+   "basavanagudi",
+   "bengaluru",
+   "cavetemple",
+   "cultureandcommunities",
+   "gavigangadhareshwaratemple",
+   "hinduism",
+   "india",
+   "karnataka",
+   "religion",
+   "shiva",
+   "temples",
+   "trident",
+   "trishul"
+  ],
+  "attribution": "Image: \"Lord Shiva's Trishul\" by Mike Prince, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/70804987@N00/3308013719",
+  "confident": true,
+  "relevance": "title has 'trishul', tags have 'trident', form 'trishul'",
+  "query": "trishul",
+  "status": "READY",
+  "checked_at": "2026-12-01T22:01:18"
  }
 }

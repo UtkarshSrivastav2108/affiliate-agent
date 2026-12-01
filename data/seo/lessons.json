@@ -94,10 +94,10 @@
   }
  ],
  "recurring": {
-  "broken-link": 7,
-  "canonical": 7,
-  "meta-description": 7,
-  "sitemap": 3,
+  "broken-link": 8,
+  "canonical": 8,
+  "meta-description": 8,
+  "sitemap": 4,
   "check_site": 1,
   "duplicate-title": 1,
   "thin-content": 1

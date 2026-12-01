@@ -69,15 +69,19 @@
    "name": "Facebook posts",
    "minutes": 1
   },
+  "46681907058": {
+   "name": "Telegram posts",
+   "minutes": 1
+  },
   "46690391637": {
    "name": "Coupon refresh",
    "minutes": 1
   },
-  "46681907058": {
-   "name": "Telegram posts",
+  "46692011444": {
+   "name": "Facebook posts",
    "minutes": 1
   }
  },
- "used": 66,
- "checked_at": "2026-12-01T22:00"
+ "used": 67,
+ "checked_at": "2026-12-01T22:01"
 }

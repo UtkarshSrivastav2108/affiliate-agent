@@ -1,40 +1,40 @@
 {
- "checked_at": "2026-11-30T21:56",
+ "checked_at": "2026-12-01T22:01",
  "jobs": [
   {
    "job": "Coupon refresh",
    "label": "github",
    "schedule": [],
    "status": "ok",
-   "detail": "success at 30 Nov 14:18 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46384862019"
+   "detail": "success at 01 Dec 21:52 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46690391637"
   },
   {
    "job": "Evening run",
    "label": "github",
    "schedule": [],
    "status": "ok",
-   "detail": "success at 30 Nov 03:57 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46317879775"
+   "detail": "success at 01 Dec 11:55 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46590307365"
   },
   {
    "job": "Morning run",
    "label": "github",
    "schedule": [],
    "status": "ok",
-   "detail": "success at 30 Nov 18:23 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46422935337"
+   "detail": "success at 01 Dec 08:40 (via backup scheduler / manual: GitHub cron not firing) https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46566550194"
   },
   {
    "job": "SEO agent",
    "label": "github",
    "schedule": [],
    "status": "ok",
-   "detail": "success at 30 Nov 17:53 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46418145051"
+   "detail": "success at 01 Dec 03:10 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46519132576"
   },
   {
    "job": "Telegram posts",
    "label": "github",
    "schedule": [],
    "status": "ok",
-   "detail": "success at 30 Nov 19:34 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46434848613"
+   "detail": "success at 01 Dec 11:26 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/46586649085"
   }
  ],
  "not_installed_from_ops": [],
@@ -43,13 +43,11 @@
   "off_by_flag": {},
   "skipped": {},
   "ok": {
-   "coupons": "3 live coupon(s); expired today 0; admitad: 209 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credential",
-   "build": "build + checks + pre-deploy gate OK",
-   "deploy": "deployed",
-   "report": "reports/daily/2026-11-30.md"
+   "trending": "OK: queued 26 new candidates (26 with a trend signal) for manual review",
+   "report": "reports/daily/2026-12-01.md"
   }
  },
- "last_daily_run": "2026-11-30",
+ "last_daily_run": "2026-12-01",
  "flags": {
   "AUTO_COMMIT": "1",
   "AUTO_DEPLOY": "1",
@@ -83,7 +81,7 @@
   "AMAZON_TAG_WEB": "set",
   "AMAZON_TAG_TELEGRAM": "set"
  },
- "disk_free_gb": 91.3,
+ "disk_free_gb": 95.1,
  "low_disk": false,
  "stale_locks": [],
  "launchctl_available": false,

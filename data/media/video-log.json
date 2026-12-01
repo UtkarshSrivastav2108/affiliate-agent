@@ -713,6 +713,181 @@
    "id": "B0CP9VC4TY-instagram-hi-d786533bc7",
    "status": "generated",
    "info": "/home/runner/work/affiliate-agent/affiliate-agent/data/media/instagram/B0CP9VC4TY-instagram-hi-d786533bc7"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "run",
+   "considered": 112,
+   "eligible": 98,
+   "language": "hi",
+   "dry_run": false,
+   "cap": 2
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B07TBFY4VF",
+   "reason": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B09V2W1PRB",
+   "reason": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B07PNJGH6Q",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0CHN76Y2H",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0CHWFS59C",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0CHWD6M18",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0D9KB25P5",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0CFDWCYLQ",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0F2SJKH5J",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0DDY6MJGR",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0BGM5VH4S",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0CP9VC4TY",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0GGRWS65G",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:42",
+   "event": "skipped",
+   "product": "B0CWY34GHS",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T22:00:45",
+   "event": "skipped",
+   "product": "B0DF5D9241",
+   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_NO_VALID_PRODUCT_VISUAL: no image passed license + relevance + resolution checks; 7d8b1e1a-3c69-4fad-b8cc-2abbc3468485: not relevant (title names a place/landmark ('festival'), not a product); 90d86d9b-a0fe-4a18-8fbe-f0c1383793dd: not relevant (no artwork/canvas/painting/paintings in the title (may be the wrong kind of object)); fdafbec5-a1a9-4bf8-a58f-e76899f8d43a: not relevant (tags lack product keywords); fa74179a-1861-4f12-899c-2601ca59952c: not relevant (no artwork/canvas/painting/paintings in the title (may be the wrong kind of object))",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-01T22:00:48",
+   "event": "skipped",
+   "product": "B0B18R54LD",
+   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_NO_VALID_PRODUCT_VISUAL: no image passed license + relevance + resolution checks; 291d8cb2-5ab5-4264-87fd-c957c0076240: license by-sa not allowed; 8f68651b-1395-4c8c-bd2f-f66b3795d33c: not relevant (title lacks core keyword); ef43358b-25f1-4938-ad40-8e6e2b691c75: license by-sa not allowed; 363bdc75-6d26-4ad6-b7d9-f8c77fb0fcc2: not relevant (title names a place/landmark ('temple'), not a product)",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-01T22:01:18",
+   "event": "generated",
+   "product": "B0D7MM7SLT",
+   "platform": "youtube",
+   "language": "hi",
+   "id": "B0D7MM7SLT-youtube-hi-d6b2e189f7",
+   "status": "READY",
+   "reasons": [],
+   "visual_source": "openverse",
+   "mean_volume_db": -15.0,
+   "seconds": 15.91
+  },
+  {
+   "at": "2026-12-01T22:01:37",
+   "event": "generated",
+   "product": "B0D7MM7SLT",
+   "platform": "instagram",
+   "language": "hi",
+   "id": "B0D7MM7SLT-instagram-hi-c0db579e13",
+   "status": "READY",
+   "reasons": [],
+   "visual_source": "openverse",
+   "mean_volume_db": -14.8,
+   "seconds": 14.99
+  },
+  {
+   "at": "2026-12-01T22:01:37",
+   "event": "language",
+   "product": "B0D7MM7SLT",
+   "language": "hi"
+  },
+  {
+   "at": "2026-12-01T22:01:39",
+   "event": "published",
+   "product": "B0D7MM7SLT",
+   "platform": "youtube",
+   "language": "hi",
+   "id": "B0D7MM7SLT-youtube-hi-d6b2e189f7",
+   "status": "published",
+   "info": "https://youtube.com/shorts/QYNwn5fMgZo"
+  },
+  {
+   "at": "2026-12-01T22:01:39",
+   "event": "prepared",
+   "product": "B0D7MM7SLT",
+   "platform": "instagram",
+   "language": "hi",
+   "id": "B0D7MM7SLT-instagram-hi-c0db579e13",
+   "status": "generated",
+   "info": "/home/runner/work/affiliate-agent/affiliate-agent/data/media/instagram/B0D7MM7SLT-instagram-hi-c0db579e13"
   }
  ],
  "_about": "Video pipeline events (generated, published, skipped + reason). Public-safe: no revenue data."
