@@ -124,6 +124,20 @@ def draw(question, kicker, photo, out):
     return True
 
 
+def wishlink_post_for_guide(g):
+    """A Wishlink post (reel with tagged products) on the same topic as the guide: car guides -> a post with a car
+    idol, Shiva guides -> a post with a Shiva painting/idol. None when nothing matches."""
+    data = gs.load_json(gs.DATA / "wishlink-links.json", {})
+    posts = data.get("posts", []) if isinstance(data, dict) else []
+    products = {str(p.get("asin", "")).upper(): p for p in gs.load_json(gs.DATA / "products.json", [])}
+    want = ("Car Dashboard Idols",) if re.search(r"car|dashboard", g["slug"]) else \
+           ("Shiva Paintings", "Deity Paintings", "Devotional") if re.search(r"shiv|mahadev|murti|buddha", g["slug"]) else ()
+    if not want:
+        return None
+    hits = [x for x in posts if any((products.get(str(a).upper()) or {}).get("category") in want for a in x.get("asins", []))]
+    return hits[-1] if hits else None
+
+
 def quora_today(history, n=2):
     import community_common as cc
     items = cc.load_items()
@@ -177,6 +191,9 @@ def run(dry_run=False, out_dir=None, today=None, chat=None, opener=None, guides=
     kicker = GANESH if re.search(r"car|ganesh|ganpati", g["slug"]) else SHIV if re.search(r"shiv|mahadev", g["slug"]) else "आज का सवाल"
     link = (f"{gs.SITE_URL}/guides/{g['slug']}.html?utm_source=instagram&utm_medium=story"
             f"&utm_campaign=formless-{day.isoformat()}")
+    wl = wishlink_post_for_guide(g) if day.toordinal() % 3 == 0 else None   # every 3rd day: the owner's Wishlink reel
+    if wl:
+        link = wl["url"]
     tmp = Path(out_dir or (gs.ROOT / "data" / "media" / "previews")) / f"story-{day.isoformat()}.png"
     if not draw(question, kicker, photo, tmp):
         gs.log(NAME, "fonts or Pillow missing; story not drawn")

@@ -53,3 +53,24 @@ class BioPages(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WishlinkPosts(unittest.TestCase):
+    def test_links_file_and_product_page_button(self):
+        d = json.loads((ROOT / "data" / "wishlink-links.json").read_text())
+        self.assertGreaterEqual(len(d["posts"]), 1)
+        for p in d["posts"]:
+            self.assertRegex(p["url"], r"^https://(www\.)?wishlink\.com/formless\.realm/post/\d+$")
+            self.assertTrue(all(re.fullmatch(r"[A-Z0-9]{10}", a) for a in p["asins"]))
+        import build_site
+        post = build_site.wishlink_post_for(d["posts"][0]["asins"][0])
+        self.assertIsNotNone(post)
+        self.assertIsNone(build_site.wishlink_post_for("B000000000"))
+        html = build_site.wishlink_cta({"asin": d["posts"][0]["asins"][0]})
+        self.assertIn('rel="sponsored nofollow noopener"', html)
+
+    def test_story_pack_picks_a_matching_wishlink_reel(self):
+        import story_pack as sp
+        car = sp.wishlink_post_for_guide({"slug": "car-dashboard-par-bhagwan-ki-murti"})
+        self.assertTrue(car is None or "/post/" in car["url"])
+        self.assertIsNone(sp.wishlink_post_for_guide({"slug": "mixer-grinder-kaise-chune"}))

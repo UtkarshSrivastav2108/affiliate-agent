@@ -495,6 +495,21 @@ FORMLESS_MAP = ROOT / "data" / "formless-wishlink-map.json"
 FORMLESS_PAGES = ("devotional.html", "shiv-ji-ki-painting-aur-murti.html")   # + /ig.html (the Formless bio pages)
 
 
+WISHLINK_LINKS = ROOT / "data" / "wishlink-links.json"
+
+
+def wishlink_post_for(asin):
+    """The owner's Wishlink post (an Instagram reel with tagged products) that includes this product, or None."""
+    try:
+        posts = json.loads(WISHLINK_LINKS.read_text(encoding="utf-8")).get("posts", [])
+    except (OSError, ValueError):
+        return None
+    a = str(asin or "").upper()
+    hits = [x for x in posts if a and a in [str(y).upper() for y in x.get("asins", [])]
+            and re.match(r"^https://(www\.)?wishlink\.com/", str(x.get("url", "")))]
+    return hits[-1] if hits else None   # newest post first (ids grow)
+
+
 def formless_featured(products, tag, limit=4):
     """'आज की कथा से जुड़ी चीज़': products mapped to the newest Formless Realm reels (data/formless-wishlink-map.json),
     newest first, shown at the top of the Instagram bio pages. Real catalogue products only; each card keeps our
@@ -740,6 +755,15 @@ def image_credits_page(products, nav):
                       "Image credits", "Credits", inner, nav, robots="noindex, follow")
 
 
+def wishlink_cta(p):
+    """Secondary button on product pages: the Formless Realm reel on Wishlink that features this product."""
+    post = wishlink_post_for(p.get("asin"))
+    if not post:
+        return ""
+    return (f'<a class="gs-btn gs-btn--outline gs-btn--block" style="margin-top:8px" href="{e(post["url"])}" target="_blank" '
+            f'rel="sponsored nofollow noopener" lang="hi">Formless Realm की Wishlink रील में देखें</a>')
+
+
 def detail_page(p, tag, related, nav):
     import product_images as pi
     k, img, brand, typ = pkey(p), image_for(p), brand_of(p), type_label(p)
@@ -785,6 +809,7 @@ def detail_page(p, tag, related, nav):
       <div class="pd__box pd__cta">
         <a class="gs-btn gs-btn--primary gs-btn--block" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener" lang="hi">{e(buy_label(p))}</a>
         <p class="pd__fine">Sold and shipped by the merchant on {e(store_label(p))}, which shows today’s price and delivery. Affiliate link · <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
+        {wishlink_cta(p)}
         <div class="pd__row"><button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-save="{e(k)}" aria-pressed="false">{L.I['heart']}Save</button>
           <button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-share="{L.SITE_URL}{ppath(k)}" data-title="{e(p['title'])}">{L.I['share']}Share</button></div>
       </div>
