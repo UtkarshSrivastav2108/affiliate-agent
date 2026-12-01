@@ -224,6 +224,11 @@ Operations:
 - Silent until `ENABLE_META=1`, `META_PUBLISH=1`, `META_PAGE_ID` and `META_LONG_LIVED_TOKEN` are set
   (`scripts/meta_oauth_setup.py`), then `bash scripts/cutover.sh secrets`.
 - The owner's Page SEO and setup kit is in `~/Downloads/Going Social Facebook/`.
+- **Until the token exists, the Page is posted from the owner's Mac** (local only, not in this repo):
+  `~/GoingSocial/meta-tools` schedules the day's `daily_mix` posts in Meta Business Suite with the owner's saved
+  login. Launchd job `com.goingsocial.fbschedule` runs at 21:30 and is capped at 12/day. The first post went out
+  1 Dec 2026. **Unload that job before setting ENABLE_META=1**, or every post goes out twice.
+  Meta developer registration hit a Facebook security hold on 1 Dec. Retry on or after 4 Dec.
 
 ## Owner actions & new laptop
 - Steps only the owner can do: docs/owner-actions.md
