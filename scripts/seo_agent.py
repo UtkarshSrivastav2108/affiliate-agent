@@ -344,6 +344,12 @@ def site_issues(runner=None):
             for f in json.loads(r.stdout).get("findings", []):
                 if f["severity"] == "info":
                     continue
+                # AMP Web Stories (stories/) follow Google's own format: no shared layout, their own titles. Rewriting
+                # them made story titles equal to their guides' (1 Dec 2026) and blocked the deploy gate.
+                pages = [x.strip() for x in str(f.get("page", "")).split(",") if not x.strip().startswith("stories/")]
+                if not pages:
+                    continue
+                f = dict(f, page=", ".join(pages))
                 issues.append({"source": "site_audit", "page": f["page"], "check": f["check"], "detail": f["detail"],
                                "severity": "high" if f["severity"] == "error" and severity(f["check"], f["detail"]) != "critical"
                                else severity(f["check"], f["detail"])})
@@ -446,6 +452,7 @@ def plan_fixes(lh_res, issues, history, lessons, overrides, cfg, today, site=Non
                 wanted.setdefault(p, {}).setdefault("description", f"site_audit: {i['check']} {i['detail']}")
     fixes, skipped = [], []
     block = dt.timedelta(days=cfg["failed_fix_block_days"])
+    wanted = {p: v for p, v in wanted.items() if not p.startswith("stories/")}   # AMP Web Stories: never rewritten
     for page, fields in sorted(wanted.items()):
         f = site / page
         if not f.is_file():

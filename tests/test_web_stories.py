@@ -128,3 +128,33 @@ class WebStoriesTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SeoAgentLeavesStoriesAlone(unittest.TestCase):
+    """1 Dec 2026: the SEO agent shortened story titles to equal their guides' and blocked the deploy gate."""
+
+    def test_overrides_never_touch_amp_pages(self):
+        import json
+        import seo_overrides
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(lambda: shutil.rmtree(tmp, ignore_errors=True))
+        (tmp / "stories").mkdir()
+        amp = '<!doctype html>\n<html ⚡ lang="en">\n<head><title>Guide – Web Story</title></head><body></body></html>\n'
+        (tmp / "stories" / "g.html").write_text(amp)
+        ov = tmp / "overrides.json"
+        ov.write_text(json.dumps({"pages": {"stories/g.html": {"title": "Guide | Going Social Deals"}}, "img_alt": {"x": "y"}}))
+        self.assertEqual(seo_overrides.apply(tmp, ov), {})
+        self.assertEqual((tmp / "stories" / "g.html").read_text(), amp)
+
+    def test_site_audit_findings_on_stories_are_dropped(self):
+        import json
+        import seo_agent
+        findings = {"findings": [
+            {"severity": "warning", "page": "stories/a.html", "check": "title", "detail": "title 69 chars"},
+            {"severity": "error", "page": "guides/a.html, stories/a.html", "check": "duplicate-title", "detail": "same"},
+            {"severity": "warning", "page": "guides/b.html", "check": "title", "detail": "title 70 chars"}]}
+        runner = lambda cmd: SimpleNamespace(returncode=0, stderr="", stdout=json.dumps(findings) if "site_audit" in " ".join(map(str, cmd)) else "{}")
+        pages = [i["page"] for i in seo_agent.site_issues(runner) if i["source"] == "site_audit"]
+        self.assertNotIn("stories/a.html", " ".join(pages))
+        self.assertIn("guides/b.html", pages)
+        self.assertIn("guides/a.html", pages)

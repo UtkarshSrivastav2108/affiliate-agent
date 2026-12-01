@@ -82,6 +82,8 @@ def apply(site, path=None):
         if not f.is_file():
             continue
         old = f.read_text(encoding="utf-8")
+        if re.match(r"\s*<!doctype html>\s*<html[^>]*⚡", old[:400], re.I):
+            continue   # AMP Web Stories (scripts/web_stories.py) keep their own valid markup and titles
         new = apply_img_alt(apply_page(old, d["pages"].get(rel, {})), d["img_alt"])
         if new != old:
             f.write_text(new, encoding="utf-8")

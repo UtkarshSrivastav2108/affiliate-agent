@@ -199,7 +199,7 @@ def write(g, site=None, gp=None):
 <html ⚡ lang="{'hi' if lang == 'hi' else 'en'}">
 <head>
 <meta charset="utf-8">
-<title>{e(title)} ({e(t["story"])}) | {e(L.NAME)}</title>
+<title>{e(title)} – {e(t["story"])}</title>
 <link rel="canonical" href="{canonical}">
 <meta name="viewport" content="width=device-width">
 <meta name="robots" content="index, follow, max-image-preview:large">
