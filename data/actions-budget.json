@@ -1,6 +1,11 @@
 {
  "month": "2026-12",
- "runs": {},
- "used": 0,
- "checked_at": "2026-12-01T06:11"
+ "runs": {
+  "46547119855": {
+   "name": "Coupon refresh",
+   "minutes": 3
+  }
+ },
+ "used": 3,
+ "checked_at": "2026-12-01T08:31"
 }

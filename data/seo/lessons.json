@@ -2,10 +2,10 @@
  "failed_fixes": {},
  "worked": [],
  "recurring": {
-  "broken-link": 5,
-  "canonical": 5,
-  "meta-description": 5,
-  "sitemap": 1
+  "broken-link": 6,
+  "canonical": 6,
+  "meta-description": 6,
+  "sitemap": 2
  },
  "notes": []
 }

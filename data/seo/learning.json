@@ -1,10 +1,10 @@
 {
  "date": "2026-12-01",
  "category_weight": {
-  "devotional.html": 0.617,
-  "car.html": 0.169,
-  "home-kitchen.html": 0.023,
-  "electronics.html": 0.02,
+  "devotional.html": 0.683,
+  "car.html": 0.196,
+  "home-kitchen.html": 0.024,
+  "electronics.html": 0.021,
   "home-decor.html": 0.006,
   "fashion.html": 0.006
  },
@@ -24,14 +24,14 @@
   "B0FWKK76M1": 0.01,
   "B0CR1851X8": 0.01,
   "B0FMRKSLJY": 0.12,
-  "B0GGRWS65G": 0.47,
-  "B0CWY34GHS": 0.82
+  "B0GGRWS65G": 0.46,
+  "B0CWY34GHS": 0.81
  },
  "winners": [
   {
    "product": "B0BGM5VH4S",
    "title": "Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chan",
-   "youtube_views": 512,
+   "youtube_views": 514,
    "telegram_views": 3,
    "site_clicks": 0
   },
@@ -66,13 +66,14 @@
  ],
  "sources": {
   "youtube_videos": 7,
-  "youtube_views_total": 595,
+  "youtube_views_total": 597,
   "telegram_posts": 20,
   "telegram_views_total": 48,
   "site_outbound_clicks_7d": 7,
-  "site_sessions_7d": 6,
+  "site_sessions_7d": 9,
   "sessions_by_source_7d": {
    "(direct)": 4,
+   "instagram": 3,
    "goingsocial-deals.netlify.app": 2
   },
   "pinterest_pins_listed": 24,
