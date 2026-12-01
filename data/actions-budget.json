@@ -24,8 +24,12 @@
   "46570232728": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "46600284700": {
+   "name": "Telegram posts",
+   "minutes": 1
   }
  },
- "used": 38,
- "checked_at": "2026-12-01T13:10"
+ "used": 39,
+ "checked_at": "2026-12-01T14:00"
 }
