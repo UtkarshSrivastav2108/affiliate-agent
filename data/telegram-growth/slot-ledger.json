@@ -22,5 +22,11 @@
   "published": 1,
   "blocked": 0,
   "failed": 0
+ },
+ "2026-12-01 20:00": {
+  "done_at": "2026-12-01T21:10:57",
+  "published": 0,
+  "blocked": 1,
+  "failed": 0
  }
 }
