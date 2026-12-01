@@ -73,6 +73,18 @@ def resolve(site, page_rel, href):
     return f.relative_to(site).as_posix() if f.exists() else ""
 
 
+def redirect_sources(site):
+    """Exact source paths of the site's Netlify _redirects file (comments and splat rules ignored)."""
+    f = Path(site) / "_redirects"
+    out = set()
+    if f.exists():
+        for line in f.read_text(encoding="utf-8", errors="replace").splitlines():
+            parts = line.split()
+            if len(parts) >= 2 and parts[0].startswith("/") and "*" not in parts[0] and ":" not in parts[0]:
+                out.add(parts[0])
+    return out
+
+
 def graph(site):
     site = Path(site)
     pages, noindex = {}, set()
@@ -85,12 +97,15 @@ def graph(site):
         pages[rel] = p.links
         if p.noindex:
             noindex.add(rel)
+    redirected = redirect_sources(site)
     inbound, anchors, out_edges, broken = defaultdict(set), defaultdict(lambda: defaultdict(int)), defaultdict(set), []
     for rel, links in pages.items():
         for href, text in links:
             tgt = resolve(site, rel, href)
             if tgt is None:
                 continue
+            if tgt == "" and urlparse(href).path in redirected:
+                continue  # Netlify _redirects rule (e.g. /go/<deal> -> store): not a page, not broken
             if tgt == "":
                 broken.append({"page": rel, "href": href})
                 continue

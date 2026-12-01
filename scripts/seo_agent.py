@@ -350,9 +350,13 @@ def site_issues(runner=None):
                 if not pages:
                     continue
                 f = dict(f, page=", ".join(pages))
+                sev = severity(f["check"], f["detail"])
+                if f["severity"] == "error" and sev != "critical":
+                    sev = "high"
+                elif f["severity"] == "warning" and sev in ("critical", "high"):
+                    sev = "medium"   # audit warnings (e.g. no canonical on a noindex admin page) are never critical
                 issues.append({"source": "site_audit", "page": f["page"], "check": f["check"], "detail": f["detail"],
-                               "severity": "high" if f["severity"] == "error" and severity(f["check"], f["detail"]) != "critical"
-                               else severity(f["check"], f["detail"])})
+                               "severity": sev})
         except (ValueError, KeyError):
             issues.append({"source": "site_audit", "page": "-", "check": "build", "detail": "site_audit output unreadable",
                            "severity": "critical"})

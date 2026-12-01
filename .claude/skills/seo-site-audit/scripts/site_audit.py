@@ -174,7 +174,9 @@ def audit(site, base=BASE):
         add("error", "sitemap.xml", "sitemap", "missing")
     else:
         try:
-            locs = [e.text.strip() for e in ET.parse(sm).getroot().iter() if e.tag.endswith("loc") and e.text]
+            # page URLs only: <image:loc> entries (guide photos in the image sitemap) are not pages
+            locs = [e.text.strip() for e in ET.parse(sm).getroot().iter()
+                    if e.tag in ("loc", "{http://www.sitemaps.org/schemas/sitemap/0.9}loc") and e.text]
         except ET.ParseError as e:
             locs = []
             add("error", "sitemap.xml", "sitemap", f"invalid XML: {e}")

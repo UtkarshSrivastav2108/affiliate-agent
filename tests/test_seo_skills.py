@@ -126,6 +126,22 @@ class TestLinkGraph(Site):
         anchors = {r["page"]: r["top_anchors"] for r in res["pages"]}
         self.assertIn(("All picks", 1), anchors["picks.html"])
 
+    def test_redirect_rules_are_not_broken_links(self):
+        self.write("_redirects", "# deals\n/go/deal-1 https://store.example/x 302!\n/old/* /new/:splat 301\n")
+        self.write("index.html", "<a href='/go/deal-1'>deal</a><a href='/go/deal-2'>gone</a>")
+        res = link_graph.graph(self.site)
+        self.assertEqual([b["href"] for b in res["broken_internal_links"]], ["/go/deal-2"])
+
+    def test_image_sitemap_entries_are_not_pages(self):
+        self.write("index.html", page("Home", "d" * 100, f"{BASE}/", "<h1>H</h1>"))
+        self.write("sitemap.xml", '<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+                   'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"><url><loc>' + BASE + '/</loc>'
+                   '<image:image><image:loc>' + BASE + '/assets/a.jpg</image:loc></image:image></url></urlset>')
+        (self.site / "assets").mkdir()
+        (self.site / "assets" / "a.jpg").write_bytes(b"x")
+        res = site_audit.audit(self.site, BASE)
+        self.assertFalse([f for f in res["findings"] if f["check"] == "sitemap" and f["severity"] == "error"])
+
 
 class TestSchemaValidator(Site):
     def ld(self, obj, body="<h1>Brass Diya</h1> What size? It is small."):
