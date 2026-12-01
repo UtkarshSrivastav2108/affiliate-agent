@@ -1,11 +1,106 @@
 {
  "failed_fixes": {},
- "worked": [],
+ "worked": [
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/buddha-ki-murti-ghar-mein-kahan-rakhe.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/buddha-statue-for-home.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/christmas-decoration-items-india.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/christmas-sajavat-ka-saman.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/curtain-fairy-lights-guide.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/electric-kettle-buying-guide.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/hair-dryer-buying-guide.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/housewarming-gift-ideas.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/how-to-choose-mixer-grinder.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/mahadev-painting-living-room-ke-liye-kaise-chune.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/shiv-ji-ki-painting-ghar-mein-kahan-lagaye.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/shiva-painting-vastu-guide.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  },
+  {
+   "at": "2026-12-01T14:32:02",
+   "page": "stories/wall-clock-for-living-room.html",
+   "field": "title",
+   "seo_before": null,
+   "seo_after": null
+  }
+ ],
  "recurring": {
-  "broken-link": 6,
-  "canonical": 6,
-  "meta-description": 6,
-  "sitemap": 2
+  "broken-link": 7,
+  "canonical": 7,
+  "meta-description": 7,
+  "sitemap": 3,
+  "check_site": 1,
+  "duplicate-title": 1,
+  "thin-content": 1
  },
  "notes": []
 }

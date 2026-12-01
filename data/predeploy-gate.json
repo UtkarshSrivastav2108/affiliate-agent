@@ -1,14 +1,14 @@
 {
- "checked_at": "2026-12-01T13:52",
- "deploy_allowed": true,
+ "checked_at": "2026-12-01T14:46",
+ "deploy_allowed": false,
  "checks": {
   "tests": {
-   "pass": true,
-   "detail": "Ran 589 tests in 64.737s OK"
+   "pass": false,
+   "detail": "FAILED (failures=4, skipped=4); FAIL: test_landing_page_and_rss (test_campaign_engine.TestPageAndFeedGeneration.test_landing_page_and_rss); FAIL: test_check_site_passes (test_conversion_engine.TestCompat.test_check_site_passes); FAIL: test_check_site_passes_on_built_site (test_site_upgrade.TestBuiltSite.test_check_site_passes_on_built_site); FAIL: test_unique_titles_and_descriptions (test_site_upgrade.TestBuiltSite.test_unique_titles_and_descriptions)"
   },
   "site": {
-   "pass": true,
-   "detail": "OK"
+   "pass": false,
+   "detail": "ERROR duplicate <title> on guides/buddha-ki-murti-ghar-mein-kahan-rakhe.html, stories/buddha-ki-murti-ghar-mein-kahan-rakhe.html; ERROR duplicate <title> on guides/buddha-statue-for-home.html, stories/buddha-statue-for-home.html; ERROR duplicate <title> on guides/christmas-decoration-items-india.html, stories/christmas-decoration-items-india.html; ERROR duplicate <title> on guides/christmas-sajavat-ka-saman.html, stories/christmas-sajavat-ka-saman.html; ERROR duplicate <title> on guides/curtain-fairy-lights-guide.html, stories/curtain-fairy-lights-guide.html; ERROR duplicate <title> on guides/electric-kettle-buying-guide.html, stories/electric-kettle-buying-guide.html; ERROR duplicate <title> on guides/hair-dryer-buying-guide.html, stories/hair-dryer-buying-guide.html; ERROR duplicate <title> on guides/housewarming-gift-ideas.html, stories/housewarming-gift-ideas.html"
   },
   "feed": {
    "pass": true,
