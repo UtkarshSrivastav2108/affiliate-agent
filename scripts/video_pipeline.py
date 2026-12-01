@@ -429,6 +429,34 @@ def clicks_by_product():
     return d if isinstance(d, dict) else {}
 
 
+SAME_KIND_DAYS = 7
+
+
+def recent_kinds_published(hist, products, today):
+    """Product kinds (English + Hindi noun) of the product videos published in the last SAME_KIND_DAYS days. The
+    title's text before " – " / " | " is the Hindi noun, so products that left the catalogue still count."""
+    by_key = {str(gs.product_key(p)): p for p in products}
+    kinds = set()
+    for k, v in hist.items():
+        if not k.endswith(HISTORY_SUFFIX) or v.get("status") not in DONE_STATES:
+            continue
+        try:
+            age = (today - dt.date.fromisoformat(str(v.get("at", ""))[:10])).days
+        except ValueError:
+            continue
+        if not 0 <= age < SAME_KIND_DAYS:
+            continue
+        p = by_key.get(k[:-len(HISTORY_SUFFIX)])
+        f = vs.facts(p) if p else None
+        if f:
+            kinds |= {str(f.get("noun_en") or "").lower(), str(f.get("noun_hi") or "")}
+        title = str(v.get("title") or "")
+        if title:
+            kinds.add(re.split(r" – | \| ", title)[0].strip())
+    kinds.discard("")
+    return kinds
+
+
 def select(products, events=None, today=None, history=None, can_upload=False):
     """(ranked eligible products, skipped[(key, reason)]). A product whose video was made but never reached YouTube
     (uploads were off, or the upload failed) is retried when this run can upload, instead of waiting 7 days."""
@@ -444,6 +472,7 @@ def select(products, events=None, today=None, history=None, can_upload=False):
         learning = {}
     boosts, weights = learning.get("product_boost") or {}, learning.get("category_weight") or {}
     hist = history.items if history else gs.History("youtube").items
+    recent_kinds = recent_kinds_published(hist, products, today)
     recent_pub, recent_gen, recent_blocked, unpublished = set(), set(), set(), set()
     for e in events:
         try:
@@ -471,8 +500,14 @@ def select(products, events=None, today=None, history=None, can_upload=False):
         if k in recent_blocked and not owner:
             skipped.append((k, "no valid visual found in the last 7 days; add owner photos to retry"))
             continue
-        if not vs.facts(p):
+        f = vs.facts(p)
+        if not f:
             skipped.append((k, "insufficient product facts"))
+            continue
+        kind = {str(f.get("noun_en") or "").lower(), str(f.get("noun_hi") or "")} - {""}
+        if not owner and kind & recent_kinds:
+            # Two agarbatti Shorts in a row (30 Nov + 1 Dec) got the same title and script; YouTube shows repeats less.
+            skipped.append((k, f"same kind of product ({f.get('noun_en')}) had a Short in the last {SAME_KIND_DAYS} days"))
             continue
         c = clicks.get(k) or {}
         score = (5 if owner else 0) + (2 if str(k) in gs.load_json(gs.DATA / "brand-images.json", {}) else 0) \

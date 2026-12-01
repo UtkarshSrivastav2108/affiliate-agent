@@ -149,6 +149,8 @@ def inject(site, cfg):
         if f.name.startswith("google"):
             continue
         text = f.read_text(encoding="utf-8")
+        if re.match(r"\s*<!doctype html>\s*<html[^>]*⚡", text[:400], re.I):
+            continue  # AMP Web Stories allow no custom scripts (scripts/web_stories.py)
         new = re.sub(re.escape(HEAD_START) + r".*?" + re.escape(HEAD_END) + r"\n?", "", text, flags=re.S)
         new = re.sub(re.escape(NS_START) + r".*?" + re.escape(NS_END) + r"\n?", "", new, flags=re.S)
         if head and "<head>" in new:

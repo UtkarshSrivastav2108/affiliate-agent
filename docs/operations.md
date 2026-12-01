@@ -181,6 +181,25 @@ Operations:
   Wishlink links kept; dedupe by ASIN/link; never Wishlink's content-type icons as photos.
 - **SEO health**: `seo_health.py inspect` runs inside the morning `seo_report` step (read-only GSC scope).
 
+## Google Web Stories (1 Dec 2026)
+- `scripts/web_stories.py`, called by `build_site.catalog_guide`: every guide with a checked licensed photo
+  (`guide_photos.py`, the same photos as its pins) gets `deals-site/stories/<slug>.html`, a 7-page AMP story
+  (cover, intro, 2 tips, 2 FAQs, end page). The end page links to the guide. Stories are in the sitemap, and each
+  guide page links to its story (▶ वेब स्टोरी में देखें / See it as a Web Story). Old stories are removed when their guide goes.
+- Why: Google shows Web Stories in Search and Discover, most likely in the US, India and Brazil.
+- Google's content policy rules we keep (checked by `check_site.py` and `tests/test_web_stories.py`):
+  - No store or affiliate links, products or prices in a story ("overly commercial").
+  - Live text of at most 180 characters per page, never burned into images.
+  - Photos never stretched more than 1.25×.
+  - Credits on the end page.
+  - Valid AMP and self-canonical.
+- The layout, analytics and Telegram-CTA injectors and the SEO agent skip AMP stories, because AMP allows no
+  custom scripts. To redraw every background, bump `LAYOUT_V`. To check validity:
+  `npx amphtml-validator deals-site/stories/*.html` (all PASS on 1 Dec).
+- **Shorts variety**: `video_pipeline.select` skips a product of the same kind (same Hindi/English noun) as a
+  Short published in the last 7 days. On 30 Nov and 1 Dec two different incense products got the same title and
+  script, and YouTube shows repeats less. Products with owner photos are exempt.
+
 ## Owner actions & new laptop
 - Steps only the owner can do: docs/owner-actions.md
 - Restore on a new laptop: docs/new-laptop.md

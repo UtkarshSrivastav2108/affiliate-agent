@@ -37,6 +37,7 @@ import site_layout as L  # noqa: E402
 import gs_common as gs  # noqa: E402
 import guide_data  # noqa: E402
 import guide_images  # noqa: E402
+import web_stories  # noqa: E402
 
 DEVOTIONAL = ["Shiva Paintings", "Deity Paintings", "Car Dashboard Idols", "Keychains", "Devotional"]
 ORDER = DEVOTIONAL + ["Electronics", "Home & Kitchen", "Personal Care", "Car Accessories",
@@ -1115,6 +1116,11 @@ def catalog_guide(g, products, tag, nav, site=None):
     banner = guide_images.banner_for(g["slug"], g["h1"], g.get("lang", "en"))
     hero = (f'<img class="gs-guide-hero" src="{banner}" width="1200" height="675" alt="{e(g["h1"])}" decoding="async">'
             if banner else "")
+    try:  # Google Web Story of this guide (scripts/web_stories.py); never breaks the guide page
+        web_stories.write(g, site)
+    except Exception as ex:  # noqa: BLE001
+        print(f"web story {g['slug']}: skipped ({ex})")
+    hero += web_stories.link_html(g, site)
     body = f"""<div class="gs-container">{L.crumbs(crumbs)}
   <div class="gs-pagehead"><p class="gs-kicker">{T["kicker"]}</p><h1 class="gs-display">{e(g["h1"])}</h1>
     <p>{e(g["intro"])}</p>
@@ -1153,7 +1159,12 @@ def catalog_guide(g, products, tag, nav, site=None):
 
 def catalog_guides(products, tag, nav, site=None):
     """Write every guide in scripts/guide_data.py that has enough listed products. Returns the written paths."""
-    return [p for p in (catalog_guide(g, products, tag, nav, site) for g in guide_data.GUIDES) if p]
+    written = [p for p in (catalog_guide(g, products, tag, nav, site) for g in guide_data.GUIDES) if p]
+    keep = {p.rsplit("/", 1)[-1][:-5] for p in written}
+    gone = web_stories.cleanup(site or SITE, keep)
+    stories = sorted((site or SITE).joinpath(web_stories.DIR).glob("*.html"))
+    print(f"web stories: {len(stories)} live" + (f", removed {len(gone)} old files" if gone else ""))
+    return written
 
 
 # ------------------------------------------------------------------ simple pages
@@ -1351,8 +1362,8 @@ def inject_snippets(site, umami=""):
     with_cta = []
     for page_file in Path(site).rglob("*.html"):
         text = page_file.read_text(encoding="utf-8")
-        if "</body>" not in text or page_file.name.startswith("google"):
-            continue
+        if "</body>" not in text or page_file.name.startswith("google") or web_stories.is_amp(text):
+            continue  # AMP Web Stories allow no custom scripts
         rel = page_file.relative_to(site).as_posix()
         text = re.sub(r"<!-- ANALYTICS:START -->.*?<!-- ANALYTICS:END -->\n?", "", text, flags=re.S)
         text = re.sub(r"<!-- TGCTA:START -->.*?<!-- TGCTA:END -->\n?", "", text, flags=re.S)
@@ -1782,6 +1793,7 @@ def main():
         if (SITE / extra).exists():
             pages.append(extra)
     pages += sorted(f"guides/{g.name}" for g in (SITE / "guides").glob("*.html"))
+    pages += sorted(f"{web_stories.DIR}/{s.name}" for s in (SITE / web_stories.DIR).glob("*.html"))  # Google: list stories
     pages += sorted(indexed_products)  # product pages with a product note
     if (SITE / "hindi-guides.html").exists():
         pages.append("hindi-guides.html")

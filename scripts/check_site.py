@@ -173,12 +173,16 @@ for page in pages:
             errors.append(f"{rel}: fewer than 3 products but indexable")
         if not deals:
             warnings.append(f"{rel}: page exists with no products")
-    # Shared layout, canonical, social tags, structured data, no ratings.
-    if "<!-- GSHEADER:START -->" not in text or 'role="search"' not in text or "data-theme-toggle" not in text:
+    # Shared layout, canonical, social tags, structured data, no ratings. AMP Web Stories (scripts/web_stories.py) are
+    # a fixed Google format with no custom scripts, header or footer, and they carry no store links.
+    amp_story = bool(re.match(r"\s*<!doctype html>\s*<html[^>]*⚡", text[:400], re.I))
+    if amp_story and has_affiliate:
+        errors.append(f"{rel}: Web Story with store links (Google: not overly commercial; link the guide instead)")
+    if not amp_story and ("<!-- GSHEADER:START -->" not in text or 'role="search"' not in text or "data-theme-toggle" not in text):
         errors.append(f"{rel}: missing shared header (search + theme toggle)")
-    if "<!-- GSFOOTER:START -->" not in text or DISCLOSURE not in text:
+    if not amp_story and ("<!-- GSFOOTER:START -->" not in text or DISCLOSURE not in text):
         errors.append(f"{rel}: missing shared footer with the affiliate disclosure")
-    if "/assets/site.css" not in text or "/assets/site.js" not in text:
+    if not amp_story and ("/assets/site.css" not in text or "/assets/site.js" not in text):
         errors.append(f"{rel}: missing design-system assets")
     if 'rel="canonical"' not in text:
         errors.append(f"{rel}: missing canonical URL")
@@ -237,7 +241,7 @@ for page in pages:
     # and no Google script loaded directly by the page (consent.js loads it after Accept).
     if not G_CFG and ("googletagmanager.com" in text or "GTAG:START" in text):
         errors.append(f"{rel}: Google tag present but GA4_MEASUREMENT_ID/GTM_CONTAINER_ID are not set")
-    if G_CFG and not str(rel).startswith("google"):
+    if G_CFG and not str(rel).startswith("google") and not amp_story:
         head = text.split("</head>", 1)[0]
         cd = head.find("gtag('consent','default'")
         if "GTAG:START" not in head or cd < 0:

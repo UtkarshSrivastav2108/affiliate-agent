@@ -2,6 +2,7 @@
 sourcing/licensing, voice, validation gates, publish gate, Telegram/website buttons, workflows.
 Network, YouTube and Meta are mocked; one real local render (owner-asset fixture = our own generated test
 pattern, not a product photo) runs when ffmpeg + a cached Piper voice are present."""
+import datetime as dt
 import io
 import json
 import shutil
@@ -477,6 +478,22 @@ class TestGate(Isolated):
         ranked, skipped = vp.select([prod()], events=[], history=hist)
         self.assertEqual(ranked, [])
         self.assertIn("already published", dict(skipped)["B0TESTKET1"])
+
+    def test_same_kind_of_product_waits_seven_days(self):
+        today = dt.date(2026, 12, 1)
+        other = prod("B0TESTKET2", "Butterfly Electric Kettle 1.8 L")
+        f = vs.facts(prod())
+        for age, expect_skip in ((1, True), (6, True), (7, False)):
+            hist = mock.Mock(items={"B0TESTKET1|hv": {"status": "published", "at": f"{today - dt.timedelta(days=age)}T09:00:00",
+                                                      "title": f"{f['noun_hi']} – देखें #shorts"}})
+            ranked, skipped = vp.select([prod(), other], events=[], today=today, history=hist)
+            self.assertNotIn("B0TESTKET1", [gs.product_key(p) for p in ranked])
+            self.assertEqual("same kind" in dict(skipped).get("B0TESTKET2", ""), expect_skip, age)
+        # a product that left the catalogue still blocks its kind through the Hindi noun in the title
+        hist = mock.Mock(items={"B0GONE0001|hv": {"status": "published", "at": f"{today}T09:00:00",
+                                                  "title": f"{f['noun_hi']} – देखें #shorts"}})
+        ranked, _ = vp.select([other], events=[], today=today, history=hist)
+        self.assertEqual(ranked, [])
 
     def test_english_share_enforced_at_gate(self):
         m = ready_manifest(self.tmp, lang="en")

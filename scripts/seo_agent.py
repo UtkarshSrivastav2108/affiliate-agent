@@ -122,7 +122,8 @@ def select_pages(cfg, day, run_no, site=None):
     """All non-product pages + a rotating product sample (every product covered across days)."""
     site = Path(site or site_dir())
     files = sorted(f.relative_to(site).as_posix() for f in site.rglob("*.html"))
-    files = [f for f in files if not any(f.split("/")[-1].startswith(x) for x in cfg["exclude"])]
+    files = [f for f in files if not any(f.split("/")[-1].startswith(x) for x in cfg["exclude"])
+             and not f.startswith("stories/")]  # AMP Web Stories: fixed format, never rewritten by the agent
     static = [f for f in files if not f.startswith("p/")]
     products = [f for f in files if f.startswith("p/")]
     n = cfg["product_sample"]

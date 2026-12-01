@@ -132,6 +132,9 @@ class TestBuiltSite(unittest.TestCase):
                 continue
             t = f.read_text(encoding="utf-8")
             rel = f.relative_to(self.site).as_posix()
+            if rel.startswith("stories/"):  # AMP Web Stories: Google's fixed format (tests/test_web_stories.py)
+                self.assertIn("<html ⚡", t, rel)
+                continue
             self.assertIn("<!-- GSHEADER:START -->", t, rel)
             self.assertIn("data-theme-toggle", t, rel)
             self.assertIn('role="search"', t, rel)

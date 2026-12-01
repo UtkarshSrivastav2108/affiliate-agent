@@ -380,8 +380,8 @@ def inject_layout(site, nav):
         if f.name.startswith("google") or rel.startswith("zz-"):
             continue
         t = f.read_text(encoding="utf-8")
-        if "</head>" not in t or "<body" not in t:
-            continue
+        if "</head>" not in t or "<body" not in t or re.match(r"\s*<!doctype html>\s*<html[^>]*⚡", t[:400], re.I):
+            continue  # AMP Web Stories (scripts/web_stories.py) keep their own valid-AMP markup
         # hand-written pages carried their own render-blocking Google Fonts link (a 2nd copy, display=swap): drop
         # every font stylesheet link; the shared GSHEAD block below re-adds the single non-blocking one.
         t = re.sub(r'[ \t]*<link[^>]+fonts\.googleapis\.com/css2[^>]*>\n?', "", t)
