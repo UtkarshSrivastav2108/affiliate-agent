@@ -51,4 +51,7 @@ jobs:
         if [ "${{ inputs.shorts }}" != "false" ] && need optional; then timeout 900 python3 scripts/video_pipeline.py run || echo "warn: video pipeline failed"; fi
         # slow AI trend discovery last (feeds tomorrow's merge); skips itself without CLAUDE_CODE_OAUTH_TOKEN
         if need optional; then timeout 900 python3 scripts/daily_run.py --only trending || echo "warn: trending stopped"; fi
+        # owner 1 Dec 2026: no manual approvals. A WebSearch-only agent checks queued candidates (live amazon.in listing,
+        # title match, rating >= 3.5) and approves/rejects them; approved ones join the site at the next morning merge.
+        if need optional; then timeout 600 python3 scripts/candidate_auto_review.py run --limit 30 || echo "warn: auto review stopped"; fi
     secrets: inherit

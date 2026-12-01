@@ -1,0 +1,282 @@
+{
+ "B0FM8VC3FD": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CBTY5C34": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FPKGK329": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Luxury-Decorative-Traditional-Worship-7-Piece/dp/B0FPKGK329"
+ },
+ "B08KQF1N6L": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CPJGLL9M": {
+  "attempts": 0,
+  "last": "2026-12-01",
+  "outcome": "reject",
+  "detail": "rating 3.3 below 3.5",
+  "evidence": "https://www.amazon.in/Castle-Decor-Lord-painting-Hotels-Wooden-Framed-Digital/dp/B0CPJGLL9M"
+ },
+ "B0CPHXG9Y4": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0GPKX6QF1": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CTY66J6Q": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0G5LP4VR3": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Modern-Abstract-Lord-Shiva-Wall/dp/B0G5LP4VR3"
+ },
+ "B0GNTGKHXG": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0GPGZ3WP3": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Petalpop-Lord-Shiva-Wall-Art/dp/B0GPGZ3WP3"
+ },
+ "B0FM3NXJP2": {
+  "attempts": 0,
+  "last": "2026-12-01",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/Lord-Shiva-Photo-Framed-Meditation/dp/B0FM3NXJP2"
+ },
+ "B0DBZT6SL7": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07R6ZBQRW": {
+  "attempts": 0,
+  "last": "2026-12-01",
+  "outcome": "approve",
+  "detail": "4.2",
+  "evidence": "https://www.amazon.in/CasperMe-Multiple-Beautiful-Painting-Stretched/dp/B07R6ZBQRW"
+ },
+ "B0D4JYC81C": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CL3FGHV4": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0D7CZPYT8": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/KALARAMBH-Ganesh-Lakshmi-Collectible-Handicraft/dp/B0D7CZPYT8"
+ },
+ "B0DT1PCM7F": {
+  "attempts": 0,
+  "last": "2026-12-01",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/SPIRITUALITYARTS-Inch-Premium-Perfect-Lakshmi/dp/B0DT1PCM7F"
+ },
+ "B0BCBY7VZ9": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DSJRQKNS": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/BRIXUS-Ganesh-Religious-Statue-Finish/dp/B0DSJRQKNS"
+ },
+ "B0GBZ21K9R": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/AARGKRAFT-Handcrafted-Ganesh-Saraswati-Decorative/dp/B0GBZ21K9R"
+ },
+ "B09SY3LM9K": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Ganesh-Lakshmi-murti-Brass-15-5cm/dp/B09SY3LM9K"
+ },
+ "B0F6BXM35X": {
+  "attempts": 0,
+  "last": "2026-12-01",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Saraswati-Decorative-Spiritual-Showpiece-Premium/dp/B0F6BXM35X"
+ },
+ "B0DC6NHB6D": {
+  "attempts": 0,
+  "last": "2026-12-01",
+  "outcome": "approve",
+  "detail": "4.2",
+  "evidence": "https://www.amazon.in/LADECOR-Paintings-Artwork-Hinduism-Religious/dp/B0DC6NHB6D"
+ },
+ "B0DC6QPBCF": {
+  "attempts": 0,
+  "last": "2026-12-01",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/LADECOR-Paintings-Artwork-Hinduism-Religious/dp/B0DC6QPBCF"
+ },
+ "B0DJ3FKXXL": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CHVN275G": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Ibrahim-Enterprises-Pooja-Thali-Set/dp/B0CHVN275G"
+ },
+ "B0FHH7KMV6": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B091KY7MX6": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0F6M5MZSR": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CHYSV81K": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/SAF-Painting-Bedroom-Interior-24X24Inch/dp/B0CHYSV81K"
+ },
+ "B0CK5T24WH": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FGD3PPGM": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FHWN4HGV": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B089QT2XKN": {
+  "attempts": 0,
+  "last": "2026-12-01",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/BENGALEN-Silver-Plated-Pooja-Thali/dp/B089QT2XKN"
+ },
+ "B0GG5HW166": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07JH9B264": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.ca/SHIV-SHAKTI-ARTS-Handmade-Embossed/dp/B07JH9B264"
+ },
+ "B0CCP9541R": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Putrika-Traditional-Handcrafted-Panchamurt-Gift-Plain/dp/B0CCP9541R"
+ },
+ "B09HQH1MBT": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FP9JDQ17": {
+  "attempts": 1,
+  "last": "2026-12-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Bhimonee-Decor-12-Traditional-Essentials/dp/B0FP9JDQ17"
+ }
+}

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Manual review of AI-discovered product candidates (replaces automated Amazon page checks, disabled 29 Nov 2026).
+"""Manual review of AI-discovered product candidates. Since 1 Dec 2026 scripts/candidate_auto_review.py does this
+automatically twice a day (owner: no manual work); these commands remain only for corrections.
 
 Nothing here fetches Amazon. The owner opens the product in a normal browser, checks it, and records the decision:
 

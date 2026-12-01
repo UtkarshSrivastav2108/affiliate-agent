@@ -27,6 +27,8 @@ jobs:
         # Owner rule (1 Dec 2026): no text-card Shorts ever; only the product-visual pipeline below makes videos.
         # Hindi product video #2 of the day (morning run makes #1; --cap is the total for the day). Skips by itself when nothing is READY.
         if need optional; then timeout 900 python3 scripts/video_pipeline.py run --cap 2 || echo "warn: video pipeline failed"; fi
+        # second batch of automatic candidate reviews (WebSearch-only agent; see morning.yml)
+        if need optional; then timeout 600 python3 scripts/candidate_auto_review.py run --limit 30 || echo "warn: auto review stopped"; fi
         python3 scripts/daily_run.py --only telegram_queue,growth_insights,health,summary
         python3 scripts/actions_budget.py --report
     secrets: inherit
