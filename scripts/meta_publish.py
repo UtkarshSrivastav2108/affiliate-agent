@@ -26,6 +26,7 @@ Usage:
 import argparse
 import datetime as dt
 import json
+import re
 import shutil
 import sys
 import time
@@ -175,6 +176,8 @@ def publish_fb(item, kind, opener=None):
         extra["targeting"] = json.dumps({"geo_locations": item["geo"]})
     if kind in ("reel", "video") and item.get("video_url"):
         r = call("POST", f"{page}/videos", {"file_url": item["video_url"], "description": item.get("caption", ""), **extra}, opener)
+    elif kind == "link":   # Facebook draws the preview from the link itself (Amazon's / Wishlink's own share card)
+        r = call("POST", f"{page}/feed", {"message": item.get("caption", ""), "link": item["link"], **extra}, opener)
     else:
         r = call("POST", f"{page}/photos", {"url": item["image_url"], "caption": item.get("caption", ""), **extra}, opener)
     pid = r.get("post_id") or r.get("id")
@@ -192,16 +195,91 @@ def enabled():
     return gs.production_enabled("ENABLE_META") and gs.production_enabled("META_PUBLISH")
 
 
+FB_CAP_DEFAULT = 25  # owner (1 Dec 2026): Facebook is the main Tier 2/3 channel, 20-25 posts/day (ramped, see daily_cap).
+
+
+FB_RAMP = ((7, 12), (14, 18))   # (days since the first Facebook post, posts/day); afterwards FB_CAP_DEFAULT
+PAUSE_HOURS = 48
+
+
+def daily_cap(platform, history=None, day=None):
+    """Instagram 2/day. Facebook: META_DAILY_CAP_FB when set, else a ramp for a new Page: 12/day in week 1,
+    18/day in week 2, then 25/day (owner target 20-25). Jumping a 0-follower Page straight to 25 link posts a
+    day is the classic spam pattern Facebook restricts."""
+    if platform == "instagram":
+        return int(gs.env("META_DAILY_CAP_IG", "2") or 2)
+    fixed = gs.env("META_DAILY_CAP_FB", "")
+    if str(fixed).strip():
+        return int(fixed)
+    if history is None or day is None:
+        return FB_CAP_DEFAULT
+    first = first_fb_day(history)
+    if not first:
+        return FB_RAMP[0][1]
+    age = (day - first).days
+    for upto, cap in FB_RAMP:
+        if age < upto:
+            return cap
+    return FB_CAP_DEFAULT
+
+
+def first_post_path():
+    return gs.DATA / "meta" / "fb-first-post.json"
+
+
+def first_fb_day(history):
+    """Date of the Page's first automatic post. Kept in its own file because history entries are overwritten
+    when a post is repeated after its cooldown."""
+    saved = gs.load_json(first_post_path(), {}).get("date")
+    if saved:
+        try:
+            return dt.date.fromisoformat(saved)
+        except ValueError:
+            pass
+    firsts = [str(v.get("at", ""))[:10] for k, v in history.items.items()
+              if k.startswith("facebook:") and v.get("status") == "published" and v.get("at")]
+    try:
+        first = dt.date.fromisoformat(min(firsts)) if firsts else None
+    except ValueError:
+        return None
+    if first:
+        gs.save_json(first_post_path(), {"date": str(first)})
+    return first
+
+
+def pause_path():
+    return gs.DATA / "meta" / "fb-pause.json"
+
+
+def paused(day):
+    p = gs.load_json(pause_path(), {})
+    try:
+        return dt.datetime.now() < dt.datetime.fromisoformat(p["until"])
+    except (KeyError, ValueError, TypeError):
+        return False
+
+
+def policy_block(e):
+    """Meta's 'you're temporarily blocked' / spam answers (code 368 and friends)."""
+    return getattr(e, "code", None) in (368, 1390008) or bool(re.search(r"spam|temporarily blocked|abusive", str(e), re.I))
+
+
+def pause(day, why):
+    until = dt.datetime.now() + dt.timedelta(hours=PAUSE_HOURS)
+    gs.save_json(pause_path(), {"until": until.isoformat(timespec="minutes"), "why": scrub(why)[:300], "since": str(day)})
+    gs.log(NAME, f"Facebook paused for {PAUSE_HOURS} h after a policy answer: {scrub(why)[:160]}")
+
+
 def today_count(history, platform, day):
     return sum(1 for k, v in history.items.items()
                if k.startswith(platform + ":") and v.get("status") == "published" and str(v.get("at", "")).startswith(str(day)))
 
 
-def in_cooldown(history, hkey, day):
+def in_cooldown(history, hkey, day, days=None):
     v = history.items.get(hkey)
     if not v or v.get("status") != "published":
         return False
-    days = int(gs.env("META_COOLDOWN_DAYS", "14") or 14)
+    days = days if days is not None else int(gs.env("META_COOLDOWN_DAYS", "14") or 14)
     try:
         return (day - dt.date.fromisoformat(str(v["at"])[:10])).days < days
     except (KeyError, ValueError):
@@ -216,13 +294,17 @@ def publish_item(item, platform, kind, day, history, opener=None, sleep=time.sle
     status, missing = configured(platform)
     if status != gs.CONFIGURED:
         return {"status": gs.NOT_CONFIGURED, "reason": f"missing {', '.join(missing)}"}
-    if in_cooldown(history, hkey, day):
+    if in_cooldown(history, hkey, day, item.get("cooldown_days")):
         return {"status": "skipped", "reason": "already published within cooldown"}
-    cap = int(gs.env("META_DAILY_CAP_IG" if platform == "instagram" else "META_DAILY_CAP_FB", "2") or 2)
+    if platform == "facebook" and paused(day):
+        return {"status": "skipped", "reason": "paused after a Facebook policy block (data/meta/fb-pause.json)"}
+    cap = daily_cap(platform, history, day)
     if today_count(history, platform, day) >= cap:
         return {"status": "skipped", "reason": f"daily cap {cap} reached"}
     urls = [u for u in [item.get("video_url"), item.get("image_url")] + list(item.get("image_urls") or []) if u]
     bad = [u for u in urls if not check_url(u, opener)]
+    if kind == "link" and item.get("link"):
+        urls, bad = [item["link"]], []
     if not urls or bad:
         res = {"status": "failed", "stage": "media", "error": f"media not public yet: {bad or 'none'}"}
         history.record(hkey, **res)
@@ -237,6 +319,9 @@ def publish_item(item, platform, kind, day, history, opener=None, sleep=time.sle
             pid, link = publish_fb(item, kind, opener)
     except MetaError as e:
         res = {"status": "rate_limited" if e.rate_limited else "failed", "stage": "api", "error": str(e)[:300]}
+        if platform == "facebook" and policy_block(e):
+            pause(day, str(e))
+            res["status"] = "rate_limited"   # stop this run; nothing more goes out for PAUSE_HOURS
         history.record(hkey, **res)
         return res
     res = {"status": "published", "id": pid, "url": link, "campaign": item.get("campaign")}
@@ -330,12 +415,233 @@ def items_from_pins(day, site=None):
         link = f"{gs.SITE_URL}{t['path']}?utm_source=facebook&utm_medium=social&utm_campaign=fb-{t['key']}"
         more = "पूरी जानकारी यहाँ:" if hi else "Full guide:"
         shop = "Formless Realm की शॉप:" if hi else "Formless Realm shop:"
-        cap = (f"{t['image_title']}\n\n{t['desc']}\n\n{more} {link}\n{shop} https://wishlink.com/formless.realm\n\n#ad · affiliate link\n"
+        picks = amazon_lines(guide_picks(t.get("slug")), hi)
+        cap = (f"{t['image_title']}\n\n{t['desc']}\n\n{more} {link}\n" + (f"{picks}\n" if picks else "")
+               + f"{shop} {WISHLINK}\n{telegram_line(hi)}\n\n#ad · affiliate link\n"
                f"{guide_photos.credit(guide_photos.photo(t['key'], photos))}, cropped, text added")
         out.append({"key": f"pin-{t['key']}", "campaign": f"fb-{t['key']}", "kind": "image", "ig_ok": False,
                     "caption": cap, "fb_caption": cap, "video_url": None,
                     "image_url": f"{gs.SITE_URL}/pins/g/{pins[-1].name}"})
     return out
+
+
+WISHLINK = "https://wishlink.com/formless.realm"
+TELEGRAM = "https://t.me/goingsocial"
+
+
+def telegram_line(hi=True):
+    return (f"📲 रोज़ के चुने हुए deals सबसे पहले Telegram पर: {TELEGRAM}" if hi
+            else f"📲 Daily hand-picked deals first on Telegram: {TELEGRAM}")
+
+
+def catalogue():
+    ps = gs.load_json(gs.DATA / "products.json", [])
+    return ps.get("products", ps) if isinstance(ps, dict) else ps
+
+
+def amazon_link(asin):
+    return f"https://www.amazon.in/dp/{asin}?tag={urllib.parse.quote(gs.amazon_tag('facebook'))}"
+
+
+def guide_picks(slug, limit=3):
+    """ASINs a guide recommends (scripts/guide_data.py picks), in its order."""
+    if not slug:
+        return []
+    import guide_data
+    g = next((x for x in guide_data.GUIDES if x["slug"] == slug), None)
+    return [p[0] for p in (g or {}).get("picks", [])][:limit]
+
+
+def amazon_lines(asins, hi=True, products=None):
+    """'🛒 <short name>: <tagged Amazon link>' for listed, available Amazon products only (no prices, owner rule)."""
+    by = {str(gs.product_key(p)): p for p in (products if products is not None else catalogue())}
+    out = []
+    for a in asins:
+        p = by.get(str(a))
+        if not p or p.get("store", "amazon") != "amazon" or p.get("_available") is False:
+            continue
+        name = re.sub(r"\s+", " ", (p.get("title") or "")).strip()
+        name = name if len(name) <= 48 else name[:47].rsplit(" ", 1)[0] + "…"
+        out.append(f"🛒 {name}: {amazon_link(p.get('asin') or a)}")
+    return "\n".join(out)
+
+
+def top_products(day, n=3, products=None):
+    """n listed Amazon products for the day: what the learning loop boosts first, then a daily rotation."""
+    ok, _ = gs.eligible_products(products if products is not None else catalogue())
+    ok = [p for p in ok if p.get("store", "amazon") == "amazon"]
+    if not ok:
+        return []
+    try:
+        import performance_learner as pl
+        boost = pl.load().get("product_boost") or {}
+    except Exception:  # noqa: BLE001
+        boost = {}
+    ranked = sorted(ok, key=lambda p: (-float(boost.get(str(gs.product_key(p)), 0) or 0), str(gs.product_key(p))))
+    lead = [p for p in ranked if boost.get(str(gs.product_key(p)))][:1]
+    rest = [p for p in ranked if p not in lead]
+    start = day.toordinal() % len(rest) if rest else 0
+    return lead + (rest[start:] + rest[:start])[: n - len(lead)]
+
+
+def banner_images(site=None):
+    """The owner's own Going Social banners (deals-site/assets/hero, 1200 px JPEGs) — real images, never text cards."""
+    site = site or (gs.ROOT / "deals-site")
+    return sorted((site / "assets" / "hero").glob("*-1200.jpg"))
+
+
+def items_telegram_invite(day, site=None, products=None):
+    """One post a day that invites Facebook people to the Telegram channel, with 3 tagged Amazon links and the
+    Wishlink shop. Image: one of the owner's banners, rotating daily."""
+    banners = banner_images(site)
+    picks = top_products(day, 3, products)
+    if not banners or not picks:
+        return []
+    img = banners[day.toordinal() % len(banners)]
+    lines = amazon_lines([gs.product_key(p) for p in picks], True, products if products is not None else picks)
+    cap = (f"घर, कार और पूजा के लिए रोज़ नई चीज़ें 🙏\n\n{telegram_line(True)}\n\nआज की 3 चीज़ें:\n{lines}\n\n"
+           f"🛍️ Formless Realm की शॉप: {WISHLINK}\n🌐 {gs.SITE_URL}/?utm_source=facebook&utm_medium=social&utm_campaign=fb-tg-invite\n\n"
+           "#ad · affiliate link · As an Amazon Associate we earn from qualifying purchases.")
+    return [{"key": f"tg-invite-{day}", "campaign": "fb-tg-invite", "kind": "image", "ig_ok": False, "caption": cap,
+             "fb_caption": cap, "video_url": None, "image_url": f"{gs.SITE_URL}/assets/hero/{img.name}"}]
+
+
+LINK_COOLDOWN_DAYS = 7
+HASHTAGS = (  # Hindi/Hinglish words people search on Facebook, by product kind (first match wins)
+    (r"shiv|mahadev|shankar|nataraj|rudraksh|trishul|damru", "#mahadev #shivji #harharmahadev #bhakti #ghardecor"),
+    (r"hanuman|bajrang", "#hanumanji #jaishreeram #bhakti #cardecor"),
+    (r"krishna|radha|kanha|gopal", "#radhakrishna #krishna #bhakti #ghardecor"),
+    (r"ganesh|ganpati", "#ganeshji #ganpatibappa #bhakti #ghardecor"),
+    (r"buddha", "#buddha #homedecor #ghardecor"),
+    (r"agarbatti|incense|dhoop|diya|pooja|puja|camphor|kapur|aarti", "#pooja #puja #bhakti #gharkamandir"),
+    (r"car|dashboard", "#cardecor #carlovers #cardashboard"),
+    (r"kitchen|mixer|kettle|grinder|cooker", "#kitchen #gharkasaman #homeappliances"),
+    (r"clock|lamp|light|decor|painting|frame|wall", "#homedecor #ghardecor #walldecor"),
+)
+
+
+def hashtags(text):
+    for pat, tags in HASHTAGS:
+        if re.search(pat, text or "", re.I):
+            return tags + " #amazonfinds"
+    return "#amazonfinds #dealsindia #gharkasaman"
+
+
+def product_line(p):
+    """Hindi 'what it is / what it is for' line from the verified product facts, else the listing title."""
+    try:
+        import video_script as vs
+        f = vs.facts(p)
+    except Exception:  # noqa: BLE001
+        f = None
+    title = re.sub(r"\s+", " ", (p.get("title") or "")).strip()
+    if f:
+        why = f.get("why_hi") or f"{f.get('store_hi') or 'Amazon'} पर देखें"
+        return f"{f['noun_hi']} – {why}", title
+    return title[:90], title
+
+
+def items_amazon_links(day, products=None):
+    """One link post per listed Amazon product (rotating daily, 7-day cooldown each). Facebook draws Amazon's own
+    share card from the link (the same card as Amazon's SiteStripe 'share on Facebook'), so people see the real item."""
+    out = []
+    for p in top_products(day, 10 ** 6, products):
+        k = str(gs.product_key(p))
+        line, title = product_line(p)
+        cap = (f"{line}\n\n🛒 Amazon पर देखें: {amazon_link(p.get('asin') or k)}\n{telegram_line(True)}\n"
+               f"🛍️ Formless Realm की शॉप: {WISHLINK}\n\n#ad · affiliate link\n{hashtags(title + ' ' + (p.get('category') or ''))}")
+        out.append({"key": f"amz-{k}", "campaign": f"fb-amz-{k}", "kind": "link", "ig_ok": False, "caption": cap,
+                    "fb_caption": cap, "link": amazon_link(p.get("asin") or k), "cooldown_days": LINK_COOLDOWN_DAYS,
+                    "video_url": None, "image_url": None})
+    return out
+
+
+def items_wishlink_posts(day):
+    """Formless Realm reels on Wishlink (data/wishlink-links.json): the deity art + the products in that reel.
+    Facebook shows Wishlink's own preview (the reel thumbnail). Rotating daily, 7-day cooldown each."""
+    posts = (gs.load_json(gs.DATA / "wishlink-links.json", {}) or {}).get("posts") or []
+    if not posts:
+        return []
+    start = day.toordinal() % len(posts)
+    out = []
+    for w in posts[start:] + posts[:start]:
+        if not str(w.get("url", "")).startswith("https://wishlink.com/"):
+            continue
+        title = w.get("title") or "Formless Realm"
+        cap = (f"🙏 {title}\n\nइस रील में दिखी चीज़ें, एक जगह: {w['url']}\n{telegram_line(True)}\n\n"
+               f"#ad · affiliate link\n{hashtags(title)} #formlessrealm")
+        out.append({"key": f"wl-{w['id']}", "campaign": f"fb-wl-{w['id']}", "kind": "link", "ig_ok": False, "caption": cap,
+                    "fb_caption": cap, "link": w["url"], "cooldown_days": LINK_COOLDOWN_DAYS, "video_url": None, "image_url": None})
+    return out
+
+
+PATTERN = ("invite", "wishlink", "amazon", "pin", "amazon", "wishlink", "amazon", "amazon", "pin", "amazon")
+
+
+def daily_mix(day, queues):
+    """Interleave the post types so the Page never shows ten Amazon links in a row."""
+    queues = {k: list(v) for k, v in queues.items()}
+    out = []
+    while any(queues.values()):
+        for t in PATTERN:
+            if queues.get(t):
+                out.append(queues[t].pop(0))
+    return out
+
+
+def fb_reel_upload(path, description, opener=None):
+    """Facebook Page Reel from a local MP4 (Reels Publishing API): start -> upload the bytes -> finish (PUBLISHED).
+    No public URL needed. Returns (video_id, url). Raises MetaError."""
+    page = gs.env("META_PAGE_ID")
+    start = call("POST", f"{page}/video_reels", {"upload_phase": "start"}, opener)
+    vid = start.get("video_id")
+    if not vid:
+        raise MetaError("reel start returned no video_id")
+    data = Path(path).read_bytes()
+    url = start.get("upload_url") or f"https://rupload.facebook.com/video-upload/{ver()}/{vid}"
+    req = urllib.request.Request(url, data=data, method="POST", headers={
+        "Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(len(data))})
+    try:
+        with (opener or urllib.request.urlopen)(req, timeout=600) as r:
+            ok = json.loads(r.read() or b"{}").get("success")
+    except Exception as e:  # noqa: BLE001
+        raise MetaError(scrub(f"reel upload failed: {e}")[:300]) from None
+    if not ok:
+        raise MetaError("reel upload was not accepted")
+    fin = call("POST", f"{page}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+                                               "description": description}, opener)
+    if not fin.get("success", True):
+        raise MetaError("reel finish was not accepted")
+    return vid, f"https://www.facebook.com/reel/{vid}"
+
+
+def publish_fb_reel(key, path, description, day, history=None, opener=None):
+    """The daily Hindi Short as a Facebook Page Reel, with the same switches, cooldown and daily cap as other posts."""
+    history = history or gs.History("meta")
+    hkey = f"facebook:reel:{key}"
+    if not enabled():
+        return {"status": "disabled", "reason": "ENABLE_META/META_PUBLISH not 1"}
+    status, missing = configured("facebook")
+    if status != gs.CONFIGURED:
+        return {"status": gs.NOT_CONFIGURED, "reason": f"missing {', '.join(missing)}"}
+    if in_cooldown(history, hkey, day):
+        return {"status": "skipped", "reason": "already published within cooldown"}
+    if paused(day):
+        return {"status": "skipped", "reason": "paused after a Facebook policy block (data/meta/fb-pause.json)"}
+    cap = daily_cap("facebook", history, day)
+    if today_count(history, "facebook", day) >= cap:
+        return {"status": "skipped", "reason": f"daily cap {cap} reached"}
+    if not Path(path).is_file():
+        return {"status": "failed", "stage": "media", "error": "video file missing"}
+    try:
+        vid, link = fb_reel_upload(path, description, opener)
+    except MetaError as e:
+        res = {"status": "rate_limited" if e.rate_limited else "failed", "stage": "api", "error": str(e)[:300]}
+        history.record(hkey, **res)
+        return res
+    res = {"status": "published", "id": vid, "url": link, "campaign": f"fb-reel-{key}"}
+    history.record(hkey, **res)
+    return res
 
 
 def instagram_categories():
@@ -347,7 +653,36 @@ def instagram_categories():
     return set(cats) if cats else None
 
 
-def publish_day(day, source="pins", dry_run=False, opener=None):
+def publish_facebook(day, max_posts=2, dry_run=False, opener=None, items=None, check_url=None):
+    """Spread-out Facebook Page posts (facebook.yml runs every hour 07:45-23:45 IST): the daily Telegram invite,
+    Formless Realm Wishlink reels, Amazon product links and photo pins, interleaved (daily_mix). At most max_posts per
+    run; daily_cap('facebook') per day (ramped for a new Page)."""
+    history = gs.History("meta")
+    if items is None:
+        items = daily_mix(day, {"invite": items_telegram_invite(day), "wishlink": items_wishlink_posts(day),
+                                "amazon": items_amazon_links(day), "pin": items_from_pins(day)})
+    results, done = [], 0
+    for it in items:
+        if done >= max_posts:
+            break
+        if dry_run:
+            results.append({"platform": "facebook", "kind": it["kind"], "key": it["key"], "status": "dry-run"})
+            done += 1
+            continue
+        r = publish_item(dict(it, caption=it["fb_caption"]), "facebook", it["kind"], day, history, opener=opener,
+                         check_url=check_url or public_ok)
+        results.append({"platform": "facebook", "kind": it["kind"], "key": it["key"], **r})
+        if r.get("status") == "published":
+            done += 1
+        elif r.get("status") in ("rate_limited", "disabled", gs.NOT_CONFIGURED) or \
+                re.search(r"daily cap|paused", str(r.get("reason", ""))):
+            break   # nothing else can go out in this run
+    return results
+
+
+def publish_day(day, source="pins", dry_run=False, opener=None, max_posts=2):
+    if source == "facebook":
+        return publish_facebook(day, max_posts, dry_run, opener)
     if source != "pins":   # owner rule (1 Dec 2026): calendar/bundle posts use product text cards -> never published
         gs.log(NAME, f"source {source!r} refused: its images are text-only cards (owner rule: real images only); use pins")
         return []
@@ -450,7 +785,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["status", "prepare-media", "publish", "insights", "report"])
     ap.add_argument("--date")
-    ap.add_argument("--source", choices=["pins", "calendar", "bundles"], default="pins")
+    ap.add_argument("--source", choices=["pins", "facebook", "calendar", "bundles"], default="pins")
+    ap.add_argument("--max", type=int, default=2, help="--source facebook: posts per run")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     day = dt.date.fromisoformat(a.date) if a.date else dt.date.today()
@@ -466,7 +802,7 @@ def main(argv=None):
         return 0
     if a.cmd == "publish":
         with gs.FileLock("meta"):
-            res = publish_day(day, a.source, a.dry_run)
+            res = publish_day(day, a.source, a.dry_run, max_posts=a.max)
         summary = {}
         for r in res:
             summary[r["status"]] = summary.get(r["status"], 0) + 1

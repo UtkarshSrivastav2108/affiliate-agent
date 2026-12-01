@@ -421,6 +421,17 @@ def instagram_package(m, today, history=None, publish=None):
     return res.get("status"), res.get("url") or res.get("reason") or res.get("error")
 
 
+def facebook_reel(m, key, today, publish=None):
+    """The same Hindi video as a Facebook Page Reel (owner, 1 Dec 2026: Facebook is the main Tier 2/3 channel).
+    Uploaded from the local file; only when ENABLE_META=1, META_PUBLISH=1 and the Page token exist."""
+    import meta_publish as mp
+    desc = "\n".join(x for x in [m["caption"].replace("#ad #goingsocialdeals", "").strip(), "",
+                                 mp.amazon_lines([key], True), mp.telegram_line(True),
+                                 f"🛍️ Formless Realm की शॉप: {mp.WISHLINK}", "", "#ad · affiliate link"] if x is not None)
+    res = (publish or mp.publish_fb_reel)(f"hv-{key}", m["file"], desc.strip(), today)
+    return res.get("status"), res.get("url") or res.get("reason") or res.get("error")
+
+
 # ------------------------------------------------------------------ selection
 
 def clicks_by_product():
@@ -525,7 +536,7 @@ def published_today(history, today):
 
 
 def run(dry_run=False, upload=True, cap=None, max_attempts=None, today=None, opener=None, search=None, engine=None,
-        uploader=None, ig_publish=None, sleep=time.sleep, products=None):
+        uploader=None, ig_publish=None, sleep=time.sleep, products=None, fb_publish=None):
     today = today or dt.date.today()
     if not cfg("enabled", False):
         gs.log(NAME, "video pipeline disabled (data/automation.json video_pipeline.enabled); nothing done")
@@ -540,12 +551,14 @@ def run(dry_run=False, upload=True, cap=None, max_attempts=None, today=None, ope
         return {"status": "cap", "published": done}
     DRY["on"] = bool(dry_run)
     try:
-        return _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uploader, ig_publish, sleep, products, history, done)
+        return _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uploader, ig_publish, sleep, products, history, done,
+                    fb_publish=fb_publish)
     finally:
         DRY["on"] = False
 
 
-def _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uploader, ig_publish, sleep, products, history, done):
+def _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uploader, ig_publish, sleep, products, history, done,
+         fb_publish=None):
     lang = choose_language()
     can_upload = upload and not dry_run and gs.production_enabled("YOUTUBE_UPLOAD")
     import auto_video_shorts as avs
@@ -586,11 +599,19 @@ def _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uplo
         if can_upload:
             yt_status, yt_info = publish_youtube(ms["youtube"], history, auth, uploader=uploader, sleep=sleep)
         ig_status, ig_info = instagram_package(ms["instagram"], today, publish=ig_publish)
+        fb_status, fb_info = ("skipped", "upload disabled")
+        if can_upload:
+            try:
+                fb_status, fb_info = facebook_reel(ms["instagram"], key, today, publish=fb_publish)
+            except Exception as ex:  # noqa: BLE001 - Facebook must never stop the YouTube flow
+                fb_status, fb_info = "failed", str(ex)[:200]
         for plat, st, info in (("youtube", yt_status, yt_info), ("instagram", ig_status, ig_info)):
             ev = "published" if st == "published" else "publish_blocked" if st in ("blocked", "failed") else "prepared"
             log_event(ev, product=key, platform=plat, language=lang, id=ms[plat]["id"], status=st, info=str(info)[:200])
-        gs.log(NAME, f"{key}: youtube {yt_status} ({yt_info}); instagram {ig_status} ({ig_info})")
-        results.append({"product": key, "language": lang, "youtube": yt_status, "instagram": ig_status,
+        if fb_status == "published":
+            log_event("published_facebook", product=key, platform="facebook", language=lang, status=fb_status, info=str(fb_info)[:200])
+        gs.log(NAME, f"{key}: youtube {yt_status} ({yt_info}); instagram {ig_status} ({ig_info}); facebook {fb_status} ({fb_info})")
+        results.append({"product": key, "language": lang, "youtube": yt_status, "instagram": ig_status, "facebook": fb_status,
                         "previews": [ms[pl]["file"] for pl in PLATFORMS]})
         made += 1
         if yt_status == "failed":

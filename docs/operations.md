@@ -200,6 +200,31 @@ Operations:
   Short published in the last 7 days. On 30 Nov and 1 Dec two different incense products got the same title and
   script, and YouTube shows repeats less. Products with owner photos are exempt.
 
+## Facebook Page agent (1 Dec 2026)
+- Owner: Facebook is the main Tier 2/3 channel, with 20-25 posts/day as the target. The agent posts only on the
+  **Going Social Deals Page** (Graph API). Formless Realm is a personal profile in professional mode, and the
+  Graph API cannot post to profiles. Browser automation there would break Facebook's terms. If the owner creates
+  a "Formless Realm" Page, add it as a second Page.
+- `.github/workflows/facebook.yml` runs every hour 07:45-23:45 IST (02:15-18:15 UTC; the backup dispatcher has
+  the same slots and starts only the latest due slot per workflow). Each run calls
+  `meta_publish.py publish --source facebook --max 2`.
+- **Daily cap** (`daily_cap`) ramps for a new Page: 12/day in week 1, 18/day in week 2, then 25/day. The start is
+  the first automatic post, stored in `data/meta/fb-first-post.json`. Override with `META_DAILY_CAP_FB`.
+- **Pause:** a Meta spam/policy answer (code 368, "temporarily blocked") pauses Facebook for 48 h via
+  `data/meta/fb-pause.json`.
+- **Mix** (`daily_mix`, never a long run of one kind):
+  - the daily Telegram invite, on the owner's banner, with 3 tagged Amazon links;
+  - Formless Realm Wishlink reels (`data/wishlink-links.json`, link posts, Wishlink's own preview);
+  - Amazon product link posts (Amazon's own share card, `tag` = `amazon_tag('facebook')`);
+  - photo pins.
+  Link posts have a 7-day cooldown each; 145 candidates on 1 Dec. Captions carry Hindi lines, Telegram, Wishlink,
+  `#ad · affiliate link` and search hashtags. Never the word "commission", never prices.
+- **Reels:** the daily Hindi Short also goes to the Page as a Reel, uploaded from the local MP4 through the Reels
+  Publishing API (`video_pipeline.facebook_reel` → `meta_publish.publish_fb_reel`).
+- Silent until `ENABLE_META=1`, `META_PUBLISH=1`, `META_PAGE_ID` and `META_LONG_LIVED_TOKEN` are set
+  (`scripts/meta_oauth_setup.py`), then `bash scripts/cutover.sh secrets`.
+- The owner's Page SEO and setup kit is in `~/Downloads/Going Social Facebook/`.
+
 ## Owner actions & new laptop
 - Steps only the owner can do: docs/owner-actions.md
 - Restore on a new laptop: docs/new-laptop.md

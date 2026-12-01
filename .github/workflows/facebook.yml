@@ -1,0 +1,24 @@
+name: Facebook posts
+
+# Owner (1 Dec 2026): Facebook is the main Tier 2/3 channel, 20-25 posts/day on the Going Social Deals Page.
+# Every hour 07:45-23:45 IST = 02:15-18:15 UTC, up to 2 posts per run. The daily cap ramps for a new Page
+# (12/day week 1, 18/day week 2, then 25/day; scripts/meta_publish.daily_cap) and pauses 48 h on a Facebook
+# policy answer. Silent until ENABLE_META=1, META_PUBLISH=1 and the Page token (scripts/meta_oauth_setup.py).
+on:
+  schedule:
+    - cron: "15 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency: { group: gs-facebook, cancel-in-progress: false }
+jobs:
+  facebook:
+    uses: ./.github/workflows/_job.yml
+    with:
+      name: Facebook posts
+      timeout: 8
+      run: |
+        need essential || exit 0
+        timeout 300 python3 scripts/meta_publish.py publish --source facebook --max 2 || echo "warn: facebook posts failed"
+    secrets: inherit

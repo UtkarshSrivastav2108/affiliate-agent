@@ -19,6 +19,23 @@ export const SLOTS = [            // [workflow file, "HH:MM" UTC]   (IST = UTC +
   ["telegram.yml", "11:30"],      // 17:00 IST
   ["telegram.yml", "15:30"],      // 21:00 IST
   ["summary.yml", "16:00"],       // 21:30 IST evening run
+  ["facebook.yml", "02:15"],     // 07:45 IST Facebook posts
+  ["facebook.yml", "03:15"],     // 08:45 IST Facebook posts
+  ["facebook.yml", "04:15"],     // 09:45 IST Facebook posts
+  ["facebook.yml", "05:15"],     // 10:45 IST Facebook posts
+  ["facebook.yml", "06:15"],     // 11:45 IST Facebook posts
+  ["facebook.yml", "07:15"],     // 12:45 IST Facebook posts
+  ["facebook.yml", "08:15"],     // 13:45 IST Facebook posts
+  ["facebook.yml", "09:15"],     // 14:45 IST Facebook posts
+  ["facebook.yml", "10:15"],     // 15:45 IST Facebook posts
+  ["facebook.yml", "11:15"],     // 16:45 IST Facebook posts
+  ["facebook.yml", "12:15"],     // 17:45 IST Facebook posts
+  ["facebook.yml", "13:15"],     // 18:45 IST Facebook posts
+  ["facebook.yml", "14:15"],     // 19:45 IST Facebook posts
+  ["facebook.yml", "15:15"],     // 20:45 IST Facebook posts
+  ["facebook.yml", "16:15"],     // 21:45 IST Facebook posts
+  ["facebook.yml", "17:15"],     // 22:45 IST Facebook posts
+  ["facebook.yml", "18:15"],     // 23:45 IST Facebook posts
 ];
 export const GRACE_MIN = 10;     // give GitHub's own cron a head start
 export const WINDOW_MIN = 120;   // catch up on a slot for up to 2 h
@@ -33,7 +50,10 @@ export function dueSlots(now, slots = SLOTS) {
       if (age >= GRACE_MIN && age < WINDOW_MIN) out.push({ wf, slot: t });
     }
   }
-  return out;
+  // hourly workflows (facebook.yml) can have two slots inside the window: start only the latest one per workflow
+  const latest = new Map();
+  for (const s of out) if (!latest.has(s.wf) || s.slot > latest.get(s.wf).slot) latest.set(s.wf, s);
+  return [...latest.values()];
 }
 
 async function gh(path, token, init = {}, fetchImpl = fetch) {

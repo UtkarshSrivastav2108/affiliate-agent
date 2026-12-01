@@ -37,11 +37,11 @@ function fakeGitHub(alreadyRan) {
 
 test("dispatches only workflows that have not run since their slot", async () => {
   const f = fakeGitHub(["telegram.yml"]);
-  const r = await run(at("2026-11-30T03:45:00Z"), "tok", f);   // SEO 02:45, morning 03:00, telegram 03:30 due
-  assert.deepEqual(r.started, ["seo-agent.yml@02:45", "morning.yml@03:00"]);
+  const r = await run(at("2026-11-30T03:45:00Z"), "tok", f);   // SEO 02:45, morning 03:00, telegram 03:30, facebook 02:15+03:15 due
+  assert.deepEqual(r.started, ["seo-agent.yml@02:45", "morning.yml@03:00", "facebook.yml@03:15"]);  // latest facebook slot only
   assert.ok(r.skipped.some((s) => s.startsWith("telegram.yml@03:30")));   // GitHub's cron already ran it
   const posts = f.calls.filter(([m]) => m === "POST");
-  assert.equal(posts.length, 2);
+  assert.equal(posts.length, 3);
   assert.ok(posts.every(([, u]) => u.endsWith("/dispatches")));
 });
 
