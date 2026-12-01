@@ -4,16 +4,16 @@ Errors: 0 · Warnings: 12
 
 | Source | Affiliate links checked |
 |---|---|
-| website | 1634 |
+| website | 1648 |
 | pinterest feed | 0 |
 | telegram (generated) | 220 |
 | telegram queue | 24 |
-| content bundles | 10 |
+| content bundles | 20 |
 | regional calendar | 0 |
 | community drafts | 0 |
 | youtube metadata | 0 |
 | newsletter | 0 |
-| whatsapp | 0 |
+| whatsapp | 3 |
 
 Expected tracking IDs: web=goingsocialweb-21, telegram=goingsocialtg-21, pinterest=formlessrealm-21, youtube=goingsocialyt-21, facebook=formlessrealm-21, instagram=goingsocialig-21, reddit=formlessrealm-21, quora=formlessrealm-21, newsletter=formlessrealm-21, whatsapp=formlessrealm-21
 

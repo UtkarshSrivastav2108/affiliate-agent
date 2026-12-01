@@ -4,8 +4,12 @@
   "46547119855": {
    "name": "Coupon refresh",
    "minutes": 3
+  },
+  "46565323923": {
+   "name": "SEO agent",
+   "minutes": 15
   }
  },
- "used": 3,
- "checked_at": "2026-12-01T08:31"
+ "used": 18,
+ "checked_at": "2026-12-01T08:54"
 }

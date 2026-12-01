@@ -559,6 +559,160 @@
    "id": "B0C5MT21KB-instagram-hi-ed8b503d17",
    "status": "generated",
    "info": "/home/runner/work/affiliate-agent/affiliate-agent/data/media/instagram/B0C5MT21KB-instagram-hi-ed8b503d17"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "run",
+   "considered": 112,
+   "eligible": 101,
+   "language": "hi",
+   "dry_run": false,
+   "cap": 1
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B07TBFY4VF",
+   "reason": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B09V2W1PRB",
+   "reason": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B07PNJGH6Q",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B0CHN76Y2H",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B0CHWFS59C",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B0CHWD6M18",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B0D9KB25P5",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B0CFDWCYLQ",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B0F2SJKH5J",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B0DDY6MJGR",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:19",
+   "event": "skipped",
+   "product": "B0BGM5VH4S",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-01T08:53:20",
+   "event": "skipped",
+   "product": "B0CWY34GHS",
+   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_NO_VALID_PRODUCT_VISUAL: no image passed license + relevance + resolution checks; 992061f3-338f-4563-947f-5470462b6cf7: 500x355 below minimum resolution; a18a717f-dda5-4a9e-acbc-3c6c402aa90b: license by-sa not allowed; 9821c84e-0f44-4be1-be9a-bcad7c56f458: 500x375 below minimum resolution; ec81c18f-b1da-4485-8986-2f28e8039aa1: 500x375 below minimum resolution",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-01T08:53:21",
+   "event": "skipped",
+   "product": "B0GGRWS65G",
+   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_NO_VALID_PRODUCT_VISUAL: no image passed license + relevance + resolution checks; 8c394daf-bcbf-4a81-9ad4-f94bb9d0fd9a: not relevant (title names a place/landmark ('temple'), not a product); 05348602-2505-420d-882b-eb0817530db7: license by-sa not allowed; ee6f8175-06d2-4e61-bf49-d7d62595a3d7: not relevant (title lacks core keyword); f961b310-4a2f-48b5-805f-03d4099e2092: not relevant (title lacks core keyword)",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-01T08:53:50",
+   "event": "generated",
+   "product": "B0CP9VC4TY",
+   "platform": "youtube",
+   "language": "hi",
+   "id": "B0CP9VC4TY-youtube-hi-fb715c5470",
+   "status": "READY",
+   "reasons": [],
+   "visual_source": "openverse",
+   "mean_volume_db": -15.3,
+   "seconds": 15.1
+  },
+  {
+   "at": "2026-12-01T08:54:11",
+   "event": "generated",
+   "product": "B0CP9VC4TY",
+   "platform": "instagram",
+   "language": "hi",
+   "id": "B0CP9VC4TY-instagram-hi-d786533bc7",
+   "status": "READY",
+   "reasons": [],
+   "visual_source": "openverse",
+   "mean_volume_db": -15.2,
+   "seconds": 14.31
+  },
+  {
+   "at": "2026-12-01T08:54:11",
+   "event": "language",
+   "product": "B0CP9VC4TY",
+   "language": "hi"
+  },
+  {
+   "at": "2026-12-01T08:54:13",
+   "event": "published",
+   "product": "B0CP9VC4TY",
+   "platform": "youtube",
+   "language": "hi",
+   "id": "B0CP9VC4TY-youtube-hi-fb715c5470",
+   "status": "published",
+   "info": "https://youtube.com/shorts/amNlPkM4ppw"
+  },
+  {
+   "at": "2026-12-01T08:54:13",
+   "event": "prepared",
+   "product": "B0CP9VC4TY",
+   "platform": "instagram",
+   "language": "hi",
+   "id": "B0CP9VC4TY-instagram-hi-d786533bc7",
+   "status": "generated",
+   "info": "/home/runner/work/affiliate-agent/affiliate-agent/data/media/instagram/B0CP9VC4TY-instagram-hi-d786533bc7"
   }
  ],
  "_about": "Video pipeline events (generated, published, skipped + reason). Public-safe: no revenue data."

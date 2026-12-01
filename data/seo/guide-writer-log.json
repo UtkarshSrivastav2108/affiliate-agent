@@ -33,5 +33,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "christmas-sajavat-ka-saman"
+ },
+ {
+  "date": "2026-12-01",
+  "cluster": "new-year-gifts",
+  "lang": "en",
+  "status": "published",
+  "slug": "new-year-gift-ideas-for-everyone"
+ },
+ {
+  "date": "2026-12-01",
+  "cluster": "new-year-gifts",
+  "lang": "hi",
+  "status": "published",
+  "slug": "naye-saal-ka-gift-kaise-chune"
  }
 ]

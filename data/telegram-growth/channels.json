@@ -4005,5 +4005,66 @@
   "description": "🛍️ Welcome, Here you will get all Home & Kitchen Products Loot Deals and Offers. Follow & Save Money\n\nAffiliate Disclosure : t.me/Home_Loot_Deals/2\n\n🎊 Enjoy !!",
   "chat_type": "channel",
   "qualified_at": "2026-11-30T18:28:24"
+ },
+ "paisabachao": {
+  "username": "paisabachao",
+  "link": "https://t.me/paisabachao",
+  "title": "Deals mania🛒🛒",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-12-01T08:46:51",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-12-01T08:46:52",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 14,
+   "fetched_at": "2026-12-01T08:46:52",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, flipkart, loot, offer",
+    "India audience: flipkart",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/paisabachao",
+  "topic": "Amazon, Flipkart & general loot deals",
+  "language": "English/Hindi (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_paisabachao",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-12-01T08:46:51",
+  "source": "discovery-agent",
+  "description": "Offers Hai Loot Lo",
+  "chat_type": "channel",
+  "qualified_at": "2026-12-01T08:46:52"
  }
 }
