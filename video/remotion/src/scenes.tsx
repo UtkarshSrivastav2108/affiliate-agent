@@ -1,5 +1,5 @@
 import React from 'react';
-import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
+import { Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import type { Visual } from './types';
 import { FONT, type Theme } from './theme';
 
@@ -20,13 +20,13 @@ const Box: React.FC<React.PropsWithChildren<{ t: Theme; scale?: number; tilt?: n
   </div>
 );
 
-export const Scene: React.FC<{ visual: Visual; t: Theme; duration: number; index: number }> = ({ visual: v, t, duration, index }) => {
+export const Scene: React.FC<{ visual: Visual; t: Theme; duration: number; index: number; product?: string | null; similar?: string | null }> = ({ visual: v, t, duration, index, product, similar }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = pop(frame, fps);
   const out = interpolate(frame, [duration - 5, duration], [1, 0.94], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const tilt = (index % 2 ? 1 : -1) * 1.6;
-  const wrap: React.CSSProperties = { position: 'absolute', left: 80, right: 80, top: 380, height: 900, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 44, transform: `scale(${out})` };
+  const wrap: React.CSSProperties = { position: 'absolute', left: 80, right: 80, top: 250, height: 1150, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 44, transform: `scale(${out})` };
   const onAccent = t.glow ? '#06102e' : '#ffffff';
 
   switch (v.type) {
@@ -47,7 +47,12 @@ export const Scene: React.FC<{ visual: Visual; t: Theme; duration: number; index
       return (
         <div style={wrap}>
           <Box t={t} scale={s} tilt={tilt} style={{ width: 760 }}>
-            {v.emoji ? <div style={{ fontSize: 190, lineHeight: 1.1 }}>{v.emoji}</div> : null}
+            {v.photo && product ? (
+              <div>
+                <Img src={staticFile(product)} style={{ width: 560, height: 584, objectFit: 'contain', borderRadius: 18, display: 'block', margin: '0 auto' }} />
+                {similar ? <div style={{ fontSize: 30, marginTop: 6, opacity: 0.75 }}>{similar}</div> : null}
+              </div>
+            ) : v.emoji ? <div style={{ fontSize: 190, lineHeight: 1.1 }}>{v.emoji}</div> : null}
             <div style={{ fontSize: fit(v.label, 104, 640, rows(v.label, 12)), marginTop: 16, lineHeight: 1.2 }}>{v.label}</div>
           </Box>
           {v.sub ? <Box t={t} scale={pop(frame, fps, 7)} tilt={-tilt} fill={t.accent2} ink={onAccent} style={{ fontSize: fit(v.sub, 62, 720), padding: '22px 40px', borderRadius: 30 }}>{v.sub}</Box> : null}

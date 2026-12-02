@@ -28,6 +28,8 @@ class Engine(unittest.TestCase):
         self.assertEqual(sc[0]["headline"], LINES[0]["text"])
         self.assertEqual(sc[-1], {"type": "outro", "headline": "लिंक चैनल प्रोफाइल में 👆", "photo": True})
         self.assertIn("असली उत्पाद", sc[1]["sub"])                       # similar photo -> says the real one is on the store
+        self.assertTrue(sc[1]["photo"])                                      # the product photo, never a generic icon
+        self.assertNotIn("emoji", json.dumps(sc))
         self.assertEqual(rr.scenes(LINES, self.f, P, "instagram", "hi", similar=False)[-1]["headline"], "लिंक बायो में 👆")
         self.assertNotRegex(json.dumps(sc, ensure_ascii=False), r"₹|\d+%|price|कीमत")
 
@@ -44,13 +46,25 @@ class Engine(unittest.TestCase):
 
     def test_episode_shape(self):
         ep = rr.episode(LINES, TIMINGS, 14.0, self.f, P, "youtube", "hi", True, similar_label=vs.SIMILAR["hi"])
-        self.assertEqual(ep["box"], list(vr.BOX))
+        self.assertEqual(ep["box"], list(rr.CARD))
         self.assertEqual(ep["disclosure"], "#ad")
         self.assertEqual(ep["similar"], vs.SIMILAR["hi"])
         self.assertEqual(len(ep["lines"]), 4)
         self.assertEqual(rr.DISCLOSURE_BBOX[0], 850)
         tsx = (ROOT / "video" / "remotion" / "src" / "Product.tsx").read_text()
         self.assertIn("left: 850, top: 34, width: 200, height: 80", tsx)   # same box as the Python overlay record
+
+    def test_card_keeps_the_whole_photo(self):
+        import tempfile
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as td:
+            Image.new("RGB", (400, 1200), (200, 30, 30)).save(f"{td}/tall.png")          # a tall photo is not cropped
+            rr.card_image(f"{td}/tall.png", f"{td}/card.png")
+            card = Image.open(f"{td}/card.png")
+            self.assertEqual(card.size, (rr.CARD[2] - rr.CARD[0], rr.CARD[3] - rr.CARD[1]))
+            bbox = Image.eval(card, lambda v: 255 if v < 120 else 0).convert("L").getbbox()
+            self.assertEqual(bbox[3] - bbox[1], card.height - 2 * rr.CARD_PAD)            # full height of the photo kept
+            self.assertEqual(card.getpixel((5, 5)), rr.CARD_BG)                           # cream sides, no blur
 
     def test_render_failure_reports_and_cleans_up(self):
         with mock.patch.object(rr, "available", return_value=True), mock.patch("shutil.copy"):

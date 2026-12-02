@@ -273,8 +273,12 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
         if cfg("engine", "ffmpeg") == "remotion" and vis["kind"] != "clip" and rr.available():
             ep = rr.episode(lines, timings, total, f, p, platform, lang, similar, n=int(mid[-2:], 16) % 4,
                             similar_label=vs.SIMILAR[lang], disclosure=vs.DISCLOSURE[lang])
-            ok_r, why_r = rr.render(ep, bg, box, voice, out)
+            src = Path(td) / "src.png"
+            vr.visual_frame(vis, td).save(src)
+            card = rr.card_image(src, Path(td) / "card.png")
+            ok_r, why_r = rr.render(ep, bg, card, voice, out)
             if ok_r:
+                box = card   # frame 0 must show this whole-photo card in rr.CARD
                 overlays, used = rr.overlays(lines, timings, total, lang, similar, vs.SIMILAR[lang], vs.DISCLOSURE[lang]), "remotion"
                 gs.log(NAME, f"{key}: animated (Remotion) render ok for {platform}")
             else:
@@ -299,7 +303,7 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
         m["engine"] = used
         info = vr.probe(out)
         vbad, vdet = vr.validate_video(out, info)
-        frame_ok, diff = vr.first_frame_matches(out, box, td)
+        frame_ok, diff = vr.first_frame_matches(out, box, td, box=rr.CARD if used == "remotion" else None)
         abad, adet = vr.validate_audio(out, info)
         dbad = vr.validate_disclosure(overlays, total, lang, caption, static)
         dbad = dbad or vr.validate_disclosure(overlays, total, lang, meta["description"])

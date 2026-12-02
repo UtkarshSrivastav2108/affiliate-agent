@@ -8,8 +8,10 @@ Remotion project is installed (npm ci in video/remotion). It keeps every product
   - "#ad" is on screen for the whole Short (DISCLOSURE_BBOX, outside the product area, 46 px);
   - the "मिलता-जुलता उत्पाद" label shows whenever a similar (not exact) photo is on screen;
   - the voice is the same Piper track and line timings; nothing is said that the script does not say.
-Scenes: 1) hook card over the photo  2) product card ("<store> पर उपलब्ध")  3) list: what it is for + listed features
-4) CTA card over the photo. Any failure -> the caller falls back to the ffmpeg renderer.
+Scenes: 1) hook card over the photo card  2) product card with the photo ("<store> पर उपलब्ध")  3) list: what it is
+for + listed features  4) CTA card over the photo card. The photo is always shown whole (contained on a cream card,
+never cropped, no blur bars) and the product card shows the product photo itself, never a generic icon (a diya icon
+on a trishul Short, 2 Dec 2026). Any failure -> the caller falls back to the ffmpeg renderer.
 """
 import json
 import shutil
@@ -23,11 +25,25 @@ import gs_common as gs  # noqa: E402
 PROJECT = gs.ROOT / "video" / "remotion"
 FPS = 30
 DISCLOSURE_BBOX = (850, 34, 1050, 114)     # mirrors DISCLOSURE_BOX in video/remotion/src/Product.tsx
+CARD = (60, 400, 1020, 1400)               # photo card (x0, y0, x1, y1), mirrors CARD in Product.tsx
+CARD_BG = (255, 248, 231)                  # cream card behind the photo (no blur bars, nothing cropped)
+CARD_PAD = 20
 DISCLOSURE_FONT = 46
-EMOJI = {"Devotional": "🪔", "Shiva Paintings": "🔱", "Deity Paintings": "🖼️", "Car Dashboard Idols": "🚗",
-         "Keychains": "🔑", "Home Decor": "🏠", "Gifts & Decor": "🎁", "Home & Kitchen": "🍳"}
 CTA = {("youtube", "hi"): "लिंक चैनल प्रोफाइल में 👆", ("instagram", "hi"): "लिंक बायो में 👆",
        ("youtube", "en"): "Link on the channel profile 👆", ("instagram", "en"): "Link in bio 👆"}
+
+
+def card_image(src_png, out_png):
+    """The WHOLE product photo, contained (never cropped) on a cream card of exactly CARD's size. Owner, 2 Dec 2026:
+    the old product area cropped the photo and filled the sides with blur."""
+    from PIL import Image, ImageOps
+    w, h = CARD[2] - CARD[0], CARD[3] - CARD[1]
+    im = Image.open(src_png).convert("RGB")
+    fit = ImageOps.contain(im, (w - 2 * CARD_PAD, h - 2 * CARD_PAD))
+    card = Image.new("RGB", (w, h), CARD_BG)
+    card.paste(fit, ((w - fit.width) // 2, (h - fit.height) // 2))
+    card.save(out_png)
+    return out_png
 
 
 def available():
@@ -39,7 +55,6 @@ def scenes(lines, f, p, platform, lang, similar):
     hi = lang == "hi"
     noun = f["noun_hi"] if hi else f["noun_en"].capitalize()
     store = f["store_hi"] if hi else f["store_en"]
-    emoji = EMOJI.get(p.get("category"), "🛍️")
     sub = (f"असली उत्पाद {store} पर" if hi else f"Real product on {store}") if similar else \
           (f"{store} पर उपलब्ध" if hi else f"Available on {store}")
     items = []
@@ -55,11 +70,11 @@ def scenes(lines, f, p, platform, lang, similar):
             out.append({"type": "outro", "headline": CTA.get((platform, lang), CTA[("youtube", lang if lang in ("hi", "en") else "hi")]),
                         "photo": True})
         elif i == 1:
-            out.append({"type": "box", "label": noun, "sub": sub, "emoji": emoji})
+            out.append({"type": "box", "label": noun, "sub": sub, "photo": True})   # the product photo, not an icon
         elif len(items) >= 2:
             out.append({"type": "list", "items": items[:3]})
         else:
-            out.append({"type": "box", "label": items[0] if items else noun, "emoji": emoji})
+            out.append({"type": "box", "label": items[0] if items else noun, "photo": True})
     return out
 
 
@@ -77,7 +92,7 @@ def episode(lines, timings, total, f, p, platform, lang, similar, n=0, assets=No
     a = assets or {}
     return {"id": str(gs.product_key(p)), "n": n, "title": f.get("noun_hi") or f.get("noun_en"), "fps": FPS, "width": 1080,
             "height": 1920, "style": {"world": "box-world", "palette": "bhakti", "structure": "straight"}, "music": None,
-            "voice": a.get("voice"), "bg": a.get("bg"), "product": a.get("product"), "box": [0, 400, 1080, 1180],
+            "voice": a.get("voice"), "bg": a.get("bg"), "product": a.get("product"), "box": list(CARD),
             "similar": similar_label if similar else None, "disclosure": disclosure,
             "lines": [{"text": ln["text"], "visual": v, "durationInFrames": d} for ln, v, d in zip(lines, vis, frames)]}
 
@@ -98,7 +113,8 @@ def overlays(lines, timings, total, lang, similar, similar_label, disclosure="#a
 
 
 def render(ep, bg_png, box_png, voice_wav, out_mp4, timeout=900, runner=subprocess.run):
-    """(ok, detail). Copies the assets into video/remotion/public/run/<id>/ and renders the "Product" composition."""
+    """(ok, detail). Copies the assets into video/remotion/public/run/<id>/ and renders the "Product" composition.
+    box_png is the card image from card_image() (the whole photo on the cream card)."""
     if not available():
         return False, "remotion project not installed (npm ci in video/remotion)"
     out_mp4 = Path(out_mp4)

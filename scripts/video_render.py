@@ -692,15 +692,15 @@ def frame_diff(a, b):
     return ImageStat.Stat(ImageChops.difference(a, b)).mean[0]
 
 
-def first_frame_matches(video, box_png, workdir, limit=22.0):
-    """Frame 0's product area must match the product visual (proves the product is visible from frame 0)."""
+def first_frame_matches(video, box_png, workdir, limit=22.0, box=None):
+    """Frame 0's product area (BOX, or `box` for the animated card layout) must match the product visual."""
     from PIL import Image
     out = Path(workdir) / "frame0.png"
     r = subprocess.run([tool("ffmpeg") or "ffmpeg", "-y", "-v", "error", "-i", str(video), "-frames:v", "1", str(out)],
                        capture_output=True)
     if r.returncode != 0 or not out.exists():
         return False, None
-    got = Image.open(out).convert("RGB").crop(BOX)
+    got = Image.open(out).convert("RGB").crop(tuple(box or BOX))
     want = Image.open(box_png).convert("RGB")
     diff = frame_diff(got, want)
     return diff <= limit, round(diff, 2)

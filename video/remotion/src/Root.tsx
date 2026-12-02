@@ -9,10 +9,10 @@ const fallback = (text: string) => Math.ceil((Math.max(1.6, text.split(/\s+/).le
 const sample: Episode = {
   id: 'p00', n: 0, title: 'Sample', fps: 30, width: 1080, height: 1920,
   style: { world: 'box-world', palette: 'bhakti', structure: 'straight' }, music: null, voice: null,
-  bg: null, product: null, box: [0, 400, 1080, 1180], similar: 'मिलता-जुलता उत्पाद', disclosure: '#ad',
+  bg: null, product: null, box: [60, 400, 1020, 1400], similar: 'मिलता-जुलता उत्पाद', disclosure: '#ad',
   lines: [
     { text: 'पूजा के लिए अच्छी अगरबत्ती ढूंढ रहे हैं?', visual: { type: 'photo', headline: 'पूजा के लिए अच्छी अगरबत्ती ढूंढ रहे हैं?' } },
-    { text: 'यह अगरबत्ती अमेज़न पर उपलब्ध है।', visual: { type: 'box', label: 'अगरबत्ती', sub: 'अमेज़न पर उपलब्ध', emoji: '🪔' } },
+    { text: 'यह अगरबत्ती अमेज़न पर उपलब्ध है।', visual: { type: 'box', label: 'अगरबत्ती', sub: 'अमेज़न पर उपलब्ध', photo: true } },
     { text: 'यह पूजा और घर में खुशबू के लिए लिया जाता है।', visual: { type: 'list', items: ['पूजा के लिए', 'घर में खुशबू', 'कम धुआँ'] } },
     { text: 'लिंक चैनल प्रोफाइल में है।', visual: { type: 'outro', headline: 'लिंक प्रोफाइल में 👆', photo: true } },
   ],

@@ -25,21 +25,24 @@ const Rays: React.FC<{ t: Theme }> = ({ t }) => {
   );
 };
 
-const PhotoLayer: React.FC<{ ep: Episode; duration: number; first: boolean }> = ({ ep, duration, first }) => {
+// The whole product photo on a cream card (product.png is already the card: photo contained, never cropped, no blur
+// bars). Frame 0 shows it untouched, so video_render.first_frame_matches can compare it with the card image.
+const PhotoLayer: React.FC<{ ep: Episode; t: Theme; duration: number; first: boolean }> = ({ ep, t, duration, first }) => {
   const frame = useCurrentFrame();
-  const [x0, y0, x1, y1] = ep.box || [0, 400, 1080, 1180];
-  const z = first ? interpolate(frame, [0, duration], [1, 1.07], clamp) : interpolate(frame, [0, duration], [1.05, 1], clamp);
+  const [x0, y0, x1, y1] = ep.box || [60, 400, 1020, 1400];
+  const z = first ? interpolate(frame, [0, duration], [1, 1.05], clamp) : interpolate(frame, [0, duration], [1.04, 1], clamp);
   return (
-    <AbsoluteFill style={{ background: '#140806' }}>
-      {ep.bg ? <Img src={staticFile(ep.bg)} style={{ position: 'absolute', left: 0, top: 0, width: '100%', height: '100%', objectFit: 'cover' }} /> : null}
+    <AbsoluteFill>
+      <Rays t={t} />
       {ep.product ? (
-        <div style={{ position: 'absolute', left: x0, top: y0, width: x1 - x0, height: y1 - y0, overflow: 'hidden' }}>
-          <Img src={staticFile(ep.product)} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})` }} />
+        <div style={{ position: 'absolute', left: x0, top: y0, width: x1 - x0, height: y1 - y0, overflow: 'hidden', borderRadius: 0,
+          outline: `9px solid ${t.outline}`, boxShadow: `16px 16px 0 9px ${t.shadow}` }}>
+          <Img src={staticFile(ep.product)} style={{ width: '100%', height: '100%', objectFit: 'fill', transform: `scale(${z})` }} />
         </div>
       ) : null}
       {ep.similar ? (
-        <div style={{ position: 'absolute', left: 0, right: 0, top: y1 + 16, textAlign: 'center' }}>
-          <span style={{ display: 'inline-block', padding: '8px 26px', borderRadius: 999, background: 'rgba(59,13,12,.85)', color: '#fde68a',
+        <div style={{ position: 'absolute', left: 0, right: 0, top: y1 + 26, textAlign: 'center' }}>
+          <span style={{ display: 'inline-block', padding: '8px 26px', borderRadius: 999, background: 'rgba(59,13,12,.88)', color: '#fde68a',
             fontFamily: FONT, fontWeight: 800, fontSize: 40 }}>{ep.similar}</span>
         </div>
       ) : null}
@@ -64,8 +67,8 @@ export const Product: React.FC<Episode> = (ep) => {
       <Series>
         {ep.lines.map((line, i) => (
           <Series.Sequence key={i} durationInFrames={durs[i]}>
-            {isPhoto(line) ? <PhotoLayer ep={ep} duration={durs[i]} first={i === 0} /> : <Rays t={t} />}
-            {line.visual.type === 'outro' && line.visual.photo ? <OutroCard line={line} t={t} /> : <Scene visual={line.visual} t={t} duration={durs[i]} index={i} />}
+            {isPhoto(line) ? <PhotoLayer ep={ep} t={t} duration={durs[i]} first={i === 0} /> : <Rays t={t} />}
+            {line.visual.type === 'outro' && line.visual.photo ? <OutroCard line={line} t={t} /> : <Scene visual={line.visual} t={t} duration={durs[i]} index={i} product={ep.product} similar={ep.similar} />}
             {line.audio ? <Audio src={staticFile(line.audio)} /> : null}
             <Captions text={line.text} t={t} duration={durs[i]} />
           </Series.Sequence>
