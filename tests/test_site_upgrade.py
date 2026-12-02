@@ -299,3 +299,12 @@ class TestAnalyticsContract(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_sitemap_skips_noindex_pages(tmp_path):
+    import build_site
+    ok = tmp_path / "ok.html"; ok.write_text('<meta name="robots" content="index, follow"><main>x</main>')
+    no = tmp_path / "no.html"; no.write_text('<meta name="robots" content="noindex, follow"><main>x</main>')
+    assert build_site.sitemap_ok(ok)
+    assert not build_site.sitemap_ok(no)
+    assert not build_site.sitemap_ok(tmp_path / "missing.html")

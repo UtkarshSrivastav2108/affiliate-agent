@@ -949,6 +949,15 @@ GUIDE_TEXT = {
 }
 
 
+def sitemap_ok(path):
+    """A page belongs in the sitemap only if it exists and carries no robots noindex."""
+    try:
+        t = Path(path).read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return False
+    return not re.search(r'<meta[^>]+name="robots"[^>]+content="[^"]*noindex', t, re.I)
+
+
 def content_date(key, payload, today=None):
     """Date the content behind `key` last really changed (stored hash). Honest dateModified / sitemap lastmod:
     a rebuild that changes nothing keeps the old date (fake freshness is a spam signal)."""
@@ -1844,7 +1853,10 @@ def main():
         except OSError:
             return ""
         return f"<image:image><image:loc>{L.SITE_URL}{m.group(1)}</image:loc></image:image>" if m else ""
-    urls = "".join(f"  <url><loc>{base}{p}</loc>{lastmod(p)}{image_tag(p)}</url>\n" for p in dict.fromkeys(pages))
+    # Only indexable pages in the sitemap (2 Dec 2026: Search Console showed 24 noindex product pages listed there,
+    # a mixed signal that wastes crawls on a new site). The final file decides, after overrides ran.
+    pages = [p for p in dict.fromkeys(pages) if sitemap_ok(SITE / (p or "index.html"))]
+    urls = "".join(f"  <url><loc>{base}{p}</loc>{lastmod(p)}{image_tag(p)}</url>\n" for p in pages)
     (SITE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         f'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n{urls}</urlset>\n')
