@@ -161,7 +161,7 @@ def texts(p, platform, lang, lines, f, dest, aff, vis):
         where = ("🔗 उत्पाद का लिंक: ऊपर चैनल के नाम पर टैप करें → प्रोफाइल में दिया लिंक खोलें।" if profile
                  else "🔗 उत्पाद के लिंक के लिए Telegram पर @goingsocial खोजें।")
         body = [where, f"या ब्राउज़र में लिखें: {short_site}", "🛍️ Formless Realm शॉप: wishlink.com/formless.realm",
-                "#ad · affiliate link", "", lines[0]["text"], lines[2]["text"], "",
+                "#ad · affiliate link", "", lines[0]["text"], lines[1]["text"], "",
                 f"उत्पाद: {listing}", "", credit,
                 f"#ad #shorts #{noun_tag} #{cat_tag or 'deals'} #amazonfinds #hindi #goingsocialdeals"]
         tags = [f["noun_hi"], f["noun_en"], f["query"], p.get("category") or "", "amazon finds india", "hindi", "shorts",
@@ -171,12 +171,12 @@ def texts(p, platform, lang, lines, f, dest, aff, vis):
         where = ("🔗 Clickable link: tap the channel name above, then the link on the profile." if profile
                  else "🔗 For the link, search @goingsocial on Telegram.")
         body = [where, f"Or type in your browser: {short_site}", "🛍️ Formless Realm shop: wishlink.com/formless.realm",
-                "#ad · affiliate link", "", lines[0]["text"], lines[2]["text"], "",
+                "#ad · affiliate link", "", lines[0]["text"], lines[1]["text"], "",
                 f"Product: {listing}", "", credit,
                 f"#ad #shorts #{noun_tag} #{cat_tag or 'deals'} #amazonfinds #goingsocialdeals"]
         tags = [f["noun_en"], f["query"], p.get("category") or "", "amazon finds india", "shorts", "going social deals"]
     desc = "\n".join(x for x in body if x is not None).strip()
-    caption = "\n".join(x for x in [lines[0]["text"], lines[3]["text"], credit, "#ad #goingsocialdeals"] if x)
+    caption = "\n".join(x for x in [lines[0]["text"], lines[-1]["text"], credit, "#ad #goingsocialdeals"] if x)
     tags = list(dict.fromkeys(t.strip()[:60] for t in tags if t and t.strip()))[:12]
     return {"title": title[:100], "description": desc[:4900], "tags": tags, "link": dest}, caption
 
@@ -221,13 +221,13 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
     similar = not vis["exact"]
     lines = vs.build(p, platform, lang, similar, profile_confirmed)
     if callable(hook):   # asked only now that a visual exists (no agent calls for products that get skipped)
-        hook = hook() if lang == "hi" and render else None
+        hook = hook(similar) if lang == "hi" and render else None
     hook = hook if lang == "hi" else None   # shorts_brain hook (viral pattern, fact-checked); None keeps the old line
     lines = sb.apply_hook(lines, hook)
     meta, caption = texts(p, platform, lang, lines, f, dest, aff, vis)
     seed = json.dumps([key, platform, lang, vis.get("sha256"), [l["text"] for l in lines], vr.RENDER_VERSION], ensure_ascii=False)
     mid = f"{key}-{platform}-{lang}-{hashlib.sha256(seed.encode()).hexdigest()[:10]}"
-    m.update(id=mid, cta=lines[3]["text"].rstrip("।."), script=lines, youtube_meta=meta, caption=caption, hook=hook,
+    m.update(id=mid, cta=lines[-1]["text"].rstrip("।."), script=lines, youtube_meta=meta, caption=caption, hook=hook,
              visual={k: v for k, v in vis.items() if k != "path"} | {"path": vis.get("path")}, similar=similar)
     if vis["source"] != "owner" and render:
         vr.record_visual(key, vis, vr.READY)
@@ -246,12 +246,12 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
     with tempfile.TemporaryDirectory() as td:
         try:
             voice, timings, eng = vr.synthesize(lines, lang, td, engine=engine)
-            if timings[-1][1] + 0.9 > vr.MAX_SECS:  # too long: drop the feature list once and re-voice
-                short = sb.apply_hook(vs.build(p, platform, lang, similar, profile_confirmed, features=False), hook)
-                if [l["text"] for l in short] != [l["text"] for l in lines]:
-                    lines = short
-                    m.update(script=lines)
-                    voice, timings, eng = vr.synthesize(lines, lang, td, engine=eng)
+            if timings[-1][1] + 0.9 > vr.MAX_SECS and hook:  # over 12 s: the short default hook instead, re-voiced once
+                lines = vs.build(p, platform, lang, similar, profile_confirmed)
+                hook = None
+                meta, caption = texts(p, platform, lang, lines, f, dest, aff, vis)
+                m.update(script=lines, hook=None, cta=lines[-1]["text"].rstrip("।."), youtube_meta=meta, caption=caption)
+                voice, timings, eng = vr.synthesize(lines, lang, td, engine=eng)
         except Exception as e:  # noqa: BLE001  (TTS already retried twice per line) -> skip product
             m.update(status=vr.B_AUDIO, reasons=[f"voice failed after retries: {str(e)[:280]}"])
             log_event("generated", product=key, platform=platform, language=lang, id=mid, status=vr.B_AUDIO,
@@ -617,10 +617,10 @@ def _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uplo
             fcheck = sb.frame_check
             cache = {}
 
-            def hook(p=p, key=key, cache=cache):   # one hook per product, shared by both platforms
+            def hook(similar, p=p, key=key, cache=cache):   # one hook per product, shared by both platforms
                 if "h" not in cache:
                     try:
-                        cache["h"] = sb.hook_for(p, today)
+                        cache["h"] = sb.hook_for(p, today, similar=similar)
                     except Exception as e:  # noqa: BLE001 - the old hook line is always a safe fallback
                         gs.log(NAME, f"{key}: hook agent failed: {str(e)[:160]}")
                         cache["h"] = None

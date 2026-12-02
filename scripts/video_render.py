@@ -40,7 +40,7 @@ VISUALS = MEDIA / "visuals.json"
 PREVIEWS = MEDIA / "previews"
 CACHE = Path(os.environ.get("GS_MEDIA_CACHE") or Path.home() / ".cache" / "goingsocial")
 W, H, FPS = 1080, 1920, 30
-MIN_SECS, MAX_SECS = 12.0, 25.0
+MIN_SECS, MAX_SECS = 6.0, 12.0     # owner, 2 Dec 2026: every Short about 10 s, never over 12 s
 RENDER_VERSION = 1
 UA = "GoingSocialDeals-video/1.0 (+https://goingsocial-deals.netlify.app)"
 

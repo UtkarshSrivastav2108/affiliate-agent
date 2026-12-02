@@ -76,7 +76,7 @@ BANNED = re.compile(
     r"price|discount|offer|sale|rating|star|best|guarantee|commission|cheap|miracle|cure|luck", re.I)
 DEVANAGARI = re.compile(r"[ऀ-ॿ]")
 
-WRITE_PROMPT = """You write the FIRST spoken line (the hook) of a 20-second Hindi YouTube Short about one product.
+WRITE_PROMPT = """You write the FIRST spoken line (the hook) of a 10-second Hindi YouTube Short about one product.
 Audience: Indian viewers in small towns, simple everyday Hindi.
 
 Pattern to use: {pattern} — {pattern_desc}
@@ -94,8 +94,8 @@ FACTS — the only things you may say about the product:
 - features from its listing: {features}
 - category: {category}
 
-Write 3 different hooks in the given pattern. Each hook: Devanagari Hindi (a brand name may stay in Latin), 4 to 12
-words, names the product ({noun_hi}), no numbers, no price / discount / offer / rating, no "best" or "सबसे", no
+Write 3 different hooks in the given pattern. Each hook: Devanagari Hindi (a brand name may stay in Latin), 4 to 8
+words (it must be spoken in under 3 seconds), names the product ({noun_hi}), no numbers, no price / discount / offer / rating, no "best" or "सबसे", no
 promises about luck, money, health or results, nothing that is not in FACTS.
 The rest of the video only says what the product is used for and its listed features, so the hook must lead into that.
 Never imply that something happens, changes or works (no mystery effects like "देखिए क्या हुआ", "क्या करती है").
@@ -376,10 +376,23 @@ def choose_pattern(b, key, today):
     return next((p for p in ranked if p != last), ranked[0])
 
 
-def check_hook(text, f):
+LOOK_SKIP = {"बिना", "के", "की", "साथ", "परत", "से", "वाला", "तरफ़", "दिखने", "दोनों", "होने", "हाथ", "बना", "रूप"}
+
+
+def look_words():
+    """Material / finish words (पीतल, चांदी, कैनवास...): never in a hook over a similar (not exact) photo."""
+    import video_script as vs
+    return {w for t in vs.APPEARANCE for w in t.split() if w not in LOOK_SKIP and len(w) > 1}
+
+
+def check_hook(text, f, similar=False):
     """Deterministic checks. Returns a problem string or ''."""
     t = (text or "").strip()
-    if not 10 <= len(t) <= 80:
+    if similar:
+        bad = next((w for w in look_words() if w in t), None)
+        if bad:
+            return f"names a look ({bad}) the similar photo may not show"
+    if not 10 <= len(t) <= 48:   # spoken in under ~3 s: the whole Short stays within 10-12 s
         return "length"
     letters = [c for c in t if c.isalpha()]
     if not letters or sum(1 for c in letters if DEVANAGARI.match(c)) / len(letters) < 0.6:
@@ -404,13 +417,16 @@ def facts_text(f, p):
                        "features": f.get("features_hi") or [], "category": p.get("category")}, ensure_ascii=False)
 
 
-def hook_for(p, today=None, agent=None, b=None):
-    """{"text", "pattern", "source"} for this product, or None (keep the old hook)."""
+def hook_for(p, today=None, agent=None, b=None, similar=False):
+    """{"text", "pattern", "source"} for this product, or None (keep the old hook). similar=True: the Short shows a
+    similar (not exact) photo, so the writer gets no material/finish facts and the hook may not name one."""
     import video_script as vs
     today = today or dt.date.today()
     f = vs.facts(p)
     if not f:
         return None
+    if similar:
+        f = dict(f, features_hi=[x for x in (f.get("features_hi") or []) if x not in vs.APPEARANCE])
     b = b or load()
     key = str(gs.product_key(p))
     pattern = choose_pattern(b, key, today)
@@ -428,7 +444,7 @@ def hook_for(p, today=None, agent=None, b=None):
         text = str(row.get("hook", "") if isinstance(row, dict) else row).strip()
         if text and text[-1] not in "?।!":
             text += "?" if re.search(r"क्या|कहाँ|कहां|कैसे|क्यों|कौन|किस", text) else "।"
-        why = check_hook(text, f)
+        why = check_hook(text, f, similar)
         if why:
             tried.append((text, why))
             continue

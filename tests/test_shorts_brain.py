@@ -89,6 +89,17 @@ class Hooks(Base):
         self.assertEqual(sb.check_hook("ये चीज़ हर घर में होनी चाहिए", f), "does not name the product")
         self.assertEqual(sb.check_hook("Shiva idol for your home temple", f), "not Hindi")
 
+    def test_similar_photo_hooks_never_name_a_material_or_finish(self):
+        import video_script as vs
+        f = vs.facts(P)
+        noun = f["noun_hi"]
+        self.assertIn("names a look", sb.check_hook(f"पीतल वाली {noun} देखी है?", f, similar=True))
+        self.assertEqual(sb.check_hook(f"पीतल वाली {noun} देखी है?", f, similar=False), "")   # exact photo: allowed
+        seen = []
+        sb.hook_for({**P, "title": "Brass Shiva Idol Silver Plated for Pooja"}, TODAY, similar=True,
+                    agent=lambda pr: (seen.append(pr), (0, "[]"))[1])
+        self.assertNotIn("चांदी की परत", seen[0].split("FACTS")[1])            # the writer never gets look facts
+
     def test_hook_for_uses_first_hook_that_passes_checks_and_fact_check(self):
         import video_script as vs
         noun = vs.facts(P)["noun_hi"]

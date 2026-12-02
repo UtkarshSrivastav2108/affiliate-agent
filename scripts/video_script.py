@@ -17,20 +17,20 @@ import gs_common as gs
 DISCLOSURE = {"hi": "#ad", "en": "#ad"}
 SIMILAR = {"hi": "मिलता-जुलता उत्पाद", "en": "Similar product shown"}
 TELEGRAM_HANDLE = "@goingsocial"
-CTA = {
+CTA = {   # short (owner, 2 Dec 2026: every Short 10 s, never over 12 s)
     "hi": {
-        "youtube_profile": "उत्पाद देखने के लिए चैनल के प्रोफाइल पर दिए गए लिंक पर जाएं",
-        "youtube_fallback": "उत्पाद देखने के लिए Telegram पर @goingsocial खोजें",
-        "instagram": "उत्पाद देखने के लिए प्रोफाइल में दिए गए लिंक पर जाएं",
-        "telegram": "उत्पाद देखने के लिए नीचे दिए गए बटन पर क्लिक करें",
-        "website": "उत्पाद देखने के लिए नीचे दिए गए बटन पर क्लिक करें",
+        "youtube_profile": "लिंक चैनल प्रोफाइल में है",
+        "youtube_fallback": "लिंक के लिए Telegram पर @goingsocial खोजें",
+        "instagram": "लिंक प्रोफाइल में है",
+        "telegram": "नीचे बटन दबाएं",
+        "website": "नीचे बटन दबाएं",
     },
     "en": {
-        "youtube_profile": "Tap the link on our channel profile to see the product",
-        "youtube_fallback": "Search @goingsocial on Telegram to see the product",
-        "instagram": "Tap the link in our profile to see the product",
-        "telegram": "Tap the button below to see the product",
-        "website": "Tap the button below to see the product",
+        "youtube_profile": "The link is on our channel profile",
+        "youtube_fallback": "Search @goingsocial on Telegram for the link",
+        "instagram": "The link is in our profile",
+        "telegram": "Tap the button below",
+        "website": "Tap the button below",
     },
 }
 # Spoken forms where the on-screen text has Latin words the Hindi voice would mispronounce.
@@ -211,30 +211,28 @@ def spoken(text):
 
 
 def build(p, platform, lang, similar, profile_confirmed=None, features=True):
-    """Script lines [{text, speech, kind}] from facts only: what it is -> why people buy it + up to two features
-    from its own title -> where (CTA at lines[3]) -> disclosure. None when facts are insufficient.
-    features=False drops the feature list (used when the voice-over would run past 25 s)."""
+    """Three short lines from facts only (owner, 2 Dec 2026: every Short 10 s, at most 12 s): hook -> what it is for
+    and where it is (a similar photo is said out loud) -> CTA (lines[-1]). Listed features are shown on screen by the
+    animated engine, not spoken. None when facts are insufficient. `features` is kept for callers; it no longer
+    changes the spoken lines."""
     f = facts(p)
     if not f:
         return None
     cta = cta_for(platform, lang, profile_confirmed)
     if lang == "hi":
-        why = f"यह {f['why_hi']} लिया जाता है।" if f.get("why_hi") else f"आज की कीमत और पूरी जानकारी {f['store_hi']} पर देखें।"
-        feats = [x for x in f.get("features_hi") or [] if x.replace(" के लिए", "") not in f.get("why_hi", "")]
+        store = f["store_hi"]
         if similar:
-            feats = [x for x in feats if x not in APPEARANCE]
-        if features and feats:
-            why += " खासियत: " + " और ".join(feats) + "।"
-        lines = [(f"{f['noun_hi']} ढूंढ रहे हैं?", "hook"),
-                 (f"स्क्रीन पर मिलता-जुलता उत्पाद है, असली {f['store_hi']} पर है।" if similar
-                  else f"यह {f['noun_hi']} {f['store_hi']} पर उपलब्ध है।", "body"),
-                 (why, "body"),
-                 (cta + "।", "cta")]  # the ad label is on screen only (static overlay); it is never voiced
+            body = f"फोटो मिलता-जुलता है, असली {store} पर है।"
+        elif f.get("why_hi"):
+            body = f"{f['why_hi']}, {store} पर उपलब्ध।"
+        else:
+            body = f"यह {f['noun_hi']} {store} पर उपलब्ध है।"
+        lines = [(f"{f['noun_hi']} ढूंढ रहे हैं?", "hook"), (body, "body"),
+                 (cta + "।", "cta")]  # the ad label is on screen only; it is never voiced
     else:
-        lines = [(f"Looking for a {f['noun_en']}?", "hook"),
-                 ("A similar product is shown on screen." if similar else f"This {f['noun_en']} is available on {f['store_en']}.", "body"),
-                 (f"Check today's price and full details on {f['store_en']}.", "body"),
-                 (cta + ".", "cta")]
+        body = (f"Similar photo shown; the real one is on {f['store_en']}." if similar
+                else f"This {f['noun_en']} is on {f['store_en']}.")
+        lines = [(f"Looking for a {f['noun_en']}?", "hook"), (body, "body"), (cta + ".", "cta")]
     return [{"text": t, "speech": spoken(t) if lang == "hi" else t, "kind": k} for t, k in lines]
 
 

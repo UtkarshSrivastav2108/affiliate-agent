@@ -8,8 +8,8 @@ Remotion project is installed (npm ci in video/remotion). It keeps every product
   - "#ad" is on screen for the whole Short (DISCLOSURE_BBOX, outside the product area, 46 px);
   - the "मिलता-जुलता उत्पाद" label shows whenever a similar (not exact) photo is on screen;
   - the voice is the same Piper track and line timings; nothing is said that the script does not say.
-Scenes: 1) hook card over the photo card  2) product card with the photo ("<store> पर उपलब्ध")  3) list: what it is
-for + listed features  4) CTA card over the photo card. The photo is always shown whole (contained on a cream card,
+Scenes (3-line, 10 s script): 1) hook card over the photo card  2) list: what it is for + listed features (or the
+product card with the photo)  3) CTA card over the photo card. The photo is always shown whole (contained on a cream card,
 never cropped, no blur bars) and the product card shows the product photo itself, never a generic icon (a diya icon
 on a trishul Short, 2 Dec 2026). Any failure -> the caller falls back to the ffmpeg renderer.
 """
@@ -59,9 +59,13 @@ def scenes(lines, f, p, platform, lang, similar):
           (f"{store} पर उपलब्ध" if hi else f"Available on {store}")
     items = []
     if hi:
+        import video_script as vs
         if f.get("why_hi"):
             items.append(f["why_hi"])
-        items += [x for x in (f.get("features_hi") or []) if x not in items and x not in (f.get("why_hi") or "")][:2]
+        feats = [x for x in (f.get("features_hi") or []) if x not in items and x not in (f.get("why_hi") or "")]
+        if similar:   # the screen shows a similar item: never list a look (finish, material) it may not have
+            feats = [x for x in feats if x not in vs.APPEARANCE]
+        items += feats[:2]
     out = []
     for i, ln in enumerate(lines):
         if i == 0:
@@ -69,12 +73,10 @@ def scenes(lines, f, p, platform, lang, similar):
         elif i == len(lines) - 1:
             out.append({"type": "outro", "headline": CTA.get((platform, lang), CTA[("youtube", lang if lang in ("hi", "en") else "hi")]),
                         "photo": True})
-        elif i == 1:
-            out.append({"type": "box", "label": noun, "sub": sub, "photo": True})   # the product photo, not an icon
-        elif len(items) >= 2:
+        elif len(items) >= 2:   # 3-line script (10 s): what it is for + listed features on screen, not spoken
             out.append({"type": "list", "items": items[:3]})
         else:
-            out.append({"type": "box", "label": items[0] if items else noun, "photo": True})
+            out.append({"type": "box", "label": noun, "sub": items[0] if items else sub, "photo": True})   # the photo, not an icon
     return out
 
 

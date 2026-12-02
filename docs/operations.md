@@ -262,3 +262,11 @@ runs), `#ad` stays top-right for the whole Short, the similar-item label shows o
 same validators, same AI frame check. Workflows run `npm ci` in `video/remotion`; any install or render failure
 falls back to the ffmpeg still renderer. Preview locally: `cd video/remotion && npx remotion studio src/index.ts`.
 Remotion's licence is free for individuals and companies of up to 3 people.
+
+### Length rule (owner, 2 Dec 2026): every Short about 10 s, never over 12 s
+
+`video_render.MIN_SECS, MAX_SECS = 6, 12`. The script is three short lines (`video_script.build`): hook -> what it is
+for + where (a similar photo is said out loud: "फोटो मिलता-जुलता है, असली अमेज़न पर है") -> short CTA ("लिंक चैनल
+प्रोफाइल में है"). Listed features are shown on screen (animated list card), not spoken. Agent hooks are 4-8 words
+(<= 48 characters); if a hook still pushes the voice past 12 s, the default hook is used and re-voiced. Over a similar
+photo, hooks never name a material or finish (पीतल, चांदी, कैनवास...).

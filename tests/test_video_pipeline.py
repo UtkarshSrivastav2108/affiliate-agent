@@ -109,13 +109,13 @@ class TestScript(unittest.TestCase):
         self.assertIsNone(vs.facts(prod(title="Mystery Gadget X", category="Misc")))
         self.assertIsNone(vs.build(prod(title="Mystery Gadget X", category="Misc"), "youtube", "hi", False))
 
-    def test_platform_ctas_exact(self):
-        self.assertEqual(vs.cta_for("instagram", "hi"), "उत्पाद देखने के लिए प्रोफाइल में दिए गए लिंक पर जाएं")
-        self.assertEqual(vs.cta_for("telegram", "hi"), "उत्पाद देखने के लिए नीचे दिए गए बटन पर क्लिक करें")
+    def test_platform_ctas_exact(self):   # short CTAs: every Short is about 10 s (owner, 2 Dec 2026)
+        self.assertEqual(vs.cta_for("instagram", "hi"), "लिंक प्रोफाइल में है")
+        self.assertEqual(vs.cta_for("telegram", "hi"), "नीचे बटन दबाएं")
         self.assertEqual(vs.cta_for("website", "hi"), vs.cta_for("telegram", "hi"))
-        self.assertEqual(vs.cta_for("youtube", "hi", profile_confirmed=True), "उत्पाद देखने के लिए चैनल के प्रोफाइल पर दिए गए लिंक पर जाएं")
-        self.assertEqual(vs.cta_for("youtube", "hi", profile_confirmed=False), "उत्पाद देखने के लिए Telegram पर @goingsocial खोजें")
-        self.assertEqual(vs.cta_for("youtube", "en", profile_confirmed=False), "Search @goingsocial on Telegram to see the product")
+        self.assertEqual(vs.cta_for("youtube", "hi", profile_confirmed=True), "लिंक चैनल प्रोफाइल में है")
+        self.assertEqual(vs.cta_for("youtube", "hi", profile_confirmed=False), "लिंक के लिए Telegram पर @goingsocial खोजें")
+        self.assertEqual(vs.cta_for("youtube", "en", profile_confirmed=False), "Search @goingsocial on Telegram for the link")
 
     def test_hindi_validator(self):
         good = vs.build(prod(), "youtube", "hi", True, profile_confirmed=False)
@@ -165,19 +165,21 @@ class TestScript(unittest.TestCase):
         self.assertEqual(vp.choose_language(events + events[:1], share=0.90, window=10), "en")
         self.assertEqual(vp.choose_language(events * 3, share=1.0, window=10), "hi")  # 100% Hindi: never English
 
-    def test_script_says_what_why_features_where(self):
+    def test_script_says_what_why_where_in_three_short_lines(self):
+        import remotion_render as rr
         p = prod("B0SHIVA001", "SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch", "Shiva Paintings")
         lines = vs.build(p, "youtube", "hi", False, profile_confirmed=False)
+        self.assertEqual([l["kind"] for l in lines], ["hook", "body", "cta"])     # 10 s Short: three lines
         self.assertIn("शिव जी की पेंटिंग", lines[0]["text"])                      # what
-        self.assertIn("घर की दीवार या पूजा स्थान के लिए", lines[2]["text"])        # why
-        self.assertIn("फ्रेम के साथ", lines[2]["text"])                            # features from its own title
-        self.assertIn("कैनवास", lines[2]["text"])
-        self.assertNotRegex(lines[2]["text"], r"\d")                               # no numbers (24X24 dropped)
-        self.assertEqual(lines[3]["kind"], "cta")                                   # where
+        self.assertIn("घर की दीवार या पूजा स्थान के लिए", lines[1]["text"])        # why
+        self.assertIn("अमेज़न", lines[1]["text"])                                  # where
+        self.assertNotRegex(" ".join(l["text"] for l in lines), r"\d")             # no numbers (24X24 dropped)
         self.assertIsNone(vs.validate_hindi(lines))
+        on_screen = rr.scenes(lines, vs.facts(p), p, "youtube", "hi", False)[1]
+        self.assertEqual(on_screen["type"], "list")                                 # listed features: on screen, not spoken
+        self.assertIn("फ्रेम के साथ", on_screen["items"])
+        self.assertIn("कैनवास", on_screen["items"])
         self.assertEqual(vs.facts(prod(title="Plain Electric Kettle"))["features_hi"], [])  # nothing invented
-        short = vs.build(p, "youtube", "hi", False, profile_confirmed=False, features=False)
-        self.assertNotIn("खासियत", short[2]["text"])
         for t in vs.TYPES:
             self.assertIn(t[3], vs.WHY)
 
@@ -351,10 +353,10 @@ class TestVoiceAndChecks(Isolated):
         run, _ = self.fake_run()
         lines = vs.build(prod(), "instagram", "hi", False)
         out, timings, eng = vr.synthesize(lines, "hi", self.tmp, engine=self.engine(), run=run, sleep=lambda s: None)
-        self.assertEqual(len(timings), 4)   # hook, what, why, CTA: the ad label is on screen only, never voiced
+        self.assertEqual(len(timings), 3)   # hook, what + where, CTA: the ad label is on screen only, never voiced
         with wave.open(str(out)) as w:
             secs = w.getnframes() / w.getframerate()
-        self.assertAlmostEqual(secs, 4 * 1.2 + 3 * 0.35, places=1)
+        self.assertAlmostEqual(secs, 3 * 1.2 + 2 * 0.35, places=1)
         self.assertEqual(timings[1][0], round(1.2 + 0.35, 3))
 
     def test_tts_retries_twice_then_fails(self):
@@ -391,10 +393,11 @@ class TestVoiceAndChecks(Isolated):
     def test_format_and_duration(self):
         def info(w, h, d):
             return {"streams": [{"codec_type": "video", "width": w, "height": h}], "format": {"duration": str(d)}}
-        self.assertIsNone(vr.validate_video("x", info(1080, 1920, 18))[0])
-        self.assertIn("9:16", vr.validate_video("x", info(1920, 1080, 18))[0])
-        self.assertIn("duration", vr.validate_video("x", info(1080, 1920, 8))[0])
-        self.assertIn("duration", vr.validate_video("x", info(1080, 1920, 31))[0])
+        self.assertIsNone(vr.validate_video("x", info(1080, 1920, 10))[0])           # owner: about 10 s
+        self.assertIsNone(vr.validate_video("x", info(1080, 1920, 12))[0])
+        self.assertIn("9:16", vr.validate_video("x", info(1920, 1080, 10))[0])
+        self.assertIn("duration", vr.validate_video("x", info(1080, 1920, 5))[0])
+        self.assertIn("duration", vr.validate_video("x", info(1080, 1920, 12.5))[0])  # never over 12 s
 
     def test_disclosure_rules(self):
         cap = "x " + vs.DISCLOSURE["hi"]
@@ -417,7 +420,7 @@ def ready_manifest(tmp, platform="youtube", lang="hi", status=vr.READY, product=
     lines = vs.build(p, platform, lang, False)
     dest, aff, _ = vp.destination(p, platform, lang)
     return {"id": f"{p['asin']}-{platform}-{lang}-abc", "product": p["asin"], "platform": platform, "language": lang,
-            "status": status, "reasons": [], "script": lines, "cta": lines[3]["text"].rstrip("।."), "file": str(f),
+            "status": status, "reasons": [], "script": lines, "cta": lines[-1]["text"].rstrip("।."), "file": str(f),
             "file_sha256": vr.sha256(f), "visual": {"source": "owner", "exact": True},
             "checks": {k: {"ok": True} for k in ("video", "first_frame", "audio", "disclosure")},
             "youtube_meta": {"title": "केतली #shorts", "description": "Affiliate link: x", "tags": [], "link": dest}, "caption": "c"}
@@ -700,7 +703,7 @@ class TestSmokeRender(unittest.TestCase):
             c = m["checks"]
             self.assertTrue(c["first_frame"]["ok"])
             self.assertGreater(c["audio"]["mean_volume_db"], -50)
-            self.assertTrue(12 <= c["video"]["seconds"] <= 25)
+            self.assertTrue(6 <= c["video"]["seconds"] <= 12)
             self.assertEqual((c["video"]["width"], c["video"]["height"]), (1080, 1920))
             self.assertTrue(Path(m["file"]).exists())
         finally:
@@ -712,17 +715,20 @@ if __name__ == "__main__":
 
 
 class TestSimilarVisualFeatures(unittest.TestCase):
-    def test_appearance_features_not_spoken_over_a_similar_item(self):
+    def test_appearance_features_not_shown_over_a_similar_item(self):
         import video_script as vs
+        import remotion_render as rr
         p = {"asin": "B0C5MT21KB", "title": "Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated",
              "category": "Car Dashboard Idols", "store": "amazon"}
-        exact = " ".join(l["text"] for l in vs.build(p, "youtube", "hi", False))
-        similar = " ".join(l["text"] for l in vs.build(p, "youtube", "hi", True))
-        self.assertIn("चांदी की परत", exact)            # exact visual: the real product's look may be described
-        self.assertNotIn("चांदी की परत", similar)       # similar visual: never describe a look the screen doesn't show
+        f = vs.facts(p)
+        exact = json.dumps(rr.scenes(vs.build(p, "youtube", "hi", False), f, p, "youtube", "hi", False), ensure_ascii=False)
+        similar_lines = vs.build(p, "youtube", "hi", True)
+        similar = json.dumps(rr.scenes(similar_lines, f, p, "youtube", "hi", True), ensure_ascii=False)
+        self.assertIn("चांदी की परत", exact)            # exact visual: the real product's look may be shown
+        self.assertNotIn("चांदी की परत", similar)       # similar visual: never show a look the screen doesn't have
         self.assertNotIn("सोने की परत", similar)
-        self.assertIn("मिलता-जुलता", similar)
-        self.assertIsNone(vs.validate_hindi(vs.build(p, "youtube", "hi", True)))
+        self.assertIn("मिलता-जुलता", " ".join(l["text"] for l in similar_lines))   # said out loud
+        self.assertIsNone(vs.validate_hindi(similar_lines))
 
 
 

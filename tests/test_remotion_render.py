@@ -12,9 +12,9 @@ import video_render as vr  # noqa: E402
 import video_script as vs  # noqa: E402
 
 P = {"asin": "B0TESTREMO", "title": "Ganesh Idol for Car Dashboard Silver Plated Murti for Home Temple", "category": "Car Dashboard Idols"}
-LINES = [{"text": "गणेश जी की मूर्ति ढूंढ रहे हैं?"}, {"text": "यह गणेश जी की मूर्ति अमेज़न पर उपलब्ध है।"},
-         {"text": "यह कार के लिए लिया जाता है।"}, {"text": "उत्पाद देखने के लिए चैनल के प्रोफाइल पर दिए गए लिंक पर जाएं।"}]
-TIMINGS = [(0.3, 2.4), (2.7, 5.2), (5.5, 8.0), (8.3, 13.1)]
+LINES = [{"text": "गणेश जी की मूर्ति ढूंढ रहे हैं?"}, {"text": "फोटो मिलता-जुलता है, असली अमेज़न पर है।"},
+         {"text": "लिंक चैनल प्रोफाइल में है।"}]
+TIMINGS = [(0.3, 2.4), (2.7, 5.2), (5.5, 7.1)]
 
 
 class Engine(unittest.TestCase):
@@ -27,29 +27,34 @@ class Engine(unittest.TestCase):
         self.assertEqual([s["type"] for s in sc][0], "photo")
         self.assertEqual(sc[0]["headline"], LINES[0]["text"])
         self.assertEqual(sc[-1], {"type": "outro", "headline": "लिंक चैनल प्रोफाइल में 👆", "photo": True})
-        self.assertIn("असली उत्पाद", sc[1]["sub"])                       # similar photo -> says the real one is on the store
-        self.assertTrue(sc[1]["photo"])                                      # the product photo, never a generic icon
-        self.assertNotIn("emoji", json.dumps(sc))
+        self.assertEqual(sc[1]["type"], "list")                             # what it is for + listed features
+        self.assertNotIn("चांदी की परत", json.dumps(sc, ensure_ascii=False))  # similar photo: no look is listed
+        self.assertNotIn("emoji", json.dumps(sc))                             # never a generic icon
+        bare = {"asin": "B0TESTBARE", "title": "Electric Kettle", "category": "Home & Kitchen"}
+        if vs.facts(bare):
+            box = rr.scenes(LINES, vs.facts(bare), bare, "youtube", "hi", similar=True)[1]
+            if box["type"] == "box":
+                self.assertTrue(box["photo"])                                 # the product photo instead of an icon
         self.assertEqual(rr.scenes(LINES, self.f, P, "instagram", "hi", similar=False)[-1]["headline"], "लिंक बायो में 👆")
         self.assertNotRegex(json.dumps(sc, ensure_ascii=False), r"₹|\d+%|price|कीमत")
 
     def test_durations_follow_the_voice(self):
-        fr = rr.durations(TIMINGS, 14.0)
-        self.assertEqual(sum(fr), 14 * rr.FPS)
+        fr = rr.durations(TIMINGS, 8.0)
+        self.assertEqual(sum(fr), 8 * rr.FPS)
         self.assertEqual(fr[0], round(2.7 * rr.FPS))                         # line 0 runs until line 1 starts
 
     def test_overlays_pass_the_disclosure_check_and_avoid_the_product(self):
-        ov = rr.overlays(LINES, TIMINGS, 14.0, "hi", True, vs.SIMILAR["hi"])
-        self.assertIsNone(vr.validate_disclosure(ov, 14.0, "hi", "#ad · affiliate link"))
+        ov = rr.overlays(LINES, TIMINGS, 8.0, "hi", True, vs.SIMILAR["hi"])
+        self.assertIsNone(vr.validate_disclosure(ov, 8.0, "hi", "#ad · affiliate link"))
         self.assertFalse(vr.overlaps(ov[0]["bbox"], vr.BOX))
         self.assertEqual([o["kind"] for o in ov][:2], ["disclosure", "similar"])
 
     def test_episode_shape(self):
-        ep = rr.episode(LINES, TIMINGS, 14.0, self.f, P, "youtube", "hi", True, similar_label=vs.SIMILAR["hi"])
+        ep = rr.episode(LINES, TIMINGS, 8.0, self.f, P, "youtube", "hi", True, similar_label=vs.SIMILAR["hi"])
         self.assertEqual(ep["box"], list(rr.CARD))
         self.assertEqual(ep["disclosure"], "#ad")
         self.assertEqual(ep["similar"], vs.SIMILAR["hi"])
-        self.assertEqual(len(ep["lines"]), 4)
+        self.assertEqual(len(ep["lines"]), 3)
         self.assertEqual(rr.DISCLOSURE_BBOX[0], 850)
         tsx = (ROOT / "video" / "remotion" / "src" / "Product.tsx").read_text()
         self.assertIn("left: 850, top: 34, width: 200, height: 80", tsx)   # same box as the Python overlay record
