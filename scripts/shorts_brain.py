@@ -123,13 +123,14 @@ Skip small or inactive channels and channels already listed here: {have}
 For each give the channel URL exactly as seen in results (youtube.com/channel/UC... or youtube.com/@handle).
 Reply with ONLY a JSON array: [{{"name": "...", "url": "..."}}]"""
 
-FRAME_PROMPT = """Open the file sheet.jpg with the Read tool. It shows 6 frames of a vertical Hindi product Short in time
-order (left to right, top to bottom). The spoken lines (also shown as subtitles) are:
+FRAME_PROMPT = """Open the file sheet.jpg with the Read tool. It shows 6 frames of a vertical {language} product Short in time
+order (left to right, top to bottom). The spoken lines are:
 {lines}
-Check: 1) every Hindi text on screen is readable, not cut off at the edges, with no empty boxes or broken letters;
-2) a real product photo is visible in the first and the last frame (middle frames may be animated text cards);
-3) a small "#ad" label is visible;
-4) nothing unrelated, offensive or visibly broken.
+Captions appear a few words at a time (word-by-word), so a frame showing only part of a line is correct.
+Check: 1) every on-screen text is readable, not cut off at the edges, with no empty boxes or broken letters, and it is
+in {language} (brand names may be in Latin letters); 2) a real product photo is visible in the first and the last frame
+(middle frames may be animated text cards) and it plausibly shows the kind of product the lines talk about;
+3) a small "#ad" label is visible; 4) nothing unrelated, offensive or visibly broken.
 Reply with ONLY JSON: {{"ok": true or false, "problems": ["..."]}}"""
 
 TOOLS_OFF = ["--model", "sonnet", "--permission-mode", "dontAsk", "--tools", "",
@@ -458,13 +459,14 @@ def contact_sheet(mp4, out, seconds):
     return r.returncode == 0 and Path(out).exists()
 
 
-def frame_check(mp4, lines, seconds, agent=None):
+def frame_check(mp4, lines, seconds, lang="hi", agent=None):
     """(ok, detail): ok True/False from a Read-only agent looking at 6 frames; None when the check could not run."""
     with tempfile.TemporaryDirectory() as td:
         sheet = Path(td) / "sheet.jpg"
         if not contact_sheet(mp4, sheet, seconds):
             return None, "could not build the contact sheet"
-        prompt = FRAME_PROMPT.format(lines="\n".join(f"- {l['text']}" for l in lines))
+        prompt = FRAME_PROMPT.format(language="Hindi" if lang == "hi" else "English",
+                                     lines="\n".join(f"- {l['text']}" for l in lines))
         code, out = (agent or (lambda pr, cwd: _claude(pr, TOOLS_READ, cwd=cwd, timeout=300)))(prompt, td)
     v = parse_json(out, dict)
     if "ok" not in v:

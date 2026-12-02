@@ -321,7 +321,7 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
         status = vr.READY
     if status == vr.READY and frame_check:   # Content Agent frame check: an AI looks at 6 frames before anything publishes
         try:
-            fok, fdet = frame_check(out, lines, total)
+            fok, fdet = frame_check(out, lines, total, lang)
         except Exception as e:  # noqa: BLE001 - a broken check never blocks; only an explicit "not ok" does
             fok, fdet = None, f"frame check error: {str(e)[:120]}"
         checks["frames"] = {"ok": fok, "reason": fdet}
