@@ -1,11 +1,17 @@
 name: Voice test
 
 # Manual: Hindi voice samples from Chatterbox Multilingual (Resemble AI, MIT licence, voice cloning from ~10 s of
-# reference audio) for the owner to compare with the Piper voice (owner, 2 Dec 2026: "robotic audio"). No secrets,
-# no reference voice here: it uses Chatterbox's built-in voice. The samples are a short-lived workflow artifact.
+# reference audio) for the owner to compare with the Piper voice (owner, 2 Dec 2026: "robotic audio").
+# voice=owner clones the owner's own voice from data/secure/owner-voice.enc (decrypted only inside this job with the
+# key from the DOTENV secret); its samples leave the job ENCRYPTED (samples.enc: the repo and its artifacts are public).
 on:
   workflow_dispatch:
     inputs:
+      voice:
+        description: "owner = the owner's own voice (encrypted data/secure/owner-voice.enc); default = Chatterbox's voice"
+        type: choice
+        options: [owner, default]
+        default: owner
       text:
         description: "Hindi lines, separated by |"
         default: "पूजा स्थान वाला त्रिशूल वॉल आर्ट देखा?|फोटो मिलता-जुलता है, असली अमेज़न पर है।|लिंक चैनल प्रोफाइल में है।"
@@ -25,6 +31,16 @@ jobs:
           pip install --quiet torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet chatterbox-tts==0.1.7 faster-whisper==1.1.1
           sudo apt-get update -qq >/dev/null && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Owner voice (decrypt inside the job only)
+        if: ${{ inputs.voice == 'owner' }}
+        env:
+          DOTENV: ${{ secrets.DOTENV }}
+        run: |
+          k=$(printf '%s\n' "$DOTENV" | grep -E '^ADMIN_DASH_PASSWORD=' | head -1 | cut -d= -f2- | sed -e 's/^["'"'"']//' -e 's/["'"'"']$//')
+          [ -n "$k" ] || { echo "no key in DOTENV"; exit 1; }
+          echo "::add-mask::$k"
+          echo "OWNER_VOICE_KEY=$k" >> "$GITHUB_ENV"
+          OWNER_VOICE_KEY="$k" python3 scripts/owner_voice.py open data/private/owner-voice.wav >/dev/null && echo "owner voice ready"
       - name: Synthesize
         env:
           TEXT: ${{ inputs.text }}
@@ -44,8 +60,9 @@ jobs:
               best = None
               for attempt in range(3):
                   t = time.time()
-                  wav = model.generate(line, language_id="hi", cfg_weight=float(os.environ.get("CFG", "0.5")),
-                                       exaggeration=float(os.environ.get("EXAG", "0.5")))
+                  ref = "data/private/owner-voice.wav" if os.path.exists("data/private/owner-voice.wav") else None
+                  wav = model.generate(line, language_id="hi", audio_prompt_path=ref,
+                                       cfg_weight=float(os.environ.get("CFG", "0.5")), exaggeration=float(os.environ.get("EXAG", "0.5")))
                   ta.save(f"out/try.wav", wav, model.sr)
                   heard = "".join(seg.text for seg in ear.transcribe("out/try.wav", language="hi")[0]).strip()
                   score = difflib.SequenceMatcher(None, norm(line), norm(heard)).ratio()
@@ -59,6 +76,12 @@ jobs:
           ta.save("out/all.wav", torch.cat(parts, dim=-1), model.sr)
           os.remove("out/try.wav")
           EOF
+      - name: Encrypt samples of the owner's voice
+        if: ${{ inputs.voice == 'owner' }}
+        run: |
+          python3 scripts/owner_voice.py pack out/samples.enc out/*.wav >/dev/null
+          rm -f out/*.wav data/private/owner-voice.wav
+          ls -la out
       - uses: actions/upload-artifact@v4
         with:
           name: voice-samples
