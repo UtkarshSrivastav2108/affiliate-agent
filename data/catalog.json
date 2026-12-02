@@ -4478,6 +4478,18 @@
     "at": "2026-11-29T03:35:15",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:18:59",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-02T22:18:59",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4486,7 +4498,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T03:35:15",
+  "status_at": "2026-12-02T22:18:59",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {

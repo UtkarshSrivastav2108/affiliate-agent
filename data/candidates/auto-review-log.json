@@ -478,11 +478,207 @@
  "B0C3MK2BHL": {
   "attempts": 1,
   "last": "2026-12-02",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.walmart.com/ip/Brass-Shiva-Trishul-Damru-with-Stand-Approx-9-x-4-x-6-cm-Brown-and-Golden-Mandir-Home-Decor-Hindu-Temple-And-Pooja-Items-Gold-Pack-of-2/2450315344"
+ },
+ "B0D7MM7SLT": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.indiahandmade.com/catalog/product/view/id/26788"
+ },
+ "B0GVK5F2DW": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none: no amazon.in result for this ASIN"
+ },
+ "B0H6XM8W6H": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none: no amazon.in result for this ASIN"
+ },
+ "B0FLQKZKH2": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none: no amazon.in result for this ASIN"
+ },
+ "B09DT76LTJ": {
+  "attempts": 1,
+  "last": "2026-12-02",
   "outcome": "retry",
   "detail": "not confirmed in search results",
   "evidence": null
  },
- "B0D7MM7SLT": {
+ "B0CYWRBXN1": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CBHSL4CG": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DXBJ8GH8": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CXDQWYQP": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CPYSWJV5": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.bigbasket.com/pd/40357467/frido-ultimate-car-neck-rest-pillow-black-1-pc/"
+ },
+ "B077BFH786": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desertcart.co.za/products/64775639-microfiber-cloth-4-pcs-40x40-cms-340-gsm-grey-thick"
+ },
+ "B0C4NQSQH9": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desertcart.ni/products/532148758-microfiber-cloth-for-car-1600-gsm-40x60-cms-1-pc"
+ },
+ "B0FR94CZKJ": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desidime.com/deals/shinexpro-car-duster-lint-free-scratch-free-car-cleaner-brush-with-long-handle-car-dust-cleaner-features-paraffin-wax-coating-for-2x-better-cleaning-performance-car-cleaning-brush-for-exterior"
+ },
+ "B00RJQ8XHU": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desertcart.lk/products/64557677-jopasu-car-duster"
+ },
+ "B01N4I6W0U": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.meesho.com/laps-of-luxury-ganesha-and-hanuman-45x3-inches-golden-color-car-dashboard-idol/p/389skf"
+ },
+ "B0C4JRLQPY": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.ebay.com/itm/175431779708"
+ },
+ "B0GR6N3VN2": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
+ },
+ "B07867TRVJ": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
+ },
+ "B085ZMF3JM": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.pepperfry.com/product/ecraftindia-decorative-lord-ganesha-showpiece-for-car-dashboard-home-temple-and-1765637.html"
+ },
+ "B0BRY2RDJ2": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+ },
+ "B0H7X7ZH5Y": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+ },
+ "B0F133S7CN": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+ },
+ "B0BPPJS83N": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+ },
+ "B0CB7P7SS4": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+ },
+ "B07P96GNSF": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08V57MJ8C": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09YM189C7": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07SFJHXD9": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BGFHXK2B": {
   "attempts": 1,
   "last": "2026-12-02",
   "outcome": "retry",

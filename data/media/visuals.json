@@ -645,5 +645,17 @@
   "query": "wall shelves",
   "status": "READY",
   "checked_at": "2026-12-02T12:40:34"
+ },
+ "B0CH4Q3M2D": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T22:17:36"
+ },
+ "B0G8KJRDMM": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T22:17:36"
+ },
+ "B0CTFD4MGD": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T22:17:36"
  }
 }
