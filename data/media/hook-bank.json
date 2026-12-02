@@ -1,0 +1,479 @@
+{
+ "channels": [
+  {
+   "id": "UCrpOs7F2A3DvqUiktKvbSkA",
+   "name": "ShivBhakti_Amit",
+   "url": "https://www.youtube.com/@DevotionalAmitSingh",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "UCLCrOOvXHM0GvivUuIc9M5g",
+   "name": "Ankush Om bhakti 🔱",
+   "url": "https://www.youtube.com/@ankushOmbhakti",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "UChgdoZzw7OPiCkimLSPye9A",
+   "name": "Gita Home Channel",
+   "url": "https://www.youtube.com/channel/UChgdoZzw7OPiCkimLSPye9A",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "UCnB_xp7V34GSmsWwEtBrDEQ",
+   "name": "Prigan India",
+   "url": "https://www.youtube.com/@PriganIndia",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "UCGdPm5Aq081vVD7ih9jZf6Q",
+   "name": "FactTechz",
+   "url": "https://www.youtube.com/channel/UCGdPm5Aq081vVD7ih9jZf6Q",
+   "added": "2026-12-02",
+   "seed": true
+  },
+  {
+   "id": "UCS261lQDXjMvc8Jck-2CQEg",
+   "name": "Gyan Therapy",
+   "url": "https://www.youtube.com/channel/UCS261lQDXjMvc8Jck-2CQEg",
+   "added": "2026-12-02",
+   "seed": true
+  },
+  {
+   "id": "UCEk1jBxAl6fe-_G37G7huQA",
+   "name": "Bhajan Marg",
+   "url": "https://www.youtube.com/channel/UCEk1jBxAl6fe-_G37G7huQA",
+   "added": "2026-12-02",
+   "seed": true
+  },
+  {
+   "id": "UCOhHO2ICt0ti9KAh-QHvttQ",
+   "name": "Technical Guruji",
+   "url": "https://www.youtube.com/channel/UCOhHO2ICt0ti9KAh-QHvttQ",
+   "added": "2026-12-02",
+   "seed": true
+  },
+  {
+   "id": "UCXUJJNoP1QupwsYIWFXmsZg",
+   "name": "Tech Burner",
+   "url": "https://www.youtube.com/channel/UCXUJJNoP1QupwsYIWFXmsZg",
+   "added": "2026-12-02",
+   "seed": true
+  },
+  {
+   "id": "UC1D1vdq169T7w5iJ45zZL5Q",
+   "name": "Technical Dost",
+   "url": "https://www.youtube.com/channel/UC1D1vdq169T7w5iJ45zZL5Q",
+   "added": "2026-12-02",
+   "seed": true
+  },
+  {
+   "id": "UCYRTEJGse8mlO04orSyuDhA",
+   "name": "Facts With Faisal",
+   "url": "https://www.youtube.com/channel/UCYRTEJGse8mlO04orSyuDhA",
+   "added": "2026-12-02",
+   "seed": true
+  },
+  {
+   "id": "UCb_2aQH7ZcW8tvlnJvjW8rQ",
+   "name": "Live Hindi Facts",
+   "url": "https://www.youtube.com/channel/UCb_2aQH7ZcW8tvlnJvjW8rQ",
+   "added": "2026-12-02",
+   "seed": true
+  },
+  {
+   "id": "UC7ZivIYRB0fMSGh-THcTYbw",
+   "name": "Shemaroo Bhakti",
+   "url": "https://www.youtube.com/channel/UC7ZivIYRB0fMSGh-THcTYbw",
+   "added": "2026-12-02",
+   "seed": true
+  },
+  {
+   "id": "UCJSuvL_dMcLSI4-bLodNm8A",
+   "name": "Factified Hindi",
+   "url": "https://www.youtube.com/channel/UCJSuvL_dMcLSI4-bLodNm8A",
+   "added": "2026-12-02",
+   "seed": true
+  }
+ ],
+ "outliers": [
+  {
+   "video_id": "zaLcAzdESy4",
+   "title": "Marble-Look Floor Coating for Just ₹500! 😍✨ #Shorts #HomeDecor #AmazingHacks",
+   "views": 1379239,
+   "median": 36682,
+   "ratio": 37.6,
+   "channel": "Facts With Faisal",
+   "published": "2026-11-12",
+   "hook": "Marble-Look Floor Coating for Just ₹500!",
+   "pattern": "benefit",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "no46BtAlC5Q",
+   "title": "Transform Old Floors & Walls With 3D Sheets! 😍 #Shorts #HomeHacks #DIYHomeDecor",
+   "views": 643502,
+   "median": 36682,
+   "ratio": 17.5,
+   "channel": "Facts With Faisal",
+   "published": "2026-11-14",
+   "hook": "Transform Old Floors & Walls With 3D Sheets!",
+   "pattern": "benefit",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "35vZNefUyvE",
+   "title": "Tulsi Mata Ki Aarti तुलसी माता की आरती - Jai Jai Tulsi Mata Aarti | Tulsi Vivah Song | Tulsi Aarti",
+   "views": 220484,
+   "median": 14274,
+   "ratio": 15.4,
+   "channel": "Shemaroo Bhakti",
+   "published": "2026-11-20",
+   "hook": "Tulsi Mata Ki Aarti",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "ZPcqDI993bQ",
+   "title": "क्यों डूब गया असम? | Real Reason behind Assam Floods",
+   "views": 42766,
+   "median": 2971,
+   "ratio": 14.4,
+   "channel": "Factified हिंदी",
+   "published": "2026-07-31",
+   "hook": "क्यों डूब गया असम?",
+   "pattern": "question",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "mPQ1LQjjCsk",
+   "title": "Afghanistan’s Amazing Grape Preservation Technique! 🍇🇦🇫 #Shorts #Afghanistan #AmazingFacts",
+   "views": 462899,
+   "median": 36682,
+   "ratio": 12.6,
+   "channel": "Facts With Faisal",
+   "published": "2026-11-09",
+   "hook": "Afghanistan's Amazing Grape Preservation Technique!",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "_7GkeH-3rsQ",
+   "title": "How This Company Rule Colours?",
+   "views": 2004315,
+   "median": 185171,
+   "ratio": 10.8,
+   "channel": "Live Hindi Facts",
+   "published": "2026-10-02",
+   "hook": "How This Company Rule Colours?",
+   "pattern": "question",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "VcbcPazWESo",
+   "title": "The Secret Behind This Bottle!😱",
+   "views": 1926564,
+   "median": 185171,
+   "ratio": 10.4,
+   "channel": "Live Hindi Facts",
+   "published": "2026-10-30",
+   "hook": "The Secret Behind This Bottle!",
+   "pattern": "secret",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "TPH-tlnUZfM",
+   "title": "Mini iPhone 18 Pro Max Unboxing & First Look - Tiny Package!🔥🔥🔥",
+   "views": 1238386,
+   "median": 125880,
+   "ratio": 9.8,
+   "channel": "Technical Guruji",
+   "published": "2026-11-19",
+   "hook": "Mini iPhone 18 Pro Max Unboxing & First Look",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "BARy3j_LSic",
+   "title": "Kaal Bhairav Ashtakam | Agam | Kaal Bhairav Stotram | Lord Shiva Songs | Kaal Bhairav Jayanti",
+   "views": 112219,
+   "median": 14274,
+   "ratio": 7.9,
+   "channel": "Shemaroo Bhakti",
+   "published": "2026-12-01",
+   "hook": "Kaal Bhairav Ashtakam",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "n8BO9I8guqM",
+   "title": "Aaj ki raat #GTA6 ke naam...#TGFamily #shorts  🔥 🔥 🔥",
+   "views": 975236,
+   "median": 125880,
+   "ratio": 7.7,
+   "channel": "Technical Guruji",
+   "published": "2026-11-18",
+   "hook": "Aaj ki raat GTA6 ke naam...",
+   "pattern": "placement",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "urGf7PFM3Ko",
+   "title": "Loose Wheel Cover Solution | How to Tighten & Adjust the Wheel Cover Ring | PRIGAN",
+   "views": 36996,
+   "median": 5913,
+   "ratio": 6.3,
+   "channel": "Prigan India",
+   "published": "2026-08-11",
+   "hook": "Loose Wheel Cover Solution",
+   "pattern": "benefit",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "wHcAKx1I3lA",
+   "title": "यमुना विहार कुंज में पूज्य महाराज जी ने अपने शिष्यों को पवाया राजभोग प्रसाद! #premanandjimaharaj",
+   "views": 493896,
+   "median": 85987,
+   "ratio": 5.7,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-01",
+   "hook": "पूज्य महाराज जी ने शिष्यों को पवाया राजभोग प्रसाद!",
+   "pattern": "placement",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "TQuoBocgkRo",
+   "title": "Wheel Cover Too Tight? Here's How to Fix It! PRIGAN",
+   "views": 29199,
+   "median": 5913,
+   "ratio": 4.9,
+   "channel": "Prigan India",
+   "published": "2026-08-11",
+   "hook": "Wheel Cover Too Tight?",
+   "pattern": "question",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "nsZPbyfj_dQ",
+   "title": "No better feeling for a 90s kid...#GTA6 is here...#TGFamily #shorts 🔥 🔥 🔥",
+   "views": 621605,
+   "median": 125880,
+   "ratio": 4.9,
+   "channel": "Technical Guruji",
+   "published": "2026-11-18",
+   "hook": "No better feeling for a 90s kid...",
+   "pattern": "benefit",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "X3mldo8X99s",
+   "title": "The iPhone Duo Situation is Getting Bad | cracked screen, glitch,apps | roast | Technical Dost",
+   "views": 642403,
+   "median": 132431,
+   "ratio": 4.9,
+   "channel": "Technical Dost",
+   "published": "2026-10-30",
+   "hook": "The iPhone Duo Situation is Getting Bad",
+   "pattern": "mistake",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "yUH7oda_o-I",
+   "title": "Finally.. India’s Bullet Train 'Color' is Revealed! Huge Bullet Train Update #shorts",
+   "views": 5499396,
+   "median": 1346298,
+   "ratio": 4.1,
+   "channel": "FactTechz",
+   "published": "2026-11-28",
+   "hook": "Finally.. India's Bullet Train 'Color' is Revealed!",
+   "pattern": "secret",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "IS3-vjg6_rU",
+   "title": "पृथ्वी से दूर क्यों खिसक रहा है चाँद? | Why is Moon drifting away from Earth?",
+   "views": 12202,
+   "median": 2971,
+   "ratio": 4.1,
+   "channel": "Factified हिंदी",
+   "published": "2026-07-28",
+   "hook": "पृथ्वी से दूर क्यों खिसक रहा है चाँद?",
+   "pattern": "question",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "3Oe4fOq5hUo",
+   "title": "A BIG PROBLEM in Indian Bullet Train! Why Its So SLOW Compare To Other Countries #shorts",
+   "views": 5207463,
+   "median": 1346298,
+   "ratio": 3.9,
+   "channel": "FactTechz",
+   "published": "2026-12-01",
+   "hook": "A BIG PROBLEM in Indian Bullet Train!",
+   "pattern": "mistake",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "E9_GUvv7f08",
+   "title": "3 Beers in 1 Bottle? 😱 The Truth Behind BroCode | By Sahil Verma",
+   "views": 714301,
+   "median": 185171,
+   "ratio": 3.9,
+   "channel": "Live Hindi Facts",
+   "published": "2026-10-07",
+   "hook": "3 Beers in 1 Bottle? The Truth Behind BroCode",
+   "pattern": "secret",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "4UVc053O5mw",
+   "title": "Vishnu Sahasranamam | Lord Vishnu Songs | विष्णु सहस्त्रनाम | Vishnu Stotram | Dev Uthani Ekadashi",
+   "views": 55561,
+   "median": 14274,
+   "ratio": 3.9,
+   "channel": "Shemaroo Bhakti",
+   "published": "2026-11-20",
+   "hook": "Vishnu Sahasranamam",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "QmY5cN_8WP4",
+   "title": "Shiva Tandava Stotram | शिव तांडव स्तोत्र | Shankar Mahadevan | Shiva Songs | Har Har Shambhu",
+   "views": 52749,
+   "median": 14274,
+   "ratio": 3.7,
+   "channel": "Shemaroo Bhakti",
+   "published": "2026-11-23",
+   "hook": "Shiva Tandava Stotram",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "1Yk17Zsiz2g",
+   "title": "vivo X500 Pro Max Unboxing & First Look - Ultimate Camera Beast!🔥🔥🔥",
+   "views": 435140,
+   "median": 125880,
+   "ratio": 3.5,
+   "channel": "Technical Guruji",
+   "published": "2026-11-26",
+   "hook": "vivo X500 Pro Max Unboxing & First Look",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "ixlyqGHf_uM",
+   "title": "Inside ₹4,000Cr Ramayana Movie !",
+   "views": 3763003,
+   "median": 1082928,
+   "ratio": 3.5,
+   "channel": "Tech Burner",
+   "published": "2026-11-04",
+   "hook": "Inside ₹4,000Cr Ramayana Movie!",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "bsvUFfmPd5M",
+   "title": "OPPO Find X10 Review 🔥 Dual 200MP Camera, 8K Video, 8000mAh Battery | Technical Dost",
+   "views": 458443,
+   "median": 132431,
+   "ratio": 3.5,
+   "channel": "Technical Dost",
+   "published": "2026-11-05",
+   "hook": "OPPO Find X10 Review — Dual 200MP Camera, 8K Video",
+   "pattern": "benefit",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "bQWxlUrNqAI",
+   "title": "India’s Hidden Smartphone King",
+   "views": 650577,
+   "median": 185171,
+   "ratio": 3.5,
+   "channel": "Live Hindi Facts",
+   "published": "2026-09-13",
+   "hook": "India's Hidden Smartphone King",
+   "pattern": "secret",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "7pPE7gsCsEk",
+   "title": "10 Indian Temples that will blow your MIND! Part - 2",
+   "views": 9807,
+   "median": 2971,
+   "ratio": 3.3,
+   "channel": "Factified हिंदी",
+   "published": "2026-07-19",
+   "hook": "10 Indian Temples that will blow your MIND!",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "wo8R2VQf99I",
+   "title": "PM  picks up the Indian Tricolour shall we move | quad summit philipines| Viral video technical dost",
+   "views": 430314,
+   "median": 132431,
+   "ratio": 3.2,
+   "channel": "Technical Dost",
+   "published": "2026-11-19",
+   "hook": "PM picks up the Indian Tricolour shall we move",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  },
+  {
+   "video_id": "4RjPrrufMU8",
+   "title": "Afghanistan’s Million-Dollar Fig Business! 🇦🇫🌿 #Shorts #Afghanistan #AmazingFacts",
+   "views": 111155,
+   "median": 36682,
+   "ratio": 3.0,
+   "channel": "Facts With Faisal",
+   "published": "2026-11-08",
+   "hook": "Afghanistan's Million-Dollar Fig Business!",
+   "pattern": "curiosity",
+   "found": "2026-12-02"
+  }
+ ],
+ "patterns": {
+  "question": {
+   "weight": 0.0,
+   "uses": 0,
+   "hits": 0,
+   "flops": 0
+  },
+  "placement": {
+   "weight": 0.0,
+   "uses": 0,
+   "hits": 0,
+   "flops": 0
+  },
+  "mistake": {
+   "weight": 0.0,
+   "uses": 0,
+   "hits": 0,
+   "flops": 0
+  },
+  "secret": {
+   "weight": 0.0,
+   "uses": 0,
+   "hits": 0,
+   "flops": 0
+  },
+  "benefit": {
+   "weight": 0.0,
+   "uses": 0,
+   "hits": 0,
+   "flops": 0
+  },
+  "curiosity": {
+   "weight": 0.0,
+   "uses": 0,
+   "hits": 0,
+   "flops": 0
+  }
+ },
+ "lessons": [],
+ "uses": {},
+ "discovered_at": "2026-12-02",
+ "researched_at": "2026-12-02",
+ "dropped": []
+}

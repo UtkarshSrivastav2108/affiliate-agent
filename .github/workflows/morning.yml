@@ -48,7 +48,12 @@ jobs:
         # Old static-card Shorts stay PAUSED (shorts_paused). Uploads still need YOUTUBE_UPLOAD=1; Instagram = package until Meta is connected.
         # inputs.shorts is empty on scheduled runs (the old "!= false" test rendered "false" there and skipped
         # every scheduled Short); only an explicit "false" from a manual run turns the Short off
-        if [ "${{ inputs.shorts }}" != "false" ] && need optional; then timeout 900 python3 scripts/video_pipeline.py run || echo "warn: video pipeline failed"; fi
+        # Content Agent loop (owner 2 Dec 2026, scripts/shorts_brain.py): judge 3-day-old Shorts (hits weight a hook pattern up,
+        # flops write a lesson), then refresh the viral-hook bank from public channel feeds. The run below writes each hook
+        # from today's pattern + bank + lessons, fact-checks it, and an AI checks 6 frames before anything publishes.
+        if need optional; then timeout 600 python3 scripts/shorts_brain.py learn || echo "warn: shorts learn failed"; fi
+        if need optional; then timeout 900 python3 scripts/shorts_brain.py research || echo "warn: shorts research failed"; fi
+        if [ "${{ inputs.shorts }}" != "false" ] && need optional; then timeout 1500 python3 scripts/video_pipeline.py run || echo "warn: video pipeline failed"; fi
         # slow AI trend discovery last (feeds tomorrow's merge); skips itself without CLAUDE_CODE_OAUTH_TOKEN
         if need optional; then timeout 900 python3 scripts/daily_run.py --only trending || echo "warn: trending stopped"; fi
         # owner 1 Dec 2026: no manual approvals. A WebSearch-only agent checks queued candidates (live amazon.in listing,

@@ -50,6 +50,14 @@ Products:
 {items}"""
 
 
+def base_title(title):
+    """Title without variant details (bracketed size/colour/design, sizes like 36 x 48): two variants of one product
+    share it. Two such pages had identical titles on 2 Dec 2026 and check_site blocked the morning deploy."""
+    t = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", str(title or "").lower())
+    t = re.sub(r"\b\d+(\.\d+)?\s*(x|\*)\s*\d+(\.\d+)?\s*(inch|inches|in|cm|mm)?\b", " ", t)
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
 def log_path():
     return gs.DATA / "candidates" / "auto-review-log.json"
 
@@ -108,6 +116,8 @@ def run(limit=15, batch=5, dry_run=False, agent=None, today=None):
     except Exception:  # noqa: BLE001
         weights = {}
     todo = order([p for p in queue if cr.ASIN_RE.match(str(p.get("asin", "")))], weights)[:limit]
+    listed = gs.load_json(gs.DATA / "products.json", [])
+    listed = {base_title(p.get("title")) for p in (listed.get("products", []) if isinstance(listed, dict) else listed)}
     result = {"approved": 0, "rejected": 0, "retry": 0, "checked": 0}
     for i in range(0, len(todo), batch):
         chunk = todo[i:i + batch]
@@ -124,6 +134,8 @@ def run(limit=15, batch=5, dry_run=False, agent=None, today=None):
             a = p["asin"]
             entry = log.setdefault(a, {"attempts": 0})
             what, detail = decide(p, rows.get(a), entry["attempts"])
+            if what == "approve" and base_title(p.get("title")) in listed:
+                what, detail = "reject", "variant of a product already listed (same title without size/colour/design)"
             entry.update(last=str(today), outcome=what, detail=str(detail), evidence=(rows.get(a) or {}).get("evidence"))
             result["checked"] += 1
             if dry_run:
@@ -131,6 +143,7 @@ def run(limit=15, batch=5, dry_run=False, agent=None, today=None):
                 continue
             if what == "approve":
                 cr.take(a)
+                listed.add(base_title(p.get("title")))
                 cr.append(f"verified-auto-{today}.json", {**p, "_stars": detail, "_available": True, "store": "amazon",
                                                           "_verified_by": f"search-check agent (WebSearch only), {today}",
                                                           "verified_at": dt.datetime.now().isoformat(timespec="minutes"),

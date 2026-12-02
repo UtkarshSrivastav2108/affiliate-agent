@@ -32,6 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gs_common as gs  # noqa: E402
 import video_render as vr  # noqa: E402
 import video_script as vs  # noqa: E402
+import shorts_brain as sb  # noqa: E402
 
 NAME = "video-pipeline"
 LOG = vr.MEDIA / "video-log.json"
@@ -42,6 +43,7 @@ PUBLISHABLE = {vr.READY}
 AUDIENCE = {"Shiva Paintings": 3, "Deity Paintings": 3, "Car Dashboard Idols": 3, "Devotional": 3, "Keychains": 2,
             "Home Decor": 2, "Gifts & Decor": 2, "Home & Kitchen": 1}
 PLATFORMS = ("youtube", "instagram")
+BRAIN = {"on": False}   # shorts_brain (hooks, frame check, learning): switched on by the CLI run (cloud), off in tests
 
 
 def cfg(key, default=None):
@@ -190,7 +192,8 @@ def save_manifest(m):
     return m
 
 
-def generate(p, platform, lang, *, render=True, opener=None, search=None, engine=None, profile_confirmed=None, visual=None):
+def generate(p, platform, lang, *, render=True, opener=None, search=None, engine=None, profile_confirmed=None, visual=None,
+             hook=None, frame_check=None):
     """Render + validate one preview. Returns the manifest (status in vr.STATUSES; only READY publishes)."""
     key = gs.product_key(p)
     m = {"product": key, "title": p.get("title"), "category": p.get("category"), "platform": platform, "language": lang,
@@ -216,10 +219,12 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
         return save_manifest(m)
     similar = not vis["exact"]
     lines = vs.build(p, platform, lang, similar, profile_confirmed)
+    hook = hook if lang == "hi" else None   # shorts_brain hook (viral pattern, fact-checked); None keeps the old line
+    lines = sb.apply_hook(lines, hook)
     meta, caption = texts(p, platform, lang, lines, f, dest, aff, vis)
     seed = json.dumps([key, platform, lang, vis.get("sha256"), [l["text"] for l in lines], vr.RENDER_VERSION], ensure_ascii=False)
     mid = f"{key}-{platform}-{lang}-{hashlib.sha256(seed.encode()).hexdigest()[:10]}"
-    m.update(id=mid, cta=lines[3]["text"].rstrip("।."), script=lines, youtube_meta=meta, caption=caption,
+    m.update(id=mid, cta=lines[3]["text"].rstrip("।."), script=lines, youtube_meta=meta, caption=caption, hook=hook,
              visual={k: v for k, v in vis.items() if k != "path"} | {"path": vis.get("path")}, similar=similar)
     if vis["source"] != "owner" and render:
         vr.record_visual(key, vis, vr.READY)
@@ -239,7 +244,7 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
         try:
             voice, timings, eng = vr.synthesize(lines, lang, td, engine=engine)
             if timings[-1][1] + 0.9 > vr.MAX_SECS:  # too long: drop the feature list once and re-voice
-                short = vs.build(p, platform, lang, similar, profile_confirmed, features=False)
+                short = sb.apply_hook(vs.build(p, platform, lang, similar, profile_confirmed, features=False), hook)
                 if [l["text"] for l in short] != [l["text"] for l in lines]:
                     lines = short
                     m.update(script=lines)
@@ -296,6 +301,15 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
         reasons.append(dbad)
     else:
         status = vr.READY
+    if status == vr.READY and frame_check:   # Content Agent frame check: an AI looks at 6 frames before anything publishes
+        try:
+            fok, fdet = frame_check(out, lines, total)
+        except Exception as e:  # noqa: BLE001 - a broken check never blocks; only an explicit "not ok" does
+            fok, fdet = None, f"frame check error: {str(e)[:120]}"
+        checks["frames"] = {"ok": fok, "reason": fdet}
+        if fok is False:
+            status = vr.B_VIDEO
+            reasons.append(f"frame check: {fdet}")
     m.update(status=status, reasons=reasons)
     log_event("generated", product=key, platform=platform, language=lang, id=mid, status=status, reasons=reasons,
               visual_source=vis["source"], mean_volume_db=adet.get("mean_volume_db"), seconds=total)
@@ -575,8 +589,17 @@ def _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uplo
             break
         key = gs.product_key(p)
         ms = {}
+        hook, fcheck = None, None
+        if BRAIN["on"] and not dry_run:
+            fcheck = sb.frame_check
+            if lang == "hi":
+                try:
+                    hook = sb.hook_for(p, today)
+                except Exception as e:  # noqa: BLE001 - the old hook line is always a safe fallback
+                    gs.log(NAME, f"{key}: hook agent failed: {str(e)[:160]}")
         for plat in PLATFORMS:
-            m = generate(p, plat, lang, render=not dry_run, opener=opener, search=search, engine=engine)
+            m = generate(p, plat, lang, render=not dry_run, opener=opener, search=search, engine=engine, hook=hook,
+                         frame_check=fcheck)
             ms[plat] = m
             if m["status"] not in PUBLISHABLE:
                 break  # same visual/voice for both platforms: no point rendering the second
@@ -598,6 +621,8 @@ def _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uplo
         yt_status, yt_info = ("skipped", "upload disabled (dry run, --no-upload or YOUTUBE_UPLOAD!=1)")
         if can_upload:
             yt_status, yt_info = publish_youtube(ms["youtube"], history, auth, uploader=uploader, sleep=sleep)
+            if yt_status in ("published", "locked_private") and ms["youtube"].get("hook"):
+                sb.record_use(str(yt_info).rstrip("/").rsplit("/", 1)[-1], ms["youtube"]["hook"], key, today)
         ig_status, ig_info = instagram_package(ms["instagram"], today, publish=ig_publish)
         fb_status, fb_info = ("skipped", "upload disabled")
         if can_upload:
@@ -717,6 +742,7 @@ def main(argv=None):
     sub.add_parser("status")
     a = ap.parse_args(argv)
     if a.cmd == "run":
+        BRAIN["on"] = bool((gs.automation("shorts_brain", {}) or {}).get("enabled", True))
         res = run(dry_run=a.dry_run, upload=not a.no_upload, cap=a.cap)
         print(json.dumps(res, ensure_ascii=False, indent=1))
         return 0

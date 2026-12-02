@@ -23,5 +23,9 @@
  "video_voice": {
   "_about": "Hindi voice = Piper hi_IN-rohan-medium (IIT Madras IndicTTS data). Owner: read https://www.iitm.ac.in/donlab/indictts/downloads/license.pdf once; if it does NOT allow commercial use, set hindi_commercial_ok to false (Hindi videos then never publish). Not a per-video approval.",
   "hindi_commercial_ok": true
+ },
+ "shorts_brain": {
+  "_about": "Content Agent loop inside the daily product Shorts (scripts/shorts_brain.py, owner 2 Dec 2026): viral-hook research from public channel feeds, Hindi hook writer + fact check, 6-frame AI check before publishing, 3-day learning (hits weight a pattern up, flops write a lesson). No approval step.",
+  "enabled": true
  }
 }

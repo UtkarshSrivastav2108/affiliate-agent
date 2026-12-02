@@ -137,6 +137,8 @@ ASIN_OK = re.compile(r"^[A-Z0-9]{10}$")
 def step_merge(state, ctx):
     products = load(DATA / "products.json", [])
     have = {p.get("asin") or p.get("url") for p in products}
+    from candidate_auto_review import base_title   # variants of one product made duplicate pages (2 Dec 2026)
+    bases = {base_title(p.get("title")) for p in products}
     merged = set(state.setdefault("merged_files", []))
     added, rejected = 0, 0
     for f in sorted((DATA / "candidates").glob("verified-*.json")):
@@ -145,7 +147,8 @@ def step_merge(state, ctx):
         for p in load(f, []):
             a = p.get("asin")
             valid = bool(a and ASIN_OK.match(str(a)) and str(p.get("title", "")).strip() and str(p.get("category", "")).strip())
-            ok = (valid and a not in have and a not in KNOWN_BAD and (p.get("_stars") or 0) >= MIN_STARS
+            variant = valid and base_title(p.get("title")) in bases
+            ok = (valid and a not in have and not variant and a not in KNOWN_BAD and (p.get("_stars") or 0) >= MIN_STARS
                   and p.get("_available", True) and not p.get("_commission_note"))
             if ok:
                 p.setdefault("store", "amazon")
@@ -153,10 +156,12 @@ def step_merge(state, ctx):
                 p["_score"] = score(p)
                 products.append(p)
                 have.add(a)
+                bases.add(base_title(p.get("title")))
                 added += 1
             else:
                 rejected += 1
                 reason = ("invalid data (asin/title/category)" if not valid else "duplicate" if a in have
+                          else "variant of a listed product" if variant
                           else "known bad" if a in KNOWN_BAD
                           else "unavailable" if p.get("_available") is False
                           else p.get("_commission_note") or f"rating {p.get('_stars')}")

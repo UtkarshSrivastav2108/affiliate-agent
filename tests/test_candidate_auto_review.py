@@ -67,6 +67,19 @@ class AutoReview(unittest.TestCase):
         self.assertEqual(len(json.loads((self.tmp / "candidates" / "to-verify.json").read_text())), 5)
         self.assertFalse((self.tmp / "candidates" / f"verified-auto-{TODAY}.json").exists())
 
+    def test_variants_of_listed_or_just_approved_products_are_rejected(self):
+        q = [{"asin": "B0DC6NHB6D", "title": "LADECOR Lord Shiva Canvas Framed Painting (36 x 48 Inch)", "category": "Shiva Paintings"},
+             {"asin": "B0DC6QPBCF", "title": "LADECOR Lord Shiva Canvas Framed Painting (C, 36 x 48 Inch)", "category": "Shiva Paintings"},
+             {"asin": "B0AAAAAAA9", "title": "Brass Diya Set", "category": "Devotional"}]
+        (self.tmp / "candidates" / "to-verify.json").write_text(json.dumps(q))
+        (self.tmp / "products.json").write_text(json.dumps([{"asin": "B0ZZZZZZZ1", "title": "Brass Diya Set (Pack of 2)"}]))
+        ans = [{"asin": x["asin"], "live": True, "title_matches": True, "stars": 4.4, "reviews": 30, "evidence": "u"} for x in q]
+        res = car.run(limit=10, batch=5, agent=lambda pr, timeout=600: (0, json.dumps(ans)), today=TODAY)
+        self.assertEqual((res["approved"], res["rejected"]), (1, 2))
+        ok = json.loads((self.tmp / "candidates" / f"verified-auto-{TODAY}.json").read_text())
+        self.assertEqual([p["asin"] for p in ok], ["B0DC6NHB6D"])
+        self.assertEqual(car.base_title("X Painting (C, 36 x 48 Inch)"), car.base_title("X Painting 36 x 48 inch"))
+
     def test_agent_has_only_websearch(self):
         self.assertIn("WebSearch", car.ISOLATION)
         self.assertNotIn("WebFetch", " ".join(car.ISOLATION))

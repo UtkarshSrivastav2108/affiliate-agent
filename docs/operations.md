@@ -233,3 +233,21 @@ Operations:
 ## Owner actions & new laptop
 - Steps only the owner can do: docs/owner-actions.md
 - Restore on a new laptop: docs/new-laptop.md
+
+## Shorts brain: the Content Agent loop in the product Shorts (2 Dec 2026)
+
+The owner's Content Agent (`going-social/content-agent`: research -> hooks -> script + fact check -> video -> frame
+check -> publish -> learn) now runs inside the daily Hindi product Shorts through `scripts/shorts_brain.py`:
+
+- `research` (morning.yml): public channel feeds of big Hindi Shorts channels (`SEED_CHANNELS`, plus channels a
+  WebSearch-only agent finds every 14 days). A video with 3x+ its channel's median views is an outlier; its title goes
+  to `data/media/hook-bank.json` with a hook pattern. Channels whose typical Short gets < 300 views are dropped.
+- hook (inside `video_pipeline.py run`): today's pattern (learned weight, untried patterns first, never the same twice
+  in a row) -> a no-tools agent writes 3 Hindi hooks from the product's own facts -> deterministic checks (Hindi, no
+  numbers/price/rating/superlatives/promises/mystery effects, names the product) -> no-tools fact check. Nothing
+  passes -> the old "<product> ढूंढ रहे हैं?" line stays.
+- frame check: 6-frame contact sheet, Read-only agent; `"ok": false` blocks the Short (status BLOCKED_VIDEO).
+- `learn` (morning.yml): 3 days after upload, views vs our channel median from the public feed: >= 1.5x = hit
+  (pattern weight +1), <= 0.5x = flop (weight -1 and one lesson every later hook must obey).
+- Off switch: `data/automation.json` `shorts_brain.enabled`. Tests never start agents (`video_pipeline.BRAIN` is only
+  switched on by the CLI `run`). No approval step anywhere.
