@@ -14311,21 +14311,27 @@
  },
  "B0F9VY88W3": {
   "key": "B0F9VY88W3",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lord Shiva Photo Frame For Wall Mounted Painting (10 * 14 Inches) 865",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0F9VY88W3",
    "name": "Lord Shiva Photo Frame For Wall Mounted Painting (10 * 14 Inches) 865",
@@ -14355,21 +14361,27 @@
  },
  "B0F9W3XQ2H": {
   "key": "B0F9W3XQ2H",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lord Shiva Photo Frame For Wall Mounted Painting (10 * 14 Inches) 902",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0F9W3XQ2H",
    "name": "Lord Shiva Photo Frame For Wall Mounted Painting (10 * 14 Inches) 902",
@@ -14399,21 +14411,27 @@
  },
  "B0F9W37HN1": {
   "key": "B0F9W37HN1",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lord Shiva Photo Frame For Wall Mounted Painting (10 * 14 Inches) 891",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0F9W37HN1",
    "name": "Lord Shiva Photo Frame For Wall Mounted Painting (10 * 14 Inches) 891",
@@ -14443,21 +14461,27 @@
  },
  "B0B2W5KTLD": {
   "key": "B0B2W5KTLD",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lord Shiva Wall and Desk Frame, Spiritual Digital Painting, Home Decor, Bholenath",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0B2W5KTLD",
    "name": "Lord Shiva Wall and Desk Frame, Spiritual Digital Painting, Home Decor, Bholenath",
@@ -14487,21 +14511,27 @@
  },
  "B0CTGG2J6D": {
   "key": "B0CTGG2J6D",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lord Shiva Wall and Desk Frame, Spiritual Digital Painting, Mahadev Art Home Decor",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CTGG2J6D",
    "name": "Lord Shiva Wall and Desk Frame, Spiritual Digital Painting, Mahadev Art Home Decor",
@@ -14707,21 +14737,27 @@
  },
  "B07VWJVVYR": {
   "key": "B07VWJVVYR",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Collectible India Metal Gold Plated Radha Krishna Idol Statue",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B07VWJVVYR",
    "name": "Collectible India Metal Gold Plated Radha Krishna Idol Statue",
@@ -14751,21 +14787,27 @@
  },
  "B09QDT2MZD": {
   "key": "B09QDT2MZD",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "NIRAJ ART Radha Krishna Idol",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B09QDT2MZD",
    "name": "NIRAJ ART Radha Krishna Idol",
@@ -14795,21 +14837,27 @@
  },
  "B0DJJYWYYG": {
   "key": "B0DJJYWYYG",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "KRAAFTIQUE Radha Krishna Idol with Cow & Peacock",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DJJYWYYG",
    "name": "KRAAFTIQUE Radha Krishna Idol with Cow & Peacock",
@@ -14839,21 +14887,27 @@
  },
  "B07FQNN8GL": {
   "key": "B07FQNN8GL",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Radha Krishna Idol in Marble Material for Gift",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B07FQNN8GL",
    "name": "Radha Krishna Idol in Marble Material for Gift",
@@ -14883,21 +14937,27 @@
  },
  "B0G541VTVC": {
   "key": "B0G541VTVC",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Radha Krishna Idol, Traditional Hand-Painted Resin Figurine, Multicolor, 30 cm",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0G541VTVC",
    "name": "Radha Krishna Idol, Traditional Hand-Painted Resin Figurine, Multicolor, 30 cm",
@@ -15895,21 +15955,27 @@
  },
  "B08FCHGFT6": {
   "key": "B08FCHGFT6",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:13:26",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "God Laxmi Ganesh Set Statue Idol Murti in Brass (4X4 Inch) Diwali Gift",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:13:26",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B08FCHGFT6",
    "name": "God Laxmi Ganesh Set Statue Idol Murti in Brass (4X4 Inch) Diwali Gift",
@@ -15939,21 +16005,27 @@
  },
  "B01CQII1NQ": {
   "key": "B01CQII1NQ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:13:26",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Collectible India Brass Ganesh Lakshmi Saraswati Idol, 5.5 Inches Height, Gold",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:13:26",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B01CQII1NQ",
    "name": "Collectible India Brass Ganesh Lakshmi Saraswati Idol, 5.5 Inches Height, Gold",
@@ -15983,21 +16055,27 @@
  },
  "B0C3Y4XVJ5": {
   "key": "B0C3Y4XVJ5",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:13:26",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Rhapsodically Made Brass Saraswati Laxmi Ganesha Idol Set",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:13:26",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0C3Y4XVJ5",
    "name": "Rhapsodically Made Brass Saraswati Laxmi Ganesha Idol Set",
@@ -16027,21 +16105,27 @@
  },
  "B0GVZWZJZH": {
   "key": "B0GVZWZJZH",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:13:26",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "True Home Essentials Brass Laxmi Ganesh Idol Set of 2, 6 cm, 175 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:13:26",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GVZWZJZH",
    "name": "True Home Essentials Brass Laxmi Ganesh Idol Set of 2, 6 cm, 175 g",
@@ -16071,21 +16155,27 @@
  },
  "B08H1VT5C9": {
   "key": "B08H1VT5C9",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:13:26",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "B BRANVIR Brass Laxmi Ganesh Set Idol Showpiece for Diwali",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:13:26",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B08H1VT5C9",
    "name": "B BRANVIR Brass Laxmi Ganesh Set Idol Showpiece for Diwali",
@@ -16115,21 +16205,27 @@
  },
  "B016IJBK14": {
   "key": "B016IJBK14",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:13:26",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "CraftVatika Lord Ganesh Laxmi Idols - Golden Multicolor - Seated Pose - Diwali Gifts",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:13:26",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B016IJBK14",
    "name": "CraftVatika Lord Ganesh Laxmi Idols - Golden Multicolor - Seated Pose - Diwali Gifts",
@@ -16159,21 +16255,27 @@
  },
  "B08LTT4VQZ": {
   "key": "B08LTT4VQZ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:13:26",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Duke Art Emporium Brass Lakshmi Ganesha Idol | Laxmi Ganesh God Murti",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:13:26",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B08LTT4VQZ",
    "name": "Duke Art Emporium Brass Lakshmi Ganesha Idol | Laxmi Ganesh God Murti",
@@ -16203,21 +16305,27 @@
  },
  "B0DGC7Y6Y4": {
   "key": "B0DGC7Y6Y4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Brass Laxmi Ganesh Idol for Home Puja Decoration and Diwali, 15 cm",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DGC7Y6Y4",
    "name": "Brass Laxmi Ganesh Idol for Home Puja Decoration and Diwali, 15 cm",
@@ -16247,21 +16355,27 @@
  },
  "B07YHH7ZB2": {
   "key": "B07YHH7ZB2",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Collectible India Laxmi Ganesh Set Idol Showpiece - Brass Gold Finish",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B07YHH7ZB2",
    "name": "Collectible India Laxmi Ganesh Set Idol Showpiece - Brass Gold Finish",
@@ -16291,21 +16405,27 @@
  },
  "B0CHRYCT5H": {
   "key": "B0CHRYCT5H",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "S.A Handicraft Brass laxmi Ganesh Idol for Home Decoration and Diwali 8 cm",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CHRYCT5H",
    "name": "S.A Handicraft Brass laxmi Ganesh Idol for Home Decoration and Diwali 8 cm",
@@ -16335,21 +16455,27 @@
  },
  "B09SYRR4XD": {
   "key": "B09SYRR4XD",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "ARTVARKO Brass Lakshmi Ganesha Saraswati Idol Ganesh laxmi Murti Statue 5 Inches",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B09SYRR4XD",
    "name": "ARTVARKO Brass Lakshmi Ganesha Saraswati Idol Ganesh laxmi Murti Statue 5 Inches",
@@ -16423,21 +16549,27 @@
  },
  "B07FCPNLXG": {
   "key": "B07FCPNLXG",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "CRAFTHUT Brass Lakshmi Ganesh Idol",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B07FCPNLXG",
    "name": "CRAFTHUT Brass Lakshmi Ganesh Idol",
@@ -16467,21 +16599,27 @@
  },
  "B0HB4BPD59": {
   "key": "B0HB4BPD59",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "DecorGlobe Laxmi Ganesh Idol Pair Brass Antique Gold Finish for Pooja Room",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0HB4BPD59",
    "name": "DecorGlobe Laxmi Ganesh Idol Pair Brass Antique Gold Finish for Pooja Room",
@@ -16511,21 +16649,27 @@
  },
  "B09KS29H7D": {
   "key": "B09KS29H7D",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Indian Royal Art Gallery Brass Lakshmi Ganesha Set",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B09KS29H7D",
    "name": "Indian Royal Art Gallery Brass Lakshmi Ganesha Set",
@@ -16555,21 +16699,27 @@
  },
  "B09MKJZR84": {
   "key": "B09MKJZR84",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "AONA Lakshmi Ganesh Idol Sculpture Brass Murti for Pooja Home Office 9 Inches",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B09MKJZR84",
    "name": "AONA Lakshmi Ganesh Idol Sculpture Brass Murti for Pooja Home Office 9 Inches",
@@ -16599,21 +16749,27 @@
  },
  "B0CPW6LRD9": {
   "key": "B0CPW6LRD9",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "7 Colours Decors Canvas Radha Krishna Painting For Living Room Wall Decor",
   "category": "Deity Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CPW6LRD9",
    "name": "7 Colours Decors Canvas Radha Krishna Painting For Living Room Wall Decor",
@@ -18213,21 +18369,27 @@
  },
  "B09HQH1MBT": {
   "key": "B09HQH1MBT",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Indic Inspirations Brass Special Pooja Thali Set of 7 Items",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B09HQH1MBT",
    "name": "Indic Inspirations Brass Special Pooja Thali Set of 7 Items",
@@ -18301,21 +18463,27 @@
  },
  "B0FP9JDQ17": {
   "key": "B0FP9JDQ17",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Bhimonee Decor 12 inch Brass Puja Thali Set",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FP9JDQ17",
    "name": "Bhimonee Decor 12 inch Brass Puja Thali Set",
@@ -18345,21 +18513,27 @@
  },
  "B0CKF2J4KG": {
   "key": "B0CKF2J4KG",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T21:55:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Neetu Arts 8-Inch Plain Brass Pooja Thali Set with Diyas, Kumkum Bowls",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CKF2J4KG",
    "name": "Neetu Arts 8-Inch Plain Brass Pooja Thali Set with Diyas, Kumkum Bowls",
@@ -20517,7 +20691,8 @@
    }
   ],
   "channels": {
-   "site": "2026-12-02T12:17:13"
+   "site": "2026-12-02T12:17:13",
+   "telegram": "2026-12-02T21:55:48"
   },
   "title": "Casperme Radha Krishna Wall Painting Framed Big Size 48 x 30 inches (set of 5)",
   "category": "Deity Paintings",
@@ -20560,7 +20735,8 @@
    "commission_note": null
   },
   "stars": 4.2,
-  "verified_at": "2026-12-02"
+  "verified_at": "2026-12-02",
+  "published_unverified": false
  },
  "B0D4JYC81C": {
   "key": "B0D4JYC81C",
@@ -20736,7 +20912,8 @@
    }
   ],
   "channels": {
-   "site": "2026-12-02T12:17:13"
+   "site": "2026-12-02T12:17:13",
+   "telegram": "2026-12-02T21:55:48"
   },
   "title": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
   "category": "Devotional",
@@ -20780,7 +20957,8 @@
    "commission_note": null
   },
   "stars": 5.0,
-  "verified_at": "2026-12-02"
+  "verified_at": "2026-12-02",
+  "published_unverified": false
  },
  "B0BCBY7VZ9": {
   "key": "B0BCBY7VZ9",
@@ -23495,5 +23673,203 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B09N3BSBZ2": {
+  "key": "B09N3BSBZ2",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Collectible India 50 Pcs Christmas Mini Ornaments Decoration Set - Christmas Tree",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
+ },
+ "B08JG1RMJW": {
+  "key": "B08JG1RMJW",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "PESCA Flower Fairy String Lights for Diwali,Christmas & Home Decoration Lights",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
+ },
+ "B0BTSR9R8G": {
+  "key": "B0BTSR9R8G",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "PESCA Flower Fairy String Lights for Indoor Outdoor Decoration Diwali Light",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
+ },
+ "B0CL97ZXT3": {
+  "key": "B0CL97ZXT3",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "fizzytech Fairy Lights for Room Decoration, Bedroom, Balcony, Christmas & Diwali",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
+ },
+ "B08X3L4BT8": {
+  "key": "B08X3L4BT8",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "fizzytech Star Fairy String Lights, 12 Meter Multicolour Copper Wire 60 LED",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
+ },
+ "B082YH1TPN": {
+  "key": "B082YH1TPN",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Desidiya Battery Powered Copper String LED Fairy Lights",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
+ },
+ "B0BP2NTFR4": {
+  "key": "B0BP2NTFR4",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Java Trade Decorative Fairy String Lights Holiday Xmas Decor Battery Multi-Color",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
+ },
+ "B07KZPD6C9": {
+  "key": "B07KZPD6C9",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Ujjwal Handlooms Charming Santa Claus & Christmas Greeting Card Hamper",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
+ },
+ "B0BN8ZK2YJ": {
+  "key": "B0BN8ZK2YJ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Gift Basket/Christmas Gift Hamper/Christmas Cake Gift-Decorated Basket",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
+ },
+ "B0BN8YMMH4": {
+  "key": "B0BN8YMMH4",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Gift Basket/Christmas Gift Hamper/Christmas Cake Gift-Decorated Basket",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
+ },
+ "B0CHW784MT": {
+  "key": "B0CHW784MT",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T21:55:48",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "HASTHIP Christmas Hamper Box 10 Pcs With Lid Handle Ribbon Santa Pattern",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T21:55:48",
+  "source": "research-agent"
  }
 }
