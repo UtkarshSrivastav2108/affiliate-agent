@@ -116,8 +116,12 @@
   "46800580161": {
    "name": "Morning run",
    "minutes": 16
+  },
+  "46803043037": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 135,
- "checked_at": "2026-12-02T09:00"
+ "used": 136,
+ "checked_at": "2026-12-02T09:10"
 }

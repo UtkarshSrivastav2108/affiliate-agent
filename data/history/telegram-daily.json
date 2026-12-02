@@ -52,5 +52,17 @@
    "kind": "product",
    "key": "B0CFDWCYLQ"
   }
+ ],
+ "2026-12-02": [
+  {
+   "at": "2026-12-02T09:10:41",
+   "kind": "coupon",
+   "key": "admitad-465664"
+  },
+  {
+   "at": "2026-12-02T09:10:42",
+   "kind": "product",
+   "key": "B0FM3NXJP2"
+  }
  ]
 }
