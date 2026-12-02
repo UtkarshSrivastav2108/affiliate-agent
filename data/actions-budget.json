@@ -212,8 +212,20 @@
   "46841524352": {
    "name": "Voice test",
    "minutes": 4
+  },
+  "46848897335": {
+   "name": "Voice test (Kokoro Hindi)",
+   "minutes": 3
+  },
+  "46848367076": {
+   "name": "Voice test (Indic Parler-TTS)",
+   "minutes": 3
+  },
+  "46846681325": {
+   "name": "SEO agent",
+   "minutes": 15
   }
  },
- "used": 228,
- "checked_at": "2026-12-02T14:31"
+ "used": 249,
+ "checked_at": "2026-12-02T15:00"
 }
