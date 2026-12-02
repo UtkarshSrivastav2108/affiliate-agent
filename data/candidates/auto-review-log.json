@@ -492,193 +492,207 @@
  "B0GVK5F2DW": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in result for this ASIN"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0H6XM8W6H": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in result for this ASIN"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0FLQKZKH2": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in result for this ASIN"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B09DT76LTJ": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0CYWRBXN1": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0CBHSL4CG": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0DXBJ8GH8": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0CXDQWYQP": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0CPYSWJV5": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.bigbasket.com/pd/40357467/frido-ultimate-car-neck-rest-pillow-black-1-pc/"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B077BFH786": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desertcart.co.za/products/64775639-microfiber-cloth-4-pcs-40x40-cms-340-gsm-grey-thick"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0C4NQSQH9": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desertcart.ni/products/532148758-microfiber-cloth-for-car-1600-gsm-40x60-cms-1-pc"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0FR94CZKJ": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/shinexpro-car-duster-lint-free-scratch-free-car-cleaner-brush-with-long-handle-car-dust-cleaner-features-paraffin-wax-coating-for-2x-better-cleaning-performance-car-cleaning-brush-for-exterior"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B00RJQ8XHU": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desertcart.lk/products/64557677-jopasu-car-duster"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B01N4I6W0U": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.meesho.com/laps-of-luxury-ganesha-and-hanuman-45x3-inches-golden-color-car-dashboard-idol/p/389skf"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0C4JRLQPY": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.ebay.com/itm/175431779708"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0GR6N3VN2": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.flipkart.com/murtihub-hanuman-ji-idol-decorative-showpiece-8-cm/p/itmd5742d34d0a63"
  },
  "B07867TRVJ": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.walmart.com/ip/7775903014"
  },
  "B085ZMF3JM": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.pepperfry.com/product/ecraftindia-decorative-lord-ganesha-showpiece-for-car-dashboard-home-temple-and-1765637.html"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.pepperfry.com/product/ecraftindia-decorative-lord-ganesha-showpiece-for-car-dashboard-home-temple-and-1765635.html"
  },
  "B0BRY2RDJ2": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.dealsmagnet.com/deal/autorio-shri-ganesha-idol-for-car-dashboard-lord-s-1cTzemVT"
  },
  "B0H7X7ZH5Y": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desertcart.sg/products/76056135-car-dashboard-shiv-idol-wv01rca08285.md"
  },
  "B0F133S7CN": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0BPPJS83N": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0CB7P7SS4": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B07P96GNSF": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B08V57MJ8C": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B09YM189C7": {
   "attempts": 1,
   "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B07SFJHXD9": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
+ },
+ "B0BGFHXK2B": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
+ },
+ "B0D9WMC1Q7": {
   "attempts": 1,
   "last": "2026-12-02",
   "outcome": "retry",
   "detail": "not confirmed in search results",
   "evidence": null
  },
- "B0BGFHXK2B": {
+ "B0CPSJ3ZTS": {
   "attempts": 1,
   "last": "2026-12-02",
   "outcome": "retry",

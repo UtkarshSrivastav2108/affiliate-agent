@@ -700,20 +700,6 @@
   "source": "trending-agent"
  },
  {
-  "asin": "B0GVK5F2DW",
-  "title": "Padded Car Seat Covers Full Set with Storage Organizer, Anti Slip, Breathable Leather",
-  "category": "Car Accessories",
-  "blurb": "A padded full-set car seat cover with storage organizer pockets.",
-  "seen_at": "https://www.amazon.in/Organizer-Protector-Breathable-Accessories-Passenger/dp/B0GVK5F2DW",
-  "trend": {
-   "source": "season",
-   "detail": "December holiday road-trip and wedding-season travel demand; Google Trends shows 'car' at 1000+ today",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-01T08:55",
-  "source": "trending-agent"
- },
- {
   "asin": "B0G2XK3YN4",
   "title": "Christmas Wreath for Home Decoration Hanging Door Berries Decorative",
   "category": "Home Decor",
@@ -809,90 +795,6 @@
    "evidence_url": ""
   },
   "discovered_at": "2026-11-30T08:48",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0H6XM8W6H",
-  "title": "Amazon Basics Go Dash - Fiber Car Air Freshener for Car Dashboard & Cup Holder",
-  "category": "Car Accessories",
-  "blurb": "A fibre car air freshener with an adjustable dial for the dashboard or cup holder.",
-  "seen_at": "https://www.amazon.in/Amazon-Basics-Dash-Freshener-Adjustable/dp/B0H6XM8W6H",
-  "trend": {
-   "source": "season",
-   "detail": "Winter road-trip and wedding travel season; car interior accessories",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-30T08:48",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0FLQKZKH2",
-  "title": "Pretty Car Air Freshener - Blue Heaven Dashboard Perfume Air Freshener For Car",
-  "category": "Car Accessories",
-  "blurb": "A dashboard perfume air freshener for cars, homes and offices.",
-  "seen_at": "https://www.amazon.in/Pretty-Car-Air-Freshener-Dashboard/dp/B0FLQKZKH2",
-  "trend": {
-   "source": "season",
-   "detail": "Winter travel season, car accessories",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-30T08:48",
-  "source": "trending-agent"
- },
- {
-  "asin": "B09DT76LTJ",
-  "title": "BKN Car Dashboard Solar Double Loop Air Freshener perfume Aromatherapy glass ball",
-  "category": "Car Accessories",
-  "blurb": "A solar-powered dashboard air freshener with a glass ball for car interiors.",
-  "seen_at": "https://www.amazon.in/Dashboard-Freshener-Aromatherapy-Decoration-Fragrance/dp/B09DT76LTJ",
-  "trend": {
-   "source": "season",
-   "detail": "Winter travel and car interior accessory demand",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-30T08:48",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CYWRBXN1",
-  "title": "CSML Car Air Freshener Perfume Gel, Fragrance for Car Dashboard (180 Ml)",
-  "category": "Car Accessories",
-  "blurb": "A 180 ml gel perfume air freshener for car dashboards.",
-  "seen_at": "https://www.amazon.in/Freshener-Fragrance-Dashboard-Aromatherapy-Decoration/dp/B0CYWRBXN1",
-  "trend": {
-   "source": "season",
-   "detail": "Winter travel and car accessory demand",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-30T08:48",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CBHSL4CG",
-  "title": "Vighnaharta Ganesh Hanuman Ji God Idol Photo Frame for Car Dashboard, Table Décor",
-  "category": "Car Dashboard Idols",
-  "blurb": "An acrylic-frame Ganesh and Hanuman idol with 24K gold plated foil for car dashboards or tables.",
-  "seen_at": "https://www.amazon.in/Vighnaharta-Hanuman-Dashboard-Acrylic-5-8X4-8/dp/B0CBHSL4CG",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding-season and year-end gifting plus new car purchases drive demand for dashboard idols",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T17:02",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0DXBJ8GH8",
-  "title": "UNOVATE Hanuman Idol for Car Dashboard, Home, Office Desk",
-  "category": "Car Dashboard Idols",
-  "blurb": "A Hanuman idol for car dashboard, home or office desk.",
-  "seen_at": "https://www.amazon.in/UNOVATE-Lord-Hanuman-Dashboard-Office/dp/B0DXBJ8GH8",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding-season and year-end gifting plus new car purchases drive demand for dashboard idols",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T17:02",
   "source": "trending-agent"
  },
  {
@@ -1045,90 +947,6 @@
    "source": "bestseller",
    "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker).",
    "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CXDQWYQP",
-  "title": "Godrej aer O Hanging Car Air Freshener (Assorted Pack of 3)",
-  "category": "Car Accessories",
-  "blurb": "A pack of 3 hanging car air fresheners in assorted fragrances.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CPYSWJV5",
-  "title": "Frido Ultimate Car Neck Rest Pillow",
-  "category": "Car Accessories",
-  "blurb": "A neck rest pillow designed for car seats.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B077BFH786",
-  "title": "SOFTSPUN Microfiber Cloth (4 pcs, 40x40 cm)",
-  "category": "Car Accessories",
-  "blurb": "A pack of 4 microfiber cleaning cloths, 40x40 cm.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0C4NQSQH9",
-  "title": "SOFTSPUN Microfiber Cloth for Car (1600 GSM, 40x60 cm)",
-  "category": "Car Accessories",
-  "blurb": "A thick 1600 GSM microfiber cloth for car cleaning.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0FR94CZKJ",
-  "title": "ShineXPro Car Duster with Long Handle",
-  "category": "Car Accessories",
-  "blurb": "A long-handle duster for cleaning cars.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B00RJQ8XHU",
-  "title": "Jopasu Car Duster with Paraffin Wax-Treated Cotton Strands",
-  "category": "Car Accessories",
-  "blurb": "A car duster with wax-treated cotton strands.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Car & Motorbike bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Car%20%26%20Motorbike/"
   },
   "discovered_at": "2026-11-29T16:49",
   "source": "trending-agent"
@@ -1296,62 +1114,6 @@
   "trend": {
    "source": "season",
    "detail": "Festive and wedding-season lighting demand",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:47",
-  "source": "trending-agent"
- },
- {
-  "asin": "B01N4I6W0U",
-  "title": "Laps of Luxury Ganesha and Hanuman 4.5x3 Inches Golden Color Car Dashboard Idol",
-  "category": "Car Dashboard Idols",
-  "blurb": "Golden-colour Ganesha and Hanuman idol for a car dashboard.",
-  "seen_at": "https://www.amazon.in/Laps-Luxury-Ganesha-Hanuman-Dashboard/dp/B01N4I6W0U",
-  "trend": {
-   "source": "season",
-   "detail": "Gifting for new cars and festive/wedding-season travel",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:47",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0C4JRLQPY",
-  "title": "AUTOEASY Hanuman Ganesh Idol for Car Dashboard/Home/Pooja/Office",
-  "category": "Car Dashboard Idols",
-  "blurb": "Hanuman and Ganesh idol for car dashboard, home, pooja or office use.",
-  "seen_at": "https://www.amazon.in/AUTOEASY-Hanuman-Ganesh-Dashboard-Decoration/dp/B0C4JRLQPY",
-  "trend": {
-   "source": "season",
-   "detail": "Steady devotional car accessory demand during the festive/wedding season",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:47",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0GR6N3VN2",
-  "title": "Hanuman Idol for Car Dashboard Decoration",
-  "category": "Car Dashboard Idols",
-  "blurb": "Hanuman murti for car dashboard, office or home decoration.",
-  "seen_at": "https://www.amazon.in/Hanuman-Dashboard-Decoration-Murti-Office/dp/B0GR6N3VN2",
-  "trend": {
-   "source": "season",
-   "detail": "Devotional car accessory demand",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:47",
-  "source": "trending-agent"
- },
- {
-  "asin": "B07867TRVJ",
-  "title": "Odishabazaar Hanuman Car Idol for Car Dashboard Pooja Office + Flag + Ganesha Evil Eye Car Hanging Pack of 3",
-  "category": "Car Dashboard Idols",
-  "blurb": "Pack of three car items: a Hanuman dashboard idol, a flag and a Ganesha evil-eye hanging.",
-  "seen_at": "https://www.amazon.in/Odishabazaar-Hanuman-Dashboard-Ganesha-Hanging/dp/B07867TRVJ",
-  "trend": {
-   "source": "season",
-   "detail": "Devotional car accessory demand",
    "evidence_url": ""
   },
   "discovered_at": "2026-11-29T14:47",
@@ -1568,48 +1330,6 @@
   "source": "trending-agent"
  },
  {
-  "asin": "B085ZMF3JM",
-  "title": "eCraftIndia Decorative Lord Ganesha Idol for Car Dashboard, Home Temple and Office Desks",
-  "category": "Car Dashboard Idols",
-  "blurb": "A decorative Lord Ganesha idol meant for car dashboards, home temples and office desks.",
-  "seen_at": "https://www.amazon.in/eCraftIndia-Decorative-Ganesha-Dashboard-Temple/dp/B085ZMF3JM",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding season and year-end gifting in November drive demand for devotional décor and car idols",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:23",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0BRY2RDJ2",
-  "title": "Lord Ganesha Idols for Home Decor, Car Dashboard",
-  "category": "Car Dashboard Idols",
-  "blurb": "A Lord Ganesha idol suited to home décor and car dashboard use.",
-  "seen_at": "https://www.amazon.in/Lord-Ganesha-Idols-Decor-Dashboard/dp/B0BRY2RDJ2",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding season and year-end gifting in November drive demand for devotional décor and gifts",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:23",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0H7X7ZH5Y",
-  "title": "Handpainted Shiv Parivar Car Dashboard God Idol",
-  "category": "Car Dashboard Idols",
-  "blurb": "A handpainted Shiv Parivar idol set for the car dashboard, showing Shiva, Parvati, Ganesh, Kartikeya and Nandi.",
-  "seen_at": "https://www.amazon.in/Handpainted-Shiv-Parivar-Dashboard-Kartikeya/dp/B0H7X7ZH5Y",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding season and year-end gifting in November drive demand for devotional décor and gifts",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:23",
-  "source": "trending-agent"
- },
- {
   "asin": "B0FS21N26N",
   "title": "Art Street Brass Finished Ganesh Lakshmi Metal Idol for Mandir, Pooja Room",
   "category": "Gifts & Decor",
@@ -1618,34 +1338,6 @@
   "trend": {
    "source": "season",
    "detail": "Festive and wedding-season gifting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:18",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0F133S7CN",
-  "title": "anciently Ganesh Idol for Car Dashboard",
-  "category": "Car Dashboard Idols",
-  "blurb": "A small Ganesh idol made to sit on a car dashboard.",
-  "seen_at": "https://www.amazon.in/anciently-Ganesh-Idol-Car-Dashboard/dp/B0F133S7CN",
-  "trend": {
-   "source": "season",
-   "detail": "New-car and wedding-season purchases; steady car-accessory demand",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:18",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0BPPJS83N",
-  "title": "AFTERSTITCH Ganesh Car Dashboard Idol Car Decor Ornaments Lord Ganesha Statue",
-  "category": "Car Dashboard Idols",
-  "blurb": "A resin Lord Ganesha statue for a car dashboard or home puja mandir.",
-  "seen_at": "https://www.amazon.in/AFTERSTITCH-Dashboard-Idol-Accessories-Design/dp/B0BPPJS83N",
-  "trend": {
-   "source": "season",
-   "detail": "Steady car-accessory and devotional demand",
    "evidence_url": ""
   },
   "discovered_at": "2026-11-29T14:18",
@@ -1677,62 +1369,6 @@
    "evidence_url": ""
   },
   "discovered_at": "2026-11-29T14:10",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CB7P7SS4",
-  "title": "perpetual Ganesh Idol for Car Dashboard - Beautiful Ganapati Idol for Home Decor",
-  "category": "Car Dashboard Idols",
-  "blurb": "A polyresin Ganesh figurine for a car dashboard, home decor or office desk.",
-  "seen_at": "https://www.amazon.in/Perpetual-Ganesh-Idol-Car-Dashboard/dp/B0CB7P7SS4",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding-season travel and new car purchases drive demand for dashboard idols",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T13:52",
-  "source": "trending-agent"
- },
- {
-  "asin": "B07P96GNSF",
-  "title": "Collectible India Ganesh Idol Ganesha Statue for Car Dashboard White (8 x 10 cms)",
-  "category": "Car Dashboard Idols",
-  "blurb": "A white Ganesha statue sized for a car dashboard.",
-  "seen_at": "https://www.amazon.in/Collectible-India-Ganesha-Dashboard-Ganpati/dp/B07P96GNSF",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding-season travel and new car purchases drive demand for dashboard idols",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T13:52",
-  "source": "trending-agent"
- },
- {
-  "asin": "B08V57MJ8C",
-  "title": "SAUDEEP INDIA Ganesha Idol for Car Dashboard",
-  "category": "Car Dashboard Idols",
-  "blurb": "A Ganesha showpiece sculpture for a car dashboard.",
-  "seen_at": "https://www.amazon.in/Dashboard-Beautiful-Ganesh-Showpiece-Sculpture/dp/B08V57MJ8C",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding-season travel and new car purchases drive demand for dashboard idols",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T13:52",
-  "source": "trending-agent"
- },
- {
-  "asin": "B09YM189C7",
-  "title": "SAUDEEP INDIA Lord Ganesh Idol",
-  "category": "Car Dashboard Idols",
-  "blurb": "A Lord Ganesh resin showpiece sculpture for the dashboard.",
-  "seen_at": "https://www.amazon.in/Ganesh-Dashboard-Beautiful-Showpiece-Sculpture/dp/B09YM189C7",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding-season travel and new car purchases drive demand for dashboard idols",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T13:52",
   "source": "trending-agent"
  },
  {
@@ -1996,34 +1632,6 @@
   "trend": {
    "source": "season",
    "detail": "Winter dry-skin care demand in late November",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T13:52",
-  "source": "trending-agent"
- },
- {
-  "asin": "B07SFJHXD9",
-  "title": "Nikavi Car Back Seat Organizer - Universal Fit Back Seat Storage Cover, PU Leather",
-  "category": "Car Accessories",
-  "blurb": "A universal-fit PU leather back seat organizer for toys, bottles and mobiles.",
-  "seen_at": "https://www.amazon.in/Nikavi-Car-Back-Seat-Organizer/dp/B07SFJHXD9",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding-season and year-end road trips raise demand for car accessories",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T13:52",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0BGFHXK2B",
-  "title": "Premium 3D Car Organizer PU Leather Auto Seat Car Organizer- Multi Storage Pockets",
-  "category": "Car Accessories",
-  "blurb": "A PU leather car seat organizer with multiple pockets and a folding meal tray.",
-  "seen_at": "https://www.amazon.in/Premium-Organizer-Leather-Organizer-Accessories/dp/B0BGFHXK2B",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding-season and year-end road trips raise demand for car accessories",
    "evidence_url": ""
   },
   "discovered_at": "2026-11-29T13:52",

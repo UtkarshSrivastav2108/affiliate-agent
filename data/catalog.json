@@ -4490,6 +4490,18 @@
     "at": "2026-12-02T22:18:59",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4498,7 +4510,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-02T22:18:59",
+  "status_at": "2026-12-02T22:35:16",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -14573,21 +14585,27 @@
  },
  "B0CB7P7SS4": {
   "key": "B0CB7P7SS4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "perpetual Ganesh Idol for Car Dashboard - Beautiful Ganapati Idol for Home Decor",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CB7P7SS4",
    "name": "perpetual Ganesh Idol for Car Dashboard - Beautiful Ganapati Idol for Home Decor",
@@ -14617,21 +14635,27 @@
  },
  "B07P96GNSF": {
   "key": "B07P96GNSF",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Collectible India Ganesh Idol Ganesha Statue for Car Dashboard White (8 x 10 cms)",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B07P96GNSF",
    "name": "Collectible India Ganesh Idol Ganesha Statue for Car Dashboard White (8 x 10 cms)",
@@ -14661,21 +14685,27 @@
  },
  "B08V57MJ8C": {
   "key": "B08V57MJ8C",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "SAUDEEP INDIA Ganesha Idol for Car Dashboard",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B08V57MJ8C",
    "name": "SAUDEEP INDIA Ganesha Idol for Car Dashboard",
@@ -14705,21 +14735,27 @@
  },
  "B09YM189C7": {
   "key": "B09YM189C7",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "SAUDEEP INDIA Lord Ganesh Idol",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B09YM189C7",
    "name": "SAUDEEP INDIA Lord Ganesh Idol",
@@ -15835,21 +15871,27 @@
  },
  "B07SFJHXD9": {
   "key": "B07SFJHXD9",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Nikavi Car Back Seat Organizer - Universal Fit Back Seat Storage Cover, PU Leather",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B07SFJHXD9",
    "name": "Nikavi Car Back Seat Organizer - Universal Fit Back Seat Storage Cover, PU Leather",
@@ -15879,21 +15921,27 @@
  },
  "B0BGFHXK2B": {
   "key": "B0BGFHXK2B",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Premium 3D Car Organizer PU Leather Auto Seat Car Organizer- Multi Storage Pockets",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BGFHXK2B",
    "name": "Premium 3D Car Organizer PU Leather Auto Seat Car Organizer- Multi Storage Pockets",
@@ -16811,21 +16859,27 @@
  },
  "B0F133S7CN": {
   "key": "B0F133S7CN",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "anciently Ganesh Idol for Car Dashboard",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0F133S7CN",
    "name": "anciently Ganesh Idol for Car Dashboard",
@@ -16855,21 +16909,27 @@
  },
  "B0BPPJS83N": {
   "key": "B0BPPJS83N",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "AFTERSTITCH Ganesh Car Dashboard Idol Car Decor Ornaments Lord Ganesha Statue",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BPPJS83N",
    "name": "AFTERSTITCH Ganesh Car Dashboard Idol Car Decor Ornaments Lord Ganesha Statue",
@@ -16943,21 +17003,27 @@
  },
  "B085ZMF3JM": {
   "key": "B085ZMF3JM",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:25:17",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "eCraftIndia Decorative Lord Ganesha Idol for Car Dashboard, Home Temple and Office Desks",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:25:17",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B085ZMF3JM",
    "name": "eCraftIndia Decorative Lord Ganesha Idol for Car Dashboard, Home Temple and Office Desks",
@@ -16987,21 +17053,27 @@
  },
  "B0BRY2RDJ2": {
   "key": "B0BRY2RDJ2",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:25:17",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lord Ganesha Idols for Home Decor, Car Dashboard",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:25:17",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BRY2RDJ2",
    "name": "Lord Ganesha Idols for Home Decor, Car Dashboard",
@@ -17031,21 +17103,27 @@
  },
  "B0H7X7ZH5Y": {
   "key": "B0H7X7ZH5Y",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:25:17",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Handpainted Shiv Parivar Car Dashboard God Idol",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:25:17",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0H7X7ZH5Y",
    "name": "Handpainted Shiv Parivar Car Dashboard God Idol",
@@ -17545,21 +17623,27 @@
  },
  "B01N4I6W0U": {
   "key": "B01N4I6W0U",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Laps of Luxury Ganesha and Hanuman 4.5x3 Inches Golden Color Car Dashboard Idol",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B01N4I6W0U",
    "name": "Laps of Luxury Ganesha and Hanuman 4.5x3 Inches Golden Color Car Dashboard Idol",
@@ -17589,21 +17673,27 @@
  },
  "B0C4JRLQPY": {
   "key": "B0C4JRLQPY",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "AUTOEASY Hanuman Ganesh Idol for Car Dashboard/Home/Pooja/Office",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0C4JRLQPY",
    "name": "AUTOEASY Hanuman Ganesh Idol for Car Dashboard/Home/Pooja/Office",
@@ -17633,21 +17723,27 @@
  },
  "B0GR6N3VN2": {
   "key": "B0GR6N3VN2",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Hanuman Idol for Car Dashboard Decoration",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GR6N3VN2",
    "name": "Hanuman Idol for Car Dashboard Decoration",
@@ -17677,21 +17773,27 @@
  },
  "B07867TRVJ": {
   "key": "B07867TRVJ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Odishabazaar Hanuman Car Idol for Car Dashboard Pooja Office + Flag + Ganesha Evil Eye Car Hanging Pack of 3",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B07867TRVJ",
    "name": "Odishabazaar Hanuman Car Idol for Car Dashboard Pooja Office + Flag + Ganesha Evil Eye Car Hanging Pack of 3",
@@ -19059,21 +19161,27 @@
  },
  "B0CXDQWYQP": {
   "key": "B0CXDQWYQP",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Godrej aer O Hanging Car Air Freshener (Assorted Pack of 3)",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CXDQWYQP",
    "name": "Godrej aer O Hanging Car Air Freshener (Assorted Pack of 3)",
@@ -19103,21 +19211,27 @@
  },
  "B0CPYSWJV5": {
   "key": "B0CPYSWJV5",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Frido Ultimate Car Neck Rest Pillow",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CPYSWJV5",
    "name": "Frido Ultimate Car Neck Rest Pillow",
@@ -19147,21 +19261,27 @@
  },
  "B077BFH786": {
   "key": "B077BFH786",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "SOFTSPUN Microfiber Cloth (4 pcs, 40x40 cm)",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B077BFH786",
    "name": "SOFTSPUN Microfiber Cloth (4 pcs, 40x40 cm)",
@@ -19191,21 +19311,27 @@
  },
  "B0C4NQSQH9": {
   "key": "B0C4NQSQH9",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "SOFTSPUN Microfiber Cloth for Car (1600 GSM, 40x60 cm)",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0C4NQSQH9",
    "name": "SOFTSPUN Microfiber Cloth for Car (1600 GSM, 40x60 cm)",
@@ -19235,21 +19361,27 @@
  },
  "B0FR94CZKJ": {
   "key": "B0FR94CZKJ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "ShineXPro Car Duster with Long Handle",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FR94CZKJ",
    "name": "ShineXPro Car Duster with Long Handle",
@@ -19279,21 +19411,27 @@
  },
  "B00RJQ8XHU": {
   "key": "B00RJQ8XHU",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Jopasu Car Duster with Paraffin Wax-Treated Cotton Strands",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B00RJQ8XHU",
    "name": "Jopasu Car Duster with Paraffin Wax-Treated Cotton Strands",
@@ -19750,21 +19888,27 @@
  },
  "B0CBHSL4CG": {
   "key": "B0CBHSL4CG",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T04:07:25",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Vighnaharta Ganesh Hanuman Ji God Idol Photo Frame for Car Dashboard, Table Décor",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-30T04:07:25",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CBHSL4CG",
    "name": "Vighnaharta Ganesh Hanuman Ji God Idol Photo Frame for Car Dashboard, Table Décor",
@@ -19794,21 +19938,27 @@
  },
  "B0DXBJ8GH8": {
   "key": "B0DXBJ8GH8",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T04:07:25",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "UNOVATE Hanuman Idol for Car Dashboard, Home, Office Desk",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-30T04:07:25",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DXBJ8GH8",
    "name": "UNOVATE Hanuman Idol for Car Dashboard, Home, Office Desk",
@@ -21552,21 +21702,27 @@
  },
  "B0H6XM8W6H": {
   "key": "B0H6XM8W6H",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Amazon Basics Go Dash - Fiber Car Air Freshener for Car Dashboard & Cup Holder",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0H6XM8W6H",
    "name": "Amazon Basics Go Dash - Fiber Car Air Freshener for Car Dashboard & Cup Holder",
@@ -21596,21 +21752,27 @@
  },
  "B0FLQKZKH2": {
   "key": "B0FLQKZKH2",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Pretty Car Air Freshener - Blue Heaven Dashboard Perfume Air Freshener For Car",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FLQKZKH2",
    "name": "Pretty Car Air Freshener - Blue Heaven Dashboard Perfume Air Freshener For Car",
@@ -21640,21 +21802,27 @@
  },
  "B09DT76LTJ": {
   "key": "B09DT76LTJ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "BKN Car Dashboard Solar Double Loop Air Freshener perfume Aromatherapy glass ball",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B09DT76LTJ",
    "name": "BKN Car Dashboard Solar Double Loop Air Freshener perfume Aromatherapy glass ball",
@@ -21684,21 +21852,27 @@
  },
  "B0CYWRBXN1": {
   "key": "B0CYWRBXN1",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "CSML Car Air Freshener Perfume Gel, Fragrance for Car Dashboard (180 Ml)",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CYWRBXN1",
    "name": "CSML Car Air Freshener Perfume Gel, Fragrance for Car Dashboard (180 Ml)",
@@ -22852,21 +23026,27 @@
  },
  "B0GVK5F2DW": {
   "key": "B0GVK5F2DW",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T22:35:16",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Padded Car Seat Covers Full Set with Storage Organizer, Anti Slip, Breathable Leather",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-02T22:35:16",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GVK5F2DW",
    "name": "Padded Car Seat Covers Full Set with Storage Organizer, Anti Slip, Breathable Leather",
