@@ -224,8 +224,12 @@
   "46846681325": {
    "name": "SEO agent",
    "minutes": 15
+  },
+  "46851668661": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 249,
- "checked_at": "2026-12-02T15:00"
+ "used": 250,
+ "checked_at": "2026-12-02T16:00"
 }
