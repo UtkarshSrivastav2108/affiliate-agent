@@ -1633,6 +1633,452 @@
    "id": "B0FWKK76M1-instagram-hi-4a65657e61",
    "status": "generated",
    "info": "/home/runner/work/affiliate-agent/affiliate-agent/data/media/instagram/B0FWKK76M1-instagram-hi-4a65657e61"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "run",
+   "considered": 118,
+   "eligible": 85,
+   "language": "en",
+   "dry_run": false,
+   "cap": 2
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B07TBFY4VF",
+   "reason": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B09V2W1PRB",
+   "reason": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B07PNJGH6Q",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0CHN76Y2H",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0CHWFS59C",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0CHWD6M18",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0D9KB25P5",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0CFDWCYLQ",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0F2SJKH5J",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B09MMFCCX2",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0DDY6MJGR",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0C5MT21KB",
+   "reason": "video generated in the last 7 days",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0FWKK76M1",
+   "reason": "video generated in the last 7 days",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0BGM5VH4S",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0CP9VC4TY",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0CPYHZLV5",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0G1YBM73M",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0DF5D9241",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B084FFQK38",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B07XJYFM5V",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B09WK9BG2J",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0D1R4P5JH",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0B18R54LD",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0D7MM7SLT",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0CYHG36QS",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0GGRWS65G",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0CWY34GHS",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0FM3NXJP2",
+   "reason": "video generated in the last 7 days",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B07R6ZBQRW",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0DT1PCM7F",
+   "reason": "same kind of product (Ganesha idol) had a Short in the last 7 days",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0F6BXM35X",
+   "reason": "same kind of product (Ganesha idol) had a Short in the last 7 days",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B0DC6NHB6D",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:37:38",
+   "event": "skipped",
+   "product": "B089QT2XKN",
+   "reason": "insufficient product facts",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:38:20",
+   "event": "generated",
+   "product": "B0CWLPD8VP",
+   "platform": "youtube",
+   "language": "en",
+   "id": "B0CWLPD8VP-youtube-en-185189eebe",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reasons": [
+    "frame check: The on-screen text is in English, not Hindi. The cards say \"Looking for a wall clock?\", \"Wall clock\", \"Real product on A; The subtitles are partial fragments that don't match the spoken lines (\"wall clock?\", \"is shown on\", \"Check today's pric; The product photo is visible in the first and last frames, and the \"#ad\" label is in every frame. Nothing offensive or b"
+   ],
+   "visual_source": "openverse",
+   "mean_volume_db": -21.3,
+   "seconds": 12.0,
+   "engine": "remotion",
+   "hook": null,
+   "frames": false
+  },
+  {
+   "at": "2026-12-02T12:38:20",
+   "event": "skipped",
+   "product": "B0CWLPD8VP",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_INVALID_VIDEO: frame check: The on-screen text is in English, not Hindi. The cards say \"Looking for a wall clock?\", \"Wall clock\", \"Real product on A; The subtitles are partial fragments that don't match the spoken lines (\"wall clock?\", \"is shown on\", \"Check today's pric; The product photo is visible in the first and last frames, and the \"#ad\" label is in every frame. Nothing offensive or b",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-02T12:38:49",
+   "event": "generated",
+   "product": "B0CR1851X8",
+   "platform": "youtube",
+   "language": "en",
+   "id": "B0CR1851X8-youtube-en-3c61368f1a",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reasons": [
+    "frame check: All on-screen text is in English, not Hindi. This includes the title cards, the labels ('Similar product shown', 'Real p; The image in the first and last frames is a vintage sepia illustration of an empty frame. It carries a 'National School ; The subtitles lag behind the spoken lines. They show only fragments such as 'photo frame?', 'A similar product', 'on Ama"
+   ],
+   "visual_source": "openverse",
+   "mean_volume_db": -22.3,
+   "seconds": 12.0,
+   "engine": "remotion",
+   "hook": null,
+   "frames": false
+  },
+  {
+   "at": "2026-12-02T12:38:49",
+   "event": "skipped",
+   "product": "B0CR1851X8",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_INVALID_VIDEO: frame check: All on-screen text is in English, not Hindi. This includes the title cards, the labels ('Similar product shown', 'Real p; The image in the first and last frames is a vintage sepia illustration of an empty frame. It carries a 'National School ; The subtitles lag behind the spoken lines. They show only fragments such as 'photo frame?', 'A similar product', 'on Ama",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-02T12:39:15",
+   "event": "generated",
+   "product": "B0HLSSVFM1",
+   "platform": "youtube",
+   "language": "en",
+   "id": "B0HLSSVFM1-youtube-en-1950c95731",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reasons": [
+    "frame check: The on-screen text is all in English, not Hindi. This includes the headline cards, the 'Dry fruits gift' cards, the 'Sim; The subtitles are fragmentary word-by-word chunks, such as 'dry fruits gift?', 'A similar product' and 'the product.'. T; Frame 2 has a 'Real product on Amazon' badge, but the narration says 'A similar product is shown'. The badge contradicts; In frames 1, 5 and 6 the photo has a visible hard-edged blurred rectangle in the lower right, which looks like a renderi"
+   ],
+   "visual_source": "openverse",
+   "mean_volume_db": -21.4,
+   "seconds": 12.0,
+   "engine": "remotion",
+   "hook": null,
+   "frames": false
+  },
+  {
+   "at": "2026-12-02T12:39:15",
+   "event": "skipped",
+   "product": "B0HLSSVFM1",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_INVALID_VIDEO: frame check: The on-screen text is all in English, not Hindi. This includes the headline cards, the 'Dry fruits gift' cards, the 'Sim; The subtitles are fragmentary word-by-word chunks, such as 'dry fruits gift?', 'A similar product' and 'the product.'. T; Frame 2 has a 'Real product on Amazon' badge, but the narration says 'A similar product is shown'. The badge contradicts; In frames 1, 5 and 6 the photo has a visible hard-edged blurred rectangle in the lower right, which looks like a renderi",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-02T12:39:16",
+   "event": "skipped",
+   "product": "B07LF3PQYF",
+   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_NO_VALID_PRODUCT_VISUAL: no image passed license + relevance + resolution checks; f1a0a89e-33e3-4443-8e74-ce902cb58963: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object)); cc5ab693-803e-410d-837b-3d061b1e3c54: license by-sa not allowed; 5bc950ff-104e-47e3-8556-2eb718eb68ea: license by-sa not allowed; 8bee1fe4-50eb-4dbf-8a3f-f12168916e3f: 319x480 below minimum resolution",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-02T12:39:16",
+   "event": "skipped",
+   "product": "B09LVJ8C8T",
+   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_NO_VALID_PRODUCT_VISUAL: no image passed license + relevance + resolution checks; f1a0a89e-33e3-4443-8e74-ce902cb58963: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object)); cc5ab693-803e-410d-837b-3d061b1e3c54: license by-sa not allowed; 5bc950ff-104e-47e3-8556-2eb718eb68ea: license by-sa not allowed; 8bee1fe4-50eb-4dbf-8a3f-f12168916e3f: 319x480 below minimum resolution",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-02T12:39:16",
+   "event": "skipped",
+   "product": "B078YVH3VF",
+   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_NO_VALID_PRODUCT_VISUAL: no image passed license + relevance + resolution checks; f1a0a89e-33e3-4443-8e74-ce902cb58963: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object)); cc5ab693-803e-410d-837b-3d061b1e3c54: license by-sa not allowed; 5bc950ff-104e-47e3-8556-2eb718eb68ea: license by-sa not allowed; 8bee1fe4-50eb-4dbf-8a3f-f12168916e3f: 319x480 below minimum resolution",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-02T12:39:40",
+   "event": "generated",
+   "product": "B0F195HLY2",
+   "platform": "youtube",
+   "language": "en",
+   "id": "B0F195HLY2-youtube-en-710514ff31",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reasons": [
+    "frame check: The on-screen text is in English, not Hindi. No Hindi text appears in any frame, including the subtitles, so the Hindi r; The subtitles are mismatched with the card text. Frame 2's subtitle reads 'is shown on' and the card says 'Real product ; Frame 2 says 'Real product on Amazon' although the product shown is only a similar product. This is misleading."
+   ],
+   "visual_source": "openverse",
+   "mean_volume_db": -21.5,
+   "seconds": 12.0,
+   "engine": "remotion",
+   "hook": null,
+   "frames": false
+  },
+  {
+   "at": "2026-12-02T12:39:40",
+   "event": "skipped",
+   "product": "B0F195HLY2",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_INVALID_VIDEO: frame check: The on-screen text is in English, not Hindi. No Hindi text appears in any frame, including the subtitles, so the Hindi r; The subtitles are mismatched with the card text. Frame 2's subtitle reads 'is shown on' and the card says 'Real product ; Frame 2 says 'Real product on Amazon' although the product shown is only a similar product. This is misleading.",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-02T12:40:07",
+   "event": "generated",
+   "product": "B0FXH6VM1W",
+   "platform": "youtube",
+   "language": "en",
+   "id": "B0FXH6VM1W-youtube-en-4bfac1be66",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reasons": [
+    "frame check: The task says the on-screen text is Hindi, but all the text in the frames is English. This includes the title cards, the; The subtitles don't match the spoken lines. They show word-by-word fragments such as 'wall clock?', 'is shown on' and 'o; The on-screen text doesn't match the script. Frame 5 says 'Link on the channel profile', not 'Tap the link on our channe; Frames 2, 3 and 4 show the same 'Wall clock' card with no change in content. Only frame 2 has the 'Real product on Amazo"
+   ],
+   "visual_source": "openverse",
+   "mean_volume_db": -23.1,
+   "seconds": 12.0,
+   "engine": "remotion",
+   "hook": null,
+   "frames": false
+  },
+  {
+   "at": "2026-12-02T12:40:07",
+   "event": "skipped",
+   "product": "B0FXH6VM1W",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_INVALID_VIDEO: frame check: The task says the on-screen text is Hindi, but all the text in the frames is English. This includes the title cards, the; The subtitles don't match the spoken lines. They show word-by-word fragments such as 'wall clock?', 'is shown on' and 'o; The on-screen text doesn't match the script. Frame 5 says 'Link on the channel profile', not 'Tap the link on our channe; Frames 2, 3 and 4 show the same 'Wall clock' card with no change in content. Only frame 2 has the 'Real product on Amazo",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-02T12:40:34",
+   "event": "generated",
+   "product": "B0DB2R2HXX",
+   "platform": "youtube",
+   "language": "en",
+   "id": "B0DB2R2HXX-youtube-en-4e47c9c386",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reasons": [
+    "frame check: The on-screen text and subtitles are in English, not Hindi. Examples are \"Looking for a wall shelves?\", \"Wall shelves\", ; The subtitles are split into fragments and don't match the full spoken lines. For example, \"and full details\" and \"the p; The middle cards say \"Real product on Amazon\" while the first and last frames say \"Similar product shown\". This is incon; The product photo in the first and last frames is a lifestyle shot of picture frames on ledge shelves with a vase. It is"
+   ],
+   "visual_source": "openverse",
+   "mean_volume_db": -21.5,
+   "seconds": 12.0,
+   "engine": "remotion",
+   "hook": null,
+   "frames": false
+  },
+  {
+   "at": "2026-12-02T12:40:34",
+   "event": "skipped",
+   "product": "B0DB2R2HXX",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_INVALID_VIDEO: frame check: The on-screen text and subtitles are in English, not Hindi. Examples are \"Looking for a wall shelves?\", \"Wall shelves\", ; The subtitles are split into fragments and don't match the full spoken lines. For example, \"and full details\" and \"the p; The middle cards say \"Real product on Amazon\" while the first and last frames say \"Similar product shown\". This is incon; The product photo in the first and last frames is a lifestyle shot of picture frames on ledge shelves with a vase. It is",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-02T12:40:59",
+   "event": "generated",
+   "product": "B09RXY328G",
+   "platform": "youtube",
+   "language": "en",
+   "id": "B09RXY328G-youtube-en-2ac022dd6b",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reasons": [
+    "frame check: The video is described as Hindi, but all on-screen text and subtitles are in English (for example 'Looking for a wall sh; The subtitles are word-by-word fragments in English and do not match the Hindi spoken lines. Frame 4 shows 'on Amazon.' ; The 'Link on the channel profile' headline has a pointing-hand emoji after it, and its text is shortened compared with t; The checks that pass: a real product photo (wall shelves with picture frames) is visible in the first and last frames, a"
+   ],
+   "visual_source": "openverse",
+   "mean_volume_db": -21.9,
+   "seconds": 12.0,
+   "engine": "remotion",
+   "hook": null,
+   "frames": false
+  },
+  {
+   "at": "2026-12-02T12:40:59",
+   "event": "skipped",
+   "product": "B09RXY328G",
+   "status": "BLOCKED_INVALID_VIDEO",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_INVALID_VIDEO: frame check: The video is described as Hindi, but all on-screen text and subtitles are in English (for example 'Looking for a wall sh; The subtitles are word-by-word fragments in English and do not match the Hindi spoken lines. Frame 4 shows 'on Amazon.' ; The 'Link on the channel profile' headline has a pointing-hand emoji after it, and its text is shortened compared with t; The checks that pass: a real product photo (wall shelves with picture frames) is visible in the first and last frames, a",
+   "stage": "gate"
   }
  ],
  "_about": "Video pipeline events (generated, published, skipped + reason). Public-safe: no revenue data."
