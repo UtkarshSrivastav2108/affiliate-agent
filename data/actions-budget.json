@@ -236,8 +236,12 @@
   "46864500982": {
    "name": "Blogger posts",
    "minutes": 1
+  },
+  "46871883113": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 252,
- "checked_at": "2026-12-02T17:00"
+ "used": 253,
+ "checked_at": "2026-12-02T17:10"
 }
