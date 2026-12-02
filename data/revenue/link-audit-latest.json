@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "errors": 0,
  "warnings": 12,
  "counts": {
   "website": 1672,
   "pinterest feed": 0,
   "telegram (generated)": 220,
-  "telegram queue": 24,
+  "telegram queue": 48,
   "content bundles": 20,
   "regional calendar": 0,
   "community drafts": 0,
