@@ -1,14 +1,15 @@
 {
  "date": "2026-12-02",
  "category_weight": {
-  "devotional.html": 0.66,
-  "car.html": 0.319,
-  "home-kitchen.html": 0.006,
-  "electronics.html": 0.006,
-  "fashion.html": 0.002,
-  "home-decor.html": 0.002
+  "devotional.html": 0.656,
+  "car.html": 0.33,
+  "electronics.html": 0.004,
+  "home-kitchen.html": 0.004,
+  "fashion.html": 0.001,
+  "home-decor.html": 0.001
  },
  "product_boost": {
+  "B07XJYFM5V": 0.65,
   "B0D7MM7SLT": 1.07,
   "B0CP9VC4TY": 1.34,
   "B0BGM5VH4S": 3.0,
@@ -16,7 +17,6 @@
   "B0D9KB25P5": 1.62,
   "B0CHWD6M18": 0.03,
   "B07PNJGH6Q": 0.02,
-  "B0C5MT21KB": 0.01,
   "B0DDY6MJGR": 0.01,
   "B0FN6BPW8J": 0.01,
   "B0CWLPD8VP": 0.01,
@@ -27,6 +27,8 @@
   "B0CR1851X8": 0.01,
   "B0CHWFS59C": 0.82,
   "B0F2SJKH5J": 0.63,
+  "B0FM3NXJP2": 0.0,
+  "B0DT1PCM7F": 0.0,
   "B0FMRKSLJY": 0.06,
   "B0CWY34GHS": 1.95,
   "B0GGRWS65G": 1.76,
@@ -38,7 +40,6 @@
   "B0G1YBM73M": 0.82,
   "B0CPYHZLV5": 0.82,
   "B0CHN76Y2H": 0.82,
-  "B07XJYFM5V": 0.63,
   "B0CYHG36QS": 0.63,
   "B084FFQK38": 0.63
  },
@@ -46,8 +47,8 @@
   {
    "product": "B0BGM5VH4S",
    "title": "Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chan",
-   "youtube_views": 693,
-   "telegram_views": 3,
+   "youtube_views": 695,
+   "telegram_views": 0,
    "site_clicks": 13
   },
   {
@@ -80,10 +81,10 @@
   }
  ],
  "sources": {
-  "youtube_videos": 9,
-  "youtube_views_total": 989,
+  "youtube_videos": 10,
+  "youtube_views_total": 997,
   "telegram_posts": 20,
-  "telegram_views_total": 49,
+  "telegram_views_total": 41,
   "site_outbound_clicks_7d": 7,
   "site_sessions_7d": 10,
   "sessions_by_source_7d": {

@@ -196,8 +196,24 @@
   "46834133096": {
    "name": "Voice test",
    "minutes": 13
+  },
+  "46844134992": {
+   "name": "Voice test",
+   "minutes": 6
+  },
+  "46842473327": {
+   "name": "Voice test",
+   "minutes": 11
+  },
+  "46841900399": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "46841524352": {
+   "name": "Voice test",
+   "minutes": 4
   }
  },
- "used": 206,
- "checked_at": "2026-12-02T14:00"
+ "used": 228,
+ "checked_at": "2026-12-02T14:31"
 }
