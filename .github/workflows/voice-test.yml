@@ -23,26 +23,40 @@ jobs:
       - name: Install Chatterbox (CPU)
         run: |
           pip install --quiet torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install --quiet chatterbox-tts==0.1.7
+          pip install --quiet chatterbox-tts==0.1.7 openai-whisper==20240930
+          sudo apt-get update -qq >/dev/null && sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: Synthesize
         env:
           TEXT: ${{ inputs.text }}
         run: |
           mkdir -p out
           python - <<'EOF'
-          import os, time, torch, torchaudio as ta
+          import difflib, os, re, time, torch, torchaudio as ta, whisper
           from chatterbox.mtl_tts import ChatterboxMultilingualTTS
           t = time.time()
           model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-          print(f"model loaded in {time.time() - t:.0f}s")
+          ear = whisper.load_model("small", device="cpu")
+          print(f"models loaded in {time.time() - t:.0f}s")
+          norm = lambda x: re.sub(r"[^\u0900-\u097F]", "", x).replace("\u093c", "")
           parts = []
           for i, line in enumerate([x.strip() for x in os.environ["TEXT"].split("|") if x.strip()]):
-              t = time.time()
-              wav = model.generate(line, language_id="hi")
-              ta.save(f"out/line{i}.wav", wav, model.sr)
-              parts.append(wav)
-              print(f"line {i}: {wav.shape[-1] / model.sr:.1f}s audio in {time.time() - t:.0f}s")
+              best = None
+              for attempt in range(3):
+                  t = time.time()
+                  wav = model.generate(line, language_id="hi", cfg_weight=float(os.environ.get("CFG", "0.5")),
+                                       exaggeration=float(os.environ.get("EXAG", "0.5")))
+                  ta.save(f"out/try.wav", wav, model.sr)
+                  heard = ear.transcribe("out/try.wav", language="hi")["text"].strip()
+                  score = difflib.SequenceMatcher(None, norm(line), norm(heard)).ratio()
+                  print(f"line {i} try {attempt}: {wav.shape[-1] / model.sr:.1f}s in {time.time() - t:.0f}s, match {score:.2f} | heard: {heard}")
+                  if not best or score > best[0]:
+                      best = (score, wav)
+                  if score >= 0.8:
+                      break
+              ta.save(f"out/line{i}.wav", best[1], model.sr)
+              parts.append(best[1])
           ta.save("out/all.wav", torch.cat(parts, dim=-1), model.sr)
+          os.remove("out/try.wav")
           EOF
       - uses: actions/upload-artifact@v4
         with:
