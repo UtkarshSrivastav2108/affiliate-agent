@@ -285,5 +285,56 @@
   "query": "photo frame",
   "status": "READY",
   "checked_at": "2026-12-02T12:18:35"
+ },
+ "B07R6ZBQRW": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T12:33:11"
+ },
+ "B0DC6NHB6D": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T12:33:11"
+ },
+ "B09MMFCCX2": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T12:33:11"
+ },
+ "B09WK9BG2J": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T12:33:11"
+ },
+ "B0D1R4P5JH": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T12:33:11"
+ },
+ "B0FWKK76M1": {
+  "source": "openverse",
+  "kind": "image",
+  "exact": false,
+  "sha256": "176e3141f77ce27cf72a3e00f52cb6f030d0cdf5bb907863ead343f5e2e76eae",
+  "id": "3ef015d8-259f-4604-a6ca-32b7e46e0bbd",
+  "url": "https://live.staticflickr.com/2331/1626564449_dfe5439c25_b.jpg",
+  "title": "Tealight holders",
+  "creator": "Tiger Girl",
+  "creator_url": "https://www.flickr.com/photos/47869328@N00",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "foreign_landing_url": "https://www.flickr.com/photos/47869328@N00/1626564449",
+  "provider": "flickr",
+  "tags": [
+   "blue",
+   "colors",
+   "green",
+   "impressionsexpressions",
+   "red",
+   "tealight",
+   "yellow"
+  ],
+  "attribution": "Image: \"Tealight holders\" by Tiger Girl, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/47869328@N00/1626564449",
+  "confident": true,
+  "relevance": "title has 'tealight', tags have 'tealight'",
+  "query": "tealight holder",
+  "status": "READY",
+  "checked_at": "2026-12-02T12:34:10"
  }
 }
