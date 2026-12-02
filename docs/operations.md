@@ -270,3 +270,12 @@ for + where (a similar photo is said out loud: "फोटो मिलता-ज
 प्रोफाइल में है"). Listed features are shown on screen (animated list card), not spoken. Agent hooks are 4-8 words
 (<= 48 characters); if a hook still pushes the voice past 12 s, the default hook is used and re-voiced. Over a similar
 photo, hooks never name a material or finish (पीतल, चांदी, कैनवास...).
+
+## Blogger articles (2 Dec 2026)
+- Blog: goingsocialofficial.blogspot.com ("Going Social Deals – हिंदी गाइड"), keys BLOGGER_* in .env/DOTENV.
+- `scripts/blogger_writer.py` (workflow `blogger.yml`, 06:30 / 12:30 / 18:30 IST, dispatcher slots added): one
+  ORIGINAL Hindi article per real Google search from data/seo/keyword-map.json (~600 searches), 450+ words, 3+ H2,
+  FAQ, labels, title with the search words; no prices/ratings/"commission"/links in the text; ends with links to
+  our guide and product pages (never Amazon). Daily cap ramps 4 -> 7 -> 10 (data/automation.json blogger_writer).
+  Log: data/seo/blogger-log.json. `python3 scripts/blogger_writer.py next` shows the next searches.
+- `scripts/auto_syndicate.py` (daily_run growth_publish) separately posts one short guide summary a day.

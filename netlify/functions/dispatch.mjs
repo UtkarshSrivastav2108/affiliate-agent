@@ -19,6 +19,9 @@ export const SLOTS = [            // [workflow file, "HH:MM" UTC]   (IST = UTC +
   ["telegram.yml", "11:30"],      // 17:00 IST
   ["telegram.yml", "15:30"],      // 21:00 IST
   ["summary.yml", "16:00"],       // 21:30 IST evening run
+  ["blogger.yml", "01:00"],       // 06:30 IST Blogger articles
+  ["blogger.yml", "07:00"],       // 12:30 IST Blogger articles
+  ["blogger.yml", "13:00"],       // 18:30 IST Blogger articles
   ["facebook.yml", "02:15"],     // 07:45 IST Facebook posts
   ["facebook.yml", "03:15"],     // 08:45 IST Facebook posts
   ["facebook.yml", "04:15"],     // 09:45 IST Facebook posts

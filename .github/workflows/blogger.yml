@@ -1,0 +1,24 @@
+name: Blogger posts
+
+# Original Hindi articles on goingsocialofficial.blogspot.com, each answering one real Google search
+# (scripts/blogger_writer.py). 3 runs a day at 06:30, 12:30, 18:30 IST = 01:00, 07:00, 13:00 UTC; the daily cap
+# ramps 4 -> 7 -> 10 posts/day over the first two weeks and each run posts its share of what is left.
+on:
+  schedule:
+    - cron: "0 1,7,13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency: { group: gs-blogger, cancel-in-progress: false }
+jobs:
+  blogger:
+    uses: ./.github/workflows/_job.yml
+    with:
+      name: Blogger posts
+      timeout: 50
+      claude: true        # the writer is the Claude CLI with no tools
+      run: |
+        need optional || exit 0
+        timeout 2700 python3 scripts/blogger_writer.py run
+    secrets: inherit
