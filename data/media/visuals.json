@@ -187,5 +187,54 @@
   "query": "trishul",
   "status": "READY",
   "checked_at": "2026-12-01T22:01:18"
+ },
+ "B0CPYHZLV5": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T08:53:25"
+ },
+ "B0G1YBM73M": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T08:53:26"
+ },
+ "B084FFQK38": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T08:53:27"
+ },
+ "B07XJYFM5V": {
+  "source": "openverse",
+  "kind": "image",
+  "exact": false,
+  "sha256": "d5796e57ff4e1cbeb727b6dd2906de2ed204999da969776507a90ed92980d4a0",
+  "id": "ae7f70d1-7496-45d2-8214-5b5d34e0a390",
+  "url": "https://live.staticflickr.com/2610/3979402163_90254aa8b6_b.jpg",
+  "title": "Ganesha idol made by hand using wheet flour",
+  "creator": "outscribe",
+  "creator_url": "https://www.flickr.com/photos/96737640@N00",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "foreign_landing_url": "https://www.flickr.com/photos/96737640@N00/3979402163",
+  "provider": "flickr",
+  "tags": [
+   "ganesha",
+   "god",
+   "handmade",
+   "idol",
+   "niranjanpatil",
+   "outscribe",
+   "u0c97u0ca3u0cc7u0cb6",
+   "cooking",
+   "food",
+   "hand",
+   "indoors",
+   "one",
+   "people"
+  ],
+  "attribution": "Image: \"Ganesha idol made by hand using wheet flour\" by outscribe, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/96737640@N00/3979402163",
+  "confident": true,
+  "relevance": "title has 'ganesha', tags have 'ganesha', form 'idol'",
+  "query": "ganesha idol",
+  "status": "READY",
+  "checked_at": "2026-12-02T08:53:59"
  }
 }

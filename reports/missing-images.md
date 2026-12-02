@@ -1,21 +1,21 @@
 # Product images (2026-12-02)
 
-- Products: 110
+- Products: 117
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
-- Representative licensed photos (labelled "Similar item", CC attribution): 25
-- Photo not available (compact panel, title + store button shown): 85
-- Stored locally: 25 · served from the source's URL: 0 · temporary (24 h refresh): 0
-- Duplicate images across products: 3 (B0G1BS4QF4 = B07WMS7TWB; B0CJTKBMK7 = B07WMS7TWB; B0GSWKP9Q5 = B08QNDMG8V)
+- Representative licensed photos (labelled "Similar item", CC attribution): 26
+- Photo not available (compact panel, title + store button shown): 91
+- Stored locally: 26 · served from the source's URL: 0 · temporary (24 h refresh): 0
+- Duplicate images across products: 4 (B0G1BS4QF4 = B07WMS7TWB; B0CJTKBMK7 = B07WMS7TWB; B0GSWKP9Q5 = B08QNDMG8V; B07R6ZBQRW = B0DF5D9241)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 110 (25 representative, 85 tile)
+- Products with a verified image: 117 (26 representative, 91 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 25 representative, 85 unavailable
+- By status: 26 representative, 91 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (85)
+## Products still needing an exact photo (91)
 
 - B0123G8CZ8 Nova NHP 8100 1200W Foldable Hair Dryer
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
@@ -36,6 +36,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B083KGR7BC MILTON Steel On 5 Tier Insulated Tiffin, 1.80 L
 - B084FFQK38 U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic
 - B087FXHB6J ZEBRONICS Companion 107 Wireless Keyboard & Mouse Combo
+- B089QT2XKN BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories
 - B08BXGNK36 Nova NHP 8105 1200W Hot & Cold Foldable Hair Dryer
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
 - B08NYJKG4D Awestuffs 3D LED Moon Night Light with Stand
@@ -83,13 +84,18 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0D3PWW2G5 Urban Space Handmade Cotton Sofa Throw with Tassels
 - B0D9KB25P5 Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev Murti, 12
 - B0DB2R2HXX Modern Floating Wall Shelves, Set of 3
+- B0DC6NHB6D LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (36 x 48 Inc
+- B0DC6QPBCF LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (C, 36 x 48 
 - B0DDY6MJGR 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait
 - B0DGTWJCBR Cortina White Ceramic Flower Vase
 - B0DNJXG174 fizzytech 120 LED Waterfall Curtain Lights, Warm White
 - B0DPVCGGXJ Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black
+- B0DT1PCM7F SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base
 - B0F2SJKH5J Hanuman Ji & Ganesha Idol for Car Dashboard Blessing Showpiece
+- B0F6BXM35X SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3
 - B0F7LLN5KL Multi-Photo Collage Gallery Wall Set, 11 Frames
 - B0FDKKLYWV Prestige Astra 750W Mixer Grinder with 5 Jars
+- B0FM3NXJP2 Lord Shiva Photo Framed Meditation
 - B0FMRKSLJY boAt Type C to C 65W Fast Charging Cable, Nylon Braided
 - B0FN6BPW8J AmazonBasics Compact Portable Room Heater Electric Convection
 - B0FPD5XHSJ FLYNGO 300 LED Fairy Curtain Lights, Warm White

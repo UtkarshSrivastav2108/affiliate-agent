@@ -4066,5 +4066,188 @@
   "description": "Offers Hai Loot Lo",
   "chat_type": "channel",
   "qualified_at": "2026-12-01T08:46:52"
+ },
+ "pricegraph": {
+  "username": "pricegraph",
+  "link": "https://t.me/pricegraph",
+  "title": "PriceGraph.in | Deals Tracker",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-12-02T08:46:48",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-12-02T08:46:50",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 15469,
+   "fetched_at": "2026-12-02T08:46:50",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 75,
+   "reasons": [
+    "topic: amazon, deal, discount, home, kitchen, product",
+    "India audience: amazon.in",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/pricegraph",
+  "topic": "Discounted Amazon.in products (kitchen, home, personal care)",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_pricegraph",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-12-02T08:46:48",
+  "source": "discovery-agent",
+  "description": "We Track Best Deals for You.\n\n@amazon_pricehistory_bot\n@The_PriceHistory_Bot\n@The_Pricetracker_Bot\n\nBulk Price History Deals 😍\n\nVisit pricegraph.in \n\nContact @deals_hub_bot",
+  "chat_type": "channel",
+  "qualified_at": "2026-12-02T08:46:50"
+ },
+ "deal_doom": {
+  "username": "deal_doom",
+  "link": "https://t.me/deal_doom",
+  "title": "Dealdoom",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-12-02T08:46:48",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-12-02T08:46:51",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 10895,
+   "fetched_at": "2026-12-02T08:46:51",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 61,
+   "reasons": [
+    "topic: deal, shop, shopping",
+    "India audience: English/Hinglish (India)",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/deal_doom",
+  "topic": "Shopping, recharge, cashback and credit card deals",
+  "language": "English/Hinglish (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_deal_doom",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-12-02T08:46:48",
+  "source": "discovery-agent",
+  "description": "DealDoom | we provide Latest hacks & tricks for shopping, recharge,earning,creditcards, movies & food. Never miss a deal! ✅\n\nContact @DealDoom_Bot",
+  "chat_type": "channel",
+  "qualified_at": "2026-12-02T08:46:51"
+ },
+ "eggreatdealsofficial": {
+  "username": "eggreatdealsofficial",
+  "link": "https://t.me/eggreatdealsofficial",
+  "title": "EG Great Deals Official",
+  "status": "needs_review",
+  "history": [
+   {
+    "at": "2026-12-02T08:46:48",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found by isolated web-only agent"
+   },
+   {
+    "at": "2026-12-02T08:46:53",
+    "from": "discovered",
+    "to": "needs_review",
+    "actor": "auto",
+    "note": "no public promo policy found; owner review"
+   }
+  ],
+  "subscribers": {
+   "count": 5121,
+   "fetched_at": "2026-12-02T08:46:53",
+   "source": "bot_api.getChatMemberCount"
+  },
+  "relevance": {
+   "score": 68,
+   "reasons": [
+    "topic: amazon, deal, loot, product",
+    "India audience: india, indian",
+    "activity unknown"
+   ]
+  },
+  "promo_policy": {
+   "kind": "unknown"
+  },
+  "contact": {},
+  "paid_placement": {},
+  "evidence_url": "https://t.me/s/eggreatdealsofficial",
+  "topic": "Amazon product deals for Indian buyers",
+  "language": "English (India)",
+  "last_post_seen": "",
+  "cooldown_hours": null,
+  "amazon_tag": null,
+  "utm": {
+   "utm_source": "telegram_eggreatdealsofficial",
+   "utm_medium": "partner",
+   "utm_campaign": "growth"
+  },
+  "bot_permissions": {},
+  "outreach": {
+   "state": "none",
+   "history": []
+  },
+  "added_at": "2026-12-02T08:46:48",
+  "source": "discovery-agent",
+  "description": "🎇Welcome to Eg Loot deals official – ɪɴᴅɪᴀ’ꜱ ʜᴏᴛᴛᴇꜱᴛ ᴅᴇᴀʟꜱ ᴄʜᴀɴɴᴇʟ. \n\n✅ Trusted Loot Deals  \n\n🛍️ Cool Loot | Flash Deals \n\n🎇 You will get 1 rs - 100 rs deal only\n\n📢 𝗝𝗼𝗶𝗻 𝗡𝗼𝘄 & Invite Your Friends👇\n \n 👉https://t.me/EGgreatDealsOfficial",
+  "chat_type": "channel",
+  "qualified_at": "2026-12-02T08:46:53"
  }
 }

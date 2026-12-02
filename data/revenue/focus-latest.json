@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "method": "Focus campaign: the 10 products most worth pushing today, with a transparent score and a reason per factor.\n\nScore 0-100 (not commission-only):\n  demand        20  recorded trend signal / today's pool trend score (no signal -> evergreen baseline)\n  social proof  20  rating above 3.5 (60%) + review volume (40%)\n  commission    20  estimated commission per order (price x official category rate); unknown price -> partial\n  category rate  5  official fee-schedule rate for the product's fee category\n  usefulness    15  everyday, problem-solving product types score higher than pure decor\n  video fit     10  products that show well in a 15-second demo (lights, gadgets, organisers, wall art)\n  season        10  matches an upcoming festival/campaign (data/festivals.json) or the current month's needs\nPenalties: 0% commission -> excluded; fewer than 20 reviews -10; rating under 3.8 -5; unknown price -5.\nDiversity: at most 2 per category and 2 per product type.",
  "focus": [
   {
@@ -470,6 +470,66 @@
    "link": "https://www.amazon.in/dp/B0756K5DYZ?tag=goingsocialweb-21"
   },
   {
+   "key": "B0DT1PCM7F",
+   "title": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
+   "category": "Devotional",
+   "type": "idol",
+   "score": 53.0,
+   "factors": {
+    "demand": {
+     "points": 14.0,
+     "reason": "trend signal: season; pool trend score 24"
+    },
+    "social_proof": {
+     "points": 12.0,
+     "reason": "5.0★ from 0 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 8.0,
+     "reason": "price unknown: partial credit"
+    },
+    "category_rate": {
+     "points": 2.8,
+     "reason": "Home 3.61% (uncertain)"
+    },
+    "usefulness": {
+     "points": 11.2,
+     "reason": "type 'idol': devotional need"
+    },
+    "video_fit": {
+     "points": 10.0,
+     "reason": "shows well in a 15-second demo"
+    },
+    "season": {
+     "points": 10.0,
+     "reason": "matches an upcoming festival/campaign or winter need"
+    },
+    "penalties": {
+     "points": -15,
+     "reason": "only 0 reviews; unknown price"
+    }
+   },
+   "economics": {
+    "fee_category": "Home",
+    "fee_confidence": "uncertain",
+    "price_inr": {
+     "value": null,
+     "kind": "missing"
+    },
+    "rate_pct": {
+     "value": 3.61,
+     "kind": "estimate",
+     "note": "Home (uncertain). pooja items/incense usually Home; some may be Health & Personal Care 3.4%"
+    },
+    "est_commission_per_order": {
+     "value": null,
+     "kind": "missing",
+     "note": "price unknown"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0DT1PCM7F?tag=goingsocialweb-21"
+  },
+  {
    "key": "B0DF5D9241",
    "title": "Nozvera Radha Krishna Painting, Round Golden Frame",
    "category": "Deity Paintings",
@@ -525,63 +585,6 @@
     }
    },
    "link": "https://www.amazon.in/dp/B0DF5D9241?tag=goingsocialweb-21"
-  },
-  {
-   "key": "B0C5MT21KB",
-   "title": "Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated",
-   "category": "Car Dashboard Idols",
-   "type": "idol",
-   "score": 51.6,
-   "factors": {
-    "demand": {
-     "points": 14.0,
-     "reason": "trend signal: bestseller; pool trend score 0"
-    },
-    "social_proof": {
-     "points": 5.8,
-     "reason": "3.9★ from 20 reviews (verified on the store)"
-    },
-    "commission": {
-     "points": 7.8,
-     "reason": "≈₹23/order (estimate: price x 3.61%)"
-    },
-    "category_rate": {
-     "points": 2.8,
-     "reason": "Home 3.61% (uncertain)"
-    },
-    "usefulness": {
-     "points": 11.2,
-     "reason": "type 'idol': devotional need"
-    },
-    "video_fit": {
-     "points": 10.0,
-     "reason": "shows well in a 15-second demo"
-    },
-    "season": {
-     "points": 0.0,
-     "reason": "no seasonal hook"
-    }
-   },
-   "economics": {
-    "fee_category": "Home",
-    "fee_confidence": "uncertain",
-    "price_inr": {
-     "value": 649,
-     "kind": "estimate",
-     "note": "selling price seen during verification; internal, not published"
-    },
-    "rate_pct": {
-     "value": 3.61,
-     "kind": "estimate",
-     "note": "Home (uncertain). listed as showpieces (Home); could be Automotive 3.78%"
-    },
-    "est_commission_per_order": {
-     "value": 23.43,
-     "kind": "estimate",
-     "note": "price x rate for this item alone; Amazon pays on the whole basket"
-    }
-   },
-   "link": "https://www.amazon.in/dp/B0C5MT21KB?tag=goingsocialweb-21"
   }
  ],
  "excluded": []

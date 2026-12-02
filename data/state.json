@@ -2,22 +2,21 @@
  "merged_files": [
   "verified-2026-11-29-rejected.json",
   "verified-2026-11-29.json",
+  "verified-auto-2026-12-01.json",
   "verified-batch1-pending.json",
   "verified-batch1-rejected.json",
   "verified-batch1.json"
  ],
  "last_run": "2026-12-02",
  "last_results": {
-  "coupons": "3 live coupon(s); expired today 0; admitad: 214 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
-  "build": "build + checks + pre-deploy gate OK",
-  "deploy": "deployed",
+  "trending": "OK: queued 18 new candidates (18 with a trend signal) for manual review",
   "report": "reports/daily/2026-12-02.md"
  },
  "feed": {
-  "checked_at": "2026-12-01T08:53:16",
+  "checked_at": "2026-12-02T08:53:20",
   "local": {
    "valid": true,
-   "items": 18,
+   "items": 21,
    "problems": []
   },
   "live": {
@@ -25,19 +24,19 @@
    "status": 200,
    "content_type": "application/xml",
    "valid": true,
-   "items": 18,
+   "items": 19,
    "sample_images_ok": "3/3",
    "problems": []
   },
   "pinterest": {
    "profile": "https://www.pinterest.com/infogoingsocial/",
    "pins_listed": 24,
-   "latest_pin": "2026-11-30T13:45:38+00:00",
+   "latest_pin": "2026-12-01T13:42:33+00:00",
    "pins_last_7_days": 24,
    "latest_titles": [
-    "Acer offer: 2000 Discount on non-gaming laptops. Code and terms on Goi",
-    "Acer offer: 3000 Discount on gaming laptops. Code and terms on Going S",
-    "Acer offer: Get 500 OFF on tablets. Code and terms on Going Social Dea"
+    "ध्यान मुद्रा या लेटे हुए बुद्ध? बुद्ध की मूर्ति घर में किस दिशा में और",
+    "Meditating or reclining Buddha? How to pick the pose, size and materia",
+    "गणेश जी, हनुमान जी या महादेव? कार डैशबोर्ड के लिए मूर्ति का साइज़, मटे"
    ],
    "feed_items_newer_than_latest_pin": 1
   }
