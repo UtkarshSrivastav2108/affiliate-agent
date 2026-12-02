@@ -172,8 +172,20 @@
   "46827244071": {
    "name": "Morning run",
    "minutes": 13
+  },
+  "46833758644": {
+   "name": "Voice test",
+   "minutes": 1
+  },
+  "46833203786": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "46832987293": {
+   "name": "Voice test",
+   "minutes": 5
   }
  },
- "used": 176,
- "checked_at": "2026-12-02T13:00"
+ "used": 183,
+ "checked_at": "2026-12-02T13:10"
 }

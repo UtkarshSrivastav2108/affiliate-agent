@@ -39,5 +39,14 @@
   "result": "blocked",
   "slot": "2026-12-01 20:00",
   "reason": "daily cap reached (1)"
+ },
+ {
+  "at": "2026-12-02T13:10:44",
+  "username": "goingsocial",
+  "result": "published",
+  "slot": "2026-12-02 11:00",
+  "message_id": 163,
+  "link": "https://t.me/goingsocial/163",
+  "draft_id": "goingsocial-20261202131044-3"
  }
 ]
