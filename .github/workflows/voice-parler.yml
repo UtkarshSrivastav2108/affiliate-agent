@@ -1,0 +1,76 @@
+name: Voice test (Indic Parler-TTS)
+
+# Manual: natural Hindi AI voices from AI4Bharat's Indic Parler-TTS (Apache 2.0) to replace the robotic Piper voice
+# (owner, 2 Dec 2026: "बढ़िया AI वाली आवाज़"). Every line is checked by Whisper and retried when words are missing.
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "Hindi lines, separated by |"
+        default: "पूजा स्थान वाला त्रिशूल वॉल आर्ट देखा?|फोटो मिलता-जुलता है, असली अमेज़न पर है।|लिंक चैनल प्रोफाइल में है।"
+      speakers:
+        description: "Speakers, separated by |"
+        default: "Rohit|Divya"
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          pip install --quiet torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet git+https://github.com/huggingface/parler-tts.git soundfile faster-whisper==1.1.1
+      - name: Synthesize
+        env:
+          TEXT: ${{ inputs.text }}
+          SPEAKERS: ${{ inputs.speakers }}
+        run: |
+          mkdir -p out
+          python - <<'EOF'
+          import difflib, os, re, time, torch, soundfile as sf
+          from parler_tts import ParlerTTSForConditionalGeneration
+          from transformers import AutoTokenizer
+          from faster_whisper import WhisperModel
+          t = time.time()
+          name = "ai4bharat/indic-parler-tts"
+          model = ParlerTTSForConditionalGeneration.from_pretrained(name)
+          tok = AutoTokenizer.from_pretrained(name)
+          dtok = AutoTokenizer.from_pretrained(model.config.text_encoder._name_or_path)
+          ear = WhisperModel("small", device="cpu", compute_type="int8")
+          print(f"models loaded in {time.time() - t:.0f}s")
+          norm = lambda x: re.sub(r"[^ऀ-ॿ]", "", x).replace("़", "")
+          lines = [x.strip() for x in os.environ["TEXT"].split("|") if x.strip()]
+          for spk in [s.strip() for s in os.environ["SPEAKERS"].split("|") if s.strip()]:
+              desc = (f"{spk} speaks in a clear, warm, confident and lively voice at a moderately fast pace, like a friendly "
+                      "product presenter. Very high quality studio recording, very close to the microphone, no background noise.")
+              d = dtok(desc, return_tensors="pt")
+              for i, line in enumerate(lines):
+                  best = None
+                  for attempt in range(3):
+                      t = time.time()
+                      p = tok(line, return_tensors="pt")
+                      with torch.no_grad():
+                          gen = model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask,
+                                               prompt_input_ids=p.input_ids, prompt_attention_mask=p.attention_mask)
+                      audio = gen.cpu().numpy().squeeze()
+                      sf.write("out/try.wav", audio, model.config.sampling_rate)
+                      heard = "".join(s.text for s in ear.transcribe("out/try.wav", language="hi")[0]).strip()
+                      score = difflib.SequenceMatcher(None, norm(line), norm(heard)).ratio()
+                      print(f"{spk} line {i} try {attempt}: {len(audio) / model.config.sampling_rate:.1f}s in {time.time() - t:.0f}s, match {score:.2f} | heard: {heard}")
+                      if not best or score > best[0]:
+                          best = (score, audio)
+                      if score >= 0.85:
+                          break
+                  sf.write(f"out/{spk}-line{i}.wav", best[1], model.config.sampling_rate)
+          os.remove("out/try.wav")
+          EOF
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parler-samples
+          path: out/
+          retention-days: 3
