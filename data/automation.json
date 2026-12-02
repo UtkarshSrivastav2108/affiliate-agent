@@ -17,7 +17,9 @@
   "max_products_per_run": 10,
   "_enabled_note": "30 Nov 2026: owner asked for the fixed Hindi product videos on YouTube (old static cards had no image/voice). 1/day.",
   "engine": "remotion",
-  "_engine_note": "2 Dec 2026: animated Remotion engine from the owner's Content Agent (video/remotion, scripts/remotion_render.py). Falls back to the ffmpeg still renderer on any failure; set \"ffmpeg\" to switch back."
+  "_engine_note": "2 Dec 2026: animated Remotion engine from the owner's Content Agent (video/remotion, scripts/remotion_render.py). Falls back to the ffmpeg still renderer on any failure; set \"ffmpeg\" to switch back.",
+  "allow_similar_visuals": false,
+  "_similar_note": "2 Dec 2026, owner: similar (Openverse stand-in) photos are unrelatable, nobody buys from them -> off. Shorts publish only with the real product photo (Amazon API after 3 sales / brand permission) or the owner's own photos/clips in data/media/owner/<ASIN>/."
  },
  "youtube_profile_link_confirmed": true,
  "_youtube_profile_link_confirmed_about": "true since 30 Nov 2026: owner's screenshot of youtube.com/@goingsocialdeals shows the profile link goingsocial-deals.netlify.app. CTA and description point viewers to the channel profile link (Shorts description links are not clickable).",

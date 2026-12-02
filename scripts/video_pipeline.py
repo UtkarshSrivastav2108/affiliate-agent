@@ -219,6 +219,11 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
                  reasons=["no image passed license + relevance + resolution checks"] + vprob[-4:])
         return save_manifest(m)
     similar = not vis["exact"]
+    if similar and not cfg("allow_similar_visuals", True):
+        # owner, 2 Dec 2026: "milta-julta photos bilkul ghatiya" - nobody buys from an unrelated stand-in photo
+        m.update(id=f"{key}-{platform}-{lang}-similaroff", status=vr.B_VISUAL,
+                 reasons=["similar photos are off (owner): only the real product's photo or the owner's own photo/clip"])
+        return save_manifest(m)
     lines = vs.build(p, platform, lang, similar, profile_confirmed)
     if callable(hook):   # asked only now that a visual exists (no agent calls for products that get skipped)
         hook = hook(similar) if lang == "hi" and render else None
