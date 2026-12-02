@@ -1099,6 +1099,250 @@
    "id": "B07XJYFM5V-instagram-hi-a4a749011b",
    "status": "generated",
    "info": "/home/runner/work/affiliate-agent/affiliate-agent/data/media/instagram/B07XJYFM5V-instagram-hi-a4a749011b"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "run",
+   "considered": 118,
+   "eligible": 93,
+   "language": "hi",
+   "dry_run": false,
+   "cap": 2
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B07TBFY4VF",
+   "reason": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B09V2W1PRB",
+   "reason": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B07PNJGH6Q",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0CHN76Y2H",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0CHWFS59C",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0CHWD6M18",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0D9KB25P5",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0CFDWCYLQ",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0F2SJKH5J",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0DDY6MJGR",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0C5MT21KB",
+   "reason": "video generated in the last 7 days",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0BGM5VH4S",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0CP9VC4TY",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0CPYHZLV5",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0G1YBM73M",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0DF5D9241",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B084FFQK38",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B07XJYFM5V",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0B18R54LD",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0D7MM7SLT",
+   "reason": "video already published recently",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0GGRWS65G",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0CWY34GHS",
+   "reason": "no valid visual found in the last 7 days; add owner photos to retry",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0DT1PCM7F",
+   "reason": "same kind of product (Ganesha idol) had a Short in the last 7 days",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B0F6BXM35X",
+   "reason": "same kind of product (Ganesha idol) had a Short in the last 7 days",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:31",
+   "event": "skipped",
+   "product": "B089QT2XKN",
+   "reason": "insufficient product facts",
+   "stage": "selection"
+  },
+  {
+   "at": "2026-12-02T12:17:37",
+   "event": "skipped",
+   "product": "B0CYHG36QS",
+   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+   "reason": "PUBLISH_BLOCKED: status BLOCKED_NO_VALID_PRODUCT_VISUAL: no image passed license + relevance + resolution checks; ead321e5-57ca-4840-bb33-1b81e3c22989: license by-sa not allowed; c6c6cbb1-3377-411a-a09a-023d17cde51d: license by-sa not allowed; 2fcd8e26-9d7b-4991-95f0-d705392562ed: license by-sa not allowed; 7a3c3411-6920-4901-acc0-ebbc7707c5b1: not relevant (title lacks core keyword)",
+   "stage": "gate"
+  },
+  {
+   "at": "2026-12-02T12:18:34",
+   "event": "generated",
+   "product": "B0FM3NXJP2",
+   "platform": "youtube",
+   "language": "hi",
+   "id": "B0FM3NXJP2-youtube-hi-1625cf7811",
+   "status": "READY",
+   "reasons": [],
+   "visual_source": "openverse",
+   "mean_volume_db": -15.5,
+   "seconds": 17.24
+  },
+  {
+   "at": "2026-12-02T12:19:16",
+   "event": "generated",
+   "product": "B0FM3NXJP2",
+   "platform": "instagram",
+   "language": "hi",
+   "id": "B0FM3NXJP2-instagram-hi-433e482a55",
+   "status": "READY",
+   "reasons": [],
+   "visual_source": "openverse",
+   "mean_volume_db": -15.2,
+   "seconds": 16.36
+  },
+  {
+   "at": "2026-12-02T12:19:16",
+   "event": "language",
+   "product": "B0FM3NXJP2",
+   "language": "hi"
+  },
+  {
+   "at": "2026-12-02T12:19:16",
+   "event": "prepared",
+   "product": "B0FM3NXJP2",
+   "platform": "youtube",
+   "language": "hi",
+   "id": "B0FM3NXJP2-youtube-hi-1625cf7811",
+   "status": "skipped",
+   "info": "upload disabled (dry run, --no-upload or YOUTUBE_UPLOAD!=1)"
+  },
+  {
+   "at": "2026-12-02T12:19:16",
+   "event": "prepared",
+   "product": "B0FM3NXJP2",
+   "platform": "instagram",
+   "language": "hi",
+   "id": "B0FM3NXJP2-instagram-hi-433e482a55",
+   "status": "generated",
+   "info": "/home/runner/work/affiliate-agent/affiliate-agent/data/media/instagram/B0FM3NXJP2-instagram-hi-433e482a55"
   }
  ],
  "_about": "Video pipeline events (generated, published, skipped + reason). Public-safe: no revenue data."

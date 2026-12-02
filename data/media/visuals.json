@@ -236,5 +236,53 @@
   "query": "ganesha idol",
   "status": "READY",
   "checked_at": "2026-12-02T08:53:59"
+ },
+ "B0CYHG36QS": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-02T12:17:37"
+ },
+ "B0FM3NXJP2": {
+  "source": "openverse",
+  "kind": "image",
+  "exact": false,
+  "sha256": "4b034ab4374fde45b61658f85f7fdab841949e51275768a420e66bc8326796c0",
+  "id": "b2518dce-e3d8-4c14-bc05-71f211ca4753",
+  "url": "https://live.staticflickr.com/2507/4189592510_2ed41014d0_b.jpg",
+  "title": "vintage school photo frame",
+  "creator": "Fayster",
+  "creator_url": "https://www.flickr.com/photos/40454265@N00",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "foreign_landing_url": "https://www.flickr.com/photos/40454265@N00/4189592510",
+  "provider": "flickr",
+  "tags": [
+   "border",
+   "feelfreetouse",
+   "frame",
+   "nationalschoolstudios",
+   "photo",
+   "photoborder",
+   "thesearejustmyexcuseforgoingtothevintagestore",
+   "vintage",
+   "art",
+   "blank",
+   "card",
+   "decoration",
+   "design",
+   "desktop",
+   "empty",
+   "illustration",
+   "margin",
+   "old",
+   "paper",
+   "picture frame"
+  ],
+  "attribution": "Image: \"vintage school photo frame\" by Fayster, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/40454265@N00/4189592510",
+  "confident": true,
+  "relevance": "title has 'frame', tags have 'frame'",
+  "query": "photo frame",
+  "status": "READY",
+  "checked_at": "2026-12-02T12:18:35"
  }
 }
