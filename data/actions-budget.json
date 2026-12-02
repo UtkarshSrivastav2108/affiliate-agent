@@ -268,8 +268,12 @@
   "46917453997": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "46924634397": {
+   "name": "Evening run",
+   "minutes": 24
   }
  },
- "used": 261,
- "checked_at": "2026-12-02T22:19"
+ "used": 285,
+ "checked_at": "2026-12-02T22:20"
 }
