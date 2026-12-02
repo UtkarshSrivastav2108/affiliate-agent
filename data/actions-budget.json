@@ -140,8 +140,20 @@
   "46817595100": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "46825164773": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "46827846559": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "46827305097": {
+   "name": "Video check",
+   "minutes": 3
   }
  },
- "used": 142,
- "checked_at": "2026-12-02T12:00"
+ "used": 147,
+ "checked_at": "2026-12-02T12:27"
 }

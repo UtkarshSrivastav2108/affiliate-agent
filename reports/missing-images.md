@@ -1,21 +1,21 @@
 # Product images (2026-12-02)
 
-- Products: 117
+- Products: 116
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 26
-- Photo not available (compact panel, title + store button shown): 91
+- Photo not available (compact panel, title + store button shown): 90
 - Stored locally: 26 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 4 (B0G1BS4QF4 = B07WMS7TWB; B0CJTKBMK7 = B07WMS7TWB; B0GSWKP9Q5 = B08QNDMG8V; B07R6ZBQRW = B0DF5D9241)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 117 (26 representative, 91 tile)
+- Products with a verified image: 116 (26 representative, 90 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 26 representative, 91 unavailable
+- By status: 26 representative, 90 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (91)
+## Products still needing an exact photo (90)
 
 - B0123G8CZ8 Nova NHP 8100 1200W Foldable Hair Dryer
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
@@ -85,7 +85,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0D9KB25P5 Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev Murti, 12
 - B0DB2R2HXX Modern Floating Wall Shelves, Set of 3
 - B0DC6NHB6D LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (36 x 48 Inc
-- B0DC6QPBCF LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (C, 36 x 48 
 - B0DDY6MJGR 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait
 - B0DGTWJCBR Cortina White Ceramic Flower Vase
 - B0DNJXG174 fizzytech 120 LED Waterfall Curtain Lights, Warm White

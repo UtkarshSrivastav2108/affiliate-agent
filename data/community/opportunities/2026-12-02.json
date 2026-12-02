@@ -1,9 +1,9 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T08:46:02",
+ "generated_at": "2026-12-02T12:20:11",
  "notes": [
   "reddit api NOT_CONFIGURED (missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME); web agent used for Reddit threads",
-  "agent: no threads returned; agent said: I couldn't find any threads I could confirm. The searches returned brand and shop pages, not Reddit or Quora threads. The only Reddit hits came through a Redlib mirror, which gave no exact reddit.com thread URLs or dates. I'm not guessing U…"
+  "agent: no threads returned; agent said: I couldn't find any real Reddit or Quora threads. My searches returned only retailer and blog pages, and I won't make up URLs, so the array is empty. BEGIN_JSON [] END_JSON"
  ],
  "ids": []
 }

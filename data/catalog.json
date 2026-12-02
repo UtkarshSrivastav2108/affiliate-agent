@@ -17127,21 +17127,27 @@
  },
  "B0F6M5MZSR": {
   "key": "B0F6M5MZSR",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "VSK ART Lord Shiva Canvas Wall Painting",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0F6M5MZSR",
    "name": "VSK ART Lord Shiva Canvas Wall Painting",
@@ -17171,21 +17177,27 @@
  },
  "B0CHYSV81K": {
   "key": "B0CHYSV81K",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "SAF paintings Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CHYSV81K",
    "name": "SAF paintings Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch",
@@ -17215,21 +17227,27 @@
  },
  "B0CK5T24WH": {
   "key": "B0CK5T24WH",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Ritwika's Modern Wall Art Of Lord Shiva Mahadev For Worship - Canvas Painting",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CK5T24WH",
    "name": "Ritwika's Modern Wall Art Of Lord Shiva Mahadev For Worship - Canvas Painting",
@@ -17259,21 +17277,27 @@
  },
  "B0FGD3PPGM": {
   "key": "B0FGD3PPGM",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "VSK ART Lord Shiva Modern Digital Canvas Painting",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FGD3PPGM",
    "name": "VSK ART Lord Shiva Modern Digital Canvas Painting",
@@ -17303,21 +17327,27 @@
  },
  "B0FHWN4HGV": {
   "key": "B0FHWN4HGV",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "VividKraft Canvas Rolled Lord Shiva Canvas Painting",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FHWN4HGV",
    "name": "VividKraft Canvas Rolled Lord Shiva Canvas Painting",
@@ -17963,65 +17993,97 @@
  },
  "B089QT2XKN": {
   "key": "B089QT2XKN",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "verified",
+    "at": "2026-12-02T12:17:13",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-02T12:17:13",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
-  "channels": {},
+  "channels": {
+   "site": "2026-12-02T12:17:13"
+  },
   "title": "BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "build_site",
   "offer": {
    "offer_id": "amzn:B089QT2XKN",
    "name": "BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories",
    "category": "Devotional",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
-   "affiliate_url": null,
-   "source_url": null,
+   "affiliate_url": "https://www.amazon.in/dp/B089QT2XKN?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B089QT2XKN",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
    "price_original_source": null,
    "discount_pct": null,
-   "rating": null,
+   "rating": 3.8,
    "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "availability": true,
+   "verified_at": "2026-12-02",
    "expiry": null,
-   "campaign_ids": [],
-   "content_status": "none",
-   "last_published_at": {},
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "diwali-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-02T12:17:13"
+   },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 3.8,
+  "verified_at": "2026-12-02"
  },
  "B0GG5HW166": {
   "key": "B0GG5HW166",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Pure Brass Pooja Thali Set with 2 Diyas (6 Inch)",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GG5HW166",
    "name": "Pure Brass Pooja Thali Set with 2 Diyas (6 Inch)",
@@ -18051,21 +18113,27 @@
  },
  "B07JH9B264": {
   "key": "B07JH9B264",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "SHIV SHAKTI ARTS Handmade Pure Set of 11 Brass Diya Pooja Thali Set 12 pcs",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B07JH9B264",
    "name": "SHIV SHAKTI ARTS Handmade Pure Set of 11 Brass Diya Pooja Thali Set 12 pcs",
@@ -18095,21 +18163,27 @@
  },
  "B0CCP9541R": {
   "key": "B0CCP9541R",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Putrika Traditional Handcrafted Brass Pooja Thali Set with 10'' inch Plate",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CCP9541R",
    "name": "Putrika Traditional Handcrafted Brass Pooja Thali Set with 10'' inch Plate",
@@ -19327,47 +19401,72 @@
  },
  "B0DC6NHB6D": {
   "key": "B0DC6NHB6D",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T04:07:25",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "verified",
+    "at": "2026-12-02T12:17:13",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-02T12:17:13",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
-  "channels": {},
+  "channels": {
+   "site": "2026-12-02T12:17:13"
+  },
   "title": "LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (36 x 48 Inch)",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T04:07:25",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "build_site",
   "offer": {
    "offer_id": "amzn:B0DC6NHB6D",
    "name": "LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (36 x 48 Inch)",
    "category": "Shiva Paintings",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
-   "affiliate_url": null,
-   "source_url": null,
+   "affiliate_url": "https://www.amazon.in/dp/B0DC6NHB6D?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DC6NHB6D",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
    "price_original_source": null,
    "discount_pct": null,
-   "rating": null,
+   "rating": 4.2,
    "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "availability": true,
+   "verified_at": "2026-12-02",
    "expiry": null,
-   "campaign_ids": [],
-   "content_status": "none",
-   "last_published_at": {},
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-02T12:17:13"
+   },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 4.2,
+  "verified_at": "2026-12-02"
  },
  "B0DC6QPBCF": {
   "key": "B0DC6QPBCF",
@@ -19415,21 +19514,27 @@
  },
  "B0DJ3FKXXL": {
   "key": "B0DJ3FKXXL",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T04:07:25",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "The Castle Decor Lord Shiva painting with frame Big Size 36x60 Wall art",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T04:07:25",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DJ3FKXXL",
    "name": "The Castle Decor Lord Shiva painting with frame Big Size 36x60 Wall art",
@@ -19547,21 +19652,27 @@
  },
  "B0CHVN275G": {
   "key": "B0CHVN275G",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T04:07:25",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Ibrahim Enterprises Brass Pooja Thali Set",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T04:07:25",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CHVN275G",
    "name": "Ibrahim Enterprises Brass Pooja Thali Set",
@@ -19591,21 +19702,27 @@
  },
  "B0FHH7KMV6": {
   "key": "B0FHH7KMV6",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T04:07:25",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Narayan Product Brass Pooja Thali Set of 6",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T04:07:25",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FHH7KMV6",
    "name": "Narayan Product Brass Pooja Thali Set of 6",
@@ -19635,21 +19752,27 @@
  },
  "B091KY7MX6": {
   "key": "B091KY7MX6",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T04:07:25",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "ROLIMOLI Brass Pooja thali Set 7 Inch Festival Puja Thali for Home Office Mandir",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T04:07:25",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B091KY7MX6",
    "name": "ROLIMOLI Brass Pooja thali Set 7 Inch Festival Puja Thali for Home Office Mandir",
@@ -19949,21 +20072,27 @@
  },
  "B0CPHXG9Y4": {
   "key": "B0CPHXG9Y4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "The Castle Decor Lord Shiva Mahadev rising sun painting with frame (27x48)",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CPHXG9Y4",
    "name": "The Castle Decor Lord Shiva Mahadev rising sun painting with frame (27x48)",
@@ -19993,21 +20122,27 @@
  },
  "B0GPKX6QF1": {
   "key": "B0GPKX6QF1",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lord Shiva Neon Art Wall Painting",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GPKX6QF1",
    "name": "Lord Shiva Neon Art Wall Painting",
@@ -20037,21 +20172,27 @@
  },
  "B0CTY66J6Q": {
   "key": "B0CTY66J6Q",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "TenorArts Lord Shiva Mahadeva Abstract Modern Art Framed Aesthetic Wall Painting",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CTY66J6Q",
    "name": "TenorArts Lord Shiva Mahadeva Abstract Modern Art Framed Aesthetic Wall Painting",
@@ -20081,21 +20222,27 @@
  },
  "B0G5LP4VR3": {
   "key": "B0G5LP4VR3",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Modern Abstract Lord Shiva Wall Art - Vibrant Mahadev Painting with Trishul",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0G5LP4VR3",
    "name": "Modern Abstract Lord Shiva Wall Art - Vibrant Mahadev Painting with Trishul",
@@ -20125,21 +20272,27 @@
  },
  "B0GNTGKHXG": {
   "key": "B0GNTGKHXG",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lord Shiva Wall Art Photo Frame",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GNTGKHXG",
    "name": "Lord Shiva Wall Art Photo Frame",
@@ -20169,21 +20322,27 @@
  },
  "B0GPGZ3WP3": {
   "key": "B0GPGZ3WP3",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Petalpop Lord Shiva Wall Art - Framed Mahadev Shiv Ji Meditation Painting",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GPGZ3WP3",
    "name": "Petalpop Lord Shiva Wall Art - Framed Mahadev Shiv Ji Meditation Painting",
@@ -20213,65 +20372,100 @@
  },
  "B0FM3NXJP2": {
   "key": "B0FM3NXJP2",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "verified",
+    "at": "2026-12-02T12:17:13",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-02T12:17:13",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
-  "channels": {},
+  "channels": {
+   "site": "2026-12-02T12:17:13",
+   "telegram": "2026-12-02T12:17:13"
+  },
   "title": "Lord Shiva Photo Framed Meditation",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "build_site",
   "offer": {
    "offer_id": "amzn:B0FM3NXJP2",
    "name": "Lord Shiva Photo Framed Meditation",
    "category": "Shiva Paintings",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
-   "affiliate_url": null,
-   "source_url": null,
+   "affiliate_url": "https://www.amazon.in/dp/B0FM3NXJP2?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FM3NXJP2",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
    "price_original_source": null,
    "discount_pct": null,
-   "rating": null,
+   "rating": 5.0,
    "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "availability": true,
+   "verified_at": "2026-12-02",
    "expiry": null,
-   "campaign_ids": [],
-   "content_status": "none",
-   "last_published_at": {},
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-02T12:17:13",
+    "telegram": "2026-12-02T12:17:13"
+   },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 5.0,
+  "verified_at": "2026-12-02",
+  "published_unverified": false
  },
  "B0DBZT6SL7": {
   "key": "B0DBZT6SL7",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Masstone Radha Krishna Photo Frame Wall Painting, 20x14in",
   "category": "Deity Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DBZT6SL7",
    "name": "Masstone Radha Krishna Photo Frame Wall Painting, 20x14in",
@@ -20301,65 +20495,96 @@
  },
  "B07R6ZBQRW": {
   "key": "B07R6ZBQRW",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "verified",
+    "at": "2026-12-02T12:17:13",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-02T12:17:13",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
-  "channels": {},
+  "channels": {
+   "site": "2026-12-02T12:17:13"
+  },
   "title": "Casperme Radha Krishna Wall Painting Framed Big Size 48 x 30 inches (set of 5)",
   "category": "Deity Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "build_site",
   "offer": {
    "offer_id": "amzn:B07R6ZBQRW",
    "name": "Casperme Radha Krishna Wall Painting Framed Big Size 48 x 30 inches (set of 5)",
    "category": "Deity Paintings",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
-   "affiliate_url": null,
-   "source_url": null,
+   "affiliate_url": "https://www.amazon.in/dp/B07R6ZBQRW?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B07R6ZBQRW",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
    "price_original_source": null,
    "discount_pct": null,
-   "rating": null,
+   "rating": 4.2,
    "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "availability": true,
+   "verified_at": "2026-12-02",
    "expiry": null,
-   "campaign_ids": [],
-   "content_status": "none",
-   "last_published_at": {},
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "diwali-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-02T12:17:13"
+   },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 4.2,
+  "verified_at": "2026-12-02"
  },
  "B0D4JYC81C": {
   "key": "B0D4JYC81C",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Frame House's Beautiful Radha Krishna Art Photo Framed Painting 14X14 Inches",
   "category": "Deity Paintings",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0D4JYC81C",
    "name": "Frame House's Beautiful Radha Krishna Art Photo Framed Painting 14X14 Inches",
@@ -20389,21 +20614,27 @@
  },
  "B0CL3FGHV4": {
   "key": "B0CL3FGHV4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "j.h Handicraft Brass Laxmi Ganesh Idol murti for Diwali puja Pooja Gift",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CL3FGHV4",
    "name": "j.h Handicraft Brass Laxmi Ganesh Idol murti for Diwali puja Pooja Gift",
@@ -20433,21 +20664,27 @@
  },
  "B0D7CZPYT8": {
   "key": "B0D7CZPYT8",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "KALARAMBH Brass Ganesh Laxmi/Lakshmi Idol Murti Statue for Home Pooja Puja Mandir",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0D7CZPYT8",
    "name": "KALARAMBH Brass Ganesh Laxmi/Lakshmi Idol Murti Statue for Home Pooja Puja Mandir",
@@ -20477,65 +20714,97 @@
  },
  "B0DT1PCM7F": {
   "key": "B0DT1PCM7F",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "verified",
+    "at": "2026-12-02T12:17:13",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-02T12:17:13",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
-  "channels": {},
+  "channels": {
+   "site": "2026-12-02T12:17:13"
+  },
   "title": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "build_site",
   "offer": {
    "offer_id": "amzn:B0DT1PCM7F",
    "name": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
    "category": "Devotional",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
-   "affiliate_url": null,
-   "source_url": null,
+   "affiliate_url": "https://www.amazon.in/dp/B0DT1PCM7F?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DT1PCM7F",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
    "price_original_source": null,
    "discount_pct": null,
-   "rating": null,
+   "rating": 5.0,
    "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "availability": true,
+   "verified_at": "2026-12-02",
    "expiry": null,
-   "campaign_ids": [],
-   "content_status": "none",
-   "last_published_at": {},
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "diwali-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-02T12:17:13"
+   },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 5.0,
+  "verified_at": "2026-12-02"
  },
  "B0BCBY7VZ9": {
   "key": "B0BCBY7VZ9",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "LABHCART Brass Laxmi Ganesh Idol murti for Diwali puja Pooja Gift Gifting",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BCBY7VZ9",
    "name": "LABHCART Brass Laxmi Ganesh Idol murti for Diwali puja Pooja Gift Gifting",
@@ -20565,21 +20834,27 @@
  },
  "B0DSJRQKNS": {
   "key": "B0DSJRQKNS",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "BRIXUS Laxmi Ganesh Idol Set, Brass Religious Statue, Gold Finish, for Puja",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DSJRQKNS",
    "name": "BRIXUS Laxmi Ganesh Idol Set, Brass Religious Statue, Gold Finish, for Puja",
@@ -20609,21 +20884,27 @@
  },
  "B0GBZ21K9R": {
   "key": "B0GBZ21K9R",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "AARGKRAFT Handcrafted Brass Laxmi Ganesh Saraswati Idol Set",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GBZ21K9R",
    "name": "AARGKRAFT Handcrafted Brass Laxmi Ganesh Saraswati Idol Set",
@@ -20653,21 +20934,27 @@
  },
  "B09SY3LM9K": {
   "key": "B09SY3LM9K",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Brass Ganesh Lakshmi Idol for Home puja",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B09SY3LM9K",
    "name": "Brass Ganesh Lakshmi Idol for Home puja",
@@ -20697,47 +20984,73 @@
  },
  "B0F6BXM35X": {
   "key": "B0F6BXM35X",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "verified",
+    "at": "2026-12-02T12:17:13",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-02T12:17:13",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
-  "channels": {},
+  "channels": {
+   "site": "2026-12-02T12:17:13"
+  },
   "title": "SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "build_site",
   "offer": {
    "offer_id": "amzn:B0F6BXM35X",
    "name": "SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3",
    "category": "Devotional",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
-   "affiliate_url": null,
-   "source_url": null,
+   "affiliate_url": "https://www.amazon.in/dp/B0F6BXM35X?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0F6BXM35X",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
    "price_original_source": null,
    "discount_pct": null,
-   "rating": null,
+   "rating": 4.1,
    "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "availability": true,
+   "verified_at": "2026-12-02",
    "expiry": null,
-   "campaign_ids": [],
-   "content_status": "none",
-   "last_published_at": {},
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "diwali-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-02T12:17:13"
+   },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 4.1,
+  "verified_at": "2026-12-02"
  },
  "B0G2XK3YN4": {
   "key": "B0G2XK3YN4",
@@ -21665,21 +21978,27 @@
  },
  "B0FM8VC3FD": {
   "key": "B0FM8VC3FD",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "KUNJ CART Lord Shiva Wall Painting",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FM8VC3FD",
    "name": "KUNJ CART Lord Shiva Wall Painting",
@@ -21709,21 +22028,27 @@
  },
  "B0CBTY5C34": {
   "key": "B0CBTY5C34",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lord Shiva (shiv ling) multi coloured modern art painting on canvas, hand painted",
   "category": "Shiva Paintings",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CBTY5C34",
    "name": "Lord Shiva (shiv ling) multi coloured modern art painting on canvas, hand painted",
@@ -21753,21 +22078,27 @@
  },
  "B0FPKGK329": {
   "key": "B0FPKGK329",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Luxury Brass Pooja Thali Set with Decorative Box, Gold Plated, 7-Piece Set",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FPKGK329",
    "name": "Luxury Brass Pooja Thali Set with Decorative Box, Gold Plated, 7-Piece Set",
@@ -21797,21 +22128,27 @@
  },
  "B08KQF1N6L": {
   "key": "B08KQF1N6L",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-02T12:17:13",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "KBB Brass Deepak THALI - Diya THALI - Pooja THALI",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "verified-auto-2026-12-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B08KQF1N6L",
    "name": "KBB Brass Deepak THALI - Diya THALI - Pooja THALI",
@@ -22344,6 +22681,798 @@
    "offer_id": "amzn:B0GVK5F2DW",
    "name": "Padded Car Seat Covers Full Set with Storage Organizer, Anti Slip, Breathable Leather",
    "category": "Car Accessories",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B07KXR49PV": {
+  "key": "B07KXR49PV",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "fizzytech Shatterproof Christmas Balls Ornaments Pack of 24",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B07KXR49PV",
+   "name": "fizzytech Shatterproof Christmas Balls Ornaments Pack of 24",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0BLKZ7RR4": {
+  "key": "B0BLKZ7RR4",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Kapoor Crafts 10 Pcs Christmas Red Berries Stems, Artificial",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0BLKZ7RR4",
+   "name": "Kapoor Crafts 10 Pcs Christmas Red Berries Stems, Artificial",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B081738MHK": {
+  "key": "B081738MHK",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "fizzytech Christmas Decoration Tree Set 100 Pcs",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B081738MHK",
+   "name": "fizzytech Christmas Decoration Tree Set 100 Pcs",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0CN39J5QM": {
+  "key": "B0CN39J5QM",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "eCraftIndia Christmas Bells Golden Jingle Bells with Red",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CN39J5QM",
+   "name": "eCraftIndia Christmas Bells Golden Jingle Bells with Red",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0CN39YLFL": {
+  "key": "B0CN39YLFL",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "eCraftIndia Christmas Tree Decoration Items Merry Xmas Cutout",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CN39YLFL",
+   "name": "eCraftIndia Christmas Tree Decoration Items Merry Xmas Cutout",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0DJVZS57H": {
+  "key": "B0DJVZS57H",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "HASTHIP 18Pcs Christmas Tree Decoration Items Crystal Acrylic",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DJVZS57H",
+   "name": "HASTHIP 18Pcs Christmas Tree Decoration Items Crystal Acrylic",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0FXTH7392": {
+  "key": "B0FXTH7392",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "BSB HOME Ultra-Soft Flannel Sherpa Blanket for Double",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FXTH7392",
+   "name": "BSB HOME Ultra-Soft Flannel Sherpa Blanket for Double",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0BDX8KHWV": {
+  "key": "B0BDX8KHWV",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Signature Extra Soft Double Layered Blanket for Heavy Winter",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0BDX8KHWV",
+   "name": "Signature Extra Soft Double Layered Blanket for Heavy Winter",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0FRY1WHGW": {
+  "key": "B0FRY1WHGW",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Goyal's Ultra Soft Flannel Sherpa Blanket for AC (Navy Blue)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FRY1WHGW",
+   "name": "Goyal's Ultra Soft Flannel Sherpa Blanket for AC (Navy Blue)",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0FRY5HRJQ": {
+  "key": "B0FRY5HRJQ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Goyal's Ultra Soft Flannel Sherpa Blanket for AC (Ice Blue)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FRY5HRJQ",
+   "name": "Goyal's Ultra Soft Flannel Sherpa Blanket for AC (Ice Blue)",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0CT3RFKSY": {
+  "key": "B0CT3RFKSY",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Signature Double Bed Double Layer Mink Wool Blanket",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CT3RFKSY",
+   "name": "Signature Double Bed Double Layer Mink Wool Blanket",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0G71B8PG9": {
+  "key": "B0G71B8PG9",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "ABRAZO Printed Floral Heavy Winter Blanket",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0G71B8PG9",
+   "name": "ABRAZO Printed Floral Heavy Winter Blanket",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0B5YFJJDZ": {
+  "key": "B0B5YFJJDZ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "HOLD UP LED Vanity Mirror Lights Kit",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0B5YFJJDZ",
+   "name": "HOLD UP LED Vanity Mirror Lights Kit",
+   "category": "Beauty",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B089MBZQFF": {
+  "key": "B089MBZQFF",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Limechoes 18 Watts Vanity Lights for Mirror 10",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B089MBZQFF",
+   "name": "Limechoes 18 Watts Vanity Lights for Mirror 10",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0C3YVCMZB": {
+  "key": "B0C3YVCMZB",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Desidiya LED Mirror Light 6W 3 Color Vanity",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0C3YVCMZB",
+   "name": "Desidiya LED Mirror Light 6W 3 Color Vanity",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0F9KNT9RX": {
+  "key": "B0F9KNT9RX",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Murphy 6W Colour Changing 3in1 Brass Finish LED",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0F9KNT9RX",
+   "name": "Murphy 6W Colour Changing 3in1 Brass Finish LED",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0FM82LM2J": {
+  "key": "B0FM82LM2J",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Lifelong LumiLook Rechargeable Makeup Mirror with 68 LED",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FM82LM2J",
+   "name": "Lifelong LumiLook Rechargeable Makeup Mirror with 68 LED",
+   "category": "Beauty",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
+ },
+ "B0F6K78Z9Z": {
+  "key": "B0F6K78Z9Z",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-02T12:17:13",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "SELLSHO Plastic Rectangular LED Makeup Mirror with Adjustable",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-02T12:17:13",
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0F6K78Z9Z",
+   "name": "SELLSHO Plastic Rectangular LED Makeup Mirror with Adjustable",
+   "category": "Beauty",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
    "affiliate_url": null,

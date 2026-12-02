@@ -448,5 +448,35 @@
   "discovered_at": "2026-11-29T14:47",
   "source": "trending-agent",
   "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B09HQH1MBT",
+  "title": "Indic Inspirations Brass Special Pooja Thali Set of 7 Items",
+  "category": "Devotional",
+  "blurb": "Seven-piece brass pooja thali set suited to gifting and the pooja room.",
+  "seen_at": "https://www.amazon.in/Indic-Inspirations-Special-Diwali-Gifting/dp/B09HQH1MBT",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding gifting and devotional demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T14:47",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0FP9JDQ17",
+  "title": "Bhimonee Decor 12 inch Brass Puja Thali Set",
+  "category": "Devotional",
+  "blurb": "12-inch brass puja thali set with traditional pooja essentials.",
+  "seen_at": "https://www.amazon.in/Bhimonee-Decor-12-Traditional-Essentials/dp/B0FP9JDQ17",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding gifting and devotional demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T14:47",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
  }
 ]

@@ -61,7 +61,7 @@
   },
   "https://goingsocial-deals.netlify.app/car.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -444,12 +444,12 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
   "https://goingsocial-deals.netlify.app/stories/curtain-fairy-lights-guide.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-02T05:22:23Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/stories/curtain-fairy-lights-guide.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/stories/deewar-ghadi-kis-disha-mein-lagaye.html": {
    "verdict": "NEUTRAL",

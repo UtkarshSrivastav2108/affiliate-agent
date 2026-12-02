@@ -267,16 +267,212 @@
  },
  "B09HQH1MBT": {
   "attempts": 1,
-  "last": "2026-12-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-02",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0FP9JDQ17": {
   "attempts": 1,
-  "last": "2026-12-01",
+  "last": "2026-12-02",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
+ },
+ "B0CKF2J4KG": {
+  "attempts": 1,
+  "last": "2026-12-02",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "https://www.amazon.in/Bhimonee-Decor-12-Traditional-Essentials/dp/B0FP9JDQ17"
+  "evidence": null
+ },
+ "B0DGC7Y6Y4": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07YHH7ZB2": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CHRYCT5H": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09SYRR4XD": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07FCPNLXG": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HB4BPD59": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09KS29H7D": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09MKJZR84": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CPW6LRD9": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08FCHGFT6": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B01CQII1NQ": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0C3Y4XVJ5": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0GVZWZJZH": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://nestasia.in/products/laxmi-and-ganpati-brass-idol-set-of-2"
+ },
+ "B08H1VT5C9": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.pepperfry.com/product/golden-pure-brass-laxmi-ganesh-idols-2297494.html"
+ },
+ "B016IJBK14": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.pepperfry.com/product/multicolour-polyresin-2-9-inches-lord-ganesha-idol-by-craftvatika-1951703.html"
+ },
+ "B08LTT4VQZ": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.exoticindiaart.com/product/sculptures/8-lakshmi-ganesha-in-brass-handmade-made-in-india-ro39"
+ },
+ "B0F9VY88W3": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://shop.shubhpanchang.com/products/god-shiva-wall-painting"
+ },
+ "B0F9W3XQ2H": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0F9W37HN1": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0B2W5KTLD": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CTGG2J6D": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07VWJVVYR": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09QDT2MZD": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DJJYWYYG": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07FQNN8GL": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0G541VTVC": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0B18R54LD": {
+  "attempts": 1,
+  "last": "2026-12-02",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
  }
 }

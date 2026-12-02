@@ -2,12 +2,29 @@
  "date": "2026-12-02",
  "size": 15,
  "mix": {
-  "trending": 7,
+  "trending": 6,
   "deal": 0,
-  "evergreen": 8
+  "evergreen": 9
  },
  "note": "",
  "items": [
+  {
+   "key": "B0DT1PCM7F",
+   "title": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 24,
+   "deal_score": 0,
+   "base_score": 66.4,
+   "focus": true,
+   "final": 57.8,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding-season gifting of puja items",
+    "evidence_url": ""
+   }
+  },
   {
    "key": "B0FM3NXJP2",
    "title": "Lord Shiva Photo Framed Meditation",
@@ -22,23 +39,6 @@
    "trend": {
     "source": "season",
     "detail": "Devotional décor demand in wedding season",
-    "evidence_url": ""
-   }
-  },
-  {
-   "key": "B0DT1PCM7F",
-   "title": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
-   "category": "Devotional",
-   "store": "amazon",
-   "trend_score": 24,
-   "deal_score": 0,
-   "base_score": 66.4,
-   "focus": false,
-   "final": 42.8,
-   "kind": "trending",
-   "trend": {
-    "source": "season",
-    "detail": "Wedding-season gifting of puja items",
     "evidence_url": ""
    }
   },
@@ -86,23 +86,6 @@
    "base_score": 61.4,
    "focus": false,
    "final": 37.1,
-   "kind": "trending",
-   "trend": {
-    "source": "season",
-    "detail": "Wedding and housewarming season in November drives demand for devotional wall art and home décor",
-    "evidence_url": ""
-   }
-  },
-  {
-   "key": "B0DC6QPBCF",
-   "title": "LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (C, 36 x 48 Inch)",
-   "category": "Shiva Paintings",
-   "store": "amazon",
-   "trend_score": 16,
-   "deal_score": 0,
-   "base_score": 60.4,
-   "focus": false,
-   "final": 36.6,
    "kind": "trending",
    "trend": {
     "source": "season",
@@ -228,6 +211,19 @@
    "base_score": 51.4,
    "focus": false,
    "final": 25.7,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0G1BS4QF4",
+   "title": "Pigeon Tesla Electric Kettle 1.5 L, 1300W (Matt Blue)",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 48.5,
+   "focus": false,
+   "final": 24.2,
    "kind": "evergreen",
    "trend": null
   }

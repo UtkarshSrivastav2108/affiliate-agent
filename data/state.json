@@ -9,11 +9,11 @@
  ],
  "last_run": "2026-12-02",
  "last_results": {
-  "trending": "OK: queued 18 new candidates (18 with a trend signal) for manual review",
+  "trending": "OK: queued 11 new candidates (11 with a trend signal) for manual review",
   "report": "reports/daily/2026-12-02.md"
  },
  "feed": {
-  "checked_at": "2026-12-02T08:53:20",
+  "checked_at": "2026-12-02T12:27:00",
   "local": {
    "valid": true,
    "items": 21,
@@ -24,7 +24,7 @@
    "status": 200,
    "content_type": "application/xml",
    "valid": true,
-   "items": 19,
+   "items": 21,
    "sample_images_ok": "3/3",
    "problems": []
   },
@@ -38,9 +38,9 @@
     "Meditating or reclining Buddha? How to pick the pose, size and materia",
     "गणेश जी, हनुमान जी या महादेव? कार डैशबोर्ड के लिए मूर्ति का साइज़, मटे"
    ],
-   "feed_items_newer_than_latest_pin": 1
+   "feed_items_newer_than_latest_pin": 3
   }
  },
- "last_deploy_hash": "056299765938641cb9b694d95a73b999519f4abcfb332accdcc6aa3ea55d7074",
+ "last_deploy_hash": "c7525391f4803f3ff6df0d4b7b7ceffb7f1e98d08c0ac9ea103aeafa1e4491fc",
  "last_deploy": "2026-12-02"
 }

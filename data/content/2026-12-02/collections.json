@@ -1,20 +1,6 @@
 [
  {
   "type": "daily-category",
-  "title": "Shiva Paintings: today's picks",
-  "category": "Shiva Paintings",
-  "items": [
-   "B0FM3NXJP2",
-   "B0DC6NHB6D",
-   "B0DC6QPBCF",
-   "B0CWY34GHS",
-   "B07PNJGH6Q",
-   "B0CHN76Y2H"
-  ],
-  "link": "https://goingsocial-deals.netlify.app/devotional.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-12-02&utm_content=Shiva+Paintings"
- },
- {
-  "type": "daily-category",
   "title": "Devotional: today's picks",
   "category": "Devotional",
   "items": [
@@ -26,6 +12,20 @@
    "B0B18R54LD"
   ],
   "link": "https://goingsocial-deals.netlify.app/devotional.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-12-02&utm_content=Devotional"
+ },
+ {
+  "type": "daily-category",
+  "title": "Shiva Paintings: today's picks",
+  "category": "Shiva Paintings",
+  "items": [
+   "B0FM3NXJP2",
+   "B0DC6NHB6D",
+   "B0CWY34GHS",
+   "B07PNJGH6Q",
+   "B0CHN76Y2H",
+   "B0CHWFS59C"
+  ],
+  "link": "https://goingsocial-deals.netlify.app/devotional.html?utm_source=multi&utm_medium=collection&utm_campaign=2026-12-02&utm_content=Shiva+Paintings"
  },
  {
   "type": "daily-category",
@@ -58,8 +58,8 @@
   "items": [
    "B083KGR7BC",
    "B01HWCNXXO",
-   "B07WMS7TWB",
    "B0G1BS4QF4",
+   "B07WMS7TWB",
    "B0FDKKLYWV",
    "B0756K5DYZ"
   ],
@@ -183,8 +183,8 @@
    "B01AGJBLYS",
    "B083KGR7BC",
    "B01HWCNXXO",
-   "B07WMS7TWB",
-   "B0G1BS4QF4"
+   "B0G1BS4QF4",
+   "B07WMS7TWB"
   ],
   "link": "https://goingsocial-deals.netlify.app/picks.html?utm_source=multi&utm_medium=collection&utm_campaign=christmas&utm_content=christmas"
  },
