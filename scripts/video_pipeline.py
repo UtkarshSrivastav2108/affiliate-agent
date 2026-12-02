@@ -268,12 +268,15 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
         out = vr.PREVIEWS / f"{mid}.mp4"
         static, used = None, "ffmpeg"
         # Animated engine (owner's Content Agent, Remotion): photo stills only; any failure falls back to ffmpeg below
+        if cfg("engine", "ffmpeg") == "remotion" and vis["kind"] != "clip" and not rr.available():
+            gs.log(NAME, f"{key}: Remotion not installed (npm ci in video/remotion): ffmpeg renderer used")
         if cfg("engine", "ffmpeg") == "remotion" and vis["kind"] != "clip" and rr.available():
             ep = rr.episode(lines, timings, total, f, p, platform, lang, similar, n=int(mid[-2:], 16) % 4,
                             similar_label=vs.SIMILAR[lang], disclosure=vs.DISCLOSURE[lang])
             ok_r, why_r = rr.render(ep, bg, box, voice, out)
             if ok_r:
                 overlays, used = rr.overlays(lines, timings, total, lang, similar, vs.SIMILAR[lang], vs.DISCLOSURE[lang]), "remotion"
+                gs.log(NAME, f"{key}: animated (Remotion) render ok for {platform}")
             else:
                 gs.log(NAME, f"{key}: animated render failed, using ffmpeg: {why_r}")
         if used == "ffmpeg":
@@ -327,7 +330,8 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
             reasons.append(f"frame check: {fdet}")
     m.update(status=status, reasons=reasons)
     log_event("generated", product=key, platform=platform, language=lang, id=mid, status=status, reasons=reasons,
-              visual_source=vis["source"], mean_volume_db=adet.get("mean_volume_db"), seconds=total)
+              visual_source=vis["source"], mean_volume_db=adet.get("mean_volume_db"), seconds=total, engine=m.get("engine"),
+              hook=(hook or {}).get("pattern"), frames=checks.get("frames", {}).get("ok"))
     return save_manifest(m)
 
 
