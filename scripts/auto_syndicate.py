@@ -35,15 +35,26 @@ def summarize(guide_file):
     desc = re.search(r'<meta name="description" content="([^"]*)"', text)
     rel = Path(guide_file).resolve().relative_to((gs.ROOT / "deals-site").resolve()).as_posix()
     url = f"{gs.SITE_URL}/{rel}"
-    rows = re.findall(r"<tr>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>", text, re.S)
+    body_rows = "".join(re.findall(r"<tbody>(.*?)</tbody>", text, re.S)) or text
+    rows = re.findall(r"<tr>\s*<t[hd][^>]*>(.*?)</t[hd]>\s*<td[^>]*>(.*?)</td>", body_rows, re.S)  # product | best for
     items = [f"<li><strong>{re.sub('<[^>]+>', '', a).strip()}</strong>: {re.sub('<[^>]+>', '', b).strip()}</li>"
              for a, b in rows[:6]]
+    hi = bool(re.search(r"[\u0900-\u097F]", title))  # Hindi guide -> Hindi labels (2 Dec 2026)
+    main = re.search(r"<article\b.*?</article>|<main\b.*?</main>", text, re.S)
+    main = main.group(0) if main else text
+    strip = lambda x: html.unescape(re.sub(r"\s+", " ", re.sub("<[^>]+>", "", x))).strip()
+    paras = [strip(x) for x in re.findall(r"<p[^>]*>(.*?)</p>", main, re.S)]
+    intro = next((x for x in paras if len(x) > 80), "")[:420]
+    t = {"picks": "झटपट चुनें:", "full": "पूरी गाइड (खरीदने के टिप्स और सवाल-जवाब)", "orig": "मूल लेख",
+         "aff": "मूल पेज के लिंक affiliate links हैं (#ad)."} if hi else {
+         "picks": "Quick picks:", "full": "Full guide with buying tips and FAQs", "orig": "Originally published at",
+         "aff": "Links on the original page are affiliate links (#ad)."}
     body = (f"<p>{html.escape(html.unescape(desc.group(1))) if desc else ''}</p>"
-            + (f"<p>Quick picks:</p><ul>{''.join(items)}</ul>" if items else "")
-            + f'<p>Full guide with buying tips and FAQs: <a href="{url}">{html.escape(title)}</a></p>'
-            + f'<p><em>Originally published at <a href="{url}">Going Social Deals</a>. '
-              f"Links on the original page are affiliate links.</em></p>")
-    return {"title": title, "url": url, "html": body}
+            + (f"<p>{html.escape(intro)}</p>" if intro else "")
+            + (f"<p>{t['picks']}</p><ul>{''.join(items)}</ul>" if items else "")
+            + f'<p>{t["full"]}: <a href="{url}">{html.escape(title)}</a></p>'
+            + f'<p><em>{t["orig"]} <a href="{url}">Going Social Deals</a>. {t["aff"]}</em></p>')
+    return {"title": title, "url": url, "html": body, "hi": hi}
 
 
 def oauth_token(prefix, opener=None):
@@ -81,12 +92,16 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--guide-path")
+    ap.add_argument("--max", type=int, default=1, help="guides published per run (default 1: one a day, never a burst)")
     a = ap.parse_args(argv)
+    published = 0
     queue = gs.load_json(QUEUE, [])
     if a.guide_path and a.guide_path not in queue:
         queue.append(a.guide_path)
     history = gs.History("syndication")
     for g in list(queue):
+        if published >= a.max:
+            break
         if not (gs.ROOT / g).exists():
             gs.log(NAME, f"skip missing guide {g}")
             continue
@@ -108,6 +123,7 @@ def main(argv=None):
             try:
                 url = fn(s)
                 history.record(key, status="published", remote_url=url, source=s["url"])
+                published += 1
                 gs.log(NAME, f"{name}: published {url}")
             except Exception as e:
                 history.record(key, status="failed", error=str(e)[:300])

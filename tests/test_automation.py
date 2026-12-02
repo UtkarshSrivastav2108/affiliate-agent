@@ -266,6 +266,24 @@ class TestSyndicationAndCuelinks(TempData):
             auto_syndicate.main(["--dry-run", "--guide-path", guide])
         self.assertFalse(auto_syndicate.QUEUE.exists(), "dry run must not write the queue")
 
+    def test_syndicate_hindi_labels_and_one_per_run(self):
+        hi = "deals-site/guides/buddha-ki-murti-ghar-mein-kahan-rakhe.html"
+        s = auto_syndicate.summarize(ROOT / hi)
+        self.assertTrue(s["hi"])
+        self.assertIn("पूरी गाइड", s["html"])
+        self.assertNotRegex(s["html"].lower(), "commission|कमीशन")
+        guides = [hi, "deals-site/guides/shiva-paintings-for-home.html"]
+        gs.save_json(auto_syndicate.QUEUE, guides)
+        env = fake_env({"BLOGGER_BLOG_ID": "1", "BLOGGER_CLIENT_ID": "c", "BLOGGER_CLIENT_SECRET": "s",
+                        "BLOGGER_REFRESH_TOKEN": "r", "BLOGGER_PUBLISH": "1"})
+        posted = []
+        with mock.patch.object(gs, "env", env), mock.patch.object(gs, "ROOT", ROOT), \
+                mock.patch.dict(auto_syndicate.PLATFORMS, {"blogger": auto_syndicate.PLATFORMS["blogger"][:2]
+                                                           + (lambda s: posted.append(s["url"]) or "https://b/1",)}):
+            auto_syndicate.main(["--max", "1"])
+        self.assertEqual(len(posted), 1, "one guide a day, never a burst")
+        self.assertEqual(len(gs.load_json(auto_syndicate.QUEUE, [])), 2, "medium unconfigured -> both stay queued")
+
     def test_cuelinks_not_configured_and_normalize(self):
         with mock.patch.object(gs, "env", fake_env({})):
             self.assertEqual(cuelinks_sync.main([]), 0)
