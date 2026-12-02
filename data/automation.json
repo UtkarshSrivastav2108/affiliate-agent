@@ -40,5 +40,14 @@
    10
   ],
   "_note": "Owner 2 Dec 2026: 10 original SEO articles/day on Blogger. Ramp 4->7->10/day over two weeks so the new blog does not look like a spam blog."
+ },
+ "wpcom_writer": {
+  "enabled": true,
+  "ramp": [
+   4,
+   7,
+   10
+  ],
+  "_note": "Original Hindi articles on goingsocialdeals.wordpress.com (blogger_writer.py --target wpcom); searches never repeat across Blogger and WordPress."
  }
 }

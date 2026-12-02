@@ -15,6 +15,11 @@ Runs three times a day (.github/workflows/blogger.yml); each run posts up to its
   python3 scripts/blogger_writer.py run [--max N] [--dry-run]
   python3 scripts/blogger_writer.py next          # the next searches that would be written
 Log: data/seo/blogger-log.json (one entry per published post).
+
+--target wpcom (2 Dec 2026, owner: "seo kro aur"): the same writer also posts DIFFERENT articles to our free
+WordPress.com blog goingsocialdeals.wordpress.com (WPCOM_TOKEN/WPCOM_SITE in .env, one-time OAuth; app
+"Going Social Publisher"). A search written for one blog is never written again for the other (no duplicate
+content); its own log is data/seo/wpcom-log.json and its own ramp (automation.json wpcom_writer).
 """
 import argparse
 import datetime as dt
@@ -31,6 +36,8 @@ import guide_writer as gw  # noqa: E402
 
 NAME = "blogger-writer"
 LOG = gs.DATA / "seo" / "blogger-log.json"
+WP_LOG = gs.DATA / "seo" / "wpcom-log.json"
+TARGET = "blogger"
 KEYWORDS = gs.DATA / "seo" / "keyword-map.json"
 RAMP = (4, 7, 10)            # posts per day in week 1, week 2, from week 3 on
 RUNS_PER_DAY = 3
@@ -45,12 +52,22 @@ def today_ist():
 
 
 def cfg():
-    a = gs.load_json(gs.DATA / "automation.json", {}).get("blogger_writer", {})
+    key = "wpcom_writer" if TARGET == "wpcom" else "blogger_writer"
+    a = gs.load_json(gs.DATA / "automation.json", {}).get(key, {})
     return {"enabled": a.get("enabled", True), "ramp": tuple(a.get("ramp", RAMP))}
 
 
+def log_path():
+    return WP_LOG if TARGET == "wpcom" else LOG
+
+
 def load_log():
-    return gs.load_json(LOG, [])
+    return gs.load_json(log_path(), [])
+
+
+def used_queries():
+    """Searches already written for EITHER blog (each search gets one article across both)."""
+    return {e["query"].lower() for f in (LOG, WP_LOG) for e in gs.load_json(f, []) if e.get("status") == "published"}
 
 
 def daily_cap(log, today, ramp=RAMP):
@@ -64,8 +81,11 @@ def daily_cap(log, today, ramp=RAMP):
 
 def topics(km=None, log=None):
     """Unused searches, devotional/Hindi-first clusters and high priority first, one search per post."""
+    real = km is None   # tests pass their own keyword map and log
     km = km or gs.load_json(KEYWORDS, {})
     used = {e["query"].lower() for e in (log if log is not None else load_log())}
+    if real:
+        used |= used_queries()
     pri = {"high": 0, "medium": 1, "low": 2}
     out = []
     for c in km.get("clusters", []):
@@ -173,6 +193,15 @@ def publish(title, body, labels, opener=None):
     return res.get("url")
 
 
+def publish_wpcom(title, body, labels, opener=None):
+    site = gs.env("WPCOM_SITE")
+    res = gs.http_json("POST", f"https://public-api.wordpress.com/rest/v1.1/sites/{site}/posts/new",
+                       headers={"Authorization": f"Bearer {gs.env('WPCOM_TOKEN')}"},
+                       body={"title": title, "content": body, "tags": ",".join(labels), "status": "publish"},
+                       opener=opener)
+    return res.get("URL")
+
+
 def write_one(query, cluster, today, ask=None, used_titles=()):
     ask = ask or gw.ask_claude
     prods = products_for(cluster)
@@ -197,7 +226,9 @@ def run(max_posts=None, dry_run=False, today=None, ask=None, pub=None, runs_left
     if not c["enabled"]:
         gs.log(NAME, "disabled in data/automation.json")
         return 0
-    status, missing = gs.integration_status("BLOGGER_BLOG_ID", "BLOGGER_CLIENT_ID", "BLOGGER_CLIENT_SECRET", "BLOGGER_REFRESH_TOKEN")
+    keys = (("WPCOM_SITE", "WPCOM_TOKEN") if TARGET == "wpcom" else
+            ("BLOGGER_BLOG_ID", "BLOGGER_CLIENT_ID", "BLOGGER_CLIENT_SECRET", "BLOGGER_REFRESH_TOKEN"))
+    status, missing = gs.integration_status(*keys)
     if status != gs.CONFIGURED and not dry_run:
         gs.log(NAME, f"{gs.NOT_CONFIGURED} (missing {', '.join(missing)})")
         return 0
@@ -229,15 +260,15 @@ def run(max_posts=None, dry_run=False, today=None, ask=None, pub=None, runs_left
             gs.log(NAME, f"DRY RUN '{post['title']}' ({words(post['html'])} words) for '{query}'")
             posted += 1
             continue
-        url = (pub or publish)(post["title"], body, labels)
+        url = (pub or (publish_wpcom if TARGET == "wpcom" else publish))(post["title"], body, labels)
         log.append({"date": today.isoformat(), "query": query, "cluster": cluster["id"], "title": post["title"],
                     "url": url, "words": words(post["html"]), "status": "published"})
         used_titles.add(post["title"].lower())
-        gs.save_json(LOG, log)
+        gs.save_json(log_path(), log)
         gs.log(NAME, f"published {url} ('{post['title']}')")
         posted += 1
     if not dry_run:
-        gs.save_json(LOG, log)
+        gs.save_json(log_path(), log)
     return 0
 
 
@@ -250,7 +281,12 @@ def main(argv=None):
     ap.add_argument("cmd", choices=["run", "next"])
     ap.add_argument("--max", type=int)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--target", choices=["blogger", "wpcom"], default="blogger")
     a = ap.parse_args(argv)
+    global TARGET, NAME
+    TARGET = a.target
+    if TARGET == "wpcom":
+        NAME = "wpcom-writer"
     if a.cmd == "next":
         for q, c in topics()[:10]:
             print(f"{c['id']:32} {q}")

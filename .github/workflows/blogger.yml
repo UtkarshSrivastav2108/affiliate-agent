@@ -20,5 +20,5 @@ jobs:
       claude: true        # the writer is the Claude CLI with no tools
       run: |
         need optional || exit 0
-        timeout 2700 python3 scripts/blogger_writer.py run
+        timeout 1500 python3 scripts/blogger_writer.py run; timeout 1200 python3 scripts/blogger_writer.py run --target wpcom
     secrets: inherit
