@@ -33,6 +33,7 @@ import gs_common as gs  # noqa: E402
 import video_render as vr  # noqa: E402
 import video_script as vs  # noqa: E402
 import shorts_brain as sb  # noqa: E402
+import remotion_render as rr  # noqa: E402
 
 NAME = "video-pipeline"
 LOG = vr.MEDIA / "video-log.json"
@@ -219,6 +220,8 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
         return save_manifest(m)
     similar = not vis["exact"]
     lines = vs.build(p, platform, lang, similar, profile_confirmed)
+    if callable(hook):   # asked only now that a visual exists (no agent calls for products that get skipped)
+        hook = hook() if lang == "hi" and render else None
     hook = hook if lang == "hi" else None   # shorts_brain hook (viral pattern, fact-checked); None keeps the old line
     lines = sb.apply_hook(lines, hook)
     meta, caption = texts(p, platform, lang, lines, f, dest, aff, vis)
@@ -261,24 +264,36 @@ def generate(p, platform, lang, *, render=True, opener=None, search=None, engine
             m.update(status=vr.B_VIDEO, reasons=[f"voice-over {voice_end:.1f}s is longer than {vr.MAX_SECS:.0f}s"])
             return save_manifest(m)
         bg, box = vr.layers(vis, td)
-        static = Path(td) / "static.png"
-        headline = f["noun_hi"] if lang == "hi" else f["noun_en"].capitalize()
-        overlays = vr.static_overlay(static, headline, vs.SIMILAR[lang] if similar else None, vs.DISCLOSURE[lang])
-        for o in overlays:
-            o.update(start=0.0, end=total)
-        subs = []
-        for i, (ln, (s, _)) in enumerate(zip(lines, timings)):
-            end = timings[i + 1][0] if i + 1 < len(timings) else total
-            png = Path(td) / f"sub{i}.png"
-            bbox, size = vr.subtitle_png(png, ln["text"])
-            subs.append((png, s, end))
-            overlays.append({"kind": "subtitle", "text": ln["text"], "bbox": bbox, "font_size": size, "start": s, "end": end})
         vr.PREVIEWS.mkdir(parents=True, exist_ok=True)
         out = vr.PREVIEWS / f"{mid}.mp4"
-        r = subprocess.run(vr.ffmpeg_cmd(vis, bg, box, static, subs, voice, out, total), capture_output=True, text=True)
-        if r.returncode != 0 or not out.exists():
-            m.update(status=vr.B_VIDEO, reasons=[f"ffmpeg failed: {(r.stderr or '')[-300:]}"])
-            return save_manifest(m)
+        static, used = None, "ffmpeg"
+        # Animated engine (owner's Content Agent, Remotion): photo stills only; any failure falls back to ffmpeg below
+        if cfg("engine", "ffmpeg") == "remotion" and vis["kind"] != "clip" and rr.available():
+            ep = rr.episode(lines, timings, total, f, p, platform, lang, similar, n=int(mid[-2:], 16) % 4,
+                            similar_label=vs.SIMILAR[lang], disclosure=vs.DISCLOSURE[lang])
+            ok_r, why_r = rr.render(ep, bg, box, voice, out)
+            if ok_r:
+                overlays, used = rr.overlays(lines, timings, total, lang, similar, vs.SIMILAR[lang], vs.DISCLOSURE[lang]), "remotion"
+            else:
+                gs.log(NAME, f"{key}: animated render failed, using ffmpeg: {why_r}")
+        if used == "ffmpeg":
+            static = Path(td) / "static.png"
+            headline = f["noun_hi"] if lang == "hi" else f["noun_en"].capitalize()
+            overlays = vr.static_overlay(static, headline, vs.SIMILAR[lang] if similar else None, vs.DISCLOSURE[lang])
+            for o in overlays:
+                o.update(start=0.0, end=total)
+            subs = []
+            for i, (ln, (s, _)) in enumerate(zip(lines, timings)):
+                end = timings[i + 1][0] if i + 1 < len(timings) else total
+                png = Path(td) / f"sub{i}.png"
+                bbox, size = vr.subtitle_png(png, ln["text"])
+                subs.append((png, s, end))
+                overlays.append({"kind": "subtitle", "text": ln["text"], "bbox": bbox, "font_size": size, "start": s, "end": end})
+            r = subprocess.run(vr.ffmpeg_cmd(vis, bg, box, static, subs, voice, out, total), capture_output=True, text=True)
+            if r.returncode != 0 or not out.exists():
+                m.update(status=vr.B_VIDEO, reasons=[f"ffmpeg failed: {(r.stderr or '')[-300:]}"])
+                return save_manifest(m)
+        m["engine"] = used
         info = vr.probe(out)
         vbad, vdet = vr.validate_video(out, info)
         frame_ok, diff = vr.first_frame_matches(out, box, td)
@@ -592,11 +607,16 @@ def _run(dry_run, upload, cap, max_attempts, today, opener, search, engine, uplo
         hook, fcheck = None, None
         if BRAIN["on"] and not dry_run:
             fcheck = sb.frame_check
-            if lang == "hi":
-                try:
-                    hook = sb.hook_for(p, today)
-                except Exception as e:  # noqa: BLE001 - the old hook line is always a safe fallback
-                    gs.log(NAME, f"{key}: hook agent failed: {str(e)[:160]}")
+            cache = {}
+
+            def hook(p=p, key=key, cache=cache):   # one hook per product, shared by both platforms
+                if "h" not in cache:
+                    try:
+                        cache["h"] = sb.hook_for(p, today)
+                    except Exception as e:  # noqa: BLE001 - the old hook line is always a safe fallback
+                        gs.log(NAME, f"{key}: hook agent failed: {str(e)[:160]}")
+                        cache["h"] = None
+                return cache["h"]
         for plat in PLATFORMS:
             m = generate(p, plat, lang, render=not dry_run, opener=opener, search=search, engine=engine, hook=hook,
                          frame_check=fcheck)

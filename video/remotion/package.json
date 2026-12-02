@@ -1,0 +1,20 @@
+{
+  "name": "going-social-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated Hindi product Shorts (engine from the owner's Content Agent tech-shorts project, adapted 2 Dec 2026). scripts/remotion_render.py writes the episode JSON and calls `npx remotion render`.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "typescript": "5.5.4"
+  }
+}

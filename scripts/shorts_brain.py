@@ -106,7 +106,8 @@ A line for a short video about it: "{line}"
 Does the line claim anything that FACTS do not support (quality, results, benefits, popularity, price, health, luck,
 religious promises)? A line that hints at an effect, change or mystery result ("कुछ और ही हुआ", "देखिए क्या करती है")
 is NOT supported. A plain question about a need, a use or a listed feature is fine.
-Reply with ONLY JSON: {{"supported": true or false, "problem": "short reason or empty"}}"""
+Also judge whether it is natural, fluent everyday Hindi that a person would actually say (not repetitive or awkward).
+Reply with ONLY JSON: {{"supported": true or false, "natural": true or false, "problem": "short reason or empty"}}"""
 
 PATTERN_PROMPT = """These are titles of YouTube Shorts that got far more views than usual on Hindi channels.
 For each, give the hook (the opening idea, in the title's own language, max 12 words) and its pattern, one of:
@@ -126,7 +127,8 @@ FRAME_PROMPT = """Open the file sheet.jpg with the Read tool. It shows 6 frames 
 order (left to right, top to bottom). The spoken lines (also shown as subtitles) are:
 {lines}
 Check: 1) every Hindi text on screen is readable, not cut off at the edges, with no empty boxes or broken letters;
-2) a real product photo is visible (not a blank or text-only frame); 3) a small "#ad" label is visible;
+2) a real product photo is visible in the first and the last frame (middle frames may be animated text cards);
+3) a small "#ad" label is visible;
 4) nothing unrelated, offensive or visibly broken.
 Reply with ONLY JSON: {{"ok": true or false, "problems": ["..."]}}"""
 
@@ -431,7 +433,7 @@ def hook_for(p, today=None, agent=None, b=None):
             continue
         c2, o2 = ask(CHECK_PROMPT.format(facts=facts_text(f, p), line=text))
         verdict = parse_json(o2, dict)
-        if verdict.get("supported") is True:
+        if verdict.get("supported") is True and verdict.get("natural", True) is not False:
             gs.log(NAME, f"{key}: hook ({pattern}) {text}")
             return {"text": text, "pattern": pattern, "source": "agent", "date": str(today)}
         tried.append((text, f"fact check: {verdict.get('problem') or 'no answer'}"))

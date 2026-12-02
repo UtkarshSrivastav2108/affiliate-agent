@@ -22,8 +22,10 @@ jobs:
       timeout: 35
       fonts: true
       ffmpeg: true
+      node: true          # Remotion (animated Shorts)
       claude: true        # shorts hooks + frame check (scripts/shorts_brain.py)
       run: |
+        (cd video/remotion && npm ci --no-audit --no-fund --silent) || echo "warn: remotion install failed (the ffmpeg renderer is used)"
         if [ "${{ inputs.upload }}" = "true" ]; then timeout 1500 python3 scripts/video_pipeline.py run --cap 2; else timeout 1500 python3 scripts/video_pipeline.py run --cap 2 --no-upload; fi
         python3 scripts/video_pipeline.py status
     secrets: inherit

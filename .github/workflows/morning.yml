@@ -53,6 +53,8 @@ jobs:
         # from today's pattern + bank + lessons, fact-checks it, and an AI checks 6 frames before anything publishes.
         if need optional; then timeout 600 python3 scripts/shorts_brain.py learn || echo "warn: shorts learn failed"; fi
         if need optional; then timeout 900 python3 scripts/shorts_brain.py research || echo "warn: shorts research failed"; fi
+        # animated engine (Content Agent's Remotion scenes, video/remotion); without it the ffmpeg still renderer is used
+        if [ "${{ inputs.shorts }}" != "false" ] && need optional; then (cd video/remotion && npm ci --no-audit --no-fund --silent) || echo "warn: remotion install failed (the ffmpeg renderer is used)"; fi
         if [ "${{ inputs.shorts }}" != "false" ] && need optional; then timeout 1500 python3 scripts/video_pipeline.py run || echo "warn: video pipeline failed"; fi
         # slow AI trend discovery last (feeds tomorrow's merge); skips itself without CLAUDE_CODE_OAUTH_TOKEN
         if need optional; then timeout 900 python3 scripts/daily_run.py --only trending || echo "warn: trending stopped"; fi

@@ -251,3 +251,14 @@ check -> publish -> learn) now runs inside the daily Hindi product Shorts throug
   (pattern weight +1), <= 0.5x = flop (weight -1 and one lesson every later hook must obey).
 - Off switch: `data/automation.json` `shorts_brain.enabled`. Tests never start agents (`video_pipeline.BRAIN` is only
   switched on by the CLI `run`). No approval step anywhere.
+
+### Animated engine (Remotion, 2 Dec 2026)
+
+`data/automation.json` `video_pipeline.engine: "remotion"` renders the product Shorts with the Content Agent's video
+engine (`video/remotion/`, "box world" cards in a bhakti palette, word-by-word Devanagari captions) through
+`scripts/remotion_render.py`: hook card over the product photo -> product card -> list (what it is for + listed
+features) -> CTA card over the photo. Frame 0 is the untouched product photo in `vr.BOX` (first_frame_matches still
+runs), `#ad` stays top-right for the whole Short, the similar-item label shows on photo scenes. Same Piper voice,
+same validators, same AI frame check. Workflows run `npm ci` in `video/remotion`; any install or render failure
+falls back to the ffmpeg still renderer. Preview locally: `cd video/remotion && npx remotion studio src/index.ts`.
+Remotion's licence is free for individuals and companies of up to 3 people.
