@@ -225,12 +225,14 @@ def validate(g, lang, products, existing_slugs, site_name="Going Social Deals"):
     return errs
 
 
-def run(dry_run=False, today=None, ask=None, langs=("en", "hi")):
-    """One guide per language per day (two a day by default). Returns the last entry (or a status)."""
+def run(dry_run=False, today=None, ask=None, langs=("en", "hi"), per_day=1):
+    """Up to per_day guides per language per day (morning run 1, evening run --per-day 2 => four a day since
+    3 Dec 2026, owner: "seo kro aur jda"). Returns the last entry (or a status)."""
     today = today or dt.date.today()
     out = {"status": "done today"}
     for lang in langs:
-        if any(x.get("date") == str(today) and x.get("status") == "published" and x.get("lang") == lang for x in load_log()):
+        if sum(x.get("date") == str(today) and x.get("status") == "published" and x.get("lang") == lang
+               for x in load_log()) >= per_day:
             continue
         out = write_one(lang, dry_run, today, ask)
     return out
@@ -290,13 +292,14 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run")
     r.add_argument("--dry-run", action="store_true")
+    r.add_argument("--per-day", type=int, default=1)
     sub.add_parser("next")
     a = ap.parse_args(argv)
     if a.cmd == "next":
         c, lang = next_topic()
         print(f"{c['id']} ({lang})" if c else "all clusters covered")
         return 0
-    print(json.dumps(run(dry_run=a.dry_run), ensure_ascii=False))
+    print(json.dumps(run(dry_run=a.dry_run, per_day=a.per_day), ensure_ascii=False))
     return 0
 
 

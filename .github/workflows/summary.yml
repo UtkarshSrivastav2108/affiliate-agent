@@ -24,6 +24,8 @@ jobs:
       claude: true        # shorts hooks + frame check, candidate auto review
       run: |
         need essential || exit 0
+        # second pair of site guides (EN + HI) => 4 a day; the SEO pass below deploys them if the gate passes
+        if need optional; then timeout 1300 python3 scripts/guide_writer.py run --per-day 2 || echo "warn: guide writer failed"; fi
         if need optional; then python3 scripts/seo_agent.py --run 3 || echo "warn: seo agent failed"; fi
         # Owner rule (1 Dec 2026): no text-card Shorts ever; only the product-visual pipeline below makes videos.
         # Hindi product video #2 of the day (morning run makes #1; --cap is the total for the day). Skips by itself when nothing is READY.
