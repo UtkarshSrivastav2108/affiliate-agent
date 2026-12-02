@@ -23,7 +23,7 @@ jobs:
       - name: Install Chatterbox (CPU)
         run: |
           pip install --quiet torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install --quiet chatterbox-tts==0.1.7 openai-whisper==20240930
+          pip install --quiet chatterbox-tts==0.1.7 faster-whisper==1.1.1
           sudo apt-get update -qq >/dev/null && sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: Synthesize
         env:
@@ -31,11 +31,12 @@ jobs:
         run: |
           mkdir -p out
           python - <<'EOF'
-          import difflib, os, re, time, torch, torchaudio as ta, whisper
+          import difflib, os, re, time, torch, torchaudio as ta
+          from faster_whisper import WhisperModel
           from chatterbox.mtl_tts import ChatterboxMultilingualTTS
           t = time.time()
           model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-          ear = whisper.load_model("small", device="cpu")
+          ear = WhisperModel("small", device="cpu", compute_type="int8")
           print(f"models loaded in {time.time() - t:.0f}s")
           norm = lambda x: re.sub(r"[^\u0900-\u097F]", "", x).replace("\u093c", "")
           parts = []
@@ -46,7 +47,7 @@ jobs:
                   wav = model.generate(line, language_id="hi", cfg_weight=float(os.environ.get("CFG", "0.5")),
                                        exaggeration=float(os.environ.get("EXAG", "0.5")))
                   ta.save(f"out/try.wav", wav, model.sr)
-                  heard = ear.transcribe("out/try.wav", language="hi")["text"].strip()
+                  heard = "".join(seg.text for seg in ear.transcribe("out/try.wav", language="hi")[0]).strip()
                   score = difflib.SequenceMatcher(None, norm(line), norm(heard)).ratio()
                   print(f"line {i} try {attempt}: {wav.shape[-1] / model.sr:.1f}s in {time.time() - t:.0f}s, match {score:.2f} | heard: {heard}")
                   if not best or score > best[0]:
