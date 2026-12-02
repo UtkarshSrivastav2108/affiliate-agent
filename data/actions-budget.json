@@ -284,8 +284,16 @@
   "46926094277": {
    "name": "Evening run",
    "minutes": 17
+  },
+  "46929111667": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "46926100335": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 319,
- "checked_at": "2026-12-02T23:40"
+ "used": 321,
+ "checked_at": "2026-12-02T23:50"
 }
