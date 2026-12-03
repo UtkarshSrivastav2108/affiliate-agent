@@ -324,8 +324,28 @@
   "46934170272": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "46978491783": {
+   "name": "Coupon refresh",
+   "minutes": 2
+  },
+  "46944454662": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "46942881104": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "46940955229": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "46938762589": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 329,
- "checked_at": "2026-12-03T00:20"
+ "used": 335,
+ "checked_at": "2026-12-03T06:11"
 }

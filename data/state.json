@@ -7,13 +7,12 @@
   "verified-batch1-rejected.json",
   "verified-batch1.json"
  ],
- "last_run": "2026-12-02",
+ "last_run": "2026-12-03",
  "last_results": {
-  "telegram_queue": "prepared 12 drafts; 41 verified products not yet posted; campaign queue (telegram): 6 picks prepared, nothing sent",
-  "growth_insights": "skipped (ENABLE_META is off)",
-  "health": "health check written (reports/health-2026-12-02.md)",
-  "summary": "written reports/daily/summary-2026-12-02.md | growth report: reports/growth/2026-12-02.md",
-  "report": "reports/daily/2026-12-02.md"
+  "coupons": "3 live coupon(s); expired today 0; admitad: 214 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
+  "build": "build + checks + pre-deploy gate OK",
+  "deploy": "deployed",
+  "report": "reports/daily/2026-12-03.md"
  },
  "feed": {
   "checked_at": "2026-12-02T12:27:00",
@@ -44,6 +43,6 @@
    "feed_items_newer_than_latest_pin": 3
   }
  },
- "last_deploy_hash": "c7525391f4803f3ff6df0d4b7b7ceffb7f1e98d08c0ac9ea103aeafa1e4491fc",
- "last_deploy": "2026-12-02"
+ "last_deploy_hash": "810241e90058387bcf53dd2fcb2c337ba1f19aac7eb04715957c5d72cb2390da",
+ "last_deploy": "2026-12-03"
 }
