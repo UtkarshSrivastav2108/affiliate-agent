@@ -352,8 +352,16 @@
   "47005193730": {
    "name": "Coupon refresh",
    "minutes": 3
+  },
+  "47012383279": {
+   "name": "Morning run",
+   "minutes": 2
+  },
+  "47009322232": {
+   "name": "Blogger posts",
+   "minutes": 2
   }
  },
- "used": 339,
- "checked_at": "2026-12-03T06:40"
+ "used": 343,
+ "checked_at": "2026-12-03T08:00"
 }
