@@ -702,197 +702,211 @@
  "B0CF25BXPB": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/lego-technic-mercedes-amg-f1-w14-e-performance-pull-back-42165"
  },
  "B0DDXQ6K4D": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/larah-glassware"
  },
  "B0H3NKM8H9": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/bazaar-men-s-gym-vest-combo-2119336"
  },
  "B0FSCN54D6": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/amazon-brand-presto-ultra-strong-disinfectant-toilet-cleaner-1l-ocean-mist"
  },
  "B09VGZBSNF": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/milton-venice-1000-insulated-casserole-850-ml-grey-douuble-walled-hot-cold"
  },
  "B0D5BJJ8K5": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.walmart.com/ip/18270110891"
  },
  "B0C8T5N6FD": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desertcart.nz/products/243842540-sobby-10-pcs-microfiber-cloth-small-size-kitchen-dish-cleaning"
  },
  "B0846KZNHY": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.pricebefore.com/michelin-500-gsm-pack-4-40x40-b0846kznhy-m968152.html"
  },
  "B0G1TMQ332": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.yahoo.com/lifestyle/drift-car-air-freshener-amazon-212203208.html"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none"
  },
  "B0CQYYSFNH": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.pricebefore.com/crab-premium-car-perfume-absorbent-dangler-b0cqyysfnh-m1246021.html"
  },
  "B0C1K63KMY": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.pricebefore.com/airpro-viva-life-paris-car-perfume-b0c1k63kmy-m1250345.html"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0C9CW16G4": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.flipkart.com/softspun-microfiber-vehicle-washing-cloth/p/itm349a2b96ee0b4"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0FXTH7392": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.flipkart.com/bsb-home-solid-double-sherpa-blanket/p/itme024e48d62a81"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0BDX8KHWV": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0FRY1WHGW": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0FRY5HRJQ": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.flipkart.com/goyal-s-checkered-single-fleece-blanket-ac-room/p/itmaa0ec9581f937"
  },
  "B0CT3RFKSY": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.flipkart.com/signature-floral-double-mink-blanket-heavy-winter/p/itm02a95b0270eb0"
  },
  "B0G71B8PG9": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none"
  },
  "B081SRJVNH": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none"
  },
  "B0F54GKQ38": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/milton-rapid-electric-kettle-1-8l-2156267"
  },
  "B083C6XMKQ": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B09J2T124D": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0C1S894S3": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0FV8W4Y8C": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B083973WX4": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B009P2LK08": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.flipkart.com/bajaj-minor-1000-watts-radiant-room-heater-steel/p/itmc06dc15a13fa4"
  },
  "B0BH8HX3DQ": {
   "attempts": 1,
   "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://thermocool.co.in/products/sun-heater-16"
  },
  "B0FV32YDK4": {
   "attempts": 1,
   "last": "2026-12-03",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/homewiz-1500w-room-heater-blower-with-dual-heat-control-750w-1500w-fan-heater-for-bedroom-room-teal-green"
+ },
+ "B09N3BSBZ2": {
+  "attempts": 1,
+  "last": "2026-12-03",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": null
+  "evidence": "none"
+ },
+ "B08JG1RMJW": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
  }
 }

@@ -238,90 +238,6 @@
   "source": "trending-agent"
  },
  {
-  "asin": "B0FXTH7392",
-  "title": "BSB HOME Ultra-Soft Flannel Sherpa Blanket for Double",
-  "category": "Home & Kitchen",
-  "blurb": "An ultra-soft flannel sherpa blanket sized for a double bed.",
-  "seen_at": "https://magicdrop.in/drops/double-layer-blanket-for-heavy-winter",
-  "trend": {
-   "source": "season",
-   "detail": "Winter blanket demand in December",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-02T08:55",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0BDX8KHWV",
-  "title": "Signature Extra Soft Double Layered Blanket for Heavy Winter",
-  "category": "Home & Kitchen",
-  "blurb": "An extra-soft double-layered blanket meant for heavy winter.",
-  "seen_at": "https://magicdrop.in/drops/double-layer-blanket-for-heavy-winter",
-  "trend": {
-   "source": "season",
-   "detail": "Winter blanket demand in December",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-02T08:55",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0FRY1WHGW",
-  "title": "Goyal's Ultra Soft Flannel Sherpa Blanket for AC (Navy Blue)",
-  "category": "Home & Kitchen",
-  "blurb": "An ultra-soft flannel sherpa blanket in navy blue.",
-  "seen_at": "https://magicdrop.in/drops/double-layer-blanket-for-heavy-winter",
-  "trend": {
-   "source": "season",
-   "detail": "Winter blanket demand in December",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-02T08:55",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0FRY5HRJQ",
-  "title": "Goyal's Ultra Soft Flannel Sherpa Blanket for AC (Ice Blue)",
-  "category": "Home & Kitchen",
-  "blurb": "An ultra-soft flannel sherpa blanket in ice blue.",
-  "seen_at": "https://magicdrop.in/drops/double-layer-blanket-for-heavy-winter",
-  "trend": {
-   "source": "season",
-   "detail": "Winter blanket demand in December",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-02T08:55",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CT3RFKSY",
-  "title": "Signature Double Bed Double Layer Mink Wool Blanket",
-  "category": "Home & Kitchen",
-  "blurb": "A double-layer mink wool blanket for a double bed.",
-  "seen_at": "https://magicdrop.in/drops/double-layer-blanket-for-heavy-winter",
-  "trend": {
-   "source": "season",
-   "detail": "Winter blanket demand in December",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-02T08:55",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0G71B8PG9",
-  "title": "ABRAZO Printed Floral Heavy Winter Blanket",
-  "category": "Home & Kitchen",
-  "blurb": "A printed floral blanket made for heavy winter.",
-  "seen_at": "https://magicdrop.in/drops/double-layer-blanket-for-heavy-winter",
-  "trend": {
-   "source": "season",
-   "detail": "Winter blanket demand in December",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-02T08:55",
-  "source": "trending-agent"
- },
- {
   "asin": "B0B5YFJJDZ",
   "title": "HOLD UP LED Vanity Mirror Lights Kit",
   "category": "Beauty",
@@ -686,20 +602,6 @@
   "source": "trending-agent"
  },
  {
-  "asin": "B081SRJVNH",
-  "title": "Nr Retail Water Heater Immersion 1500W Rod for Winter - Black",
-  "category": "Home & Kitchen",
-  "blurb": "A 1500W immersion water heater rod for winter use.",
-  "seen_at": "https://www.amazon.in/Retail-Water-Heater-Immersion-Winter/dp/B081SRJVNH",
-  "trend": {
-   "source": "season",
-   "detail": "December winter water heating demand",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-01T08:55",
-  "source": "trending-agent"
- },
- {
   "asin": "B0G2XK3YN4",
   "title": "Christmas Wreath for Home Decoration Hanging Door Berries Decorative",
   "category": "Home Decor",
@@ -882,48 +784,6 @@
   "source": "trending-agent"
  },
  {
-  "asin": "B0F54GKQ38",
-  "title": "Milton Rapid Electric Kettle, 1.8L",
-  "category": "Home & Kitchen",
-  "blurb": "A 1.8 litre electric kettle with a single-touch operation.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B083C6XMKQ",
-  "title": "Aliston Atom Kitchen Weighing Machine, 10 kg",
-  "category": "Home & Kitchen",
-  "blurb": "A 10 kg digital kitchen weighing scale.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B09J2T124D",
-  "title": "NutriPro Juicer Mixer Grinder, 500W",
-  "category": "Home & Kitchen",
-  "blurb": "A 500W juicer mixer grinder with multiple blades.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
   "asin": "B08LQRXXNB",
   "title": "Homestrap Non-Woven Saree Cover Set of 6",
   "category": "Fashion",
@@ -932,20 +792,6 @@
   "trend": {
    "source": "bestseller",
    "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker). Also fits wedding-season saree storage and gifting.",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
-  },
-  "discovered_at": "2026-11-29T16:49",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0C1S894S3",
-  "title": "Wakefit Waterproof Terry Cotton Mattress Protector, King",
-  "category": "Home & Kitchen",
-  "blurb": "A waterproof terry cotton mattress protector in king size.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/",
-  "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Home & Kitchen bestseller report (MetricsCart tracker).",
    "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Home%20%26%20Kitchen/"
   },
   "discovered_at": "2026-11-29T16:49",
@@ -1120,62 +966,6 @@
   "source": "trending-agent"
  },
  {
-  "asin": "B0FV8W4Y8C",
-  "title": "DORESshop Energy Efficient Room Heater for Bedroom - Silent Electric Heater 800watts",
-  "category": "Home & Kitchen",
-  "blurb": "Portable 800W foldable blower-style room heater for winter.",
-  "seen_at": "https://www.amazon.in/DORESshop-Energy-Efficient-Heater-Bedroom/dp/B0FV8W4Y8C",
-  "trend": {
-   "source": "season",
-   "detail": "Winter heater demand in North India from late November",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:47",
-  "source": "trending-agent"
- },
- {
-  "asin": "B083973WX4",
-  "title": "Orient Electric Areva Portable Room Heater",
-  "category": "Home & Kitchen",
-  "blurb": "Portable room heater with an adjustable thermostat.",
-  "seen_at": "https://www.amazon.in/Orient-Electric-Areva-Adjustable-Thermostat/dp/B083973WX4",
-  "trend": {
-   "source": "season",
-   "detail": "Winter heater demand from late November",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:47",
-  "source": "trending-agent"
- },
- {
-  "asin": "B009P2LK08",
-  "title": "Bajaj Minor 1000 Watts Radiant Room Heater",
-  "category": "Home & Kitchen",
-  "blurb": "1000W radiant room heater for small rooms.",
-  "seen_at": "https://www.amazon.in/Bajaj-Minor-1000-Watt-Room-Heater/dp/B009P2LK08",
-  "trend": {
-   "source": "season",
-   "detail": "Winter heater demand from late November",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:47",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0BH8HX3DQ",
-  "title": "SUMMERCOOL Sun Heater (16 Inch Disk) room heater",
-  "category": "Home & Kitchen",
-  "blurb": "16-inch disk-style lightweight room heater.",
-  "seen_at": "https://www.amazon.in/SUMMERCOOL-Sun-Heater-16-Lightweight/dp/B0BH8HX3DQ",
-  "trend": {
-   "source": "season",
-   "detail": "Winter heater demand from late November",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:47",
-  "source": "trending-agent"
- },
- {
   "asin": "B0GV97PWNJ",
   "title": "Gift Basket Hamper Basket Set of 2 with Net Cover",
   "category": "Gifts & Decor",
@@ -1338,20 +1128,6 @@
   "trend": {
    "source": "season",
    "detail": "Festive and wedding-season gifting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-11-29T14:18",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0FV32YDK4",
-  "title": "HomeWiz 1500W Room Heater Blower with Dual Heat Control (750W/1500W)",
-  "category": "Home & Kitchen",
-  "blurb": "A 1500W room heater blower with two heat settings.",
-  "seen_at": "https://www.amazon.in/HomeWiz-Vertical-Horizontal-Certified-Warranty/dp/B0FV32YDK4",
-  "trend": {
-   "source": "season",
-   "detail": "Late-November onset of winter drives room-heater demand",
    "evidence_url": ""
   },
   "discovered_at": "2026-11-29T14:18",
@@ -1636,12 +1412,6 @@
   },
   "discovered_at": "2026-11-29T13:52",
   "source": "trending-agent"
- },
- {
-  "asin": "B0CF25BXPB",
-  "title": "10Club Brass Ganesha Idol for Car, 6.8 cm",
-  "category": "Car Dashboard Idols",
-  "blurb": "A brass antique-finish Ganesha idol for car or home."
  },
  {
   "asin": "B0GCJ7YLR3",
@@ -2086,72 +1856,6 @@
   "title": "Craftribal Black Ceramic Vases, Set of 3",
   "category": "Home Decor",
   "blurb": "Three 6-inch black ceramic vases for decor and dry flowers."
- },
- {
-  "asin": "B0DDXQ6K4D",
-  "title": "Ambrane 85W Car Charger for Mobile & Laptop",
-  "category": "Car Accessories",
-  "blurb": "A high-wattage car charger for both phones and laptops."
- },
- {
-  "asin": "B0H3NKM8H9",
-  "title": "Verilux 12V Car Charger Kit Max",
-  "category": "Car Accessories",
-  "blurb": "A 12V car charger kit for powering devices from the car socket."
- },
- {
-  "asin": "B0FSCN54D6",
-  "title": "Car Battery Charger 12V 6A Smart",
-  "category": "Car Accessories",
-  "blurb": "A smart 12V 6A charger for topping up a car battery."
- },
- {
-  "asin": "B09VGZBSNF",
-  "title": "TANTRA Magno Magnetic Mobile Holder for Car",
-  "category": "Car Accessories",
-  "blurb": "A magnetic phone holder that mounts your phone inside the car."
- },
- {
-  "asin": "B0D5BJJ8K5",
-  "title": "Asmofit Orthopaedic Memory Foam Car Back Rest",
-  "category": "Car Accessories",
-  "blurb": "A memory-foam back-rest cushion for a car seat."
- },
- {
-  "asin": "B0C8T5N6FD",
-  "title": "SOBBY Reusable Microfiber Cloth, 10 Pcs",
-  "category": "Car Accessories",
-  "blurb": "A 10-piece pack of reusable microfiber cleaning cloths."
- },
- {
-  "asin": "B0846KZNHY",
-  "title": "Michelin 500 GSM Microfiber Cloth, Pack of 4",
-  "category": "Car Accessories",
-  "blurb": "Four 500 GSM microfiber cleaning cloths, 40 x 40 cm."
- },
- {
-  "asin": "B0G1TMQ332",
-  "title": "Neodrift NeoWheel Car Dashboard Air Freshener",
-  "category": "Car Accessories",
-  "blurb": "A dashboard-mounted car air freshener."
- },
- {
-  "asin": "B0CQYYSFNH",
-  "title": "Crab Premium Car Perfume with Dangler (Aura)",
-  "category": "Car Accessories",
-  "blurb": "A hanging car perfume with an absorbent dangler."
- },
- {
-  "asin": "B0C1K63KMY",
-  "title": "Airpro Viva Life Paris Car Perfume",
-  "category": "Car Accessories",
-  "blurb": "A car perfume in the Viva Life Paris scent."
- },
- {
-  "asin": "B0C9CW16G4",
-  "title": "SOFTSPUN 600 GSM Microfiber Cloth for Car",
-  "category": "Car Accessories",
-  "blurb": "A 600 GSM microfiber cloth for car cleaning."
  },
  {
   "asin": "B0HF83FVWX",

@@ -75,5 +75,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "ganesh-ji-ki-murti-ghar-mein-kaise-rakhe"
+ },
+ {
+  "date": "2026-12-03",
+  "cluster": "shiv-murti-ghar",
+  "lang": "en",
+  "status": "published",
+  "slug": "shiv-ji-ki-murti-ghar-mein-rakhna"
+ },
+ {
+  "date": "2026-12-03",
+  "cluster": "shiv-murti-ghar",
+  "lang": "hi",
+  "status": "published",
+  "slug": "shiv-ji-ki-murti-ghar-mein-kaise-rakhen"
  }
 ]

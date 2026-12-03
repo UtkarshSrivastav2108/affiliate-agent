@@ -4032,6 +4032,18 @@
     "at": "2026-11-29T03:35:15",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4040,7 +4052,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T03:35:15",
+  "status_at": "2026-12-03T21:58:48",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4089,6 +4101,18 @@
     "at": "2026-11-29T03:35:15",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4097,7 +4121,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-11-29T03:35:15",
+  "status_at": "2026-12-03T21:58:48",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4514,6 +4538,18 @@
     "at": "2026-12-03T08:41:53",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4522,7 +4558,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-03T08:41:53",
+  "status_at": "2026-12-03T21:58:48",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -9227,13 +9263,19 @@
  },
  "B0DDXQ6K4D": {
   "key": "B0DDXQ6K4D",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9242,8 +9284,8 @@
   "title": "Ambrane 85W Car Charger for Mobile & Laptop",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0DDXQ6K4D",
@@ -9278,13 +9320,19 @@
  },
  "B0H3NKM8H9": {
   "key": "B0H3NKM8H9",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9293,8 +9341,8 @@
   "title": "Verilux 12V Car Charger Kit Max",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0H3NKM8H9",
@@ -9329,13 +9377,19 @@
  },
  "B0FSCN54D6": {
   "key": "B0FSCN54D6",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9344,8 +9398,8 @@
   "title": "Car Battery Charger 12V 6A Smart",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0FSCN54D6",
@@ -9380,13 +9434,19 @@
  },
  "B09VGZBSNF": {
   "key": "B09VGZBSNF",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9395,8 +9455,8 @@
   "title": "TANTRA Magno Magnetic Mobile Holder for Car",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B09VGZBSNF",
@@ -9431,13 +9491,19 @@
  },
  "B0D5BJJ8K5": {
   "key": "B0D5BJJ8K5",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9446,8 +9512,8 @@
   "title": "Asmofit Orthopaedic Memory Foam Car Back Rest",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0D5BJJ8K5",
@@ -9482,13 +9548,19 @@
  },
  "B0C8T5N6FD": {
   "key": "B0C8T5N6FD",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9497,8 +9569,8 @@
   "title": "SOBBY Reusable Microfiber Cloth, 10 Pcs",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0C8T5N6FD",
@@ -9533,13 +9605,19 @@
  },
  "B0846KZNHY": {
   "key": "B0846KZNHY",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9548,8 +9626,8 @@
   "title": "Michelin 500 GSM Microfiber Cloth, Pack of 4",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0846KZNHY",
@@ -9584,13 +9662,19 @@
  },
  "B0G1TMQ332": {
   "key": "B0G1TMQ332",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9599,8 +9683,8 @@
   "title": "Neodrift NeoWheel Car Dashboard Air Freshener",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0G1TMQ332",
@@ -9635,13 +9719,19 @@
  },
  "B0CQYYSFNH": {
   "key": "B0CQYYSFNH",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9650,8 +9740,8 @@
   "title": "Crab Premium Car Perfume with Dangler (Aura)",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0CQYYSFNH",
@@ -9686,13 +9776,19 @@
  },
  "B0C1K63KMY": {
   "key": "B0C1K63KMY",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9701,8 +9797,8 @@
   "title": "Airpro Viva Life Paris Car Perfume",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0C1K63KMY",
@@ -9737,13 +9833,19 @@
  },
  "B0C9CW16G4": {
   "key": "B0C9CW16G4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9752,8 +9854,8 @@
   "title": "SOFTSPUN 600 GSM Microfiber Cloth for Car",
   "category": "Car Accessories",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0C9CW16G4",
@@ -12757,7 +12859,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-12-03T21:58:48"
   },
   "title": "amazon basics Electric Multipurpose Kettle Stainless Steel Auto Shut-off",
   "category": "Home & Kitchen",
@@ -12801,7 +12904,8 @@
    "commission_note": null
   },
   "stars": 4.2,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0DH2BX11X": {
   "key": "B0DH2BX11X",
@@ -13951,7 +14055,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-12-03T21:58:48"
   },
   "title": "Deepam Multi Fragrance Agarbatti for Puja 6 Fragrance 100 Sticks",
   "category": "Devotional",
@@ -13995,7 +14100,8 @@
    "commission_note": null
   },
   "stars": 4.5,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0HDXVTY9V": {
   "key": "B0HDXVTY9V",
@@ -14091,7 +14197,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-12-03T21:58:48"
   },
   "title": "300ml Essential Oil Diffuser & Humidifier LED Night Light",
   "category": "Home & Kitchen",
@@ -14135,7 +14242,8 @@
    "commission_note": null
   },
   "stars": 4.1,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0CR1851X8": {
   "key": "B0CR1851X8",
@@ -14233,7 +14341,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T03:35:15"
+   "site": "2026-11-29T03:35:15",
+   "telegram": "2026-12-03T21:58:48"
   },
   "title": "Just Herbs Festive Makeup Kit Complete Face Eye Lip Diwali Gift",
   "category": "Beauty",
@@ -14271,7 +14380,8 @@
    "commission_note": null
   },
   "stars": 4.1,
-  "verified_at": "2026-11-29"
+  "verified_at": "2026-11-29",
+  "published_unverified": false
  },
  "B0HLSSVFM1": {
   "key": "B0HLSSVFM1",
@@ -16971,21 +17081,27 @@
  },
  "B0FV32YDK4": {
   "key": "B0FV32YDK4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:19:59",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "HomeWiz 1500W Room Heater Blower with Dual Heat Control (750W/1500W)",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-11-29T14:19:59",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FV32YDK4",
    "name": "HomeWiz 1500W Room Heater Blower with Dual Heat Control (750W/1500W)",
@@ -17835,21 +17951,27 @@
  },
  "B0FV8W4Y8C": {
   "key": "B0FV8W4Y8C",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "DORESshop Energy Efficient Room Heater for Bedroom - Silent Electric Heater 800watts",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FV8W4Y8C",
    "name": "DORESshop Energy Efficient Room Heater for Bedroom - Silent Electric Heater 800watts",
@@ -17879,21 +18001,27 @@
  },
  "B083973WX4": {
   "key": "B083973WX4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Orient Electric Areva Portable Room Heater",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B083973WX4",
    "name": "Orient Electric Areva Portable Room Heater",
@@ -17923,21 +18051,27 @@
  },
  "B009P2LK08": {
   "key": "B009P2LK08",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Bajaj Minor 1000 Watts Radiant Room Heater",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B009P2LK08",
    "name": "Bajaj Minor 1000 Watts Radiant Room Heater",
@@ -17967,21 +18101,27 @@
  },
  "B0BH8HX3DQ": {
   "key": "B0BH8HX3DQ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "SUMMERCOOL Sun Heater (16 Inch Disk) room heater",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BH8HX3DQ",
    "name": "SUMMERCOOL Sun Heater (16 Inch Disk) room heater",
@@ -18953,21 +19093,27 @@
  },
  "B0F54GKQ38": {
   "key": "B0F54GKQ38",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Milton Rapid Electric Kettle, 1.8L",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0F54GKQ38",
    "name": "Milton Rapid Electric Kettle, 1.8L",
@@ -18997,21 +19143,27 @@
  },
  "B083C6XMKQ": {
   "key": "B083C6XMKQ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Aliston Atom Kitchen Weighing Machine, 10 kg",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B083C6XMKQ",
    "name": "Aliston Atom Kitchen Weighing Machine, 10 kg",
@@ -19041,21 +19193,27 @@
  },
  "B09J2T124D": {
   "key": "B09J2T124D",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "NutriPro Juicer Mixer Grinder, 500W",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B09J2T124D",
    "name": "NutriPro Juicer Mixer Grinder, 500W",
@@ -19129,21 +19287,27 @@
  },
  "B0C1S894S3": {
   "key": "B0C1S894S3",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Wakefit Waterproof Terry Cotton Mattress Protector, King",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0C1S894S3",
    "name": "Wakefit Waterproof Terry Cotton Mattress Protector, King",
@@ -22998,21 +23162,27 @@
  },
  "B081SRJVNH": {
   "key": "B081SRJVNH",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Nr Retail Water Heater Immersion 1500W Rod for Winter - Black",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B081SRJVNH",
    "name": "Nr Retail Water Heater Immersion 1500W Rod for Winter - Black",
@@ -23356,21 +23526,27 @@
  },
  "B0FXTH7392": {
   "key": "B0FXTH7392",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "BSB HOME Ultra-Soft Flannel Sherpa Blanket for Double",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FXTH7392",
    "name": "BSB HOME Ultra-Soft Flannel Sherpa Blanket for Double",
@@ -23400,21 +23576,27 @@
  },
  "B0BDX8KHWV": {
   "key": "B0BDX8KHWV",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Signature Extra Soft Double Layered Blanket for Heavy Winter",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BDX8KHWV",
    "name": "Signature Extra Soft Double Layered Blanket for Heavy Winter",
@@ -23444,21 +23626,27 @@
  },
  "B0FRY1WHGW": {
   "key": "B0FRY1WHGW",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Goyal's Ultra Soft Flannel Sherpa Blanket for AC (Navy Blue)",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FRY1WHGW",
    "name": "Goyal's Ultra Soft Flannel Sherpa Blanket for AC (Navy Blue)",
@@ -23488,21 +23676,27 @@
  },
  "B0FRY5HRJQ": {
   "key": "B0FRY5HRJQ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Goyal's Ultra Soft Flannel Sherpa Blanket for AC (Ice Blue)",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FRY5HRJQ",
    "name": "Goyal's Ultra Soft Flannel Sherpa Blanket for AC (Ice Blue)",
@@ -23532,21 +23726,27 @@
  },
  "B0CT3RFKSY": {
   "key": "B0CT3RFKSY",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Signature Double Bed Double Layer Mink Wool Blanket",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CT3RFKSY",
    "name": "Signature Double Bed Double Layer Mink Wool Blanket",
@@ -23576,21 +23776,27 @@
  },
  "B0G71B8PG9": {
   "key": "B0G71B8PG9",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T21:58:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "ABRAZO Printed Floral Heavy Winter Blanket",
   "category": "Home & Kitchen",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-03T21:58:48",
+  "source": "verified-auto-2026-12-03-rejected.json",
   "offer": {
    "offer_id": "amzn:B0G71B8PG9",
    "name": "ABRAZO Printed Floral Heavy Winter Blanket",
