@@ -420,8 +420,12 @@
   "47071767892": {
    "name": "SEO agent",
    "minutes": 17
+  },
+  "47076698316": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 403,
- "checked_at": "2026-12-03T15:00"
+ "used": 404,
+ "checked_at": "2026-12-03T16:00"
 }
