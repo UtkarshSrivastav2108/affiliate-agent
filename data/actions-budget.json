@@ -344,8 +344,16 @@
   "46938762589": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "47008832957": {
+   "name": "SEO agent",
+   "minutes": 1
+  },
+  "47005193730": {
+   "name": "Coupon refresh",
+   "minutes": 3
   }
  },
- "used": 335,
- "checked_at": "2026-12-03T06:11"
+ "used": 339,
+ "checked_at": "2026-12-03T06:40"
 }
