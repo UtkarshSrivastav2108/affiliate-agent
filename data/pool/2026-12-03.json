@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-03",
+ "size": 15,
+ "mix": {
+  "trending": 12,
+  "deal": 0,
+  "evergreen": 3
+ },
+ "note": "",
+ "items": [
+  {
+   "key": "B0DDY6MJGR",
+   "title": "999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait",
+   "category": "Shiva Paintings",
+   "store": "amazon",
+   "trend_score": 18,
+   "deal_score": 0,
+   "base_score": 74.9,
+   "focus": true,
+   "final": 59.7,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Post-Diwali home décor refresh and devotional gifting drive strong demand for Shiva canvas paintings",
+    "evidence_url": "https://www.amazon.in/shiva-canvas-painting/s?k=shiva+canvas+painting"
+   }
+  },
+  {
+   "key": "B0CPYHZLV5",
+   "title": "Ritwika's Abstract Lord Shiva Canvas, Brown",
+   "category": "Shiva Paintings",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 81.8,
+   "focus": true,
+   "final": 55.9,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0DF5D9241",
+   "title": "Nozvera Radha Krishna Painting, Round Golden Frame",
+   "category": "Deity Paintings",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 81.2,
+   "focus": true,
+   "final": 55.6,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0CWLPD8VP",
+   "title": "THE DECOR COMPANY Metal Analog Wall Clock Floral Design",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 8,
+   "deal_score": 0,
+   "base_score": 67.4,
+   "focus": true,
+   "final": 51.9,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding season and housewarming gifting in November–December boost decorative wall clock sales on Amazon.in",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0C5MT21KB",
+   "title": "Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 38,
+   "deal_score": 0,
+   "base_score": 72.7,
+   "focus": false,
+   "final": 51.6,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Appears in Amazon.in Dashboard Figurines & Idols bestseller list; boosted by Diwali gifting tail",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/automotive/5816261031/ref=sr_bs_1_5816261031_1"
+   }
+  },
+  {
+   "key": "B0CLHWY2WN",
+   "title": "Fabture Woolen Shawl for Women Winter Wear Warm Shawls Green",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 8,
+   "deal_score": 0,
+   "base_score": 65.9,
+   "focus": true,
+   "final": 51.2,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Peak November–December winter season drives woolen shawl sales on Amazon India",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DH2BX11X",
+   "title": "Fully Plain Pashmina Stole Shawl Scarf for Women and Girls Grey",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 8,
+   "deal_score": 0,
+   "base_score": 64.5,
+   "focus": true,
+   "final": 50.5,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "November winter onset in India lifts demand for woolen shawls and stoles across women's fashion",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CH4Q3M2D",
+   "title": "ULTRA SHINE Metal Wall Art, Mountain with Deer",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 62.8,
+   "focus": true,
+   "final": 46.4,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0CJTKBMK7",
+   "title": "amazon basics Electric Multipurpose Kettle Stainless Steel Auto Shut-off",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 8,
+   "deal_score": 0,
+   "base_score": 55.0,
+   "focus": true,
+   "final": 45.7,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Winter season boosts electric kettle searches as Indian consumers seek hot beverages and quick cooking",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0BGM5VH4S",
+   "title": "Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chandan",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 18,
+   "deal_score": 0,
+   "base_score": 75.2,
+   "focus": false,
+   "final": 44.8,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Post-Diwali puja season and ongoing wedding ceremonies sustain strong agarbatti demand on Amazon.in",
+    "evidence_url": "https://www.amazon.in/best-agarbatti-fragrance/s?k=best+agarbatti+fragrance"
+   }
+  },
+  {
+   "key": "B0FN6BPW8J",
+   "title": "AmazonBasics Compact Portable Room Heater Electric Convection",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 38,
+   "deal_score": 0,
+   "base_score": 54.0,
+   "focus": false,
+   "final": 42.2,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Listed in Amazon.in Room Heaters bestseller category as North India winter demand peaks in November",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/kitchen/2083424031"
+   }
+  },
+  {
+   "key": "B0CP9VC4TY",
+   "title": "Deepam Multi Fragrance Agarbatti for Puja 6 Fragrance 100 Sticks",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 18,
+   "deal_score": 0,
+   "base_score": 69.4,
+   "focus": false,
+   "final": 41.9,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Diwali festive puja season and daily devotional use drive strong agarbatti sales in India",
+    "evidence_url": "https://www.amazon.in/best-agarbatti-fragrance/s?k=best+agarbatti+fragrance"
+   }
+  },
+  {
+   "key": "B0HBR7B2WZ",
+   "title": "Just Herbs Festive Makeup Kit Complete Face Eye Lip Diwali Gift",
+   "category": "Beauty",
+   "store": "amazon",
+   "trend_score": 18,
+   "deal_score": 0,
+   "base_score": 66.0,
+   "focus": false,
+   "final": 40.2,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Diwali festive gifting and wedding season lift demand for curated beauty gift kits in India",
+    "evidence_url": "https://www.amazon.in/diwali-makeup/s?k=diwali+makeup"
+   }
+  },
+  {
+   "key": "B0G52HVDWR",
+   "title": "300ml Essential Oil Diffuser & Humidifier LED Night Light",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 38,
+   "deal_score": 0,
+   "base_score": 46.5,
+   "focus": false,
+   "final": 38.5,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Ranked #6 in Scented Oil Diffusers on Amazon.in and #3,415 overall in Health & Personal Care",
+    "evidence_url": "https://www.amazon.in/300ml-Essential-Oil-Diffuser-Humidifier/dp/B0G52HVDWR"
+   }
+  },
+  {
+   "key": "B0BFCZTYJH",
+   "title": "Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 18,
+   "deal_score": 0,
+   "base_score": 62.0,
+   "focus": false,
+   "final": 38.2,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Diwali lighting and December Christmas décor together drive LED string light demand through November",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/kitchen/1380500031"
+   }
+  }
+ ]
+}

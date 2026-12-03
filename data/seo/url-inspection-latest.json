@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "status": "ok",
  "checked": 60,
  "results": {
@@ -60,12 +60,12 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
   "https://goingsocial-deals.netlify.app/car.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-02T11:48:02Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/car.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/fashion.html": {
    "verdict": "PASS",
@@ -275,6 +275,22 @@
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   },
+  "https://goingsocial-deals.netlify.app/guides/ganesh-ji-ki-murti-ghar-mein-kaise-rakhe.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/ganesh-murti-for-home-where-to-keep.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/hair-dryer-buying-guide.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -428,12 +444,12 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
   "https://goingsocial-deals.netlify.app/stories/christmas-decoration-items-india.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-02T15:51:45Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/stories/christmas-decoration-items-india.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/stories/christmas-sajavat-ka-saman.html": {
    "verdict": "NEUTRAL",
@@ -466,22 +482,6 @@
    "googleCanonical": "https://goingsocial-deals.netlify.app/stories/electric-kettle-buying-guide.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/stories/hair-dryer-buying-guide.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/stories/housewarming-gift-ideas.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
   }
  },
  "errors": {},
@@ -489,7 +489,7 @@
   {
    "path": "https://goingsocial-deals.netlify.app/sitemap.xml",
    "lastSubmitted": "2026-11-30T12:13:52.574Z",
-   "lastDownloaded": "2026-11-30T12:13:53.516Z",
+   "lastDownloaded": "2026-12-02T10:15:34.598Z",
    "isPending": false,
    "errors": "0",
    "warnings": "0"

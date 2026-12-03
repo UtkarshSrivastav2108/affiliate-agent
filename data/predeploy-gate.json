@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-03T06:12",
- "deploy_allowed": true,
+ "checked_at": "2026-12-03T08:44",
+ "deploy_allowed": false,
  "checks": {
   "tests": {
-   "pass": true,
-   "detail": "Ran 621 tests in 35.229s OK (skipped=4)"
+   "pass": false,
+   "detail": "FAILED (errors=1, skipped=2); ERROR: test_run_without_network_writes_file_and_report (test_performance_learner.Learn.test_run_without_network_writes_file_and_report)"
   },
   "site": {
    "pass": true,
@@ -12,7 +12,7 @@
   },
   "feed": {
    "pass": true,
-   "detail": "37 items"
+   "detail": "39 items"
   },
   "schema": {
    "pass": true,
@@ -24,7 +24,7 @@
   },
   "links": {
    "pass": true,
-   "detail": "link audit: 2127 affiliate links, 0 errors, 12 warnings -> reports/link-audit-2026-12-03.md"
+   "detail": "link audit: 2140 affiliate links, 0 errors, 12 warnings -> reports/link-audit-2026-12-03.md"
   }
  }
 }

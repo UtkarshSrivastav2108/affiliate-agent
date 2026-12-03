@@ -687,14 +687,210 @@
  },
  "B0D9WMC1Q7": {
   "attempts": 1,
-  "last": "2026-12-02",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-03",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0CPSJ3ZTS": {
   "attempts": 1,
-  "last": "2026-12-02",
+  "last": "2026-12-03",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
+ },
+ "B0CF25BXPB": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DDXQ6K4D": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0H3NKM8H9": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FSCN54D6": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09VGZBSNF": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0D5BJJ8K5": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0C8T5N6FD": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0846KZNHY": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0G1TMQ332": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.yahoo.com/lifestyle/drift-car-air-freshener-amazon-212203208.html"
+ },
+ "B0CQYYSFNH": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.pricebefore.com/crab-premium-car-perfume-absorbent-dangler-b0cqyysfnh-m1246021.html"
+ },
+ "B0C1K63KMY": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.pricebefore.com/airpro-viva-life-paris-car-perfume-b0c1k63kmy-m1250345.html"
+ },
+ "B0C9CW16G4": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.flipkart.com/softspun-microfiber-vehicle-washing-cloth/p/itm349a2b96ee0b4"
+ },
+ "B0FXTH7392": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.flipkart.com/bsb-home-solid-double-sherpa-blanket/p/itme024e48d62a81"
+ },
+ "B0BDX8KHWV": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FRY1WHGW": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FRY5HRJQ": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CT3RFKSY": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0G71B8PG9": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B081SRJVNH": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0F54GKQ38": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B083C6XMKQ": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09J2T124D": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0C1S894S3": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FV8W4Y8C": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B083973WX4": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B009P2LK08": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BH8HX3DQ": {
+  "attempts": 1,
+  "last": "2026-12-03",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FV32YDK4": {
+  "attempts": 1,
+  "last": "2026-12-03",
   "outcome": "retry",
   "detail": "not confirmed in search results",
   "evidence": null

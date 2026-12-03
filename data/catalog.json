@@ -4502,6 +4502,18 @@
     "at": "2026-12-02T22:35:16",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-03T08:41:53",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-03T08:41:53",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4510,7 +4522,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-02T22:35:16",
+  "status_at": "2026-12-03T08:41:53",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -20886,10 +20898,12 @@
     "maha-shivratri-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-12-02T12:17:13"
+    "site": "2026-12-02T12:17:13",
+    "telegram": "2026-12-02T21:55:48"
    },
    "clicks": null,
    "orders": null,
@@ -21108,10 +21122,12 @@
     "maha-shivratri-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-12-02T12:17:13"
+    "site": "2026-12-02T12:17:13",
+    "telegram": "2026-12-02T21:55:48"
    },
    "clicks": null,
    "orders": null,
@@ -23882,7 +23898,33 @@
   "category": "Gifts & Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B09N3BSBZ2",
+   "name": "Collectible India 50 Pcs Christmas Mini Ornaments Decoration Set - Christmas Tree",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08JG1RMJW": {
   "key": "B08JG1RMJW",
@@ -23900,7 +23942,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B08JG1RMJW",
+   "name": "PESCA Flower Fairy String Lights for Diwali,Christmas & Home Decoration Lights",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BTSR9R8G": {
   "key": "B0BTSR9R8G",
@@ -23918,7 +23986,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0BTSR9R8G",
+   "name": "PESCA Flower Fairy String Lights for Indoor Outdoor Decoration Diwali Light",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CL97ZXT3": {
   "key": "B0CL97ZXT3",
@@ -23936,7 +24030,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CL97ZXT3",
+   "name": "fizzytech Fairy Lights for Room Decoration, Bedroom, Balcony, Christmas & Diwali",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08X3L4BT8": {
   "key": "B08X3L4BT8",
@@ -23954,7 +24074,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B08X3L4BT8",
+   "name": "fizzytech Star Fairy String Lights, 12 Meter Multicolour Copper Wire 60 LED",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B082YH1TPN": {
   "key": "B082YH1TPN",
@@ -23972,7 +24118,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B082YH1TPN",
+   "name": "Desidiya Battery Powered Copper String LED Fairy Lights",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BP2NTFR4": {
   "key": "B0BP2NTFR4",
@@ -23990,7 +24162,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0BP2NTFR4",
+   "name": "Java Trade Decorative Fairy String Lights Holiday Xmas Decor Battery Multi-Color",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07KZPD6C9": {
   "key": "B07KZPD6C9",
@@ -24008,7 +24206,33 @@
   "category": "Gifts & Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B07KZPD6C9",
+   "name": "Ujjwal Handlooms Charming Santa Claus & Christmas Greeting Card Hamper",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BN8ZK2YJ": {
   "key": "B0BN8ZK2YJ",
@@ -24026,7 +24250,33 @@
   "category": "Gifts & Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0BN8ZK2YJ",
+   "name": "Christmas Gift Basket/Christmas Gift Hamper/Christmas Cake Gift-Decorated Basket",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BN8YMMH4": {
   "key": "B0BN8YMMH4",
@@ -24044,7 +24294,33 @@
   "category": "Gifts & Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0BN8YMMH4",
+   "name": "Christmas Gift Basket/Christmas Gift Hamper/Christmas Cake Gift-Decorated Basket",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CHW784MT": {
   "key": "B0CHW784MT",
@@ -24062,6 +24338,32 @@
   "category": "Gifts & Decor",
   "store": "amazon",
   "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CHW784MT",
+   "name": "HASTHIP Christmas Hamper Box 10 Pcs With Lid Handle Ribbon Santa Pattern",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }

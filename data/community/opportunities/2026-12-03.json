@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T08:45:16",
+ "notes": [
+  "reddit api NOT_CONFIGURED (missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME); web agent used for Reddit threads",
+  "agent: no threads returned; agent said: I couldn't find any real thread URLs, so I'm returning an empty array. The searches returned only blogs, shopping pages and a Reddit mirror, with no Reddit or Quora question pages. I didn't want to guess or build URLs. BEGIN_JSON [] END_JSO…"
+ ],
+ "ids": []
+}
