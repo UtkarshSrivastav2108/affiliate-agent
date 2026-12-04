@@ -68,8 +68,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "48e460df50dbfc46",
-  "date": "2026-12-03"
+  "hash": "c3d6aff5e8a720e2",
+  "date": "2026-12-04"
  },
  "sitemap:/picks.html": {
   "hash": "d1df8bd6910bf86c",
@@ -200,12 +200,12 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides/mahadev-keychains.html": {
-  "hash": "374c42cc53f57bc7",
-  "date": "2026-12-03"
+  "hash": "04ee685e07b892f8",
+  "date": "2026-12-04"
  },
  "sitemap:/guides/mahadev-painting-living-room-ke-liye-kaise-chune.html": {
-  "hash": "06989f4228e33e1c",
-  "date": "2026-12-03"
+  "hash": "1727082b5cabc5fc",
+  "date": "2026-12-04"
  },
  "sitemap:/guides/mixer-grinder-kaise-chune.html": {
   "hash": "62183dc041677751",
@@ -216,12 +216,12 @@
   "date": "2026-12-03"
  },
  "sitemap:/guides/shiv-ji-ki-painting-ghar-mein-kahan-lagaye.html": {
-  "hash": "67ad2d72ded21a65",
-  "date": "2026-12-03"
+  "hash": "9368fa85a7bacecb",
+  "date": "2026-12-04"
  },
  "sitemap:/guides/shiva-painting-vastu-guide.html": {
-  "hash": "7cde38bf5361fc51",
-  "date": "2026-12-03"
+  "hash": "caf3d1f85c669bab",
+  "date": "2026-12-04"
  },
  "sitemap:/guides/shiva-paintings-for-home.html": {
   "hash": "88defcb44b6a42d6",
@@ -856,12 +856,12 @@
   "date": "2026-12-03"
  },
  "sitemap:/guides/ganesh-ji-ki-murti-ghar-mein-kaise-rakhe.html": {
-  "hash": "e4e53484168186ee",
-  "date": "2026-12-03"
+  "hash": "a698c5583bb6f812",
+  "date": "2026-12-04"
  },
  "sitemap:/guides/ganesh-murti-for-home-where-to-keep.html": {
-  "hash": "219f6b8036c3fd79",
-  "date": "2026-12-03"
+  "hash": "d92f423a9bbe512e",
+  "date": "2026-12-04"
  },
  "sitemap:/stories/ganesh-ji-ki-murti-ghar-mein-kaise-rakhe.html": {
   "hash": "83ef0485b12c8819",
@@ -886,5 +886,9 @@
  "sitemap:/guides/shiv-ji-ki-murti-ghar-mein-rakhna.html": {
   "hash": "186c0a560dc956e9",
   "date": "2026-12-03"
+ },
+ "sitemap:/christmas-gifts.html": {
+  "hash": "caf436bf9981c1e4",
+  "date": "2026-12-04"
  }
 }
