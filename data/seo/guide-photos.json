@@ -1,6 +1,9 @@
 {
  "_about": "Openly licensed topic photos (CC0/PDM/CC BY via Openverse) behind the guides' Pinterest pins. See scripts/guide_photos.py. reject = Openverse ids not to use; query = per-guide search words.",
  "misses": {
+  "agarbatti-kaun-si-achhi-hai": "2026-12-04",
+  "agarbatti-kaun-si-achhi-hai--v2": "2026-12-04",
+  "agarbatti-kaun-si-achhi-hai--v3": "2026-12-04",
   "cat-electronics": "2026-12-02",
   "cat-home-kitchen": "2026-12-01",
   "electric-kettle-buying-guide--v2": "2026-12-01",
@@ -21,6 +24,11 @@
   "naye-saal-ka-gift-kaise-chune--v3": "2026-12-02",
   "new-year-gift-ideas-for-everyone": "2026-12-01",
   "new-year-gift-ideas-for-everyone--v3": "2026-12-02",
+  "shiv-ji-ki-murti-ghar-mein-kaise-rakhen": "2026-12-04",
+  "shiv-ji-ki-murti-ghar-mein-kaise-rakhen--v2": "2026-12-04",
+  "shiv-ji-ki-murti-ghar-mein-kaise-rakhen--v3": "2026-12-04",
+  "shiv-ji-ki-murti-ghar-mein-rakhna--v2": "2026-12-04",
+  "shiv-ji-ki-murti-ghar-mein-rakhna--v3": "2026-12-04",
   "shiva-painting-vastu-guide--v3": "2026-12-02"
  },
  "photos": {
@@ -766,6 +774,20 @@
    "subject": "a New Year celebration or fireworks",
    "title": "Chinese New Year Celebration"
   },
+  "shiv-ji-ki-murti-ghar-mein-rakhna": {
+   "checked": "YES - Large Shiva statue with trident, cobras, crescent moon, clearly dominant.",
+   "creator": "R.Natraj",
+   "file": "data/guide-photos/shiv-ji-ki-murti-ghar-mein-rakhna-37fd7e2d.jpg",
+   "found": "2026-12-04",
+   "id": "37fd7e2d-c168-4ed0-a953-24aa1c45cfb1",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=25054074",
+   "license": "by",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "license_version": "3.0",
+   "query": "mahadev",
+   "subject": "Lord Shiva (a statue, idol, painting or picture)",
+   "title": "Mahadev-Nageshwar"
+  },
   "shiv-ji-ki-painting-ghar-mein-kahan-lagaye": {
    "checked": "YES - Large Lord Shiva statue is clearly the dominant subject.",
    "creator": "Arch_Sam",
@@ -1080,7 +1102,9 @@
   "63213ea5-0e78-4f33-bd2e-d62999015d8c",
   "01e9a1f7-1025-4872-824f-dc0556d82142",
   "eb4dd1ea-93b4-456d-8b1e-390b47ba4432",
-  "7a3c3411-6920-4901-acc0-ebbc7707c5b1"
+  "7a3c3411-6920-4901-acc0-ebbc7707c5b1",
+  "53b483c3-b3b8-40b5-8f5c-8d6079682711",
+  "468035ee-e4e2-4814-b012-73f1eda45c47"
  ],
  "reject_why": {
   "01e9a1f7-1025-4872-824f-dc0556d82142": "lohri-makar-sankranti-gift-kaise-chune--v3: NO - shows burning crosses on poles, not a bonfire.",
@@ -1129,12 +1153,14 @@
   "45a1a3c1-ce9f-4a31-aa27-2cafbdb608e3": "electric-kettle-buying-guide--v3: NO - stovetop aluminum kettle outdoors, not an electric kettle.",
   "460ebf71-1e09-4931-9119-184dd1b00384": "cat-electronics: NO - Vintage test equipment at a swap meet, not consumer gadgets.",
   "4634619a-faf9-4d31-839d-4a20e8c3ae36": "electric-kettle-buying-guide--v2: NO - extreme macro blur, kettle not clearly identifiable as main subject.",
+  "468035ee-e4e2-4814-b012-73f1eda45c47": "shiv-ji-ki-murti-ghar-mein-kaise-rakhen: NO - Khajuraho erotic temple relief, not an identifiable Shiva image.",
   "4767a7b6-773f-442c-b1d6-0b5146f8c83a": "shiva-painting-vastu-guide--v3: NO - Shows Murugan with consorts and peacocks on a temple tower, not Shiva.",
   "49bd867d-6b9e-4db8-824d-6a3f6ad970e0": "how-to-choose-mixer-grinder--v3: NO - shows ground meat in a glass dish, not a mixer/blender.",
   "4b004d7f-b0ee-4669-9996-54ec5c46f2ea": "electric-kettle-buying-guide--v3: NO - electric kettle is one of several objects, not the sole focus.",
   "4b61c6ac-9846-423a-a52b-cc3a0c75ffe4": "shiva-painting-vastu-guide--v2: NO - Multiple deities shown; Shiva is not the sole main subject.",
   "4be13599-cd5c-4528-8078-42cb4fb47c5f": "new-year-gift-ideas-for-everyone: NO - group photo presenting a proclamation, no fireworks or celebration.",
   "4c24f88b-0a2e-414d-b940-08ea707fe1bf": "cat-electronics: NO - the photo shows a collie dog in water, not gadgets.",
+  "53b483c3-b3b8-40b5-8f5c-8d6079682711": "shiv-ji-ki-murti-ghar-mein-kaise-rakhen: NO - shows a flagpole and crowd at a shore, no Shiva idol.",
   "553652ac-1c23-4483-a9c6-e072f5b11c9d": "how-to-choose-mixer-grinder--v3: NO - main subject is sliced tomatoes in a bowl.",
   "56aa40c4-396f-4103-84e6-afdb2a1ce673": "curtain-fairy-lights-guide--v2: NO - string lights are a minor element in a city street scene.",
   "56b215b8-0784-4ebc-b96d-a7c9caa2a271": "curtain-fairy-lights-guide--v3: NO - heavily defocused bokeh; individual lights and strings aren't identifiable.",

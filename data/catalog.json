@@ -4044,6 +4044,18 @@
     "at": "2026-12-03T21:58:48",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T08:41:39",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-04T08:41:39",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4052,7 +4064,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-03T21:58:48",
+  "status_at": "2026-12-04T08:41:39",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4113,6 +4125,18 @@
     "at": "2026-12-03T21:58:48",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T08:41:39",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-04T08:41:39",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4121,7 +4145,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-03T21:58:48",
+  "status_at": "2026-12-04T08:41:39",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4550,6 +4574,18 @@
     "at": "2026-12-03T21:58:48",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T08:41:39",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-04T08:41:39",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4558,7 +4594,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-03T21:58:48",
+  "status_at": "2026-12-04T08:41:39",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -12893,10 +12929,12 @@
     "evergreen-kitchen"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-12-03T21:58:48"
    },
    "clicks": null,
    "orders": null,
@@ -14089,10 +14127,12 @@
     "maha-shivratri-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-12-03T21:58:48"
    },
    "clicks": null,
    "orders": null,
@@ -14231,10 +14271,12 @@
     "evergreen-kitchen"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-12-03T21:58:48"
    },
    "clicks": null,
    "orders": null,
@@ -14369,10 +14411,12 @@
    "expiry": null,
    "campaign_ids": [],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T03:35:15"
+    "site": "2026-11-29T03:35:15",
+    "telegram": "2026-12-03T21:58:48"
    },
    "clicks": null,
    "orders": null,

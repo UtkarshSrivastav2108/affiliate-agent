@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T08:44:26",
+ "notes": [
+  "reddit api NOT_CONFIGURED (missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME); web agent used for Reddit threads",
+  "agent: no threads returned; agent said: I couldn't find any real Reddit or Quora threads, so the array is empty. Seven searches, including `site:` queries for r/indiashopping, r/indianhomedecor, Quora and Reddit housewarming gifts, returned only blogs, retailer pages and forum st…"
+ ],
+ "ids": []
+}

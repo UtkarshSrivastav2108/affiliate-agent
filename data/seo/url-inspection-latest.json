@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "status": "ok",
  "checked": 60,
  "results": {
@@ -52,12 +52,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/grooming.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-03T06:21:41Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/grooming.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/car.html": {
    "verdict": "PASS",
@@ -84,12 +84,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/car-dashboard-murti.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-03T06:31:09Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/car-dashboard-murti.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/ghar-sajane-ka-saman.html": {
    "verdict": "PASS",
@@ -98,6 +98,14 @@
    "googleCanonical": "https://goingsocial-deals.netlify.app/ghar-sajane-ka-saman.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/christmas-gifts.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
   "https://goingsocial-deals.netlify.app/trending.html": {
    "verdict": "PASS",
@@ -195,6 +203,14 @@
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   },
+  "https://goingsocial-deals.netlify.app/guides/agarbatti-kaun-si-achhi-hai.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/buddha-ki-murti-ghar-mein-kahan-rakhe.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -260,12 +276,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/deewar-ghadi-kis-disha-mein-lagaye.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-03T10:58:34Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/deewar-ghadi-kis-disha-mein-lagaye.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/electric-kettle-buying-guide.html": {
    "verdict": "PASS",
@@ -332,12 +348,12 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
   "https://goingsocial-deals.netlify.app/guides/lohri-makar-sankranti-gift-kaise-chune.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-03T07:21:31Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/lohri-makar-sankranti-gift-kaise-chune.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/mahadev-keychains.html": {
    "verdict": "PASS",
@@ -348,12 +364,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/mahadev-painting-living-room-ke-liye-kaise-chune.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-03T04:10:17Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/mahadev-painting-living-room-ke-liye-kaise-chune.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/mixer-grinder-kaise-chune.html": {
    "verdict": "PASS",
@@ -364,12 +380,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/moon-lamp-buying-guide.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-03T07:25:07Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/moon-lamp-buying-guide.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/naye-saal-ka-gift-kaise-chune.html": {
    "verdict": "PASS",
@@ -386,6 +402,22 @@
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/new-year-gift-ideas-for-everyone.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/shiv-ji-ki-murti-ghar-mein-kaise-rakhen.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/shiv-ji-ki-murti-ghar-mein-rakhna.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
   "https://goingsocial-deals.netlify.app/guides/shiv-ji-ki-painting-ghar-mein-kahan-lagaye.html": {
    "verdict": "PASS",
@@ -448,38 +480,6 @@
    "coverageState": "Submitted and indexed",
    "lastCrawlTime": "2026-12-02T15:51:45Z",
    "googleCanonical": "https://goingsocial-deals.netlify.app/stories/christmas-decoration-items-india.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/stories/christmas-sajavat-ka-saman.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/stories/curtain-fairy-lights-guide.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-02T05:22:23Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/stories/curtain-fairy-lights-guide.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/stories/deewar-ghadi-kis-disha-mein-lagaye.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/stories/electric-kettle-buying-guide.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-01T15:31:07Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/stories/electric-kettle-buying-guide.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   }

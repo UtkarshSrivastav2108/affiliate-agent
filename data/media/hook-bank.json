@@ -7,12 +7,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "UCLCrOOvXHM0GvivUuIc9M5g",
-   "name": "Ankush Om bhakti 🔱",
-   "url": "https://www.youtube.com/@ankushOmbhakti",
-   "added": "2026-12-02"
-  },
-  {
    "id": "UChgdoZzw7OPiCkimLSPye9A",
    "name": "Gita Home Channel",
    "url": "https://www.youtube.com/channel/UChgdoZzw7OPiCkimLSPye9A",
@@ -433,6 +427,18 @@
    "found": "2026-12-02"
   },
   {
+   "video_id": "hOm17XrkV18",
+   "title": "Prigan Ranger | Alloy Looking Wheel Covers | 9999135768",
+   "views": 16952,
+   "median": 4854,
+   "ratio": 3.5,
+   "channel": "Prigan India",
+   "published": "2026-09-01",
+   "hook": "Prigan Ranger | Alloy Looking Wheel Covers",
+   "pattern": "benefit",
+   "found": "2026-12-04"
+  },
+  {
    "video_id": "7pPE7gsCsEk",
    "title": "10 Indian Temples that will blow your MIND! Part - 2",
    "views": 9807,
@@ -510,7 +516,9 @@
  "lessons": [],
  "uses": {},
  "discovered_at": "2026-12-02",
- "researched_at": "2026-12-03",
- "dropped": [],
- "learned_at": "2026-12-03"
+ "researched_at": "2026-12-04",
+ "dropped": [
+  "UCLCrOOvXHM0GvivUuIc9M5g"
+ ],
+ "learned_at": "2026-12-04"
 }

@@ -89,5 +89,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "shiv-ji-ki-murti-ghar-mein-kaise-rakhen"
+ },
+ {
+  "date": "2026-12-04",
+  "cluster": "agarbatti",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-04",
+  "cluster": "agarbatti",
+  "lang": "hi",
+  "status": "published",
+  "slug": "agarbatti-kaun-si-achhi-hai"
  }
 ]

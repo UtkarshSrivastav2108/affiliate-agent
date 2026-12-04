@@ -897,16 +897,212 @@
  },
  "B09N3BSBZ2": {
   "attempts": 1,
-  "last": "2026-12-03",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "last": "2026-12-04",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.aboutamazon.in/md/what-we-do/amazon-india"
  },
  "B08JG1RMJW": {
   "attempts": 1,
-  "last": "2026-12-03",
+  "last": "2026-12-04",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/apply-300-coupon-lenovo-15-6-39-62cm-slim-everyday-backpack"
+ },
+ "B0BTSR9R8G": {
+  "attempts": 1,
+  "last": "2026-12-04",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "none"
+  "evidence": "https://www.desidime.com/deals/crompton-premion-aura2-designer-2d-arab-design-antidust1200-mm-48-inch-ceiling-fan-titanium-star-rated-energy-efficient-fans"
+ },
+ "B0CL97ZXT3": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desidime.com/deals/preethi-blue-leaf-diamond-mg-214-mixer-grinder-750-watt-blue-white-3-jars-flexi-lid-fbt-motor-with-2yr-guarantee-lifelong-free-service-pack-of-2"
+ },
+ "B08X3L4BT8": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desidime.com/deals/casotec-basic-case-for-samsung-galaxy-a3-plastic_multicolor"
+ },
+ "B082YH1TPN": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BP2NTFR4": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07KZPD6C9": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BN8ZK2YJ": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BN8YMMH4": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CHW784MT": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07KXR49PV": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BLKZ7RR4": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B081738MHK": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CN39J5QM": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CN39YLFL": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DJVZS57H": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B089MBZQFF": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0C3YVCMZB": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0F9KNT9RX": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0D4ZCPZ4S": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08QRNZRLF": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0822SB8ND": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09N8ZHNVH": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DQCLBGK5": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0G4HH5TYB": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desidime.com/deals/lifelong-cricket-bat-28-inches-plastic-cricket-bat-lightweight-fiber-hard-plastic-anti-slip-grip-ideal-for-kids-practice-turf-8-12-yrs"
+ },
+ "B0FXXLKRWV": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desidime.com/deals/laptop-days-asus-days-19-22-dec"
+ },
+ "B0FZKW9S9P": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.aboutamazon.in/md/what-we-do/amazon-india"
+ },
+ "B0D8W8HW6C": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desidime.com/deals/orient-electric-eternal-shine-led-bulb-30-watts"
+ },
+ "B08FXMLNRD": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desidime.com/deals/milton-gulp-900-thermosteel-24-hours-hot-or-cold-water-bottle-770-ml-1-piece-rose-gold-4e0d4e9c-149c-4100-995d-8a8826926261"
  }
 }

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "method": "Focus campaign: the 10 products most worth pushing today, with a transparent score and a reason per factor.\n\nScore 0-100 (not commission-only):\n  demand        20  recorded trend signal / today's pool trend score (no signal -> evergreen baseline)\n  social proof  20  rating above 3.5 (60%) + review volume (40%)\n  commission    20  estimated commission per order (price x official category rate); unknown price -> partial\n  category rate  5  official fee-schedule rate for the product's fee category\n  usefulness    15  everyday, problem-solving product types score higher than pure decor\n  video fit     10  products that show well in a 15-second demo (lights, gadgets, organisers, wall art)\n  season        10  matches an upcoming festival/campaign (data/festivals.json) or the current month's needs\nPenalties: 0% commission -> excluded; fewer than 20 reviews -10; rating under 3.8 -5; unknown price -5.\nDiversity: at most 2 per category and 2 per product type.",
  "focus": [
   {
@@ -11,7 +11,7 @@
    "factors": {
     "demand": {
      "points": 14.0,
-     "reason": "trend signal: season; pool trend score 8"
+     "reason": "trend signal: season; pool trend score 0"
     },
     "social_proof": {
      "points": 9.2,
@@ -125,7 +125,7 @@
    "factors": {
     "demand": {
      "points": 14.0,
-     "reason": "trend signal: season; pool trend score 8"
+     "reason": "trend signal: season; pool trend score 0"
     },
     "social_proof": {
      "points": 7.6,
@@ -182,7 +182,7 @@
    "factors": {
     "demand": {
      "points": 14.0,
-     "reason": "trend signal: season; pool trend score 8"
+     "reason": "trend signal: season; pool trend score 0"
     },
     "social_proof": {
      "points": 6.5,
@@ -296,7 +296,7 @@
    "factors": {
     "demand": {
      "points": 14.0,
-     "reason": "trend signal: festival; pool trend score 18"
+     "reason": "trend signal: festival; pool trend score 0"
     },
     "social_proof": {
      "points": 10.0,
@@ -357,7 +357,7 @@
    "factors": {
     "demand": {
      "points": 14.0,
-     "reason": "trend signal: season; pool trend score 8"
+     "reason": "trend signal: season; pool trend score 0"
     },
     "social_proof": {
      "points": 5.6,
