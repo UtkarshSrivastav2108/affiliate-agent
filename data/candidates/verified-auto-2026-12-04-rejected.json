@@ -28,5 +28,425 @@
   "discovered_at": "2026-12-02T12:27",
   "source": "trending-agent",
   "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0BTSR9R8G",
+  "title": "PESCA Flower Fairy String Lights for Indoor Outdoor Decoration Diwali Light",
+  "category": "Home Decor",
+  "blurb": "Cool white flower fairy string lights for indoor and outdoor festive decoration.",
+  "seen_at": "https://www.amazon.in/PESCA-Decoration-Birthday-Christmas-Valentine/dp/B0BTSR9R8G",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas and New Year lighting demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0CL97ZXT3",
+  "title": "fizzytech Fairy Lights for Room Decoration, Bedroom, Balcony, Christmas & Diwali",
+  "category": "Home Decor",
+  "blurb": "A pack of five 11-metre fairy light strings for room, balcony and festive decoration.",
+  "seen_at": "https://www.amazon.in/fizzytech-Plastic-String-Decoration-Multicolor/dp/B0CL97ZXT3",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas and New Year lighting demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B08X3L4BT8",
+  "title": "fizzytech Star Fairy String Lights, 12 Meter Multicolour Copper Wire 60 LED",
+  "category": "Home Decor",
+  "blurb": "Multicolour star fairy lights on copper wire for windows, weddings and festive decoration.",
+  "seen_at": "https://www.amazon.in/fizzytech-Decorative-Bedroom-Christmas-String100/dp/B08X3L4BT8",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas decor and wedding season lighting demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B082YH1TPN",
+  "title": "Desidiya Battery Powered Copper String LED Fairy Lights",
+  "category": "Home Decor",
+  "blurb": "Battery-operated copper wire LED fairy lights for festive and decorative use.",
+  "seen_at": "https://www.amazon.in/DesiDiya-Operated-Decorative-Christmas-Festival/dp/B082YH1TPN",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas decor demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0BP2NTFR4",
+  "title": "Java Trade Decorative Fairy String Lights Holiday Xmas Decor Battery Multi-Color",
+  "category": "Home Decor",
+  "blurb": "Battery-powered multicolour string lights for holiday and Christmas decoration.",
+  "seen_at": "https://www.amazon.in/Decorative-String-Holiday-Battery-Multi-Color/dp/B0BP2NTFR4",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas decor demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B07KZPD6C9",
+  "title": "Ujjwal Handlooms Charming Santa Claus & Christmas Greeting Card Hamper",
+  "category": "Gifts & Decor",
+  "blurb": "A Santa Claus figure with a Christmas greeting card, sold as a gift hamper.",
+  "seen_at": "https://www.amazon.in/Ujjwal-Handlooms-Charming-Christmas-Greeting/dp/B07KZPD6C9",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas gifting demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0BN8ZK2YJ",
+  "title": "Christmas Gift Basket/Christmas Gift Hamper/Christmas Cake Gift-Decorated Basket",
+  "category": "Gifts & Decor",
+  "blurb": "A decorated Christmas gift basket that includes a cake, a small tree and Santa accessories.",
+  "seen_at": "https://www.amazon.in/Christmas-Basket-Hamper-Gift-Decorated-Decorative/dp/B0BN8ZK2YJ",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas gifting demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0BN8YMMH4",
+  "title": "Christmas Gift Basket/Christmas Gift Hamper/Christmas Cake Gift-Decorated Basket",
+  "category": "Gifts & Decor",
+  "blurb": "A decorated Christmas gift basket with a cake, Santa mask, candle and greeting card.",
+  "seen_at": "https://www.amazon.in/Christmas-Basket-Hamper-Gift-Decorated-Decorative/dp/B0BN8YMMH4",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas gifting demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0CHW784MT",
+  "title": "HASTHIP Christmas Hamper Box 10 Pcs With Lid Handle Ribbon Santa Pattern",
+  "category": "Gifts & Decor",
+  "blurb": "A set of ten Santa-pattern Christmas hamper boxes with lids, handles and ribbon.",
+  "seen_at": "https://www.amazon.in/HASTHIP%C2%AE10Pcs-Christmas-Packing-Package-Handles/dp/B0CHW784MT",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas gifting and packaging demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B07KXR49PV",
+  "title": "fizzytech Shatterproof Christmas Balls Ornaments Pack of 24",
+  "category": "Gifts & Decor",
+  "blurb": "A pack of 24 shatterproof Christmas ball ornaments for tree decoration.",
+  "seen_at": "https://magicdrop.in/drops/christmas-tree-ornaments",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0BLKZ7RR4",
+  "title": "Kapoor Crafts 10 Pcs Christmas Red Berries Stems, Artificial",
+  "category": "Gifts & Decor",
+  "blurb": "A set of 10 artificial red berry stems for Christmas decoration.",
+  "seen_at": "https://magicdrop.in/drops/christmas-tree-ornaments",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B081738MHK",
+  "title": "fizzytech Christmas Decoration Tree Set 100 Pcs",
+  "category": "Gifts & Decor",
+  "blurb": "A 100-piece decoration set for dressing a Christmas tree.",
+  "seen_at": "https://magicdrop.in/drops/christmas-tree-ornaments",
+  "trend": {
+   "source": "article",
+   "detail": "Named best overall Christmas tree ornament pick in a MagicDrop roundup (July 2026) and in seasonal demand now",
+   "evidence_url": "https://magicdrop.in/drops/christmas-tree-ornaments"
+  },
+  "discovered_at": "2026-12-02T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0CN39J5QM",
+  "title": "eCraftIndia Christmas Bells Golden Jingle Bells with Red",
+  "category": "Gifts & Decor",
+  "blurb": "Golden jingle bells with red ribbon for Christmas decoration.",
+  "seen_at": "https://magicdrop.in/drops/christmas-tree-ornaments",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0CN39YLFL",
+  "title": "eCraftIndia Christmas Tree Decoration Items Merry Xmas Cutout",
+  "category": "Gifts & Decor",
+  "blurb": "Merry Xmas cutout pieces for decorating a Christmas tree.",
+  "seen_at": "https://magicdrop.in/drops/christmas-tree-ornaments",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0DJVZS57H",
+  "title": "HASTHIP 18Pcs Christmas Tree Decoration Items Crystal Acrylic",
+  "category": "Gifts & Decor",
+  "blurb": "An 18-piece crystal acrylic ornament set for Christmas trees.",
+  "seen_at": "https://magicdrop.in/drops/christmas-tree-ornaments",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B089MBZQFF",
+  "title": "Limechoes 18 Watts Vanity Lights for Mirror 10",
+  "category": "Home Decor",
+  "blurb": "An 18-watt vanity light for mirrors.",
+  "seen_at": "https://magicdrop.in/drops/dressing-table-mirror-with-lights",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding-season grooming demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0C3YVCMZB",
+  "title": "Desidiya LED Mirror Light 6W 3 Color Vanity",
+  "category": "Home Decor",
+  "blurb": "A 6W three-colour LED vanity mirror light.",
+  "seen_at": "https://magicdrop.in/drops/dressing-table-mirror-with-lights",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding-season grooming demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0F9KNT9RX",
+  "title": "Murphy 6W Colour Changing 3in1 Brass Finish LED",
+  "category": "Home Decor",
+  "blurb": "A 6W colour-changing 3-in-1 LED light with a brass finish.",
+  "seen_at": "https://magicdrop.in/drops/dressing-table-mirror-with-lights",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding-season grooming demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-02T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0D4ZCPZ4S",
+  "title": "STYLE SUTRA Festival Christmas Tree LED Fairy Lights Red 12x12x45cm",
+  "category": "Home Decor",
+  "blurb": "A tabletop LED Christmas tree that doubles as a decorative light.",
+  "seen_at": "https://www.amazon.in/STYLE-SUTRA-Festival-Christmas-12x12x45cm/dp/B0D4ZCPZ4S",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas decoration demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-01T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B08QRNZRLF",
+  "title": "Collectible India Christmas Mini Santa Claus Ornaments Decoration Set, Pack of 12",
+  "category": "Home Decor",
+  "blurb": "A pack of 12 hanging mini Santa Claus ornaments for decorating a Christmas tree.",
+  "seen_at": "https://www.amazon.in/Collectible-India-Christmas-Multicolor-Decoration/dp/B08QRNZRLF",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas tree decoration demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-01T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0822SB8ND",
+  "title": "Collectible India Christmas Mini Santa Claus Ornaments Decoration Set (72 Pcs)",
+  "category": "Home Decor",
+  "blurb": "A 72-piece set of hanging mini Santa Claus ornaments for Christmas trees.",
+  "seen_at": "https://www.amazon.in/Collectible-India-Christmas-Ornaments-Decoration/dp/B0822SB8ND",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas decoration demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-01T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B09N8ZHNVH",
+  "title": "Collectible India 100 Pcs Christmas Mini Ornaments Decoration Set (Bells, Santa, Gifts)",
+  "category": "Home Decor",
+  "blurb": "A 100-piece assorted mini ornament set of bells, Santas, gifts and drums for a Christmas tree.",
+  "seen_at": "https://www.amazon.in/Collectible-India-Christmas-Ornaments-Decoration/dp/B09N8ZHNVH",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas decoration demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-01T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0DQCLBGK5",
+  "title": "Christmas Polystone Santa Claus Ornament Set (Pack of 4) Hand Painted Miniature",
+  "category": "Gifts & Decor",
+  "blurb": "A pack of four hand-painted polystone Santa Claus ornaments for hanging or gifting.",
+  "seen_at": "https://www.amazon.in/Christmas-Polystone-Miniature-Decorations-Lightweight/dp/B0DQCLBGK5",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas decor and gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-01T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0G4HH5TYB",
+  "title": "Christmas Tree Ornament Set, Santa Claus with Sleigh, Reindeer, Snowman, 5 Pieces",
+  "category": "Home Decor",
+  "blurb": "A five-piece red and gold Christmas tree ornament set with Santa, sleigh, reindeer and snowman.",
+  "seen_at": "https://www.amazon.in/Christmas-Ornament-Reindeer-Parachute-Decoration/dp/B0G4HH5TYB",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas decoration demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-01T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0FXXLKRWV",
+  "title": "12 Pcs Red Mini Santa Ornaments for Christmas Tree Decorations",
+  "category": "Home Decor",
+  "blurb": "A set of 12 red mini Santa ornaments for decorating a Christmas tree.",
+  "seen_at": "https://www.amazon.in/Santa-Ornaments-Christmas-Decorations-Decoration/dp/B0FXXLKRWV",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas decoration demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-01T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0FZKW9S9P",
+  "title": "HashWOW 6FT Christmas Tree with Sturdy Stand for Home Decor",
+  "category": "Home Decor",
+  "blurb": "A 6-foot artificial green Christmas tree with a sturdy stand for home or office decoration.",
+  "seen_at": "https://www.amazon.in/HashWOW%C2%AE-Christmas-Artificial-Restaurants-Decoration/dp/B0FZKW9S9P",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas tree demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-01T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0D8W8HW6C",
+  "title": "fizzytech 6 Feet Premium PE & PVC Pine Artificial Christmas Tree with 1256 Tips",
+  "category": "Home Decor",
+  "blurb": "A 6-foot artificial pine Christmas tree with pinecones and red berries.",
+  "seen_at": "https://www.amazon.in/fizzytech-Artificial-Christmas-Accessories-Decoration/dp/B0D8W8HW6C",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas tree demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-01T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B08FXMLNRD",
+  "title": "GENERIC Artificial 6 feet Christmas Tree Xmas Pine Tree with Solid Plastic Legs",
+  "category": "Home Decor",
+  "blurb": "A lightweight 6-foot artificial green Christmas tree with plastic legs.",
+  "seen_at": "https://www.amazon.in/GENERIC-Artificial-Christmas-Plastic-Decoration/dp/B08FXMLNRD",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas tree demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-01T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
  }
 ]

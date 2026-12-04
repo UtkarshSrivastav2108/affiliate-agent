@@ -471,7 +471,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-04T22:00:45"
   },
   "title": "Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain",
   "category": "Keychains",
@@ -512,7 +513,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B09N3XMZ5F": {
   "key": "B09N3XMZ5F",
@@ -1374,7 +1376,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-04T22:00:45"
   },
   "title": "Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar",
   "category": "Home & Kitchen",
@@ -1417,7 +1420,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B07D2N8FDG": {
   "key": "B07D2N8FDG",
@@ -1437,7 +1441,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-04T22:00:45"
   },
   "title": "Prestige Star Mixer Grinder, 750W, 3 Jars",
   "category": "Home & Kitchen",
@@ -1480,7 +1485,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B01HWCNXXO": {
   "key": "B01HWCNXXO",
@@ -2004,7 +2010,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-04T22:00:45"
   },
   "title": "Xiaomi Mi Beard Trimmer 2, Type-C Charging, LED Display",
   "category": "Personal Care",
@@ -2043,7 +2050,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0123G8CZ8": {
   "key": "B0123G8CZ8",
@@ -4056,6 +4064,18 @@
     "at": "2026-12-04T08:41:39",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4064,7 +4084,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-04T08:41:39",
+  "status_at": "2026-12-04T22:00:45",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4137,6 +4157,18 @@
     "at": "2026-12-04T08:41:39",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4145,7 +4177,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-04T08:41:39",
+  "status_at": "2026-12-04T22:00:45",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4586,6 +4618,18 @@
     "at": "2026-12-04T08:41:39",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4594,7 +4638,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-04T08:41:39",
+  "status_at": "2026-12-04T22:00:45",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -22126,21 +22170,27 @@
  },
  "B0D4ZCPZ4S": {
   "key": "B0D4ZCPZ4S",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "STYLE SUTRA Festival Christmas Tree LED Fairy Lights Red 12x12x45cm",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0D4ZCPZ4S",
    "name": "STYLE SUTRA Festival Christmas Tree LED Fairy Lights Red 12x12x45cm",
@@ -22170,21 +22220,27 @@
  },
  "B08QRNZRLF": {
   "key": "B08QRNZRLF",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Collectible India Christmas Mini Santa Claus Ornaments Decoration Set, Pack of 12",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B08QRNZRLF",
    "name": "Collectible India Christmas Mini Santa Claus Ornaments Decoration Set, Pack of 12",
@@ -22214,21 +22270,27 @@
  },
  "B0822SB8ND": {
   "key": "B0822SB8ND",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Collectible India Christmas Mini Santa Claus Ornaments Decoration Set (72 Pcs)",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0822SB8ND",
    "name": "Collectible India Christmas Mini Santa Claus Ornaments Decoration Set (72 Pcs)",
@@ -22258,21 +22320,27 @@
  },
  "B09N8ZHNVH": {
   "key": "B09N8ZHNVH",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Collectible India 100 Pcs Christmas Mini Ornaments Decoration Set (Bells, Santa, Gifts)",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B09N8ZHNVH",
    "name": "Collectible India 100 Pcs Christmas Mini Ornaments Decoration Set (Bells, Santa, Gifts)",
@@ -22302,21 +22370,27 @@
  },
  "B0DQCLBGK5": {
   "key": "B0DQCLBGK5",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Christmas Polystone Santa Claus Ornament Set (Pack of 4) Hand Painted Miniature",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DQCLBGK5",
    "name": "Christmas Polystone Santa Claus Ornament Set (Pack of 4) Hand Painted Miniature",
@@ -22346,21 +22420,27 @@
  },
  "B0G4HH5TYB": {
   "key": "B0G4HH5TYB",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Christmas Tree Ornament Set, Santa Claus with Sleigh, Reindeer, Snowman, 5 Pieces",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0G4HH5TYB",
    "name": "Christmas Tree Ornament Set, Santa Claus with Sleigh, Reindeer, Snowman, 5 Pieces",
@@ -22390,21 +22470,27 @@
  },
  "B0FXXLKRWV": {
   "key": "B0FXXLKRWV",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "12 Pcs Red Mini Santa Ornaments for Christmas Tree Decorations",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FXXLKRWV",
    "name": "12 Pcs Red Mini Santa Ornaments for Christmas Tree Decorations",
@@ -22434,21 +22520,27 @@
  },
  "B0FZKW9S9P": {
   "key": "B0FZKW9S9P",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "HashWOW 6FT Christmas Tree with Sturdy Stand for Home Decor",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FZKW9S9P",
    "name": "HashWOW 6FT Christmas Tree with Sturdy Stand for Home Decor",
@@ -22478,21 +22570,27 @@
  },
  "B0D8W8HW6C": {
   "key": "B0D8W8HW6C",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "fizzytech 6 Feet Premium PE & PVC Pine Artificial Christmas Tree with 1256 Tips",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0D8W8HW6C",
    "name": "fizzytech 6 Feet Premium PE & PVC Pine Artificial Christmas Tree with 1256 Tips",
@@ -22522,21 +22620,27 @@
  },
  "B08FXMLNRD": {
   "key": "B08FXMLNRD",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "GENERIC Artificial 6 feet Christmas Tree Xmas Pine Tree with Solid Plastic Legs",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B08FXMLNRD",
    "name": "GENERIC Artificial 6 feet Christmas Tree Xmas Pine Tree with Solid Plastic Legs",
@@ -23306,21 +23410,27 @@
  },
  "B07KXR49PV": {
   "key": "B07KXR49PV",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "fizzytech Shatterproof Christmas Balls Ornaments Pack of 24",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B07KXR49PV",
    "name": "fizzytech Shatterproof Christmas Balls Ornaments Pack of 24",
@@ -23350,21 +23460,27 @@
  },
  "B0BLKZ7RR4": {
   "key": "B0BLKZ7RR4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Kapoor Crafts 10 Pcs Christmas Red Berries Stems, Artificial",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BLKZ7RR4",
    "name": "Kapoor Crafts 10 Pcs Christmas Red Berries Stems, Artificial",
@@ -23394,21 +23510,27 @@
  },
  "B081738MHK": {
   "key": "B081738MHK",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "fizzytech Christmas Decoration Tree Set 100 Pcs",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B081738MHK",
    "name": "fizzytech Christmas Decoration Tree Set 100 Pcs",
@@ -23438,21 +23560,27 @@
  },
  "B0CN39J5QM": {
   "key": "B0CN39J5QM",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "eCraftIndia Christmas Bells Golden Jingle Bells with Red",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CN39J5QM",
    "name": "eCraftIndia Christmas Bells Golden Jingle Bells with Red",
@@ -23482,21 +23610,27 @@
  },
  "B0CN39YLFL": {
   "key": "B0CN39YLFL",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "eCraftIndia Christmas Tree Decoration Items Merry Xmas Cutout",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CN39YLFL",
    "name": "eCraftIndia Christmas Tree Decoration Items Merry Xmas Cutout",
@@ -23526,21 +23660,27 @@
  },
  "B0DJVZS57H": {
   "key": "B0DJVZS57H",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "HASTHIP 18Pcs Christmas Tree Decoration Items Crystal Acrylic",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DJVZS57H",
    "name": "HASTHIP 18Pcs Christmas Tree Decoration Items Crystal Acrylic",
@@ -23914,21 +24054,27 @@
  },
  "B089MBZQFF": {
   "key": "B089MBZQFF",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Limechoes 18 Watts Vanity Lights for Mirror 10",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B089MBZQFF",
    "name": "Limechoes 18 Watts Vanity Lights for Mirror 10",
@@ -23958,21 +24104,27 @@
  },
  "B0C3YVCMZB": {
   "key": "B0C3YVCMZB",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Desidiya LED Mirror Light 6W 3 Color Vanity",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0C3YVCMZB",
    "name": "Desidiya LED Mirror Light 6W 3 Color Vanity",
@@ -24002,21 +24154,27 @@
  },
  "B0F9KNT9RX": {
   "key": "B0F9KNT9RX",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Murphy 6W Colour Changing 3in1 Brass Finish LED",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0F9KNT9RX",
    "name": "Murphy 6W Colour Changing 3in1 Brass Finish LED",
@@ -24134,21 +24292,27 @@
  },
  "B09N3BSBZ2": {
   "key": "B09N3BSBZ2",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Collectible India 50 Pcs Christmas Mini Ornaments Decoration Set - Christmas Tree",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B09N3BSBZ2",
    "name": "Collectible India 50 Pcs Christmas Mini Ornaments Decoration Set - Christmas Tree",
@@ -24178,21 +24342,27 @@
  },
  "B08JG1RMJW": {
   "key": "B08JG1RMJW",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "PESCA Flower Fairy String Lights for Diwali,Christmas & Home Decoration Lights",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B08JG1RMJW",
    "name": "PESCA Flower Fairy String Lights for Diwali,Christmas & Home Decoration Lights",
@@ -24222,21 +24392,27 @@
  },
  "B0BTSR9R8G": {
   "key": "B0BTSR9R8G",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "PESCA Flower Fairy String Lights for Indoor Outdoor Decoration Diwali Light",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BTSR9R8G",
    "name": "PESCA Flower Fairy String Lights for Indoor Outdoor Decoration Diwali Light",
@@ -24266,21 +24442,27 @@
  },
  "B0CL97ZXT3": {
   "key": "B0CL97ZXT3",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "fizzytech Fairy Lights for Room Decoration, Bedroom, Balcony, Christmas & Diwali",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CL97ZXT3",
    "name": "fizzytech Fairy Lights for Room Decoration, Bedroom, Balcony, Christmas & Diwali",
@@ -24310,21 +24492,27 @@
  },
  "B08X3L4BT8": {
   "key": "B08X3L4BT8",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "fizzytech Star Fairy String Lights, 12 Meter Multicolour Copper Wire 60 LED",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B08X3L4BT8",
    "name": "fizzytech Star Fairy String Lights, 12 Meter Multicolour Copper Wire 60 LED",
@@ -24354,21 +24542,27 @@
  },
  "B082YH1TPN": {
   "key": "B082YH1TPN",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Desidiya Battery Powered Copper String LED Fairy Lights",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B082YH1TPN",
    "name": "Desidiya Battery Powered Copper String LED Fairy Lights",
@@ -24398,21 +24592,27 @@
  },
  "B0BP2NTFR4": {
   "key": "B0BP2NTFR4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Java Trade Decorative Fairy String Lights Holiday Xmas Decor Battery Multi-Color",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BP2NTFR4",
    "name": "Java Trade Decorative Fairy String Lights Holiday Xmas Decor Battery Multi-Color",
@@ -24442,21 +24642,27 @@
  },
  "B07KZPD6C9": {
   "key": "B07KZPD6C9",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Ujjwal Handlooms Charming Santa Claus & Christmas Greeting Card Hamper",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B07KZPD6C9",
    "name": "Ujjwal Handlooms Charming Santa Claus & Christmas Greeting Card Hamper",
@@ -24486,21 +24692,27 @@
  },
  "B0BN8ZK2YJ": {
   "key": "B0BN8ZK2YJ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Christmas Gift Basket/Christmas Gift Hamper/Christmas Cake Gift-Decorated Basket",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BN8ZK2YJ",
    "name": "Christmas Gift Basket/Christmas Gift Hamper/Christmas Cake Gift-Decorated Basket",
@@ -24530,21 +24742,27 @@
  },
  "B0BN8YMMH4": {
   "key": "B0BN8YMMH4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Christmas Gift Basket/Christmas Gift Hamper/Christmas Cake Gift-Decorated Basket",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BN8YMMH4",
    "name": "Christmas Gift Basket/Christmas Gift Hamper/Christmas Cake Gift-Decorated Basket",
@@ -24574,21 +24792,27 @@
  },
  "B0CHW784MT": {
   "key": "B0CHW784MT",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T21:55:48",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-04T22:00:45",
+    "source": "verified-auto-2026-12-04-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "HASTHIP Christmas Hamper Box 10 Pcs With Lid Handle Ribbon Santa Pattern",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-02T21:55:48",
-  "source": "research-agent",
+  "status_at": "2026-12-04T22:00:45",
+  "source": "verified-auto-2026-12-04-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CHW784MT",
    "name": "HASTHIP Christmas Hamper Box 10 Pcs With Lid Handle Ribbon Santa Pattern",

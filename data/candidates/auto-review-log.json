@@ -912,197 +912,211 @@
  "B0BTSR9R8G": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/crompton-premion-aura2-designer-2d-arab-design-antidust1200-mm-48-inch-ceiling-fan-titanium-star-rated-energy-efficient-fans"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.walmart.com/ip/17311772953"
  },
  "B0CL97ZXT3": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/preethi-blue-leaf-diamond-mg-214-mixer-grinder-750-watt-blue-white-3-jars-flexi-lid-fbt-motor-with-2yr-guarantee-lifelong-free-service-pack-of-2"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.flipkart.com/fizzytech-60-leds-20-m-multicolor-steady-string-rice-lights/p/itm8be06c90a5585"
  },
  "B08X3L4BT8": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/casotec-basic-case-for-samsung-galaxy-a3-plastic_multicolor"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.ebay.com/itm/333901802497"
  },
  "B082YH1TPN": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.dealsmagnet.com/deal/desidiya-3aa-battery-powered-copper-string-decorat-1dafam8V"
  },
  "B0BP2NTFR4": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.walmart.com/ip/17786205952"
  },
  "B07KZPD6C9": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0BN8ZK2YJ": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0BN8YMMH4": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0CHW784MT": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B07KXR49PV": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0BLKZ7RR4": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B081738MHK": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0CN39J5QM": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0CN39YLFL": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0DJVZS57H": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B089MBZQFF": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/amazonbasics-2-in-1-rechargeable-torch-and-table-light-black-3e6a37ea-c952-438f-8d2d-0482c9b06111"
  },
  "B0C3YVCMZB": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none: no result showed this ASIN"
  },
  "B0F9KNT9RX": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none: no result showed this ASIN"
  },
  "B0D4ZCPZ4S": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none: no result showed this ASIN"
  },
  "B08QRNZRLF": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none: no result showed this ASIN"
  },
  "B0822SB8ND": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B09N8ZHNVH": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0DQCLBGK5": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0G4HH5TYB": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/lifelong-cricket-bat-28-inches-plastic-cricket-bat-lightweight-fiber-hard-plastic-anti-slip-grip-ideal-for-kids-practice-turf-8-12-yrs"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0FXXLKRWV": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/laptop-days-asus-days-19-22-dec"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0FZKW9S9P": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.aboutamazon.in/md/what-we-do/amazon-india"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.walmart.com/ip/18290666222"
  },
  "B0D8W8HW6C": {
   "attempts": 1,
   "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/orient-electric-eternal-shine-led-bulb-30-watts"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.walmart.com/ip/18290666222"
  },
  "B08FXMLNRD": {
   "attempts": 1,
   "last": "2026-12-04",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.flipkart.com/tied-ribbons-fir-182-88-cm-6-0-ft-artificial-christmas-tree/p/itmcaef18d9b5afb"
+ },
+ "B0CJRN3S86": {
+  "attempts": 1,
+  "last": "2026-12-04",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/milton-gulp-900-thermosteel-24-hours-hot-or-cold-water-bottle-770-ml-1-piece-rose-gold-4e0d4e9c-149c-4100-995d-8a8826926261"
+  "evidence": "https://sostter.com/products/bride-gift-box-bride-to-be-gifts"
+ },
+ "B0FDGW7G2J": {
+  "attempts": 1,
+  "last": "2026-12-04",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.bookeventz.com/blog/bridesmaid-box-ideas"
  }
 }

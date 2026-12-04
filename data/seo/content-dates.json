@@ -68,7 +68,7 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "c6c318de9a562dd5",
+  "hash": "95893d0a35a9a09c",
   "date": "2026-12-04"
  },
  "sitemap:/picks.html": {
@@ -76,7 +76,7 @@
   "date": "2026-12-04"
  },
  "sitemap:/devotional.html": {
-  "hash": "9aa761c7953f3e10",
+  "hash": "88db0155697c3217",
   "date": "2026-12-04"
  },
  "sitemap:/home-decor.html": {
@@ -124,7 +124,7 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "5e03fc54460bdd88",
+  "hash": "a77203f09d9817c7",
   "date": "2026-12-04"
  },
  "sitemap:/about.html": {
@@ -272,11 +272,11 @@
   "date": "2026-12-04"
  },
  "sitemap:/hindi-guides.html": {
-  "hash": "ad2806e11028feee",
+  "hash": "45a598ca20b1fe09",
   "date": "2026-12-04"
  },
  "sitemap:/shiv-ji-ki-painting-aur-murti.html": {
-  "hash": "2faabd00b1b386ee",
+  "hash": "e2facad4cdb8112e",
   "date": "2026-12-04"
  },
  "sitemap:/car-dashboard-murti.html": {
@@ -536,7 +536,7 @@
   "date": "2026-12-04"
  },
  "sitemap:/p/b0ggrws65g.html": {
-  "hash": "67c92fbf51d60ab3",
+  "hash": "1bdc6464813955c3",
   "date": "2026-12-04"
  },
  "sitemap:/p/b0gswkp9q5.html": {
@@ -844,7 +844,7 @@
   "date": "2026-12-04"
  },
  "sitemap:/p/b0fm3nxjp2.html": {
-  "hash": "12885fc1e7cb38b1",
+  "hash": "67a657799cbe2b4d",
   "date": "2026-12-04"
  },
  "/guides/ganesh-murti-for-home-where-to-keep.html": {
@@ -901,6 +901,22 @@
  },
  "sitemap:/stories/shiv-ji-ki-murti-ghar-mein-rakhna.html": {
   "hash": "153b2b8429ef4305",
+  "date": "2026-12-04"
+ },
+ "/guides/which-murti-to-keep-in-home-mandir.html": {
+  "hash": "1b4f1aae247d53b7",
+  "date": "2026-12-04"
+ },
+ "/guides/ghar-ke-mandir-mein-kaun-si-murti-rakhein.html": {
+  "hash": "1fc821cbd5554f7d",
+  "date": "2026-12-04"
+ },
+ "sitemap:/guides/ghar-ke-mandir-mein-kaun-si-murti-rakhein.html": {
+  "hash": "cd6bb49994e94ec8",
+  "date": "2026-12-04"
+ },
+ "sitemap:/guides/which-murti-to-keep-in-home-mandir.html": {
+  "hash": "56e8bcfb36a67cf4",
   "date": "2026-12-04"
  }
 }

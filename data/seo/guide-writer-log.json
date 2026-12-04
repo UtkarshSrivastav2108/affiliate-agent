@@ -103,5 +103,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "agarbatti-kaun-si-achhi-hai"
+ },
+ {
+  "date": "2026-12-04",
+  "cluster": "ghar-mein-murti-niyam",
+  "lang": "en",
+  "status": "published",
+  "slug": "which-murti-to-keep-in-home-mandir"
+ },
+ {
+  "date": "2026-12-04",
+  "cluster": "ghar-mein-murti-niyam",
+  "lang": "hi",
+  "status": "published",
+  "slug": "ghar-ke-mandir-mein-kaun-si-murti-rakhein"
  }
 ]
