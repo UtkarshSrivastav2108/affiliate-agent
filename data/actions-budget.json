@@ -604,8 +604,12 @@
   "47354657821": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "47365570558": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 531,
- "checked_at": "2026-12-04T21:00"
+ "used": 532,
+ "checked_at": "2026-12-04T21:10"
 }
