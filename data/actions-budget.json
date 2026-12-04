@@ -520,8 +520,16 @@
   "47259692876": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "47262284830": {
+   "name": "Morning run",
+   "minutes": 1
+  },
+  "47260927833": {
+   "name": "Telegram posts",
+   "minutes": 1
   }
  },
- "used": 490,
- "checked_at": "2026-12-04T09:10"
+ "used": 492,
+ "checked_at": "2026-12-04T10:00"
 }
