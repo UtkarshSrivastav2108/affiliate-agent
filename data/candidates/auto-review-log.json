@@ -1122,197 +1122,211 @@
  "B0FJ6DFJ9V": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in result for this ASIN; searched B0FJ6DFJ9V amazon.in"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://nestasia.in/collections/wedding-gifts"
  },
  "B0G2XK3YN4": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in result for this ASIN; only walmart.com results returned"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://m.indiamart.com/impcat/christmas-wreath.html"
  },
  "B0GM33YLL2": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in result for this ASIN; searched B0GM33YLL2 amazon.in"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.giftstoindia24x7.com/g/gift-hampers-women"
  },
  "B0B5RR23G5": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://in.shop.lighting.philips.com/products/philips-starlit-led-string-light"
  },
  "B0B5RQFV6H": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desertcart.nz/products/531677625-philips-starlit-12-meter-72-leds-string-light-for-decoration"
  },
  "B081Z6MH5V": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0BBFCG66M": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0DBLT6QZ6": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B07J4LMXH9": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B08H5W2X15": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0DZNVDVWW": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none (no amazon.in result for this ASIN; closest was https://www.bigbasket.com/pb/desidiya/)"
  },
  "B0DB9N92W9": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.indiafreestuff.in/miradh-10-diya-curtain-fairy-lights--120-led-string-8-modes-multi-colour-decoration-lights-for-diwali-navratri-christmas--new-year-home-decormulti-colour"
  },
  "B0HGG9BVMC": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none (no amazon.in result for this ASIN)"
  },
  "B0GV97PWNJ": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "none (no amazon.in result for this ASIN)"
  },
  "B0828NDKPV": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "none (no amazon.in result for this ASIN)"
  },
  "B0DMSZ356T": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none (no amazon.in result for this ASIN)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0DK7PC8KX": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none (no amazon.in result for this ASIN)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B09NP3GWMD": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none (no amazon.in result for this ASIN)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0HMCT3BBP": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0C8ZR2BTV": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0FS21N26N": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/laptop-days-asus-days-19-22-dec"
  },
  "B0BD1Y42R2": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/laptop-days-asus-days-19-22-dec"
  },
  "B0DGV1MCNS": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/laptop-days-asus-days-19-22-dec"
  },
  "B0G2M6GNWT": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.walmart.com/ip/17843220078 (no amazon.in page for this ASIN appeared in results)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/laptop-days-asus-days-19-22-dec"
  },
  "B0BNDVNGFV": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://zoutons.com/news/amazon-christmas-decoration-price-november-2026 (no amazon.in page for this ASIN appeared in results)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/laptop-days-asus-days-19-22-dec"
  },
  "B0FL25VC5N": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.walmart.com/ip/18573000173 (no amazon.in page for this ASIN appeared in results)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0DN17YM83": {
   "attempts": 1,
   "last": "2026-12-05",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.walmart.com/ip/17561754582 (no amazon.in page for this ASIN appeared in results)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0BN1X593K": {
   "attempts": 1,
   "last": "2026-12-05",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
+ },
+ "B0DPCJGSN1": {
+  "attempts": 1,
+  "last": "2026-12-05",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "https://www.walmart.com/ip/18316419215 (no amazon.in page for this ASIN appeared in results)"
+  "evidence": null
+ },
+ "B0828MSSKQ": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
  }
 }

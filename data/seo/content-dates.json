@@ -68,7 +68,7 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "ad61582c6403d18f",
+  "hash": "4c83097be936b23a",
   "date": "2026-12-05"
  },
  "sitemap:/picks.html": {
@@ -76,7 +76,7 @@
   "date": "2026-12-05"
  },
  "sitemap:/devotional.html": {
-  "hash": "fb822b3cab0e99ae",
+  "hash": "8eec4143cddc561e",
   "date": "2026-12-05"
  },
  "sitemap:/home-decor.html": {
@@ -124,8 +124,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "a77203f09d9817c7",
-  "date": "2026-12-04"
+  "hash": "3323ae8e6ad8d41b",
+  "date": "2026-12-05"
  },
  "sitemap:/about.html": {
   "hash": "decae9ee520aa564",
@@ -272,11 +272,11 @@
   "date": "2026-12-05"
  },
  "sitemap:/hindi-guides.html": {
-  "hash": "45a598ca20b1fe09",
-  "date": "2026-12-04"
+  "hash": "ee8b118245e805fe",
+  "date": "2026-12-05"
  },
  "sitemap:/shiv-ji-ki-painting-aur-murti.html": {
-  "hash": "2bbcb0dc6479ab42",
+  "hash": "dc494b2f16cbb253",
   "date": "2026-12-05"
  },
  "sitemap:/car-dashboard-murti.html": {
@@ -460,7 +460,7 @@
   "date": "2026-12-05"
  },
  "sitemap:/p/b0d7mm7slt.html": {
-  "hash": "7480b352bea19513",
+  "hash": "ed9ef1204b5fb48e",
   "date": "2026-12-05"
  },
  "sitemap:/p/b0d9kb25p5.html": {
@@ -828,7 +828,7 @@
   "date": "2026-12-05"
  },
  "sitemap:/p/b0dc6nhb6d.html": {
-  "hash": "64f9ce03f11a5646",
+  "hash": "a916a244d1cdb1f4",
   "date": "2026-12-05"
  },
  "sitemap:/p/b0dc6qpbcf.html": {
@@ -917,6 +917,22 @@
  },
  "sitemap:/guides/which-murti-to-keep-in-home-mandir.html": {
   "hash": "e7e7136fd6d24290",
+  "date": "2026-12-05"
+ },
+ "/guides/shiv-ji-photo-at-home-where-to-place.html": {
+  "hash": "56c5715c7f418ddb",
+  "date": "2026-12-05"
+ },
+ "/guides/shiv-ji-ki-photo-ghar-me-kahan-lagaye.html": {
+  "hash": "7613f422ba6a31bd",
+  "date": "2026-12-05"
+ },
+ "sitemap:/guides/shiv-ji-ki-photo-ghar-me-kahan-lagaye.html": {
+  "hash": "187a4b222ddec9c0",
+  "date": "2026-12-05"
+ },
+ "sitemap:/guides/shiv-ji-photo-at-home-where-to-place.html": {
+  "hash": "456027a36fbfdd9e",
   "date": "2026-12-05"
  }
 }

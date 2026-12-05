@@ -131,5 +131,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-05",
+  "cluster": "shiv-photo-ghar-mein",
+  "lang": "en",
+  "status": "published",
+  "slug": "shiv-ji-photo-at-home-where-to-place"
+ },
+ {
+  "date": "2026-12-05",
+  "cluster": "shiv-photo-ghar-mein",
+  "lang": "hi",
+  "status": "published",
+  "slug": "shiv-ji-ki-photo-ghar-me-kahan-lagaye"
  }
 ]
