@@ -780,8 +780,16 @@
   "47542405904": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "47548215594": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "47548156905": {
+   "name": "SEO agent",
+   "minutes": 2
   }
  },
- "used": 659,
- "checked_at": "2026-12-05T23:00"
+ "used": 662,
+ "checked_at": "2026-12-06T00:00"
 }
