@@ -704,8 +704,16 @@
   "47495219891": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "47501079177": {
+   "name": "Blogger posts",
+   "minutes": 1
+  },
+  "47499440956": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 605,
- "checked_at": "2026-12-05T14:00"
+ "used": 607,
+ "checked_at": "2026-12-05T14:31"
 }
