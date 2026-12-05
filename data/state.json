@@ -9,16 +9,14 @@
  ],
  "last_run": "2026-12-05",
  "last_results": {
-  "coupons": "3 live coupon(s); expired today 0; admitad: 50 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
-  "build": "ERROR: pre-deploy gate failed; deploy blocked:\nFAIL  tests: FAILED (errors=1, skipped=4); ERROR: test_run_without_network_writes_file_and_report (test_performance_learner.Learn.test_run_without_network_writes_file_and_report)\nPASS  site: OK\nPASS  feed: 44 items\nPASS  schema: no JSON-LD errors\nPASS  tags: a",
-  "deploy": "skipped (checks not OK)",
+  "trending": "NO_CANDIDATES: agent listed 0 products, 0 new after validation/dedupe; nothing queued",
   "report": "reports/daily/2026-12-05.md"
  },
  "feed": {
-  "checked_at": "2026-12-04T08:50:48",
+  "checked_at": "2026-12-05T08:49:49",
   "local": {
    "valid": true,
-   "items": 42,
+   "items": 44,
    "problems": []
   },
   "live": {
@@ -33,12 +31,12 @@
   "pinterest": {
    "profile": "https://www.pinterest.com/infogoingsocial/",
    "pins_listed": 25,
-   "latest_pin": "2026-12-03T13:42:15+00:00",
+   "latest_pin": "2026-12-04T13:51:28+00:00",
    "pins_last_7_days": 25,
    "latest_titles": [
-    "For most Indian homes 750W is the safer choice, because it handles bat",
-    "परंपरा के हिसाब से पूर्व या उत्तर की दीवार अच्छी मानी जाती है, लेकिन य",
-    "ज़्यादातर घरों के लिए 750 वॉट, क्योंकि यह घोल और सख़्त मसाले भी पीस ले"
+    "Lord Shiva paintings, car dashboard idols, Mahadev keychains and pooja",
+    "Simple Lohri and Makar Sankranti gift ideas for wife, husband, sister,",
+    "लोहड़ी और मकर संक्रांति पर पत्नी, बहन, कपल और बच्चों को क्या गिफ्ट दें"
    ],
    "feed_items_newer_than_latest_pin": 0
   }

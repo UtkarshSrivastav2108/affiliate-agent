@@ -1,12 +1,12 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "status": "ok",
  "checked": 60,
  "results": {
   "https://goingsocial-deals.netlify.app/": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-11-29T20:31:05Z",
+   "lastCrawlTime": "2026-12-04T17:02:23Z",
    "googleCanonical": "https://goingsocial-deals.netlify.app/",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
@@ -181,7 +181,7 @@
   },
   "https://goingsocial-deals.netlify.app/privacy.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -278,7 +278,7 @@
   "https://goingsocial-deals.netlify.app/guides/deewar-ghadi-kis-disha-mein-lagaye.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-03T10:58:34Z",
+   "lastCrawlTime": "2026-12-04T05:51:48Z",
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/deewar-ghadi-kis-disha-mein-lagaye.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
@@ -300,6 +300,14 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
   "https://goingsocial-deals.netlify.app/guides/ganesh-murti-for-home-where-to-keep.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/ghar-ke-mandir-mein-kaun-si-murti-rakhein.html": {
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "lastCrawlTime": null,
@@ -340,12 +348,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/lohri-makar-sankranti-gift-ideas.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-04T14:39:21Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/lohri-makar-sankranti-gift-ideas.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/lohri-makar-sankranti-gift-kaise-chune.html": {
    "verdict": "PASS",
@@ -451,6 +459,14 @@
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   },
+  "https://goingsocial-deals.netlify.app/guides/which-murti-to-keep-in-home-mandir.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/stories/buddha-ki-murti-ghar-mein-kahan-rakhe.html": {
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
@@ -466,22 +482,6 @@
    "googleCanonical": "https://goingsocial-deals.netlify.app/stories/buddha-statue-for-home.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/stories/car-dashboard-par-bhagwan-ki-murti.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/stories/christmas-decoration-items-india.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-02T15:51:45Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/stories/christmas-decoration-items-india.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
   }
  },
  "errors": {},
@@ -489,7 +489,7 @@
   {
    "path": "https://goingsocial-deals.netlify.app/sitemap.xml",
    "lastSubmitted": "2026-11-30T12:13:52.574Z",
-   "lastDownloaded": "2026-12-02T10:15:34.598Z",
+   "lastDownloaded": "2026-12-04T08:50:17.911Z",
    "isPending": false,
    "errors": "0",
    "warnings": "0"

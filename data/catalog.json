@@ -504,10 +504,12 @@
     "maha-shivratri-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-04T22:00:45"
    },
    "clicks": null,
    "orders": null,
@@ -1411,10 +1413,12 @@
     "evergreen-kitchen"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-04T22:00:45"
    },
    "clicks": null,
    "orders": null,
@@ -1476,10 +1480,12 @@
     "evergreen-kitchen"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-04T22:00:45"
    },
    "clicks": null,
    "orders": null,
@@ -2041,10 +2047,12 @@
     "amazon-black-friday-2026"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-04T22:00:45"
    },
    "clicks": null,
    "orders": null,
@@ -4076,6 +4084,18 @@
     "at": "2026-12-04T22:00:45",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-05T08:41:23",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-05T08:41:23",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4084,7 +4104,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-04T22:00:45",
+  "status_at": "2026-12-05T08:41:23",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4169,6 +4189,18 @@
     "at": "2026-12-04T22:00:45",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-05T08:41:23",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-05T08:41:23",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4177,7 +4209,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-04T22:00:45",
+  "status_at": "2026-12-05T08:41:23",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4630,6 +4662,18 @@
     "at": "2026-12-04T22:00:45",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-05T08:41:23",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-05T08:41:23",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4638,7 +4682,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-04T22:00:45",
+  "status_at": "2026-12-05T08:41:23",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {

@@ -1107,16 +1107,212 @@
  },
  "B0CJRN3S86": {
   "attempts": 1,
-  "last": "2026-12-04",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://sostter.com/products/bride-gift-box-bride-to-be-gifts"
+  "last": "2026-12-05",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result for this ASIN; searched B0CJRN3S86 amazon.in"
  },
  "B0FDGW7G2J": {
   "attempts": 1,
-  "last": "2026-12-04",
+  "last": "2026-12-05",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result for this ASIN; searched B0FDGW7G2J amazon.in"
+ },
+ "B0FJ6DFJ9V": {
+  "attempts": 1,
+  "last": "2026-12-05",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "https://www.bookeventz.com/blog/bridesmaid-box-ideas"
+  "evidence": "No amazon.in result for this ASIN; searched B0FJ6DFJ9V amazon.in"
+ },
+ "B0G2XK3YN4": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result for this ASIN; only walmart.com results returned"
+ },
+ "B0GM33YLL2": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result for this ASIN; searched B0GM33YLL2 amazon.in"
+ },
+ "B0B5RR23G5": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0B5RQFV6H": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B081Z6MH5V": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BBFCG66M": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DBLT6QZ6": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07J4LMXH9": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08H5W2X15": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DZNVDVWW": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DB9N92W9": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HGG9BVMC": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0GV97PWNJ": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none (no amazon.in result for this ASIN)"
+ },
+ "B0828NDKPV": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none (no amazon.in result for this ASIN)"
+ },
+ "B0DMSZ356T": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none (no amazon.in result for this ASIN)"
+ },
+ "B0DK7PC8KX": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none (no amazon.in result for this ASIN)"
+ },
+ "B09NP3GWMD": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none (no amazon.in result for this ASIN)"
+ },
+ "B0HMCT3BBP": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0C8ZR2BTV": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FS21N26N": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BD1Y42R2": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DGV1MCNS": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0G2M6GNWT": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.walmart.com/ip/17843220078 (no amazon.in page for this ASIN appeared in results)"
+ },
+ "B0BNDVNGFV": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://zoutons.com/news/amazon-christmas-decoration-price-november-2026 (no amazon.in page for this ASIN appeared in results)"
+ },
+ "B0FL25VC5N": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.walmart.com/ip/18573000173 (no amazon.in page for this ASIN appeared in results)"
+ },
+ "B0DN17YM83": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.walmart.com/ip/17561754582 (no amazon.in page for this ASIN appeared in results)"
+ },
+ "B0BN1X593K": {
+  "attempts": 1,
+  "last": "2026-12-05",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.walmart.com/ip/18316419215 (no amazon.in page for this ASIN appeared in results)"
  }
 }

@@ -259,6 +259,18 @@
    "found": "2026-12-03"
   },
   {
+   "video_id": "G0f3huanWys",
+   "title": "ब्रजवासियों ने महाराज जी से किया राधा केलि कुंज चलने का निवेदन#saveSanatan #gurumahima#saveMaharajJi",
+   "views": 942972,
+   "median": 172657,
+   "ratio": 5.5,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-03",
+   "hook": "ब्रजवासियों ने महाराज जी से राधा केलि कुंज चलने का निवेदन किया",
+   "pattern": "secret",
+   "found": "2026-12-05"
+  },
+  {
    "video_id": "TQuoBocgkRo",
    "title": "Wheel Cover Too Tight? Here's How to Fix It! PRIGAN",
    "views": 29199,
@@ -293,6 +305,18 @@
    "hook": "The iPhone Duo Situation is Getting Bad",
    "pattern": "mistake",
    "found": "2026-12-02"
+  },
+  {
+   "video_id": "UHlHloFmR1A",
+   "title": "ब्रजवासी गोपियों ने उतारी महाराज जी की नज़र और बरसाया खूब प्रेम! Bhajan Marg",
+   "views": 808271,
+   "median": 172657,
+   "ratio": 4.7,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-04",
+   "hook": "ब्रजवासी गोपियों ने उतारी महाराज जी की नज़र, बरसाया खूब प्रेम",
+   "pattern": "curiosity",
+   "found": "2026-12-05"
   },
   {
    "video_id": "rDFPeURBOqo",
@@ -377,6 +401,18 @@
    "hook": "Shiva Tandava Stotram",
    "pattern": "curiosity",
    "found": "2026-12-02"
+  },
+  {
+   "video_id": "bHm4FSHGlUs",
+   "title": "Laxmi Aarti | Sonu Nigam | Jai Laxmi Mata | ॐ जय लक्ष्मी माता | Laxmi Ji Ki Aarti",
+   "views": 34819,
+   "median": 9603,
+   "ratio": 3.6,
+   "channel": "Shemaroo Bhakti",
+   "published": "2026-11-27",
+   "hook": "सोनू निगम की आवाज़ में ॐ जय लक्ष्मी माता आरती",
+   "pattern": "benefit",
+   "found": "2026-12-05"
   },
   {
    "video_id": "1Yk17Zsiz2g",
@@ -516,9 +552,9 @@
  "lessons": [],
  "uses": {},
  "discovered_at": "2026-12-02",
- "researched_at": "2026-12-04",
+ "researched_at": "2026-12-05",
  "dropped": [
   "UCLCrOOvXHM0GvivUuIc9M5g"
  ],
- "learned_at": "2026-12-04"
+ "learned_at": "2026-12-05"
 }
