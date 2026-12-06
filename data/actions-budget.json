@@ -856,8 +856,20 @@
   "47623185812": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "47628729112": {
+   "name": "Blogger posts",
+   "minutes": 1
+  },
+  "47625239885": {
+   "name": "Coupon refresh",
+   "minutes": 1
+  },
+  "47624006005": {
+   "name": "Telegram posts",
+   "minutes": 1
   }
  },
- "used": 713,
- "checked_at": "2026-12-06T13:10"
+ "used": 716,
+ "checked_at": "2026-12-06T15:46"
 }
