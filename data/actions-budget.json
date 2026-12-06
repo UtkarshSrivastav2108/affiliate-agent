@@ -868,8 +868,20 @@
   "47624006005": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "47643243531": {
+   "name": "Morning run",
+   "minutes": 2
+  },
+  "47641024956": {
+   "name": "SEO agent",
+   "minutes": 1
+  },
+  "47637582668": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 716,
- "checked_at": "2026-12-06T15:46"
+ "used": 720,
+ "checked_at": "2026-12-06T17:46"
 }
