@@ -2339,7 +2339,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-07T04:27:36"
   },
   "title": "ESPLANADE Resin Meditating Buddha Showpiece Figurine",
   "category": "Home Decor",
@@ -2382,7 +2383,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B078YVH3VF": {
   "key": "B078YVH3VF",
@@ -4136,6 +4138,18 @@
     "at": "2026-12-06T08:41:38",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4144,7 +4158,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-06T08:41:38",
+  "status_at": "2026-12-07T04:27:36",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4265,6 +4279,18 @@
     "at": "2026-12-06T08:41:38",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4273,7 +4299,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-06T08:41:38",
+  "status_at": "2026-12-07T04:27:36",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4762,6 +4788,18 @@
     "at": "2026-12-06T08:41:38",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4770,7 +4808,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-06T08:41:38",
+  "status_at": "2026-12-07T04:27:36",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -15677,21 +15715,27 @@
  },
  "B0DPCJGSN1": {
   "key": "B0DPCJGSN1",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-06-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Amazon Brand - Umi Christmas Decoration Items, Christmas Tree Topper for Xmas Tree",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-06-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DPCJGSN1",
    "name": "Amazon Brand - Umi Christmas Decoration Items, Christmas Tree Topper for Xmas Tree",
@@ -15721,21 +15765,27 @@
  },
  "B0828MSSKQ": {
   "key": "B0828MSSKQ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-06-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Collectible India Christmas Xmas 5 Feet Tree with 88 Decoration Ornaments",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-06-rejected.json",
   "offer": {
    "offer_id": "amzn:B0828MSSKQ",
    "name": "Collectible India Christmas Xmas 5 Feet Tree with 88 Decoration Ornaments",
@@ -15765,21 +15815,27 @@
  },
  "B0G39374HL": {
   "key": "B0G39374HL",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Elegant Christmas Tree Ornaments Set, 5cm Each, Set of 20, Holiday Decorations",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json",
   "offer": {
    "offer_id": "amzn:B0G39374HL",
    "name": "Elegant Christmas Tree Ornaments Set, 5cm Each, Set of 20, Holiday Decorations",
@@ -15809,21 +15865,27 @@
  },
  "B0FQ4S366R": {
   "key": "B0FQ4S366R",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "30 PCS Christmas Decor, Christmas Tree Decoration Items, Tree Ornaments",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FQ4S366R",
    "name": "30 PCS Christmas Decor, Christmas Tree Decoration Items, Tree Ornaments",
@@ -15853,21 +15915,27 @@
  },
  "B08FT9X1DT": {
   "key": "B08FT9X1DT",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "PESCA LED Net Mesh Fairy String Decorative Lights Low Voltage 9.5ft x 7.5ft 224 LEDs",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json",
   "offer": {
    "offer_id": "amzn:B08FT9X1DT",
    "name": "PESCA LED Net Mesh Fairy String Decorative Lights Low Voltage 9.5ft x 7.5ft 224 LEDs",
@@ -15897,21 +15965,27 @@
  },
  "B0BD4L313S": {
   "key": "B0BD4L313S",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "VARSHINE 12 LED Leaf/Heart Shape Metal Warm Yellow Series Lights",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BD4L313S",
    "name": "VARSHINE 12 LED Leaf/Heart Shape Metal Warm Yellow Series Lights",
@@ -15941,21 +16015,27 @@
  },
  "B0B94JCQDN": {
   "key": "B0B94JCQDN",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "VERVENIX Milky Ball String Lights",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json",
   "offer": {
    "offer_id": "amzn:B0B94JCQDN",
    "name": "VERVENIX Milky Ball String Lights",
@@ -15985,21 +16065,27 @@
  },
  "B0BCJ36XGV": {
   "key": "B0BCJ36XGV",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "X4Cart Blossom Silicone Flower Fairy String Lights",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BCJ36XGV",
    "name": "X4Cart Blossom Silicone Flower Fairy String Lights",
@@ -16029,21 +16115,27 @@
  },
  "B09CV41LJM": {
   "key": "B09CV41LJM",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "8 Modes Curtain Lights 300 LEDs 10 Fairy Light",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json",
   "offer": {
    "offer_id": "amzn:B09CV41LJM",
    "name": "8 Modes Curtain Lights 300 LEDs 10 Fairy Light",
@@ -16073,21 +16165,27 @@
  },
  "B084QGJWX1": {
   "key": "B084QGJWX1",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Fizzytech Star String Lights",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json",
   "offer": {
    "offer_id": "amzn:B084QGJWX1",
    "name": "Fizzytech Star String Lights",
@@ -18771,7 +18869,8 @@
    }
   ],
   "channels": {
-   "site": "2026-12-02T12:17:13"
+   "site": "2026-12-02T12:17:13",
+   "telegram": "2026-12-07T04:27:36"
   },
   "title": "BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories",
   "category": "Devotional",
@@ -18815,7 +18914,8 @@
    "commission_note": null
   },
   "stars": 3.8,
-  "verified_at": "2026-12-02"
+  "verified_at": "2026-12-02",
+  "published_unverified": false
  },
  "B0GG5HW166": {
   "key": "B0GG5HW166",
@@ -20275,7 +20375,8 @@
    }
   ],
   "channels": {
-   "site": "2026-12-02T12:17:13"
+   "site": "2026-12-02T12:17:13",
+   "telegram": "2026-12-07T04:27:36"
   },
   "title": "LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (36 x 48 Inch)",
   "category": "Shiva Paintings",
@@ -20318,7 +20419,8 @@
    "commission_note": null
   },
   "stars": 4.2,
-  "verified_at": "2026-12-02"
+  "verified_at": "2026-12-02",
+  "published_unverified": false
  },
  "B0DC6QPBCF": {
   "key": "B0DC6QPBCF",
@@ -21896,7 +21998,8 @@
    }
   ],
   "channels": {
-   "site": "2026-12-02T12:17:13"
+   "site": "2026-12-02T12:17:13",
+   "telegram": "2026-12-07T04:27:36"
   },
   "title": "SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3",
   "category": "Devotional",
@@ -21940,7 +22043,8 @@
    "commission_note": null
   },
   "stars": 4.1,
-  "verified_at": "2026-12-02"
+  "verified_at": "2026-12-02",
+  "published_unverified": false
  },
  "B0G2XK3YN4": {
   "key": "B0G2XK3YN4",
@@ -25151,5 +25255,277 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B0B7XF8WR1": {
+  "key": "B0B7XF8WR1",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Pudhgal Lord Shiva + Ganesh Murti Ji Car Dashboard Gift",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0C1P6F5D8": {
+  "key": "B0C1P6F5D8",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "VM Store Lord Ganesh Idol for car Dashboard showpiece (Black)",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0FB8DY9B7": {
+  "key": "B0FB8DY9B7",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "UNOVATE Ganesha Idol for Car Dashboard, Home Temple, Ganpati for Pooja Room",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0HDB1SZSB": {
+  "key": "B0HDB1SZSB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "HASTHIP 6FT Artificial Christmas Tree 6 Ft Pre-Decorated",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0HTFKJ9W1": {
+  "key": "B0HTFKJ9W1",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CraftVatika Christmas Tree 6 Feet with Multicolor LED String Lights",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0DPB2YN6T": {
+  "key": "B0DPB2YN6T",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Artificial Christmas Tree Decoration with led Lights Lighting (6 feet)",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0DHVM7RCB": {
+  "key": "B0DHVM7RCB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Artificial 6 feet Long Christmas Tree -I- Xmas Tree with Solid Iron Metal Legs",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0DK7DZN8L": {
+  "key": "B0DK7DZN8L",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Designer Creation Artificial 6 feet Tall Christmas Tree -L- with Solid Iron Metal Legs",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0DK7BVPR3": {
+  "key": "B0DK7BVPR3",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Artificial 6 feet Long Christmas Tree -J- Xmas Tree with Solid Iron Metal Legs",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0FZVLNQHG": {
+  "key": "B0FZVLNQHG",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Artificial 6 feet Tall Christmas Pine Tree -E- with Solid Metal Legs for Sturdy Base",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0DPG1FDRQ": {
+  "key": "B0DPG1FDRQ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Generic 6 Feet Tall Artificial Christmas Tree with Solid Iron Metal Legs",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0FWXMHGJB": {
+  "key": "B0FWXMHGJB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "10 Tree 90 LED 3.5 Meter Decorative String Lights",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0F8VZPKZ1": {
+  "key": "B0F8VZPKZ1",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "One94Store Mini Star Fairy String Lights",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B09JTYNV4F": {
+  "key": "B09JTYNV4F",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Desidiya Fairy String Decorative LED Lights Warm White, 6 Meters, 55 LED's",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0DK7NL5RW": {
+  "key": "B0DK7NL5RW",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "6pcs Santa Claus Christmas Ornaments with String - Hanging Decor for Door, Window",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B07KPFY7SH": {
+  "key": "B07KPFY7SH",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "GRAND SHOP Hanging Santa for Christmas Party Decoration Pack of 10",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
+ },
+ "B0DKXVJR1K": {
+  "key": "B0DKXVJR1K",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-07T04:27:36",
+    "source": "verified-auto-2026-12-07-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "MPS My Party Suppliers Set of 2 Christmas Hanging Ornaments, Wooden Santa Claus Snowman",
+  "status_at": "2026-12-07T04:27:36",
+  "source": "verified-auto-2026-12-07-rejected.json"
  }
 }

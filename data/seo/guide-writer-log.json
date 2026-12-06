@@ -159,5 +159,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "mandir-kis-disha-mein-rakhna-chahie"
+ },
+ {
+  "date": "2026-12-07",
+  "cluster": "room-heater",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-07",
+  "cluster": "buddha-statue-home",
+  "lang": "hi",
+  "status": "published",
+  "slug": "buddha-statue-kaise-chune"
  }
 ]
