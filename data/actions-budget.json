@@ -788,8 +788,28 @@
   "47548156905": {
    "name": "SEO agent",
    "minutes": 2
+  },
+  "47577771745": {
+   "name": "Evening run",
+   "minutes": 2
+  },
+  "47576732498": {
+   "name": "Telegram posts",
+   "minutes": 1
+  },
+  "47569584971": {
+   "name": "Blogger posts",
+   "minutes": 1
+  },
+  "47558367234": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "47554105725": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 662,
- "checked_at": "2026-12-06T00:00"
+ "used": 668,
+ "checked_at": "2026-12-06T06:11"
 }
