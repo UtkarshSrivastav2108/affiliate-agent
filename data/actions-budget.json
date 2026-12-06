@@ -888,8 +888,12 @@
   "47648298380": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "47690245945": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 722,
- "checked_at": "2026-12-07T00:45"
+ "used": 723,
+ "checked_at": "2026-12-07T02:37"
 }
