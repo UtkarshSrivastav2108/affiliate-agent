@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T08:45:32",
+ "notes": [
+  "reddit api NOT_CONFIGURED (missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME); web agent used for Reddit threads",
+  "agent: no threads returned; agent said: I couldn't find any real thread URLs, so I'm returning an empty array. The search tool only returned blogs, shopping pages and a few Reddit mirror front pages. It returned no Reddit or Quora thread URLs on reddit.com or quora.com. I'm not g…"
+ ],
+ "ids": []
+}

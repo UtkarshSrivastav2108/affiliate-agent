@@ -1,0 +1,32 @@
+[
+ {
+  "asin": "B0DPCJGSN1",
+  "title": "Amazon Brand - Umi Christmas Decoration Items, Christmas Tree Topper for Xmas Tree",
+  "category": "Home Decor",
+  "blurb": "A Christmas tree topper and decorative props set for Xmas parties.",
+  "seen_at": "https://www.amazon.in/Amazon-Brand-Christmas-Decoration-Decorative/dp/B0DPCJGSN1",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand begins in late November and peaks in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T13:52",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0828MSSKQ",
+  "title": "Collectible India Christmas Xmas 5 Feet Tree with 88 Decoration Ornaments",
+  "category": "Home Decor",
+  "blurb": "A 5-foot Christmas tree with 88 hanging ornaments and a plastic stand.",
+  "seen_at": "https://www.amazon.in/Christmas-decoration-ornaments-Decoration-Decoration/dp/B0828MSSKQ",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand begins in late November and peaks in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T13:52",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ }
+]
