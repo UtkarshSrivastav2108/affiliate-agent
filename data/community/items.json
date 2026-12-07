@@ -2913,5 +2913,86 @@
   ],
   "posted_at": "",
   "answer_only": true
+ },
+ "q-1cc1ab6add": {
+  "id": "q-1cc1ab6add",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-should-be-the-face-of-wall-clock-in-house-according-to-vastu",
+  "url": "https://www.quora.com/What-should-be-the-face-of-wall-clock-in-house-according-to-vastu",
+  "community": "",
+  "title": "What should be the face of wall clock in house according to vastu?",
+  "excerpt": "Asker wants to know what kind of wall clock face suits a home, which is a décor and placement question. A metal floral wall clock could fit.",
+  "discovered_at": "2026-12-07T18:13:01",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CWLPD8VP",
+   "B0HCVPF14L",
+   "B0F195HLY2"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CWLPD8VP: clock, floral, home, metal, wall"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "In Vastu, the wall a clock hangs on matters more than which way the dial 'faces', since the dial always faces into the room. The preferred walls are north, east or northeast. These directions are linked with positive energy, growth and fresh starts, and the clock is thought to bring good time and progress there. A clock on the west wall is also generally considered acceptable. Many Vastu practitioners say to avoid the south wall, and to avoid placing a clock above the main entrance door.\n\nSome practical points usually given alongside this:\n\n1. Keep the clock running and on time. A stopped or broken clock is considered to carry stagnant energy, so repair it or replace the battery promptly.\n2. Do not set it fast or slow on purpose, because this is believed to create confusion.\n3. Hang it at a comfortable eye level, not too high, and keep it clear of clutter.\n4. Avoid placing it in front of the bed or where it is the first thing you see on waking. Also avoid putting it directly over the bed headboard.\n5. Choose a simple, clean dial in light, calm colours. Rectangular, square or round shapes are all fine. Avoid sharp, aggressive designs or heavy, dark frames.\n6. A pendulum clock is traditionally recommended on the north or east wall, as the movement is said to keep energy flowing.\n\nVastu guidance varies between schools, and these are traditional beliefs rather than proven facts. So treat them as guidelines. Choose the placement that suits your room layout and that you can easily see and use.",
+  "mentions_product": false,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-07T18:13:01",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-07T18:13:43",
+    "from": "discovered",
+    "to": "discovered",
+    "actor": "auto",
+    "note": "sensitive topic (religious-practice): answer-only, no products or links"
+   },
+   {
+    "at": "2026-12-07T18:13:53",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-07T18:13:53",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": "",
+  "answer_only": true
  }
 }

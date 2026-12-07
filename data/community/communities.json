@@ -465,9 +465,46 @@
      "note": "no public rules quoted yet"
     }
    ]
+  },
+  "c-nobroker-in-forum-how-to-decorate-pooja-room": {
+   "id": "c-nobroker-in-forum-how-to-decorate-pooja-room",
+   "name": "NoBroker Forum (pooja room / home decor Q&A)",
+   "url": "https://www.nobroker.in/forum/how-to-decorate-pooja-room",
+   "platform": "forum",
+   "topic": "Public Q&A forum on Indian home interiors, including pooja room decor threads",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "Replying requires login: \"You must login or register to add a new answer .\" Only policy link found is Terms & Conditions (nobroker.in/terms-and-condition), not read.",
+   "account_requirements": "Login/registration required to answer",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "India focus",
+    "matches our categories: Shiva Paintings, Deity Paintings, Devotional, Home Decor"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-07T18:13:43",
+   "updated_at": "2026-12-07T18:13:43",
+   "history": [
+    {
+     "at": "2026-12-07T18:13:43",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
   }
  },
- "updated_at": "2026-11-30T08:43:57",
+ "updated_at": "2026-12-07T18:13:43",
  "telegram_refs": [
   "https://t.me/DealsBaba_Best_Loot_Deals_Offers",
   "https://t.me/GrabOnIndiaOfficial",

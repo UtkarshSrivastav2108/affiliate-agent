@@ -2374,10 +2374,12 @@
     "evergreen-home-decor"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-07T04:27:36"
    },
    "clicks": null,
    "orders": null,
@@ -4150,6 +4152,18 @@
     "at": "2026-12-07T04:27:36",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T18:07:58",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-07T18:07:58",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4158,7 +4172,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-07T04:27:36",
+  "status_at": "2026-12-07T18:07:58",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4291,6 +4305,18 @@
     "at": "2026-12-07T04:27:36",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T18:07:58",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-07T18:07:58",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4299,7 +4325,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-07T04:27:36",
+  "status_at": "2026-12-07T18:07:58",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4800,6 +4826,18 @@
     "at": "2026-12-07T04:27:36",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-07T18:07:58",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-07T18:07:58",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4808,7 +4846,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-07T04:27:36",
+  "status_at": "2026-12-07T18:07:58",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -18903,10 +18941,12 @@
     "maha-shivratri-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-12-02T12:17:13"
+    "site": "2026-12-02T12:17:13",
+    "telegram": "2026-12-07T04:27:36"
    },
    "clicks": null,
    "orders": null,
@@ -20408,10 +20448,12 @@
     "maha-shivratri-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-12-02T12:17:13"
+    "site": "2026-12-02T12:17:13",
+    "telegram": "2026-12-07T04:27:36"
    },
    "clicks": null,
    "orders": null,
@@ -22032,10 +22074,12 @@
     "maha-shivratri-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-12-02T12:17:13"
+    "site": "2026-12-02T12:17:13",
+    "telegram": "2026-12-07T04:27:36"
    },
    "clicks": null,
    "orders": null,
@@ -25270,7 +25314,33 @@
   "channels": {},
   "title": "Pudhgal Lord Shiva + Ganesh Murti Ji Car Dashboard Gift",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0B7XF8WR1",
+   "name": "Pudhgal Lord Shiva + Ganesh Murti Ji Car Dashboard Gift",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0C1P6F5D8": {
   "key": "B0C1P6F5D8",
@@ -25286,7 +25356,33 @@
   "channels": {},
   "title": "VM Store Lord Ganesh Idol for car Dashboard showpiece (Black)",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0C1P6F5D8",
+   "name": "VM Store Lord Ganesh Idol for car Dashboard showpiece (Black)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FB8DY9B7": {
   "key": "B0FB8DY9B7",
@@ -25302,7 +25398,33 @@
   "channels": {},
   "title": "UNOVATE Ganesha Idol for Car Dashboard, Home Temple, Ganpati for Pooja Room",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FB8DY9B7",
+   "name": "UNOVATE Ganesha Idol for Car Dashboard, Home Temple, Ganpati for Pooja Room",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HDB1SZSB": {
   "key": "B0HDB1SZSB",
@@ -25318,7 +25440,33 @@
   "channels": {},
   "title": "HASTHIP 6FT Artificial Christmas Tree 6 Ft Pre-Decorated",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HDB1SZSB",
+   "name": "HASTHIP 6FT Artificial Christmas Tree 6 Ft Pre-Decorated",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HTFKJ9W1": {
   "key": "B0HTFKJ9W1",
@@ -25334,7 +25482,33 @@
   "channels": {},
   "title": "CraftVatika Christmas Tree 6 Feet with Multicolor LED String Lights",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HTFKJ9W1",
+   "name": "CraftVatika Christmas Tree 6 Feet with Multicolor LED String Lights",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DPB2YN6T": {
   "key": "B0DPB2YN6T",
@@ -25350,7 +25524,33 @@
   "channels": {},
   "title": "Artificial Christmas Tree Decoration with led Lights Lighting (6 feet)",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DPB2YN6T",
+   "name": "Artificial Christmas Tree Decoration with led Lights Lighting (6 feet)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DHVM7RCB": {
   "key": "B0DHVM7RCB",
@@ -25366,7 +25566,33 @@
   "channels": {},
   "title": "Artificial 6 feet Long Christmas Tree -I- Xmas Tree with Solid Iron Metal Legs",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DHVM7RCB",
+   "name": "Artificial 6 feet Long Christmas Tree -I- Xmas Tree with Solid Iron Metal Legs",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DK7DZN8L": {
   "key": "B0DK7DZN8L",
@@ -25382,7 +25608,33 @@
   "channels": {},
   "title": "Designer Creation Artificial 6 feet Tall Christmas Tree -L- with Solid Iron Metal Legs",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DK7DZN8L",
+   "name": "Designer Creation Artificial 6 feet Tall Christmas Tree -L- with Solid Iron Metal Legs",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DK7BVPR3": {
   "key": "B0DK7BVPR3",
@@ -25398,7 +25650,33 @@
   "channels": {},
   "title": "Artificial 6 feet Long Christmas Tree -J- Xmas Tree with Solid Iron Metal Legs",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DK7BVPR3",
+   "name": "Artificial 6 feet Long Christmas Tree -J- Xmas Tree with Solid Iron Metal Legs",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FZVLNQHG": {
   "key": "B0FZVLNQHG",
@@ -25414,7 +25692,33 @@
   "channels": {},
   "title": "Artificial 6 feet Tall Christmas Pine Tree -E- with Solid Metal Legs for Sturdy Base",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FZVLNQHG",
+   "name": "Artificial 6 feet Tall Christmas Pine Tree -E- with Solid Metal Legs for Sturdy Base",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DPG1FDRQ": {
   "key": "B0DPG1FDRQ",
@@ -25430,7 +25734,33 @@
   "channels": {},
   "title": "Generic 6 Feet Tall Artificial Christmas Tree with Solid Iron Metal Legs",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DPG1FDRQ",
+   "name": "Generic 6 Feet Tall Artificial Christmas Tree with Solid Iron Metal Legs",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FWXMHGJB": {
   "key": "B0FWXMHGJB",
@@ -25446,7 +25776,33 @@
   "channels": {},
   "title": "10 Tree 90 LED 3.5 Meter Decorative String Lights",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FWXMHGJB",
+   "name": "10 Tree 90 LED 3.5 Meter Decorative String Lights",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0F8VZPKZ1": {
   "key": "B0F8VZPKZ1",
@@ -25462,7 +25818,33 @@
   "channels": {},
   "title": "One94Store Mini Star Fairy String Lights",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0F8VZPKZ1",
+   "name": "One94Store Mini Star Fairy String Lights",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09JTYNV4F": {
   "key": "B09JTYNV4F",
@@ -25478,7 +25860,33 @@
   "channels": {},
   "title": "Desidiya Fairy String Decorative LED Lights Warm White, 6 Meters, 55 LED's",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09JTYNV4F",
+   "name": "Desidiya Fairy String Decorative LED Lights Warm White, 6 Meters, 55 LED's",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DK7NL5RW": {
   "key": "B0DK7NL5RW",
@@ -25494,7 +25902,33 @@
   "channels": {},
   "title": "6pcs Santa Claus Christmas Ornaments with String - Hanging Decor for Door, Window",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DK7NL5RW",
+   "name": "6pcs Santa Claus Christmas Ornaments with String - Hanging Decor for Door, Window",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07KPFY7SH": {
   "key": "B07KPFY7SH",
@@ -25510,7 +25944,33 @@
   "channels": {},
   "title": "GRAND SHOP Hanging Santa for Christmas Party Decoration Pack of 10",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B07KPFY7SH",
+   "name": "GRAND SHOP Hanging Santa for Christmas Party Decoration Pack of 10",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DKXVJR1K": {
   "key": "B0DKXVJR1K",
@@ -25526,6 +25986,32 @@
   "channels": {},
   "title": "MPS My Party Suppliers Set of 2 Christmas Hanging Ornaments, Wooden Santa Claus Snowman",
   "status_at": "2026-12-07T04:27:36",
-  "source": "verified-auto-2026-12-07-rejected.json"
+  "source": "verified-auto-2026-12-07-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DKXVJR1K",
+   "name": "MPS My Party Suppliers Set of 2 Christmas Hanging Ornaments, Wooden Santa Claus Snowman",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }

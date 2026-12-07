@@ -607,5 +607,235 @@
     "actor": "auto"
    }
   ]
+ },
+ "instagram:rashmi_vasudevan": {
+  "key": "instagram:rashmi_vasudevan",
+  "name": "Rashmi Vasudevan",
+  "handle": "@rashmi_vasudevan",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/rashmi_vasudevan/",
+  "niches": [
+   "home decor",
+   "product styling"
+  ],
+  "language": "en",
+  "region": "Delhi (bio also mentions Bangalore)",
+  "followers": {
+   "count": 30600,
+   "source_url": "https://socialveins.com/find-influencers/all-home_decor-influencers-in-delhi-on-instagram",
+   "seen_at": "2026-12-07"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "bio: home decor and product styling",
+   "bio: DM for collaboration/brand promotion"
+  ],
+  "evidence_urls": [
+   "https://socialveins.com/find-influencers/all-home_decor-influencers-in-delhi-on-instagram"
+  ],
+  "score": 70,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 10,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-07T18:12",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:creativelivingwithpriyanka": {
+  "key": "instagram:creativelivingwithpriyanka",
+  "name": "Priyanka Jain",
+  "handle": "@creativelivingwithpriyanka",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/creativelivingwithpriyanka/",
+  "niches": [
+   "home decor",
+   "interior styling",
+   "wooden decor"
+  ],
+  "language": "en",
+  "region": "Delhi (bio also mentions Pune)",
+  "followers": {
+   "count": 32200,
+   "source_url": "https://socialveins.com/find-influencers/all-home_decor-influencers-in-delhi-on-instagram",
+   "seen_at": "2026-12-07"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "bio: interior designer and stylist, wooden decor"
+  ],
+  "evidence_urls": [
+   "https://socialveins.com/find-influencers/all-home_decor-influencers-in-delhi-on-instagram"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-07T18:12",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:mylove_homedecor": {
+  "key": "instagram:mylove_homedecor",
+  "name": "Upasana Talukdar",
+  "handle": "@mylove_homedecor",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/mylove_homedecor/",
+  "niches": [
+   "home decor",
+   "home design"
+  ],
+  "language": "en",
+  "region": "Delhi",
+  "followers": {
+   "count": 28800,
+   "source_url": "https://socialveins.com/find-influencers/all-home_decor-influencers-in-delhi-on-instagram",
+   "seen_at": "2026-12-07"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "bio: home decor and home design"
+  ],
+  "evidence_urls": [
+   "https://socialveins.com/find-influencers/all-home_decor-influencers-in-delhi-on-instagram"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-07T18:12",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:preshez_creationz": {
+  "key": "instagram:preshez_creationz",
+  "name": "Neha Agarwal",
+  "handle": "@preshez_creationz",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/preshez_creationz/",
+  "niches": [
+   "home decor",
+   "lifestyle",
+   "ugc",
+   "product styling"
+  ],
+  "language": "en",
+  "region": "Kochi, Kerala / Delhi",
+  "followers": {
+   "count": 69500,
+   "source_url": "https://socialveins.com/find-influencers/all-home_decor-influencers-in-delhi-on-instagram",
+   "seen_at": "2026-12-07"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "bio: home decor, lifestyle, UGC creator, product stylist"
+  ],
+  "evidence_urls": [
+   "https://socialveins.com/find-influencers/all-home_decor-influencers-in-delhi-on-instagram"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-07T18:12",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:redecormyhome": {
+  "key": "instagram:redecormyhome",
+  "name": "Redecormyhome",
+  "handle": "@redecormyhome",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/redecormyhome/",
+  "niches": [
+   "home improvement",
+   "home decor"
+  ],
+  "language": "en",
+  "region": null,
+  "followers": {
+   "count": 90200,
+   "source_url": "https://ainfluencer.com/find-influencers/en/indian-home-decor-instagram-influencers/",
+   "seen_at": "2026-12-07"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "bio: home improvement",
+   "bio: DM for promotions"
+  ],
+  "evidence_urls": [
+   "https://ainfluencer.com/find-influencers/en/indian-home-decor-instagram-influencers/"
+  ],
+  "score": 70,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 10,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-07T18:12",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
  }
 }
