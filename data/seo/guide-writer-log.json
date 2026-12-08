@@ -194,5 +194,12 @@
   "lang": "hi",
   "status": "published",
   "slug": "naye-ghar-ke-liye-kitchen-saman-list"
+ },
+ {
+  "date": "2026-12-08",
+  "cluster": "radha-krishna-painting",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

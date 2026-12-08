@@ -751,10 +751,12 @@
     "amazon-republic-day-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-08T10:39:02"
    },
    "clicks": null,
    "orders": null,
@@ -1297,10 +1299,12 @@
     "evergreen-kitchen"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-08T10:39:02"
    },
    "clicks": null,
    "orders": null,
@@ -4180,6 +4184,18 @@
     "at": "2026-12-08T10:39:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-08T19:25:17",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-08T19:25:17",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4188,7 +4204,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-08T10:39:02",
+  "status_at": "2026-12-08T19:25:17",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4345,6 +4361,18 @@
     "at": "2026-12-08T10:39:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-08T19:25:17",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-08T19:25:17",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4353,7 +4381,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-08T10:39:02",
+  "status_at": "2026-12-08T19:25:17",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4878,6 +4906,18 @@
     "at": "2026-12-08T10:39:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-08T19:25:17",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-08T19:25:17",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4886,7 +4926,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-08T10:39:02",
+  "status_at": "2026-12-08T19:25:17",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5481,6 +5521,18 @@
     "at": "2026-12-08T10:39:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-08T19:25:17",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-08T19:25:17",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5489,7 +5541,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-08T10:39:02",
+  "status_at": "2026-12-08T19:25:17",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -26082,7 +26134,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0HSWSJH6G",
+   "name": "Christmas Keychains Pack of 5, Cute Silicone Xmas Theme Key Rings",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G2B8YSJZ": {
   "key": "B0G2B8YSJZ",
@@ -26100,7 +26178,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0G2B8YSJZ",
+   "name": "The Crazy Owls Cute Santa Claus, Reindeer, Christmas Tree & MDF Merry Christmas Keychain",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G5P16D5Y": {
   "key": "B0G5P16D5Y",
@@ -26118,7 +26222,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0G5P16D5Y",
+   "name": "GLITREEPROPS 12 Pc Christmas Keychain Decorations, Round keyring Set",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HJ5NBB7T": {
   "key": "B0HJ5NBB7T",
@@ -26136,7 +26266,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0HJ5NBB7T",
+   "name": "Christmas Keychain Blind Bag, 10 Pcs Cute Surprise Charms for Women",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09J12B1GC": {
   "key": "B09J12B1GC",
@@ -26154,7 +26310,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B09J12B1GC",
+   "name": "GLAN Women's Kashmiri Woolen Shawal Warm and soft Stole For Winters (M10)",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FL7XGKGL": {
   "key": "B0FL7XGKGL",
@@ -26172,7 +26354,33 @@
   "category": "Beauty",
   "store": "amazon",
   "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FL7XGKGL",
+   "name": "TWAKNATURE Winter Care Combo (Pack of 8)",
+   "category": "Beauty",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0D4VLK9BL": {
   "key": "B0D4VLK9BL",
@@ -26188,7 +26396,33 @@
   "channels": {},
   "title": "Devatwal Lord Shiv Ji Lord Shiva Wall Art Painting with Frame (10 x 14 Inch)",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0D4VLK9BL",
+   "name": "Devatwal Lord Shiv Ji Lord Shiva Wall Art Painting with Frame (10 x 14 Inch)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CQMN8C92": {
   "key": "B0CQMN8C92",
@@ -26204,7 +26438,33 @@
   "channels": {},
   "title": "The Castle Decor Colour Lord Shiva Meditating painting with frame 5 Big Size",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CQMN8C92",
+   "name": "The Castle Decor Colour Lord Shiva Meditating painting with frame 5 Big Size",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0C3ZP8QMJ": {
   "key": "B0C3ZP8QMJ",
@@ -26220,7 +26480,33 @@
   "channels": {},
   "title": "Amazon Brand - Umi Brass Hanuman Idol - Perfect for Tabletop or Car Dashboard",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0C3ZP8QMJ",
+   "name": "Amazon Brand - Umi Brass Hanuman Idol - Perfect for Tabletop or Car Dashboard",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07NZ9T5X1": {
   "key": "B07NZ9T5X1",
@@ -26236,7 +26522,33 @@
   "channels": {},
   "title": "Kandid Car Seat Neck Cushion Pillow for All Cars",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B07NZ9T5X1",
+   "name": "Kandid Car Seat Neck Cushion Pillow for All Cars",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BG34LG67": {
   "key": "B0BG34LG67",
@@ -26252,7 +26564,33 @@
   "channels": {},
   "title": "CARIZO Car (4 Pack, Black) Neck Pillows & Backrest with Resilient Memory Foam",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BG34LG67",
+   "name": "CARIZO Car (4 Pack, Black) Neck Pillows & Backrest with Resilient Memory Foam",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HS7QW9S9": {
   "key": "B0HS7QW9S9",
@@ -26268,7 +26606,33 @@
   "channels": {},
   "title": "DOOR BIG Christmas Tree Decoration Items Set - 36 Pcs",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HS7QW9S9",
+   "name": "DOOR BIG Christmas Tree Decoration Items Set - 36 Pcs",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HT4KNTHK": {
   "key": "B0HT4KNTHK",
@@ -26284,7 +26648,33 @@
   "channels": {},
   "title": "Premium Soy Wax Christmas Tree Candles Set of 2, Decorative Layered Pine Tree",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HT4KNTHK",
+   "name": "Premium Soy Wax Christmas Tree Candles Set of 2, Decorative Layered Pine Tree",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DPMXWY8W": {
   "key": "B0DPMXWY8W",
@@ -26300,7 +26690,33 @@
   "channels": {},
   "title": "TOYSFAST 20 pcs Christmas Tree Decorations Set - Balls, Bells, Gifts, Pine Trees",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DPMXWY8W",
+   "name": "TOYSFAST 20 pcs Christmas Tree Decorations Set - Balls, Bells, Gifts, Pine Trees",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BB25X9PZ": {
   "key": "B0BB25X9PZ",
@@ -26316,7 +26732,33 @@
   "channels": {},
   "title": "Christmas Decorations Tree Ornaments Set - 24Pcs Wooden Mouse Ornaments",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BB25X9PZ",
+   "name": "Christmas Decorations Tree Ornaments Set - 24Pcs Wooden Mouse Ornaments",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HKNR78FC": {
   "key": "B0HKNR78FC",
@@ -26332,7 +26774,33 @@
   "channels": {},
   "title": "20 Pcs Christmas Decorations, Natural Wood with Festive Prints with a Loop",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HKNR78FC",
+   "name": "20 Pcs Christmas Decorations, Natural Wood with Festive Prints with a Loop",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B083J1DXV8": {
   "key": "B083J1DXV8",
@@ -26348,7 +26816,33 @@
   "channels": {},
   "title": "16 Colors Changing Fairy String Lights USB Powered with Remote Control, 33ft",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B083J1DXV8",
+   "name": "16 Colors Changing Fairy String Lights USB Powered with Remote Control, 33ft",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B088B3W3QR": {
   "key": "B088B3W3QR",
@@ -26364,7 +26858,33 @@
   "channels": {},
   "title": "Christmas Solar String Lights, 2 Pack 200 LED Fairy Lights, Multicolor",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B088B3W3QR",
+   "name": "Christmas Solar String Lights, 2 Pack 200 LED Fairy Lights, Multicolor",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09M45Q75W": {
   "key": "B09M45Q75W",
@@ -26380,7 +26900,33 @@
   "channels": {},
   "title": "100 LED Christmas String Lights Battery Operated, Dual Color Changing Fairy Lights",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09M45Q75W",
+   "name": "100 LED Christmas String Lights Battery Operated, Dual Color Changing Fairy Lights",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08C33SRXX": {
   "key": "B08C33SRXX",
@@ -26396,7 +26942,33 @@
   "channels": {},
   "title": "200 LED Christmas Light String, 8 Modes USB Twinkling Lights Remote Control",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B08C33SRXX",
+   "name": "200 LED Christmas Light String, 8 Modes USB Twinkling Lights Remote Control",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07L4NTPBB": {
   "key": "B07L4NTPBB",
@@ -26412,7 +26984,33 @@
   "channels": {},
   "title": "Gift Shopee Merry Christmas Tree Hamper",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B07L4NTPBB",
+   "name": "Gift Shopee Merry Christmas Tree Hamper",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BN9FZT9T": {
   "key": "B0BN9FZT9T",
@@ -26428,7 +27026,33 @@
   "channels": {},
   "title": "Christmas Cake Gifts/Christmas Plum Cake/Christmas Gift Hamper-Decorated Basket",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BN9FZT9T",
+   "name": "Christmas Cake Gifts/Christmas Plum Cake/Christmas Gift Hamper-Decorated Basket",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BYPHJZHX": {
   "key": "B0BYPHJZHX",
@@ -26444,7 +27068,33 @@
   "channels": {},
   "title": "Indoblaze Aromatherapy Candles Set 6 Scented Candles For Home Decor In Small Glass Jars",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BYPHJZHX",
+   "name": "Indoblaze Aromatherapy Candles Set 6 Scented Candles For Home Decor In Small Glass Jars",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BTDWF1HW": {
   "key": "B0BTDWF1HW",
@@ -26460,7 +27110,33 @@
   "channels": {},
   "title": "Candles De Luxe Set 6 Scented Candle for Home Decor",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BTDWF1HW",
+   "name": "Candles De Luxe Set 6 Scented Candle for Home Decor",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FF24492T": {
   "key": "B0FF24492T",
@@ -26476,7 +27152,33 @@
   "channels": {},
   "title": "Luxe Glass Jar Scented Candles Gift Set",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FF24492T",
+   "name": "Luxe Glass Jar Scented Candles Gift Set",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09Z26V4JW": {
   "key": "B09Z26V4JW",
@@ -26492,6 +27194,32 @@
   "channels": {},
   "title": "Scented Candles Gift Set for Women, 12 Pack New Year Candles Gift for Home",
   "status_at": "2026-12-08T10:39:02",
-  "source": "verified-auto-2026-12-08-rejected.json"
+  "source": "verified-auto-2026-12-08-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09Z26V4JW",
+   "name": "Scented Candles Gift Set for Women, 12 Pack New Year Candles Gift for Home",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }
