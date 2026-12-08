@@ -719,7 +719,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-08T10:39:02"
   },
   "title": "Noise ColorFit Pulse 3 Bluetooth Calling Smart Watch, 1.96\" Display",
   "category": "Electronics",
@@ -759,7 +760,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0BVR7PGQ7": {
   "key": "B0BVR7PGQ7",
@@ -1260,7 +1262,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-08T10:39:02"
   },
   "title": "Pigeon Tesla Electric Kettle 1.5 L, 1300W (Matt Blue)",
   "category": "Home & Kitchen",
@@ -1303,7 +1306,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0FDKKLYWV": {
   "key": "B0FDKKLYWV",
@@ -4164,6 +4168,18 @@
     "at": "2026-12-07T18:07:58",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4172,7 +4188,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-07T18:07:58",
+  "status_at": "2026-12-08T10:39:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4317,6 +4333,18 @@
     "at": "2026-12-07T18:07:58",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4325,7 +4353,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-07T18:07:58",
+  "status_at": "2026-12-08T10:39:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4838,6 +4866,18 @@
     "at": "2026-12-07T18:07:58",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4846,7 +4886,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-07T18:07:58",
+  "status_at": "2026-12-08T10:39:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5429,6 +5469,18 @@
     "at": "2026-11-29T03:35:15",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5437,7 +5489,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T03:35:15",
+  "status_at": "2026-12-08T10:39:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -26013,5 +26065,433 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B0HSWSJH6G": {
+  "key": "B0HSWSJH6G",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-08T10:39:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Keychains Pack of 5, Cute Silicone Xmas Theme Key Rings",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "research-agent"
+ },
+ "B0G2B8YSJZ": {
+  "key": "B0G2B8YSJZ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-08T10:39:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "The Crazy Owls Cute Santa Claus, Reindeer, Christmas Tree & MDF Merry Christmas Keychain",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "research-agent"
+ },
+ "B0G5P16D5Y": {
+  "key": "B0G5P16D5Y",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-08T10:39:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "GLITREEPROPS 12 Pc Christmas Keychain Decorations, Round keyring Set",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "research-agent"
+ },
+ "B0HJ5NBB7T": {
+  "key": "B0HJ5NBB7T",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-08T10:39:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Keychain Blind Bag, 10 Pcs Cute Surprise Charms for Women",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "research-agent"
+ },
+ "B09J12B1GC": {
+  "key": "B09J12B1GC",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-08T10:39:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "GLAN Women's Kashmiri Woolen Shawal Warm and soft Stole For Winters (M10)",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "research-agent"
+ },
+ "B0FL7XGKGL": {
+  "key": "B0FL7XGKGL",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-08T10:39:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "TWAKNATURE Winter Care Combo (Pack of 8)",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "research-agent"
+ },
+ "B0D4VLK9BL": {
+  "key": "B0D4VLK9BL",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Devatwal Lord Shiv Ji Lord Shiva Wall Art Painting with Frame (10 x 14 Inch)",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0CQMN8C92": {
+  "key": "B0CQMN8C92",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "The Castle Decor Colour Lord Shiva Meditating painting with frame 5 Big Size",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0C3ZP8QMJ": {
+  "key": "B0C3ZP8QMJ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Amazon Brand - Umi Brass Hanuman Idol - Perfect for Tabletop or Car Dashboard",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B07NZ9T5X1": {
+  "key": "B07NZ9T5X1",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Kandid Car Seat Neck Cushion Pillow for All Cars",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0BG34LG67": {
+  "key": "B0BG34LG67",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CARIZO Car (4 Pack, Black) Neck Pillows & Backrest with Resilient Memory Foam",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0HS7QW9S9": {
+  "key": "B0HS7QW9S9",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "DOOR BIG Christmas Tree Decoration Items Set - 36 Pcs",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0HT4KNTHK": {
+  "key": "B0HT4KNTHK",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Premium Soy Wax Christmas Tree Candles Set of 2, Decorative Layered Pine Tree",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0DPMXWY8W": {
+  "key": "B0DPMXWY8W",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "TOYSFAST 20 pcs Christmas Tree Decorations Set - Balls, Bells, Gifts, Pine Trees",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0BB25X9PZ": {
+  "key": "B0BB25X9PZ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Decorations Tree Ornaments Set - 24Pcs Wooden Mouse Ornaments",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0HKNR78FC": {
+  "key": "B0HKNR78FC",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "20 Pcs Christmas Decorations, Natural Wood with Festive Prints with a Loop",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B083J1DXV8": {
+  "key": "B083J1DXV8",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "16 Colors Changing Fairy String Lights USB Powered with Remote Control, 33ft",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B088B3W3QR": {
+  "key": "B088B3W3QR",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Solar String Lights, 2 Pack 200 LED Fairy Lights, Multicolor",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B09M45Q75W": {
+  "key": "B09M45Q75W",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "100 LED Christmas String Lights Battery Operated, Dual Color Changing Fairy Lights",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B08C33SRXX": {
+  "key": "B08C33SRXX",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "200 LED Christmas Light String, 8 Modes USB Twinkling Lights Remote Control",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B07L4NTPBB": {
+  "key": "B07L4NTPBB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Gift Shopee Merry Christmas Tree Hamper",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0BN9FZT9T": {
+  "key": "B0BN9FZT9T",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Cake Gifts/Christmas Plum Cake/Christmas Gift Hamper-Decorated Basket",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0BYPHJZHX": {
+  "key": "B0BYPHJZHX",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Indoblaze Aromatherapy Candles Set 6 Scented Candles For Home Decor In Small Glass Jars",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0BTDWF1HW": {
+  "key": "B0BTDWF1HW",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Candles De Luxe Set 6 Scented Candle for Home Decor",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B0FF24492T": {
+  "key": "B0FF24492T",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Luxe Glass Jar Scented Candles Gift Set",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
+ },
+ "B09Z26V4JW": {
+  "key": "B09Z26V4JW",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-08T10:39:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Scented Candles Gift Set for Women, 12 Pack New Year Candles Gift for Home",
+  "status_at": "2026-12-08T10:39:02",
+  "source": "verified-auto-2026-12-08-rejected.json"
  }
 }

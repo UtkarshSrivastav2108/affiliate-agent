@@ -68,8 +68,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "e1370e8f3beea615",
-  "date": "2026-12-07"
+  "hash": "40203f09f4683de9",
+  "date": "2026-12-08"
  },
  "sitemap:/picks.html": {
   "hash": "c1b1be0c8475990b",
@@ -84,8 +84,8 @@
   "date": "2026-12-07"
  },
  "sitemap:/home-kitchen.html": {
-  "hash": "37f4afebf1115865",
-  "date": "2026-12-07"
+  "hash": "d8311b2d37b2fced",
+  "date": "2026-12-08"
  },
  "sitemap:/electronics.html": {
   "hash": "468b5aa13fd806e1",
@@ -124,8 +124,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "a86999a186e7da9c",
-  "date": "2026-12-07"
+  "hash": "2e3dfb87ad162a47",
+  "date": "2026-12-08"
  },
  "sitemap:/about.html": {
   "hash": "decae9ee520aa564",
@@ -168,8 +168,8 @@
   "date": "2026-12-07"
  },
  "sitemap:/guides/car-dashboard-par-bhagwan-ki-murti.html": {
-  "hash": "2288445025075033",
-  "date": "2026-12-07"
+  "hash": "eed8f7f256091d10",
+  "date": "2026-12-08"
  },
  "sitemap:/guides/curtain-fairy-lights-guide.html": {
   "hash": "ae162a59ab87c2d2",
@@ -272,8 +272,8 @@
   "date": "2026-12-07"
  },
  "sitemap:/hindi-guides.html": {
-  "hash": "4788fcc8b76cc0f9",
-  "date": "2026-12-07"
+  "hash": "0d5a93ac4ff78d58",
+  "date": "2026-12-08"
  },
  "sitemap:/shiv-ji-ki-painting-aur-murti.html": {
   "hash": "ff54b906c59e3562",
@@ -328,8 +328,8 @@
   "date": "2026-12-07"
  },
  "sitemap:/p/b0834q1vk4.html": {
-  "hash": "d9421faf298336ac",
-  "date": "2026-12-07"
+  "hash": "6fee893264a3e3ac",
+  "date": "2026-12-08"
  },
  "sitemap:/p/b087fxhb6j.html": {
   "hash": "fc4ffcc27a47f76b",
@@ -974,5 +974,13 @@
  "sitemap:/stories/hanuman-idol-for-car-and-home-guide.html": {
   "hash": "a7845fc0045a8043",
   "date": "2026-12-07"
+ },
+ "/guides/naye-ghar-ke-liye-kitchen-saman-list.html": {
+  "hash": "ddc8f9f752f591e3",
+  "date": "2026-12-08"
+ },
+ "sitemap:/guides/naye-ghar-ke-liye-kitchen-saman-list.html": {
+  "hash": "891e20dca51f822c",
+  "date": "2026-12-08"
  }
 }

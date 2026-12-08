@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-08",
+ "channel": "telegram",
+ "status": "prepared (not sent)",
+ "picks": [
+  {
+   "campaign": "christmas-gifting-2026",
+   "product": "B0BFCZTYJH",
+   "title": "Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration",
+   "category": "Home Decor",
+   "score": 69.0
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B0DB2R2HXX",
+   "title": "Modern Floating Wall Shelves, Set of 3",
+   "category": "Home Decor",
+   "score": 65.6
+  },
+  {
+   "campaign": "evergreen-kitchen",
+   "product": "B083KGR7BC",
+   "title": "MILTON Steel On 5 Tier Insulated Tiffin, 1.80 L",
+   "category": "Home & Kitchen",
+   "score": 57.9
+  },
+  {
+   "campaign": "christmas-gifting-2026",
+   "product": "B08NYJKG4D",
+   "title": "Awestuffs 3D LED Moon Night Light with Stand",
+   "category": "Home Decor",
+   "score": 63.9
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B0F195HLY2",
+   "title": "URBAN INSPIRATIONS Antique Decorative Metal Wall Clock",
+   "category": "Home Decor",
+   "score": 61.9
+  },
+  {
+   "campaign": "evergreen-kitchen",
+   "product": "B01HWCNXXO",
+   "title": "Wipro 9W B22 LED Cool Day Light Bulb, Pack of 3",
+   "category": "Home & Kitchen",
+   "score": 56.9
+  }
+ ]
+}
