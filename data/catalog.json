@@ -2099,7 +2099,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-09T07:29:18"
   },
   "title": "Nova NHP 8100 1200W Foldable Hair Dryer",
   "category": "Personal Care",
@@ -2138,7 +2139,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0B93PRF8G": {
   "key": "B0B93PRF8G",
@@ -4196,6 +4198,18 @@
     "at": "2026-12-08T19:25:17",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4204,7 +4218,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-08T19:25:17",
+  "status_at": "2026-12-09T07:29:18",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4373,6 +4387,18 @@
     "at": "2026-12-08T19:25:17",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4381,7 +4407,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-08T19:25:17",
+  "status_at": "2026-12-09T07:29:18",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4918,6 +4944,18 @@
     "at": "2026-12-08T19:25:17",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4926,7 +4964,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-08T19:25:17",
+  "status_at": "2026-12-09T07:29:18",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5533,6 +5571,18 @@
     "at": "2026-12-08T19:25:17",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5541,7 +5591,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-08T19:25:17",
+  "status_at": "2026-12-09T07:29:18",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6108,6 +6158,18 @@
     "at": "2026-11-29T03:35:15",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6116,7 +6178,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T03:35:15",
+  "status_at": "2026-12-09T07:29:18",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -27221,5 +27283,251 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B09232XNTX": {
+  "key": "B09232XNTX",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-09T07:29:18",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Bella Vita Luxury",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "research-agent"
+ },
+ "B09231NL5H": {
+  "key": "B09231NL5H",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-09T07:29:18",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Bella Vita Luxury (for men)",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "research-agent"
+ },
+ "B07N6DV5HF": {
+  "key": "B07N6DV5HF",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-09T07:29:18",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "exciting Lives Vintage Motorbike Pocket Watch Keychain",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "research-agent"
+ },
+ "B09FT6ZN73": {
+  "key": "B09FT6ZN73",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Dazzle Bright 2 Pack Solar String Lights Outdoor",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B0CNT6GD56": {
+  "key": "B0CNT6GD56",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Quace 12 Meter Decorative Multicolor LED String Light",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B084Q5ZQLC": {
+  "key": "B084Q5ZQLC",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "fizzytech Snowflake String Lights, 6 Meter 30 LED",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B0FKZDHY3T": {
+  "key": "B0FKZDHY3T",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Gesto 12 Meter Multicolor Led Serial String Lights",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B0D73N2T9T": {
+  "key": "B0D73N2T9T",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Homesake 36 Feet Long 40 LED Power Pixel",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B0CQGH5DFF": {
+  "key": "B0CQGH5DFF",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "One94Store Rechargeable Silicone Panda Night Light for Kids",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B0DVZ814D7": {
+  "key": "B0DVZ814D7",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Desidiya Lying Panda Night Light",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B09JP9KMKC": {
+  "key": "B09JP9KMKC",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "NYRWANA Coffee Mug, Gift for Man, Mugs",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B08MCGFKLH": {
+  "key": "B08MCGFKLH",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "NYRWANA Coffee Mug, Wedding Present for Couples, Marriage",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B0D9H2HX5M": {
+  "key": "B0D9H2HX5M",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Desidiya Deer 3D Crystal Ball Night Light",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B0D9XP8FDD": {
+  "key": "B0D9XP8FDD",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "One94Store 3D Engraved Deer Crystal Globe Lamp",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
+ },
+ "B01LXUUPTU": {
+  "key": "B01LXUUPTU",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-09T07:29:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Parker Gift Set",
+  "status_at": "2026-12-09T07:29:18",
+  "source": "verified-auto-2026-12-09-rejected.json"
  }
 }

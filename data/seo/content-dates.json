@@ -68,16 +68,16 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "aa4fc4feb30e3305",
-  "date": "2026-12-08"
+  "hash": "5097d2bc896cc0cf",
+  "date": "2026-12-09"
  },
  "sitemap:/picks.html": {
   "hash": "ea221be192a3efbc",
   "date": "2026-12-08"
  },
  "sitemap:/devotional.html": {
-  "hash": "eb8d7fb3fc377e5e",
-  "date": "2026-12-08"
+  "hash": "3271dc9dd4162292",
+  "date": "2026-12-09"
  },
  "sitemap:/home-decor.html": {
   "hash": "7715e77f3d0cb046",
@@ -124,8 +124,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "2e3dfb87ad162a47",
-  "date": "2026-12-08"
+  "hash": "f767097c5bc29841",
+  "date": "2026-12-09"
  },
  "sitemap:/about.html": {
   "hash": "decae9ee520aa564",
@@ -244,8 +244,8 @@
   "date": "2026-12-08"
  },
  "sitemap:/p/b0b18r54ld.html": {
-  "hash": "84433396e2bfce55",
-  "date": "2026-12-08"
+  "hash": "7bd235fae3042033",
+  "date": "2026-12-09"
  },
  "sitemap:/p/b0bgm5vh4s.html": {
   "hash": "883551067269315b",
@@ -272,12 +272,12 @@
   "date": "2026-12-08"
  },
  "sitemap:/hindi-guides.html": {
-  "hash": "0d5a93ac4ff78d58",
-  "date": "2026-12-08"
+  "hash": "79db63222e005b4d",
+  "date": "2026-12-09"
  },
  "sitemap:/shiv-ji-ki-painting-aur-murti.html": {
-  "hash": "24f56f9185246750",
-  "date": "2026-12-08"
+  "hash": "8b5175edbecf386f",
+  "date": "2026-12-09"
  },
  "sitemap:/car-dashboard-murti.html": {
   "hash": "5ceda825d53902e2",
@@ -460,8 +460,8 @@
   "date": "2026-12-08"
  },
  "sitemap:/p/b0d7mm7slt.html": {
-  "hash": "ada04b96bf74840c",
-  "date": "2026-12-08"
+  "hash": "f07c24d212fafa01",
+  "date": "2026-12-09"
  },
  "sitemap:/p/b0d9kb25p5.html": {
   "hash": "636a0f9628f656c0",
@@ -564,16 +564,16 @@
   "date": "2026-12-08"
  },
  "sitemap:/p/b0hlssvfm1.html": {
-  "hash": "3e31f529df812b4f",
-  "date": "2026-12-08"
+  "hash": "cd8220b98147b50e",
+  "date": "2026-12-09"
  },
  "sitemap:/p/b0123g8cz8.html": {
   "hash": "568373a12c3f8dde",
   "date": "2026-12-08"
  },
  "sitemap:/p/b01agjblys.html": {
-  "hash": "5e3a8a5a8e14090e",
-  "date": "2026-12-08"
+  "hash": "c12f71a2bb75ab99",
+  "date": "2026-12-09"
  },
  "sitemap:/p/b07d17r2pp.html": {
   "hash": "8850aa8cfd584166",
@@ -982,5 +982,21 @@
  "sitemap:/guides/naye-ghar-ke-liye-kitchen-saman-list.html": {
   "hash": "2d6f89959613fdd8",
   "date": "2026-12-08"
+ },
+ "/guides/shivling-at-home-guide.html": {
+  "hash": "05dc37155f9d7fa5",
+  "date": "2026-12-09"
+ },
+ "/guides/griha-pravesh-gift-ideas-kya-de.html": {
+  "hash": "e54994de94612eec",
+  "date": "2026-12-09"
+ },
+ "sitemap:/guides/griha-pravesh-gift-ideas-kya-de.html": {
+  "hash": "a9ab51d286070756",
+  "date": "2026-12-09"
+ },
+ "sitemap:/guides/shivling-at-home-guide.html": {
+  "hash": "760326fcc30dbea7",
+  "date": "2026-12-09"
  }
 }
