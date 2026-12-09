@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T21:29:08",
+ "notes": [
+  "reddit api NOT_CONFIGURED (missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME); web agent used for Reddit threads",
+  "agent: no threads returned; agent said: I couldn't find any real, current threads to return. Four searches gave me no Reddit thread or Quora question page that I could confirm as a live question. The results were blogs, product listings, and subreddit front-page mirrors. I didn't…"
+ ],
+ "ids": []
+}

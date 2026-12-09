@@ -1,5 +1,495 @@
 [
  {
+  "asin": "B0G4HBTJ1D",
+  "title": "CraftVatika 6 Feet Christmas Tree with 88 Hanging Ornaments, LED Santa Cap, Garland",
+  "category": "Home Decor",
+  "blurb": "A 6 ft Christmas tree kit bundled with hanging ornaments, a Santa cap and a garland.",
+  "seen_at": "https://www.amazon.in/CraftVatika-Christmas-Hanging-Ornaments-Decoration/dp/B0G4HBTJ1D",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas is about two weeks away, so tree and decor demand peaks in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0FZ4HCSBK",
+  "title": "Artificial 6 feet Tall Christmas Tree - Heavy Iron Metal Legs Stand",
+  "category": "Home Decor",
+  "blurb": "An artificial 6 ft Christmas tree with a heavy iron metal leg stand.",
+  "seen_at": "https://www.amazon.in/Artificial-feet-Tall-Christmas-Tree/dp/B0FZ4HCSBK",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas decor demand peaks in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B09L5WXSYX",
+  "title": "ToodiiIN Christmas Decoration LED Lights Christmas Tree Ornaments DIY Lace String Lights",
+  "category": "Home Decor",
+  "blurb": "Lace-style LED string lights for decorating a Christmas tree.",
+  "seen_at": "https://www.amazon.in/ToodiiIN-Christmas-Decoration-Lights-Ornaments/dp/B09L5WXSYX",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas lighting demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0HMY791ZB",
+  "title": "Decorative Hanging Light Bulb Ornaments Filled with Glitter Sparkles",
+  "category": "Home Decor",
+  "blurb": "Hanging bulb-shaped ornaments filled with glitter for festive decoration.",
+  "seen_at": "https://www.amazon.in/Decorative-Light-Bulb-Ornaments-Sparkles/dp/B0HMY791ZB",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas ornament demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0FNDC3MTD",
+  "title": "HEAVENGLOW LED Lights Christmas Ribbon Xmas Tree Decorations Wedding Party 5m",
+  "category": "Home Decor",
+  "blurb": "A 5 m LED ribbon light for Christmas tree, wedding and party decoration.",
+  "seen_at": "https://www.amazon.in/HEAVENGLOW-Christmas-Decorations-Ornaments-Colorful/dp/B0FNDC3MTD",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and wedding season lighting demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0DKT3CXXQ",
+  "title": "ATORSE LED Lights Christmas Ribbon Xmas Tree Decorations Wedding Party Gold 5m",
+  "category": "Home Decor",
+  "blurb": "A gold 5 m LED ribbon light for Christmas tree, wedding and party decoration.",
+  "seen_at": "https://www.amazon.in/ATORSE-Christmas-Decorations-Ornaments-Colorful/dp/B0DKT3CXXQ",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and wedding season lighting demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0GDGDRZCS",
+  "title": "Warmex 11 Fin Oil Filled Room Heater (OFR) with Advanced PTC Fan Heater, Remote",
+  "category": "Home & Kitchen",
+  "blurb": "An 11-fin oil-filled room heater with a PTC fan, digital display and remote control.",
+  "seen_at": "https://www.amazon.in/Advanced-Heating-Powerful-Digital-Adjustable/dp/B0GDGDRZCS",
+  "trend": {
+   "source": "season",
+   "detail": "December winter demand for room heaters; Daily Jagran heater guide dated 2025-11-04",
+   "evidence_url": "https://www.thedailyjagran.com/smart-guide/home-solutions-electronics/best-heaters-for-room-you-should-get-for-chilly-winters-amazon-india-picks-7069"
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B00AZSNGIU",
+  "title": "Morphy Richards OFR 11F 11-Fin 2900W Oil Filled Radiator Room Heater",
+  "category": "Home & Kitchen",
+  "blurb": "An 11-fin 2900W oil-filled radiator room heater from Morphy Richards.",
+  "seen_at": "https://www.amazon.in/Morphy-Richards-OFR11F-Filled-Radiator/dp/B00AZSNGIU",
+  "trend": {
+   "source": "season",
+   "detail": "Winter heater demand in December; Morphy Richards OFR is named in a Nov 2025 Daily Jagran guide",
+   "evidence_url": "https://www.thedailyjagran.com/smart-guide/home-solutions-electronics/best-heaters-for-room-you-should-get-for-chilly-winters-amazon-india-picks-7069"
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B07WSNW78H",
+  "title": "BLACK+DECKER Oil Heater for Room in Winter",
+  "category": "Home & Kitchen",
+  "blurb": "An oil-filled room heater for winter from BLACK+DECKER.",
+  "seen_at": "https://www.amazon.in/BLACK-DECKER-Warranty-Bedroom-Setting/dp/B07WSNW78H",
+  "trend": {
+   "source": "season",
+   "detail": "December winter demand for room heaters",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B07WWVVQDY",
+  "title": "BLACK+DECKER Oil Heater for Room in Winter",
+  "category": "Home & Kitchen",
+  "blurb": "An oil-filled room heater for winter from BLACK+DECKER.",
+  "seen_at": "https://www.amazon.in/BLACK-DECKER-Warranty-Bedroom-Setting/dp/B07WWVVQDY",
+  "trend": {
+   "source": "season",
+   "detail": "December winter demand for room heaters",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0G2SCNJ38",
+  "title": "Havells Jade 9 Fin Oil Filled Room Heater (OFR) New Generation U-Tech Fast Heating Fin",
+  "category": "Home & Kitchen",
+  "blurb": "A 9-fin oil-filled room heater from Havells with tilt and auto shut-off protection.",
+  "seen_at": "https://www.amazon.in/Havells-Generation-Superior-Long-Lasting-Protection/dp/B0G2SCNJ38",
+  "trend": {
+   "source": "season",
+   "detail": "December winter demand for room heaters",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0F2HT88HR",
+  "title": "UdayGalleries Lord Shiv Ji Wall Painting Framed for Pooja Room",
+  "category": "Shiva Paintings",
+  "blurb": "A framed Shiva-Parvati wall painting for the pooja room.",
+  "seen_at": "https://www.amazon.in/UdayGalleries-Painting-Parvati-Bholenath-Lamination/dp/B0F2HT88HR",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding and housewarming season drives demand for devotional wall art",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B09V1FB99F",
+  "title": "ARTOCITI Lord Shiva Wall Frame Abstract Painting Gallery Wrapped",
+  "category": "Shiva Paintings",
+  "blurb": "A gallery-wrapped abstract Lord Shiva canvas wall frame.",
+  "seen_at": "https://www.amazon.in/Abstract-Painting-Gallery-Wrapped-Artociti/dp/B09V1FB99F",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding and housewarming season drives demand for devotional wall art",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B07D2398VR",
+  "title": "Art n Store: Lord Shiva in meditation, HD Printed Religious & Decor Painting with Frame",
+  "category": "Shiva Paintings",
+  "blurb": "An HD printed Lord Shiva meditation painting with a brown wood frame.",
+  "seen_at": "https://www.amazon.in/Art-Store-Meditation-Painting-Acrylic/dp/B07D2398VR",
+  "trend": {
+   "source": "season",
+   "detail": "Gifting and housewarming season demand for devotional décor",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0G2YWPXN9",
+  "title": "Lord Shiva Cosmic Wall Frame",
+  "category": "Shiva Paintings",
+  "blurb": "A cosmic-themed Lord Shiva wall frame.",
+  "seen_at": "https://www.amazon.in/Lord-Shiva-Cosmic-Wall-Frame/dp/B0G2YWPXN9",
+  "trend": {
+   "source": "season",
+   "detail": "Gifting and housewarming season demand for devotional décor",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0F7GFDSV7",
+  "title": "Framehub Lord Shiva Wall Art - Abstract Mahadev Acrylic Painting 16x24 Inch",
+  "category": "Shiva Paintings",
+  "blurb": "A 16x24 inch abstract Mahadev acrylic painting for the puja ghar, home or office.",
+  "seen_at": "https://www.amazon.in/Framehub%C2%AE-Lord-Shiva-Wall-Art/dp/B0F7GFDSV7",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding and housewarming season demand for devotional wall art",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0HQNZSLCB",
+  "title": "Ganesha Idol for Car Dashboard, Double-Sided Lord Ganesh Idol, 6 cm Resin, Pack of 2",
+  "category": "Car Dashboard Idols",
+  "blurb": "A pack of two compact double-sided resin Ganesha idols for car dashboards and gifting.",
+  "seen_at": "https://www.amazon.in/Ganesha-Dashboard-Double-Sided-Compact-Gifting/dp/B0HQNZSLCB",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding-season gifting and new-car purchases at year end",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0H65YKV8H",
+  "title": "Mini Ganesh Dashboard Idol, Red Resin Ganesha Statue for Car Interior, 2 Inch",
+  "category": "Car Dashboard Idols",
+  "blurb": "A 2-inch red resin Ganesha statue for car interiors.",
+  "seen_at": "https://www.amazon.in/Mini-Dashboard-Ganesha-Interior-Figurine/dp/B0H65YKV8H",
+  "trend": {
+   "source": "season",
+   "detail": "Year-end new-car deliveries drive dashboard idol demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0HMDBFC5H",
+  "title": "WRAPPING STUDIO Lord Ganesha Acrylic Car Dashboard Idol",
+  "category": "Car Dashboard Idols",
+  "blurb": "A transparent acrylic Lord Ganesha idol for car dashboard decoration.",
+  "seen_at": "https://www.amazon.in/WRAPPING-STUDIO-Decorative-Transparent-Decoration/dp/B0HMDBFC5H",
+  "trend": {
+   "source": "season",
+   "detail": "Year-end new-car deliveries drive dashboard idol demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B07QRYZ593",
+  "title": "INTERNATIONAL GIFT Golden Peacock Shaped Ganesh Idol Car Dashboard",
+  "category": "Car Dashboard Idols",
+  "blurb": "A golden peacock-shaped Ganesh idol for the car dashboard.",
+  "seen_at": "https://www.amazon.in/International-Plated-Peacock-Shaped-Dashboard/dp/B07QRYZ593",
+  "trend": {
+   "source": "season",
+   "detail": "Year-end new-car deliveries drive dashboard idol demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0HNKBCYRF",
+  "title": "Ganesha Idol for Car Dashboard Double-Sided Metal 2.5 inch",
+  "category": "Car Dashboard Idols",
+  "blurb": "A 2.5 inch double-sided metal Ganesha idol for car dashboards.",
+  "seen_at": "https://www.amazon.in/Ganesha-Dashboard-Double-Sided-Antique-Figurine/dp/B0HNKBCYRF",
+  "trend": {
+   "source": "season",
+   "detail": "Year-end new-car deliveries drive dashboard idol demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0FDQ7V5H3",
+  "title": "Awesome Craft Ganesh Idol for Home Decor",
+  "category": "Car Dashboard Idols",
+  "blurb": "A Ganesh idol for the dashboard and home decor.",
+  "seen_at": "https://www.amazon.in/Ganesha-Dashboard-Decor-Ganesh-Showpiece/dp/B0FDQ7V5H3",
+  "trend": {
+   "source": "season",
+   "detail": "Year-end new-car deliveries and gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B07D3XP7YW",
+  "title": "Karigaari India Ganesha Murti Idol for Car Dashboard Home Decor Multicolor Ceramic",
+  "category": "Car Dashboard Idols",
+  "blurb": "A multicolor ceramic Ganesha statue for car dashboards and home décor.",
+  "seen_at": "https://www.amazon.in/Karigaari-Ganesha-Statue-Dashboard-Multicolour/dp/B07D3XP7YW",
+  "trend": {
+   "source": "season",
+   "detail": "Year-end new-car deliveries and gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0H9HB1CPZ",
+  "title": "Gift Hamper for Woman & Girls Under 300 Accessories Earrings Bracelet Scrunchie",
+  "category": "Gifts & Decor",
+  "blurb": "An accessories gift hamper with earrings, a bracelet and a scrunchie for women and girls.",
+  "seen_at": "https://www.amazon.in/Accessories-Earrings-Bracelet-Scrunchie-Girlfriend/dp/B0H9HB1CPZ",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and New Year gifting in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0H4ZXBF8L",
+  "title": "Girls Gift Hamper Set, 9-Piece Fashion Accessories Combo with Hair Bow, Necklace, Earrings",
+  "category": "Gifts & Decor",
+  "blurb": "A 9-piece fashion accessories combo gift set for women and teen girls.",
+  "seen_at": "https://www.amazon.in/Accessories-Scrunchie-Necklace-Bracelet-Butterfly/dp/B0H4ZXBF8L",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and New Year gifting in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0H95H25PY",
+  "title": "Kizara Personalized Gift Hamper for Women & Girls, 10 Items",
+  "category": "Gifts & Decor",
+  "blurb": "A personalized 10-item gift hamper for women and girls.",
+  "seen_at": "https://www.amazon.in/Kizara-Personalized-Accessories-Girlfriend-Customized/dp/B0H95H25PY",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and New Year gifting in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0FCYQJF3G",
+  "title": "Thy Kalpavruksha Women's hamper Gift Set Wallet, Watch, Perfume",
+  "category": "Gifts & Decor",
+  "blurb": "A women's gift set combining a wallet, a watch and a perfume.",
+  "seen_at": "https://www.amazon.in/Kalpavruksha-Long-Lasting-birthday-Christmas-colleague/dp/B0FCYQJF3G",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas gifting in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0H2QZBFNG",
+  "title": "Women's Gift Hamper with Tulip Hair Bow, Scrunchie, 2 Flower Claw Clips & Jhumki Earrings",
+  "category": "Gifts & Decor",
+  "blurb": "A women's gift hamper of hair accessories and jhumki earrings.",
+  "seen_at": "https://www.amazon.in/Womens-Scrunchie-Earrings-Birthday-Girlfriend/dp/B0H2QZBFNG",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and New Year gifting in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B08LZHZFWS",
+  "title": "STYLATHON Combo of Winter Woollen Cap with Muffler and Gloves for Women and Men",
+  "category": "Fashion",
+  "blurb": "A winter combo of woollen cap, muffler and gloves for women and men.",
+  "seen_at": "https://www.amazon.in/STYLATHON-Winter-Woollen-Muffler-Gloves/dp/B08LZHZFWS",
+  "trend": {
+   "source": "season",
+   "detail": "December winter wear demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0CJ7BRZKB",
+  "title": "CRENTILA Woolen Winter Cap Beanie Hat with Neck Muffler, Hand Gloves Set",
+  "category": "Fashion",
+  "blurb": "A fleece-lined beanie, neck muffler and gloves set for men and women.",
+  "seen_at": "https://www.amazon.in/CRENTILA-Muffler-Winters-Travelling-Snowboarding/dp/B0CJ7BRZKB",
+  "trend": {
+   "source": "season",
+   "detail": "December winter wear demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0DJK86R25",
+  "title": "AMOLDO Winter Woolen Beanie Cap, Scarf, and Gloves Combo Set for Men and Women",
+  "category": "Fashion",
+  "blurb": "A woolen beanie, scarf and gloves combo set for men and women.",
+  "seen_at": "https://www.amazon.in/AMOLDO-Winter-Woolen-Beanie-Gloves/dp/B0DJK86R25",
+  "trend": {
+   "source": "season",
+   "detail": "December winter wear demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0DQ1V69X5",
+  "title": "GIFFEMANS Winter Woolen Knit Beanie Cap with Neck Muffler, Sunglasses, Gloves Set of 4",
+  "category": "Fashion",
+  "blurb": "A four-piece winter set with a knit beanie, neck muffler, sunglasses and gloves.",
+  "seen_at": "https://www.amazon.in/GIFFEMANS-Winter-Muffler-Neckwarmer-Sunglasses/dp/B0DQ1V69X5",
+  "trend": {
+   "source": "season",
+   "detail": "December winter wear demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B08L3QWCRG",
+  "title": "NMFe Moisturising Lip Care SPF 40+",
+  "category": "Beauty",
+  "blurb": "A moisturising lip care balm with SPF 40+.",
+  "seen_at": "https://www.amazon.in/Palsons-Moisturising-Spf40-Chapped-White/dp/B08L3QWCRG",
+  "trend": {
+   "source": "season",
+   "detail": "Winter dry-skin and lip care demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0DVZ7L6VB",
+  "title": "JOJI Pink Balm for Lips & Nipple",
+  "category": "Beauty",
+  "blurb": "A pink balm for lips.",
+  "seen_at": "https://www.amazon.in/JOJI-Pink-Balm-Lips-Nipple/dp/B0DVZ7L6VB",
+  "trend": {
+   "source": "season",
+   "detail": "Winter lip care demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B07F7DHFS7",
+  "title": "BoroPlus Ayurvedic Antiseptic Cream with 10 super herbs 24 hrs Moisturisation",
+  "category": "Personal Care",
+  "blurb": "A herbal antiseptic moisturising cream for face, hand and body.",
+  "seen_at": "https://www.amazon.in/Boro-Plus-Boroplus-Antiseptic-Cream/dp/B07F7DHFS7",
+  "trend": {
+   "source": "season",
+   "detail": "Winter skin-care demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-09T21:31",
+  "source": "trending-agent"
+ },
+ {
   "asin": "B09232XNTX",
   "title": "Bella Vita Luxury",
   "category": "Beauty",
@@ -582,18 +1072,6 @@
   "title": "Lord Shiva Trishul Keychain with Om, Antique Bronze",
   "category": "Keychains",
   "blurb": "An antique-bronze trishul keychain with an Om symbol."
- },
- {
-  "asin": "B0C46R8KMK",
-  "title": "Art Street Green Ceramic Flower Vase with Groove",
-  "category": "Home Decor",
-  "blurb": "A green grooved ceramic flower vase for a desk or shelf."
- },
- {
-  "asin": "B0B2LVSH9R",
-  "title": "Craftribal Decorative Ceramic Flower Vase, Set of 2",
-  "category": "Home Decor",
-  "blurb": "A set of two decorative ceramic flower vases for the living room."
  },
  {
   "asin": "B0DGTWJCBR",

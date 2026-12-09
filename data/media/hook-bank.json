@@ -187,6 +187,18 @@
    "found": "2026-12-02"
   },
   {
+   "video_id": "1QY0n95bi90",
+   "title": "Don't Buy New Smartphone Now!🔥🔥🔥",
+   "views": 603325,
+   "median": 74651,
+   "ratio": 8.1,
+   "channel": "Technical Guruji",
+   "published": "2026-12-08",
+   "hook": "Don't Buy New Smartphone Now!",
+   "pattern": "mistake",
+   "found": "2026-12-09"
+  },
+  {
    "video_id": "BARy3j_LSic",
    "title": "Kaal Bhairav Ashtakam | Agam | Kaal Bhairav Stotram | Lord Shiva Songs | Kaal Bhairav Jayanti",
    "views": 112219,
@@ -583,6 +595,18 @@
    "found": "2026-12-07"
   },
   {
+   "video_id": "sbjTmG6hsnw",
+   "title": "I Tried North Korea's Software !",
+   "views": 2371564,
+   "median": 763795,
+   "ratio": 3.1,
+   "channel": "Tech Burner",
+   "published": "2026-11-11",
+   "hook": "I Tried North Korea's Software!",
+   "pattern": "curiosity",
+   "found": "2026-12-09"
+  },
+  {
    "video_id": "4RjPrrufMU8",
    "title": "Afghanistan’s Million-Dollar Fig Business! 🇦🇫🌿 #Shorts #Afghanistan #AmazingFacts",
    "views": 111155,
@@ -593,6 +617,18 @@
    "hook": "Afghanistan's Million-Dollar Fig Business!",
    "pattern": "curiosity",
    "found": "2026-12-02"
+  },
+  {
+   "video_id": "26aFYhfPypY",
+   "title": "राधावल्लभ जी के पूज्य गोसाईं गौरव गोस्वामी जी से महाराज जी की क्या वार्ता हुई? Bhajan Marg",
+   "views": 779734,
+   "median": 256835,
+   "ratio": 3.0,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-07",
+   "hook": "राधावल्लभ जी के पूज्य गोसाईं गौरव गोस्वामी जी से महाराज जी की क्या वार्ता हुई?",
+   "pattern": "question",
+   "found": "2026-12-09"
   }
  ],
  "patterns": {
@@ -636,9 +672,9 @@
  "lessons": [],
  "uses": {},
  "discovered_at": "2026-12-02",
- "researched_at": "2026-12-08",
+ "researched_at": "2026-12-09",
  "dropped": [
   "UCLCrOOvXHM0GvivUuIc9M5g"
  ],
- "learned_at": "2026-12-08"
+ "learned_at": "2026-12-09"
 }
