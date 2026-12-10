@@ -95,8 +95,8 @@
  ],
  "recurring": {
   "broken-link": 8,
-  "canonical": 30,
-  "meta-description": 30,
+  "canonical": 31,
+  "meta-description": 31,
   "sitemap": 4,
   "check_site": 1,
   "duplicate-title": 1,
