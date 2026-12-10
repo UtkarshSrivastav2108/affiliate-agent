@@ -1961,196 +1961,210 @@
  },
  "B0F2HT88HR": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B09V1FB99F": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B07D2398VR": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0G2YWPXN9": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0F7GFDSV7": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0HQNZSLCB": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0H65YKV8H": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0HMDBFC5H": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B07QRYZ593": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0HNKBCYRF": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0FDQ7V5H3": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.hunarsetu.com/en/product/exquisite-ganesha-idol-symbol-of-wisdom-and-prosperity"
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none (no amazon.in result; search returned only Flipkart, Pepperfry, Walmart and Desertcart pages)"
  },
  "B07D3XP7YW": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://m.indiamart.com/impcat/car-dashboard-idol.html"
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none (no amazon.in result; search returned only eBay, Walmart, Meesho and IndiaMART pages)"
  },
  "B0GDGDRZCS": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.vonhaus.com/vh_en/11-fin-2500w-digital-oil-filled-radiator"
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://ankurelectricals.com/products/warmex-2400-watts-oil-filled-radiators-room-heater-ofr-11-fin-white-black (not amazon.in, so not counted as live)"
  },
  "B00AZSNGIU": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.currys.co.uk/products/morphy-richards-heatflux-2.5kw-portable-oilfilled-radiator-grey-10293343.html"
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none (no amazon.in result; search returned only UK retailer pages)"
  },
  "B07WSNW78H": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.croma.com/black-decker-bxra1301in-2800w-oil-filled-radiator-room-heater-with-13-fins-adjustable-thermostat/p/255751"
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none (no amazon.in result; search returned only Croma, Ankur Electricals and other non-Amazon pages)"
  },
  "B07WWVVQDY": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0G2SCNJ38": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0G4HBTJ1D": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0FZ4HCSBK": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B09L5WXSYX": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0HMY791ZB": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/fresh-tide-matic-liquid-detergent-3-2l-top-load-washing-machine"
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0FNDC3MTD": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/amazon-brand-presto-ultra-strong-disinfectant-toilet-cleaner-1l-ocean-mist"
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0DKT3CXXQ": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/larah-glassware"
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0H9HB1CPZ": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.aboutamazon.in/md/what-we-do/amazon-india"
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0H4ZXBF8L": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/fresh-tide-matic-liquid-detergent-3-2l-top-load-washing-machine"
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0H95H25PY": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0FCYQJF3G": {
   "attempts": 1,
-  "last": "2026-12-09",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0H2QZBFNG": {
   "attempts": 1,
-  "last": "2026-12-09",
+  "last": "2026-12-10",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
+ },
+ "B0DGTWJCBR": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09Z6T5DQ5": {
+  "attempts": 1,
+  "last": "2026-12-10",
   "outcome": "retry",
   "detail": "not confirmed in search results",
   "evidence": null

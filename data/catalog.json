@@ -2418,7 +2418,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-10T11:57:47"
   },
   "title": "ESPLANADE Brass Sleeping Buddha Reclining Statue Showpiece",
   "category": "Home Decor",
@@ -2461,7 +2462,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0F195HLY2": {
   "key": "B0F195HLY2",
@@ -4224,6 +4226,18 @@
     "at": "2026-12-09T21:25:54",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4232,7 +4246,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-09T21:25:54",
+  "status_at": "2026-12-10T11:57:47",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4425,6 +4439,18 @@
     "at": "2026-12-09T21:25:54",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4433,7 +4459,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-09T21:25:54",
+  "status_at": "2026-12-10T11:57:47",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4994,6 +5020,18 @@
     "at": "2026-12-09T21:25:54",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5002,7 +5040,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-09T21:25:54",
+  "status_at": "2026-12-10T11:57:47",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5633,6 +5671,18 @@
     "at": "2026-12-09T21:25:54",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5641,7 +5691,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-09T21:25:54",
+  "status_at": "2026-12-10T11:57:47",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6232,6 +6282,18 @@
     "at": "2026-12-09T21:25:54",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6240,7 +6302,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-09T21:25:54",
+  "status_at": "2026-12-10T11:57:47",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -27981,5 +28043,579 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B08LZHZFWS": {
+  "key": "B08LZHZFWS",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-10T11:57:47",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "STYLATHON Combo of Winter Woollen Cap with Muffler and Gloves for Women and Men",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "research-agent"
+ },
+ "B0CJ7BRZKB": {
+  "key": "B0CJ7BRZKB",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-10T11:57:47",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "CRENTILA Woolen Winter Cap Beanie Hat with Neck Muffler, Hand Gloves Set",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "research-agent"
+ },
+ "B0DJK86R25": {
+  "key": "B0DJK86R25",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-10T11:57:47",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "AMOLDO Winter Woolen Beanie Cap, Scarf, and Gloves Combo Set for Men and Women",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "research-agent"
+ },
+ "B0DQ1V69X5": {
+  "key": "B0DQ1V69X5",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-10T11:57:47",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "GIFFEMANS Winter Woolen Knit Beanie Cap with Neck Muffler, Sunglasses, Gloves Set of 4",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "research-agent"
+ },
+ "B08L3QWCRG": {
+  "key": "B08L3QWCRG",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-10T11:57:47",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "NMFe Moisturising Lip Care SPF 40+",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "research-agent"
+ },
+ "B0DVZ7L6VB": {
+  "key": "B0DVZ7L6VB",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-10T11:57:47",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "JOJI Pink Balm for Lips & Nipple",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "research-agent"
+ },
+ "B07F7DHFS7": {
+  "key": "B07F7DHFS7",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-10T11:57:47",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "BoroPlus Ayurvedic Antiseptic Cream with 10 super herbs 24 hrs Moisturisation",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "research-agent"
+ },
+ "B0F2HT88HR": {
+  "key": "B0F2HT88HR",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "UdayGalleries Lord Shiv Ji Wall Painting Framed for Pooja Room",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B09V1FB99F": {
+  "key": "B09V1FB99F",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "ARTOCITI Lord Shiva Wall Frame Abstract Painting Gallery Wrapped",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B07D2398VR": {
+  "key": "B07D2398VR",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Art n Store: Lord Shiva in meditation, HD Printed Religious & Decor Painting with Frame",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0G2YWPXN9": {
+  "key": "B0G2YWPXN9",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Lord Shiva Cosmic Wall Frame",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0F7GFDSV7": {
+  "key": "B0F7GFDSV7",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Framehub Lord Shiva Wall Art - Abstract Mahadev Acrylic Painting 16x24 Inch",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0HQNZSLCB": {
+  "key": "B0HQNZSLCB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Ganesha Idol for Car Dashboard, Double-Sided Lord Ganesh Idol, 6 cm Resin, Pack of 2",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0H65YKV8H": {
+  "key": "B0H65YKV8H",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Mini Ganesh Dashboard Idol, Red Resin Ganesha Statue for Car Interior, 2 Inch",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0HMDBFC5H": {
+  "key": "B0HMDBFC5H",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "WRAPPING STUDIO Lord Ganesha Acrylic Car Dashboard Idol",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B07QRYZ593": {
+  "key": "B07QRYZ593",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "INTERNATIONAL GIFT Golden Peacock Shaped Ganesh Idol Car Dashboard",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0HNKBCYRF": {
+  "key": "B0HNKBCYRF",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Ganesha Idol for Car Dashboard Double-Sided Metal 2.5 inch",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0FDQ7V5H3": {
+  "key": "B0FDQ7V5H3",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Awesome Craft Ganesh Idol for Home Decor",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B07D3XP7YW": {
+  "key": "B07D3XP7YW",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Karigaari India Ganesha Murti Idol for Car Dashboard Home Decor Multicolor Ceramic",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0GDGDRZCS": {
+  "key": "B0GDGDRZCS",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Warmex 11 Fin Oil Filled Room Heater (OFR) with Advanced PTC Fan Heater, Remote",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B00AZSNGIU": {
+  "key": "B00AZSNGIU",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Morphy Richards OFR 11F 11-Fin 2900W Oil Filled Radiator Room Heater",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B07WSNW78H": {
+  "key": "B07WSNW78H",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "BLACK+DECKER Oil Heater for Room in Winter",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B07WWVVQDY": {
+  "key": "B07WWVVQDY",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "BLACK+DECKER Oil Heater for Room in Winter",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0G2SCNJ38": {
+  "key": "B0G2SCNJ38",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Havells Jade 9 Fin Oil Filled Room Heater (OFR) New Generation U-Tech Fast Heating Fin",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0G4HBTJ1D": {
+  "key": "B0G4HBTJ1D",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CraftVatika 6 Feet Christmas Tree with 88 Hanging Ornaments, LED Santa Cap, Garland",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0FZ4HCSBK": {
+  "key": "B0FZ4HCSBK",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Artificial 6 feet Tall Christmas Tree - Heavy Iron Metal Legs Stand",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B09L5WXSYX": {
+  "key": "B09L5WXSYX",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "ToodiiIN Christmas Decoration LED Lights Christmas Tree Ornaments DIY Lace String Lights",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0HMY791ZB": {
+  "key": "B0HMY791ZB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Decorative Hanging Light Bulb Ornaments Filled with Glitter Sparkles",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0FNDC3MTD": {
+  "key": "B0FNDC3MTD",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "HEAVENGLOW LED Lights Christmas Ribbon Xmas Tree Decorations Wedding Party 5m",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0DKT3CXXQ": {
+  "key": "B0DKT3CXXQ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "ATORSE LED Lights Christmas Ribbon Xmas Tree Decorations Wedding Party Gold 5m",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0H9HB1CPZ": {
+  "key": "B0H9HB1CPZ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Gift Hamper for Woman & Girls Under 300 Accessories Earrings Bracelet Scrunchie",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0H4ZXBF8L": {
+  "key": "B0H4ZXBF8L",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Girls Gift Hamper Set, 9-Piece Fashion Accessories Combo with Hair Bow, Necklace, Earrings",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0H95H25PY": {
+  "key": "B0H95H25PY",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Kizara Personalized Gift Hamper for Women & Girls, 10 Items",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0FCYQJF3G": {
+  "key": "B0FCYQJF3G",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Thy Kalpavruksha Women's hamper Gift Set Wallet, Watch, Perfume",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
+ },
+ "B0H2QZBFNG": {
+  "key": "B0H2QZBFNG",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-10T11:57:47",
+    "source": "verified-auto-2026-12-10-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Women's Gift Hamper with Tulip Hair Bow, Scrunchie, 2 Flower Claw Clips & Jhumki Earrings",
+  "status_at": "2026-12-10T11:57:47",
+  "source": "verified-auto-2026-12-10-rejected.json"
  }
 }
