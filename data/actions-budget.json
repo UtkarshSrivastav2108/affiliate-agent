@@ -1028,8 +1028,12 @@
   "48570775410": {
    "name": "Coupon refresh",
    "minutes": 3
+  },
+  "48602604480": {
+   "name": "SEO agent",
+   "minutes": 19
   }
  },
- "used": 936,
- "checked_at": "2026-12-10T22:51"
+ "used": 955,
+ "checked_at": "2026-12-10T23:24"
 }

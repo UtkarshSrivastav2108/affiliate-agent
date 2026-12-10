@@ -2168,5 +2168,215 @@
   "outcome": "retry",
   "detail": "not confirmed in search results",
   "evidence": null
+ },
+ "B082BHK4D7": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B082FXPLR4": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BGJ1WX6H": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08PFZNGJP": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08PFZP1XQ": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BM9PSS2H": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BNNJK831": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0G4CVSXD4": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DQJV3J2S": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CP9JSQY3": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CNYTQXG9": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none (no amazon.in result for this ASIN; searched https://nestasia.in/products/christmas-coffee-cup and others, none were amazon.in)"
+ },
+ "B0CNYTHB6W": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none (no amazon.in result for this ASIN)"
+ },
+ "B0BNLMDTL9": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://magicdrop.in/drops/christmas-mugs (third-party page, not an amazon.in product page)"
+ },
+ "B0DN6TTWQ7": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none (no amazon.in result for this ASIN)"
+ },
+ "B08PPYMXVL": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://magicdrop.in/drops/christmas-tree-with-lights (third-party page, not an amazon.in product page)"
+ },
+ "B0DLH4898S": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DPB4DWRJ": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DPB3PC2M": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08PPYKQYL": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0G4HBPCCY": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B082D1Q51Q": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DG977H1C": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0B8H7ST11": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CLM31XXM": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CNWLZ1YV": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://magicdrop.in/drops/christmas-house-decor"
+ },
+ "B0CN3D8S7L": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.pepperfry.com/product/iron-deer-with-wooden-frame-wall-art-by-ecraftindia-1926196.html"
+ },
+ "B0CNRSQB3N": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://magicdrop.in/drops/christmas-house-decor"
+ },
+ "B0FRS8SLPG": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
+ },
+ "B0DMPB43BS": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
+ },
+ "B0C96SGLH4": {
+  "attempts": 1,
+  "last": "2026-12-10",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
  }
 }

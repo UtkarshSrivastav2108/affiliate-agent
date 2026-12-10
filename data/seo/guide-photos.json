@@ -7,12 +7,14 @@
   "cat-electronics": "2026-12-09",
   "electric-kettle-buying-guide--v2": "2026-12-08",
   "electric-kettle-buying-guide--v3": "2026-12-08",
-  "ganesh-ji-ki-murti-ghar-mein-kaise-rakhe--v2": "2026-12-03",
-  "ganesh-ji-ki-murti-ghar-mein-kaise-rakhe--v3": "2026-12-03",
-  "ganesh-murti-for-home-where-to-keep--v3": "2026-12-03",
+  "ganesh-ji-ki-murti-ghar-mein-kaise-rakhe--v2": "2026-12-10",
+  "ganesh-ji-ki-murti-ghar-mein-kaise-rakhe--v3": "2026-12-10",
+  "ganesh-murti-for-home-where-to-keep--v3": "2026-12-10",
   "ghar-ke-mandir-mein-kaun-si-murti-rakhein": "2026-12-05",
   "ghar-ke-mandir-mein-kaun-si-murti-rakhein--v2": "2026-12-05",
   "ghar-ke-mandir-mein-kaun-si-murti-rakhein--v3": "2026-12-05",
+  "griha-pravesh-gift-ideas-kya-de": "2026-12-10",
+  "griha-pravesh-gift-ideas-kya-de--v2": "2026-12-10",
   "how-to-choose-mixer-grinder--v3": "2026-12-08",
   "mahadev-keychains": "2026-12-08",
   "mahadev-keychains--v2": "2026-12-08",
@@ -129,6 +131,34 @@
    "query": "buddha sculpture",
    "subject": "a Buddha statue or idol",
    "title": "File:-Buddha Sculpture- MET DP155601.jpg"
+  },
+  "buddha-statue-for-home-vastu": {
+   "checked": "YES - Close-up of a bronze Buddha face with lotus and bamboo.",
+   "creator": "",
+   "file": "data/guide-photos/buddha-statue-for-home-vastu-2630e6d8.jpg",
+   "found": "2026-12-10",
+   "id": "2630e6d8-9f65-4fff-87ea-957818f4968d",
+   "landing": "https://www.rawpixel.com/image/5906353/photo-image-flower-public-domain-nature",
+   "license": "cc0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "license_version": "1.0",
+   "query": "buddha sculpture",
+   "subject": "a Buddha statue or idol",
+   "title": "Free Buddha sculpture image"
+  },
+  "buddha-statue-for-home-vastu--v2": {
+   "checked": "YES - Brass Buddha wall plaque is the clear, central subject.",
+   "creator": "Manjil Aryal",
+   "file": "data/guide-photos/buddha-statue-for-home-vastu--v2-b1d4475c.jpg",
+   "found": "2026-12-10",
+   "id": "b1d4475c-1fbb-42d8-ac8a-bd074418d89b",
+   "landing": "https://wordpress.org/photos/photo/486a17bffe/",
+   "license": "cc0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "license_version": "1.0",
+   "query": "buddha sculpture",
+   "subject": "a Buddha statue or idol",
+   "title": "Bronze Buddha sculpture with serene expression and hands in prayer, set against a maroon, intricately carved background "
   },
   "buddha-statue-kaise-chune": {
    "checked": "YES - Close-up of a Buddha statue face, clearly the main subject.",
@@ -606,6 +636,20 @@
    "subject": "a hair dryer",
    "title": "föhn/hairdryer for Snips"
   },
+  "hair-dryer-kaise-chune": {
+   "checked": "YES - Clear hair dryer in use, honest, no text or branding.",
+   "creator": "",
+   "file": "data/guide-photos/hair-dryer-kaise-chune-d9b23ae9.jpg",
+   "found": "2026-12-10",
+   "id": "d9b23ae9-3814-4218-8c83-9556ebf2da55",
+   "landing": "https://www.rawpixel.com/image/6029481/photo-image-public-domain-abstract-person",
+   "license": "cc0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "license_version": "1.0",
+   "query": "blow dryer",
+   "subject": "a hair dryer",
+   "title": "Woman blow dryer"
+  },
   "hanuman-idol-for-car-and-home-guide": {
    "checked": "YES - Clear close-up of car instrument cluster, no brand or logos.",
    "creator": "freestocks.org",
@@ -900,6 +944,20 @@
    "subject": "a kitchen or kitchen utensils",
    "title": "TL - Cabin4 Kitchen"
   },
+  "naye-ghar-ke-liye-kitchen-saman-list--v2": {
+   "checked": "YES - spice rack with jars on shelves, clear kitchen subject.",
+   "creator": "Anna Majkowska",
+   "file": "data/guide-photos/naye-ghar-ke-liye-kitchen-saman-list--v2-c215c216.jpg",
+   "found": "2026-12-10",
+   "id": "c215c216-ec4d-4b89-9f2b-706b66e9c1c5",
+   "landing": "https://www.flickr.com/photos/41971235@N00/146982322",
+   "license": "by",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "license_version": "2.0",
+   "query": "spice rack",
+   "subject": "a kitchen or kitchen utensils",
+   "title": "Spice rack"
+  },
   "new-year-gift-ideas-for-everyone": {
    "checked": "YES - fireworks bursts fill the frame, with no text or logos.",
    "creator": "ahisgett",
@@ -1039,6 +1097,20 @@
    "query": "shiva lingam",
    "subject": "a Shiva lingam",
    "title": "Gigantic Shiva lingam next to Lakshmi Narasimha temple"
+  },
+  "shivling-at-home-guide--v2": {
+   "checked": "YES - Stone Shiva lingam with yoni base, isolated on white background.",
+   "creator": "Lincolnshire County Council, Adam Daubney, 2017-06-12 12:59:00",
+   "file": "data/guide-photos/shivling-at-home-guide--v2-289fa2b0.jpg",
+   "found": "2026-12-10",
+   "id": "289fa2b0-6d77-49ae-8e7d-0e9629d61a89",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=75082593",
+   "license": "by",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "license_version": "2.0",
+   "query": "shiva lingam",
+   "subject": "a Shiva lingam",
+   "title": "<div class='fn'> Hindu shiva lingam</div>"
   },
   "wall-clock-for-living-room": {
    "checked": "YES - Red General Electric wall clock clearly dominates the frame.",
@@ -1333,7 +1405,9 @@
   "f6dee715-6681-4dcf-8591-388dbf2dc645",
   "4c96286f-c678-4bbb-bae0-2d59e5bb243f",
   "759de699-8127-4f65-87ed-e010a0a9707a",
-  "81301e71-385c-47c5-8bad-432bdae8025a"
+  "81301e71-385c-47c5-8bad-432bdae8025a",
+  "a604b73b-2d0e-45f8-b21f-24f7a18ee345",
+  "a721ced0-9c5b-42df-ab36-f5b4284144a0"
  ],
  "reject_why": {
   "0191c73a-1e22-4f08-bb09-2ebc6589055b": "moon-lamp-buying-guide--v3: NO - shows a tapered patterned hanging lampshade, not a moon-shaped lamp.",
@@ -1498,6 +1572,8 @@
   "a1e038d8-f70f-4ced-bf2a-aaa35706e705": "hair-dryer-buying-guide--v2: NO - it is a text-heavy printed sign, not a product photo.",
   "a3b7d8a6-6cbd-40ef-a886-9235b82b142a": "hair-dryer-buying-guide--v2: NO - hair dryer shown but heavily worn/damaged, misleading for shoppers.",
   "a45f5e32-b49b-4cfc-8cc9-3eb3713e9f58": "electric-kettle-buying-guide--v3: NO - It's a slate statue of a man with a cipher machine.",
+  "a604b73b-2d0e-45f8-b21f-24f7a18ee345": "hair-dryer-kaise-chune: NO - Livestock blower-dryer in a barn, not a handheld hair dryer.",
+  "a721ced0-9c5b-42df-ab36-f5b4284144a0": "shivling-at-home-guide--v2: NO - ruined temple shrine with broken lingam, not a shopping product.",
   "a754b8d4-cf1e-40ab-ba35-5bce0689a6d2": "mahadev-keychains: NO - brand name \"bitcoin cryptocurrency\" is the dominant subject.",
   "a959c9a9-b795-40e7-97dd-4e37922f4ea6": "shiva-painting-vastu-guide--v2: NO - watermark text \"© B V Ashok\" visible on image.",
   "aa1a635f-ff31-427d-b63c-e89952a14f2d": "curtain-fairy-lights-guide--v2: NO - Photo shows woodland bluebells, not decorative lights.",

@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-10T20:13",
+ "checked_at": "2026-12-10T23:19",
  "deploy_allowed": false,
  "checks": {
   "tests": {
    "pass": false,
-   "detail": "FAILED (errors=1, skipped=4); ERROR: test_run_without_network_writes_file_and_report (test_performance_learner.Learn.test_run_without_network_writes_file_and_report)"
+   "detail": "FAILED (errors=1, skipped=2); ERROR: test_run_without_network_writes_file_and_report (test_performance_learner.Learn.test_run_without_network_writes_file_and_report)"
   },
   "site": {
    "pass": true,
@@ -12,7 +12,7 @@
   },
   "feed": {
    "pass": true,
-   "detail": "72 items"
+   "detail": "74 items"
   },
   "schema": {
    "pass": true,
