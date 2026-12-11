@@ -783,7 +783,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-11T13:46:33"
   },
   "title": "Noise ColorFit Ultra 3 Bluetooth Calling Smart Watch, 1.96\" AMOLED",
   "category": "Electronics",
@@ -823,7 +824,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0CTQ9CZ1N": {
   "key": "B0CTQ9CZ1N",
@@ -4252,6 +4254,18 @@
     "at": "2026-12-10T23:13:32",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4260,7 +4274,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-10T23:13:32",
+  "status_at": "2026-12-11T13:46:33",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4477,6 +4491,18 @@
     "at": "2026-12-10T23:13:32",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4485,7 +4511,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-10T23:13:32",
+  "status_at": "2026-12-11T13:46:33",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5070,6 +5096,18 @@
     "at": "2026-12-10T23:13:32",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5078,7 +5116,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-10T23:13:32",
+  "status_at": "2026-12-11T13:46:33",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5733,6 +5771,18 @@
     "at": "2026-12-10T23:13:32",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5741,7 +5791,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-10T23:13:32",
+  "status_at": "2026-12-11T13:46:33",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6356,6 +6406,18 @@
     "at": "2026-12-10T23:13:32",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6364,7 +6426,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-10T23:13:32",
+  "status_at": "2026-12-11T13:46:33",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -29589,5 +29651,809 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B0BMQ4SPGN": {
+  "key": "B0BMQ4SPGN",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Indian Karigar Santa Cap Plush Fur Christmas Cap",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B07Z62FXDZ": {
+  "key": "B07Z62FXDZ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "SATINIOR 2 Santa Hat Christmas Cap Unisex Xmas",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B077PTFWJ4": {
+  "key": "B077PTFWJ4",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Kaku Fancy Dresses Santa Claus Hat For Kids",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0CN3D89YB": {
+  "key": "B0CN3D89YB",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "eCraftIndia Red Green Flip Sequin Fancy Merry Christmas",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B077KB2H8F": {
+  "key": "B077KB2H8F",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Premium Santa Hats, Classic Red and White Christmas",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0DMKCZ6LF": {
+  "key": "B0DMKCZ6LF",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "BookMyCostume Christmas Set of 2 Santa Caps",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0FPM75SCH": {
+  "key": "B0FPM75SCH",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "anujarusiya Christmas Gift Boxes",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0BGMCB4L6": {
+  "key": "B0BGMCB4L6",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "VESTTA - ELEGANCE REDEFINED Gift Box (30x20x10cm)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0CW9J6J3C": {
+  "key": "B0CW9J6J3C",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "VESTTA - ELEGANCE REDEFINED Gift Box (20x20x10cm)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B07PSBB8BH": {
+  "key": "B07PSBB8BH",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Best Friend Mug Gifts Cup",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0D927XTPM": {
+  "key": "B0D927XTPM",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Gossby Friend Coffee Mug",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B07F9RXB1Q": {
+  "key": "B07F9RXB1Q",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Cute Black Labrador Dog Mug",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0FJW8CC52": {
+  "key": "B0FJW8CC52",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Sunflower Gifts For Women Men, Emotional Support Plant",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0BKQSTC6Z": {
+  "key": "B0BKQSTC6Z",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Starvis Women/Men Winter Fuzzy Snowflake Fleece Fur Thermal",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0789P186K": {
+  "key": "B0789P186K",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Supersox Christmas Crew Socks for Men & Women",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0BHYQ3Y25": {
+  "key": "B0BHYQ3Y25",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Mint & Oak Printed Christmas Socks For Men",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0BGSGGP1Y": {
+  "key": "B0BGSGGP1Y",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Mint & Oak Ankle Length Women Socks, Christmas",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B0BR5ZSW2V": {
+  "key": "B0BR5ZSW2V",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-11T13:46:33",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Starvis Women/Men Winter Fluffy Snowflake Fleece White Soft",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "research-agent"
+ },
+ "B082BHK4D7": {
+  "key": "B082BHK4D7",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Desidiya 12 LED Star String Light Warm White",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B082FXPLR4": {
+  "key": "B082FXPLR4",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "TIED RIBBONS Set of 2 Reindeer Tealight Candle",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0BGJ1WX6H": {
+  "key": "B0BGJ1WX6H",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "HASTHIP Set of 4 Christmas Decorations Stocking",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B08PFZNGJP": {
+  "key": "B08PFZNGJP",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Airwill Cotton Designer Christmas Stockings - Pack",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B08PFZP1XQ": {
+  "key": "B08PFZP1XQ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Airwill Cotton Designer Christmas Stockings (Pack",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0BM9PSS2H": {
+  "key": "B0BM9PSS2H",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "TIED RIBBONS Christmas Decorations Items for Home",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0BNNJK831": {
+  "key": "B0BNNJK831",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Zest 4 Toyz Christmas Stockings Set of 3",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0G4CVSXD4": {
+  "key": "B0G4CVSXD4",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Zest 4 Toyz Christmas Stocking Christmas Tree Decoration",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0DQJV3J2S": {
+  "key": "B0DQJV3J2S",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "GOLDEN QUEEN'S Holiday Joy Mugs",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0CP9JSQY3": {
+  "key": "B0CP9JSQY3",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Coffee Mug 330ml",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0CNYTQXG9": {
+  "key": "B0CNYTQXG9",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Merry Christmas Red Printed Coffee Mug",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0CNYTHB6W": {
+  "key": "B0CNYTHB6W",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Merry Christmas Red Printed Coffee Mug",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0BNLMDTL9": {
+  "key": "B0BNLMDTL9",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "LadduGopalCart Christmas Mug, Christmas Decoration Items, Christmas Gift",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0DN6TTWQ7": {
+  "key": "B0DN6TTWQ7",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Alphabet Word Printed Ceramic Mug, Christmass Xmas",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B08PPYMXVL": {
+  "key": "B08PPYMXVL",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Collectible India 3 Feet Christmas Xmas Tree",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0DLH4898S": {
+  "key": "B0DLH4898S",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "10inch Mini Christmas Tree with LED Lights",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0DPB4DWRJ": {
+  "key": "B0DPB4DWRJ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CraftVatika Christmas Tree 2 Feet with led Lights",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0DPB3PC2M": {
+  "key": "B0DPB3PC2M",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Artificial Christmas Tree Decoration with led Lights Lighting",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B08PPYKQYL": {
+  "key": "B08PPYKQYL",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Collectible India 5 Feet Christmas Xmas Tree",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0G4HBPCCY": {
+  "key": "B0G4HBPCCY",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CraftVatika 6 Feet Christmas Tree with LED",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B082D1Q51Q": {
+  "key": "B082D1Q51Q",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Collectible India 6 ft Christmas Tree Xmas Tree",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0DG977H1C": {
+  "key": "B0DG977H1C",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "fizzytech 6 Feet Artificial Christmas Tree with 260",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0B8H7ST11": {
+  "key": "B0B8H7ST11",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "SATYAM KRAFT 1 Pcs (30 cm) Decorative Artificial",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0CLM31XXM": {
+  "key": "B0CLM31XXM",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Rozi Decoration Pine Christmas Tree 4 Feet Artificial",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0CNWLZ1YV": {
+  "key": "B0CNWLZ1YV",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Indian Karigar 6pcs Christmas Decorations Items for Home",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0CN3D8S7L": {
+  "key": "B0CN3D8S7L",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "eCraftIndia Reindeer Wall Hanging Christmas Tree Decoration Items",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0CNRSQB3N": {
+  "key": "B0CNRSQB3N",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "eCraftIndia Merry Christmas Happy New Year Banner Door",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0FRS8SLPG": {
+  "key": "B0FRS8SLPG",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "RBS Black Gift Box with Red Filler 23x16x10cm",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0DMPB43BS": {
+  "key": "B0DMPB43BS",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Kidsywinsy Gift Packing Boxes",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
+ },
+ "B0C96SGLH4": {
+  "key": "B0C96SGLH4",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-11T13:46:33",
+    "source": "verified-auto-2026-12-11-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "SATYAM KRAFT 12 Pcs Multipurpose Decorative Paper Folding",
+  "status_at": "2026-12-11T13:46:33",
+  "source": "verified-auto-2026-12-11-rejected.json"
  }
 }
