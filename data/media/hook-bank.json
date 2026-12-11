@@ -367,6 +367,18 @@
    "found": "2026-12-08"
   },
   {
+   "video_id": "W6L5MgEK9fg",
+   "title": "Gayatri Mantra | गायत्री मंत्र | Shankar Mahadevan | Om Bhur Bhuva Swaha | Bhakti Song",
+   "views": 32169,
+   "median": 7168,
+   "ratio": 4.5,
+   "channel": "Shemaroo Bhakti",
+   "published": "2026-12-11",
+   "hook": "गायत्री मंत्र | Shankar Mahadevan | Om Bhur Bhuva Swaha",
+   "pattern": "curiosity",
+   "found": "2026-12-12"
+  },
+  {
    "video_id": "rDFPeURBOqo",
    "title": "Ganesh Ji Ki Aarti | Jai Ganesh Jai Ganesh Deva | गणेश जी की आरती | Ganesh Aarti | जय गणेश, जय गणेश",
    "views": 69711,
@@ -401,6 +413,18 @@
    "hook": "पृथ्वी से दूर क्यों खिसक रहा है चाँद?",
    "pattern": "question",
    "found": "2026-12-02"
+  },
+  {
+   "video_id": "p9j-h5VhFzo",
+   "title": "#01 Yamuna Vihar Kunj Ekantik Vartalaap & Darshan/Shri Hit Premanand Govind Sharan Ji Maharaj",
+   "views": 802088,
+   "median": 199924,
+   "ratio": 4.0,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-10",
+   "hook": "Yamuna Vihar Kunj mein Ekantik Vartalaap & Darshan, Shri Hit Premanand Govind Sharan Ji Maharaj",
+   "pattern": "curiosity",
+   "found": "2026-12-12"
   },
   {
    "video_id": "3Oe4fOq5hUo",
@@ -607,6 +631,18 @@
    "found": "2026-12-09"
   },
   {
+   "video_id": "320I5oVxryo",
+   "title": "Bro.. See The Most STUPID Train Driver Of India! Bihar's Early Departure Case #shorts",
+   "views": 3551498,
+   "median": 1135271,
+   "ratio": 3.1,
+   "channel": "FactTechz",
+   "published": "2026-12-02",
+   "hook": "Bro.. See The Most STUPID Train Driver Of India!",
+   "pattern": "curiosity",
+   "found": "2026-12-12"
+  },
+  {
    "video_id": "4RjPrrufMU8",
    "title": "Afghanistan’s Million-Dollar Fig Business! 🇦🇫🌿 #Shorts #Afghanistan #AmazingFacts",
    "views": 111155,
@@ -672,9 +708,9 @@
  "lessons": [],
  "uses": {},
  "discovered_at": "2026-12-02",
- "researched_at": "2026-12-10",
+ "researched_at": "2026-12-12",
  "dropped": [
   "UCLCrOOvXHM0GvivUuIc9M5g"
  ],
- "learned_at": "2026-12-10"
+ "learned_at": "2026-12-12"
 }

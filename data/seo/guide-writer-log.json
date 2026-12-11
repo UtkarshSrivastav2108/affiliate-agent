@@ -243,5 +243,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-12",
+  "cluster": "agarbatti",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-12",
+  "cluster": "hanuman-murti-car",
+  "lang": "hi",
+  "status": "published",
+  "slug": "car-me-hanuman-ji-ki-murti-kaisi-chune"
  }
 ]

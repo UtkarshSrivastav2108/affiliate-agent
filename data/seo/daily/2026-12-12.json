@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-12",
+ "organic": {
+  "summary": {
+   "value": null,
+   "kind": "unavailable",
+   "source": "search-console",
+   "note": "API error: HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+  }
+ },
+ "indexed_pages": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "url-inspection",
+  "note": "run with --inspect"
+ },
+ "outbound_clicks_today": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "umami",
+  "note": "missing UMAMI_API_KEY, ANALYTICS_UMAMI_WEBSITE_ID"
+ },
+ "outbound_clicks_mtd": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "umami",
+  "note": "missing UMAMI_API_KEY, ANALYTICS_UMAMI_WEBSITE_ID"
+ },
+ "commissions_mtd": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "earnings-log",
+  "note": "no rows for 2026-12"
+ },
+ "technical": {
+  "value": {
+   "ok": true,
+   "errors": [],
+   "warnings": [
+    "WARN  ig.html: heading order skips (first heading is h2)"
+   ]
+  },
+  "kind": "actual",
+  "source": "check_site.py"
+ },
+ "content": {
+  "value": {
+   "commits": [
+    "56d7c27 2026-12-11 Coupon refresh (11 Dec 21:03 IST, cloud)",
+    "abe89a2 2026-12-11 Evening run (11 Dec 13:46 IST, cloud)"
+   ],
+   "files": [
+    "deals-site/feed.xml",
+    "deals-site/index.html",
+    "deals-site/pins/g/naye-ghar-ke-liye-kitchen-saman-list--v2-332fd887.jpg",
+    "deals-site/search-index.json",
+    "deals-site/sitemap.xml"
+   ]
+  },
+  "kind": "actual",
+  "source": "git log",
+  "note": "committed changes only; local uncommitted edits are not live"
+ },
+ "revenue_per_outbound_click": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "earnings-log + umami",
+  "note": "needs both commissions and outbound clicks"
+ }
+}

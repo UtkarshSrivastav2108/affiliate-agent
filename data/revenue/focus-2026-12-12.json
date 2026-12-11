@@ -1,0 +1,591 @@
+{
+ "date": "2026-12-12",
+ "method": "Focus campaign: the 10 products most worth pushing today, with a transparent score and a reason per factor.\n\nScore 0-100 (not commission-only):\n  demand        20  recorded trend signal / today's pool trend score (no signal -> evergreen baseline)\n  social proof  20  rating above 3.5 (60%) + review volume (40%)\n  commission    20  estimated commission per order (price x official category rate); unknown price -> partial\n  category rate  5  official fee-schedule rate for the product's fee category\n  usefulness    15  everyday, problem-solving product types score higher than pure decor\n  video fit     10  products that show well in a 15-second demo (lights, gadgets, organisers, wall art)\n  season        10  matches an upcoming festival/campaign (data/festivals.json) or the current month's needs\nPenalties: 0% commission -> excluded; fewer than 20 reviews -10; rating under 3.8 -5; unknown price -5.\nDiversity: at most 2 per category and 2 per product type.",
+ "focus": [
+  {
+   "key": "B0CWLPD8VP",
+   "title": "THE DECOR COMPANY Metal Analog Wall Clock Floral Design",
+   "category": "Home Decor",
+   "type": "clock",
+   "score": 67.0,
+   "factors": {
+    "demand": {
+     "points": 14.0,
+     "reason": "trend signal: season; pool trend score 0"
+    },
+    "social_proof": {
+     "points": 9.2,
+     "reason": "3.9★ from 989 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 6.0,
+     "reason": "≈₹18/order (estimate: price x 3.61%)"
+    },
+    "category_rate": {
+     "points": 2.8,
+     "reason": "Home 3.61% (likely)"
+    },
+    "usefulness": {
+     "points": 15.0,
+     "reason": "type 'clock': everyday / solves a problem"
+    },
+    "video_fit": {
+     "points": 10.0,
+     "reason": "shows well in a 15-second demo"
+    },
+    "season": {
+     "points": 10.0,
+     "reason": "matches an upcoming festival/campaign or winter need"
+    }
+   },
+   "economics": {
+    "fee_category": "Home",
+    "fee_confidence": "likely",
+    "price_inr": {
+     "value": 499,
+     "kind": "estimate",
+     "note": "selling price seen during verification; internal, not published"
+    },
+    "rate_pct": {
+     "value": 3.61,
+     "kind": "actual",
+     "note": "Home (likely). Home Decor"
+    },
+    "est_commission_per_order": {
+     "value": 18.01,
+     "kind": "estimate",
+     "note": "price x rate for this item alone; Amazon pays on the whole basket"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0CWLPD8VP?tag=goingsocialweb-21"
+  },
+  {
+   "key": "B0CH4Q3M2D",
+   "title": "ULTRA SHINE Metal Wall Art, Mountain with Deer",
+   "category": "Home Decor",
+   "type": "wallart",
+   "score": 66.3,
+   "factors": {
+    "demand": {
+     "points": 5.0,
+     "reason": "no trend signal (evergreen baseline)"
+    },
+    "social_proof": {
+     "points": 10.3,
+     "reason": "4.1★ from 555 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 20.0,
+     "reason": "≈₹90/order (estimate: price x 3.61%)"
+    },
+    "category_rate": {
+     "points": 2.8,
+     "reason": "Home 3.61% (likely)"
+    },
+    "usefulness": {
+     "points": 8.2,
+     "reason": "type 'wallart': decor / nice-to-have"
+    },
+    "video_fit": {
+     "points": 10.0,
+     "reason": "shows well in a 15-second demo"
+    },
+    "season": {
+     "points": 10.0,
+     "reason": "matches an upcoming festival/campaign or winter need"
+    }
+   },
+   "economics": {
+    "fee_category": "Home",
+    "fee_confidence": "likely",
+    "price_inr": {
+     "value": 2499,
+     "kind": "estimate",
+     "note": "selling price seen during verification; internal, not published"
+    },
+    "rate_pct": {
+     "value": 3.61,
+     "kind": "actual",
+     "note": "Home (likely). Home Decor"
+    },
+    "est_commission_per_order": {
+     "value": 90.21,
+     "kind": "estimate",
+     "note": "price x rate for this item alone; Amazon pays on the whole basket"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0CH4Q3M2D?tag=goingsocialweb-21"
+  },
+  {
+   "key": "B0CLHWY2WN",
+   "title": "Fabture Woolen Shawl for Women Winter Wear Warm Shawls Green",
+   "category": "Fashion",
+   "type": "shawl",
+   "score": 63.3,
+   "factors": {
+    "demand": {
+     "points": 14.0,
+     "reason": "trend signal: season; pool trend score 0"
+    },
+    "social_proof": {
+     "points": 7.6,
+     "reason": "4.1★ from 24 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 7.3,
+     "reason": "≈₹22/order (estimate: price x 5.63%)"
+    },
+    "category_rate": {
+     "points": 4.4,
+     "reason": "Apparel & Accessories 5.63% (likely)"
+    },
+    "usefulness": {
+     "points": 15.0,
+     "reason": "type 'shawl': everyday / solves a problem"
+    },
+    "video_fit": {
+     "points": 5.0,
+     "reason": "harder to demo"
+    },
+    "season": {
+     "points": 10.0,
+     "reason": "matches an upcoming festival/campaign or winter need"
+    }
+   },
+   "economics": {
+    "fee_category": "Apparel & Accessories",
+    "fee_confidence": "likely",
+    "price_inr": {
+     "value": 389,
+     "kind": "estimate",
+     "note": "selling price seen during verification; internal, not published"
+    },
+    "rate_pct": {
+     "value": 5.63,
+     "kind": "actual",
+     "note": "Apparel & Accessories (likely). shawls, wallets, accessories"
+    },
+    "est_commission_per_order": {
+     "value": 21.9,
+     "kind": "estimate",
+     "note": "price x rate for this item alone; Amazon pays on the whole basket"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0CLHWY2WN?tag=goingsocialweb-21"
+  },
+  {
+   "key": "B0DH2BX11X",
+   "title": "Fully Plain Pashmina Stole Shawl Scarf for Women and Girls Grey",
+   "category": "Fashion",
+   "type": "shawl",
+   "score": 61.4,
+   "factors": {
+    "demand": {
+     "points": 14.0,
+     "reason": "trend signal: season; pool trend score 0"
+    },
+    "social_proof": {
+     "points": 6.5,
+     "reason": "3.9★ from 45 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 6.5,
+     "reason": "≈₹20/order (estimate: price x 5.63%)"
+    },
+    "category_rate": {
+     "points": 4.4,
+     "reason": "Apparel & Accessories 5.63% (likely)"
+    },
+    "usefulness": {
+     "points": 15.0,
+     "reason": "type 'shawl': everyday / solves a problem"
+    },
+    "video_fit": {
+     "points": 5.0,
+     "reason": "harder to demo"
+    },
+    "season": {
+     "points": 10.0,
+     "reason": "matches an upcoming festival/campaign or winter need"
+    }
+   },
+   "economics": {
+    "fee_category": "Apparel & Accessories",
+    "fee_confidence": "likely",
+    "price_inr": {
+     "value": 349,
+     "kind": "estimate",
+     "note": "selling price seen during verification; internal, not published"
+    },
+    "rate_pct": {
+     "value": 5.63,
+     "kind": "actual",
+     "note": "Apparel & Accessories (likely). shawls, wallets, accessories"
+    },
+    "est_commission_per_order": {
+     "value": 19.65,
+     "kind": "estimate",
+     "note": "price x rate for this item alone; Amazon pays on the whole basket"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0DH2BX11X?tag=goingsocialweb-21"
+  },
+  {
+   "key": "B0CPYHZLV5",
+   "title": "Ritwika's Abstract Lord Shiva Canvas, Brown",
+   "category": "Shiva Paintings",
+   "type": "shiva-painting",
+   "score": 59.7,
+   "factors": {
+    "demand": {
+     "points": 5.0,
+     "reason": "no trend signal (evergreen baseline)"
+    },
+    "social_proof": {
+     "points": 10.7,
+     "reason": "4.3★ from 136 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 20.0,
+     "reason": "≈₹61/order (estimate: price x 3.61%)"
+    },
+    "category_rate": {
+     "points": 2.8,
+     "reason": "Home 3.61% (likely)"
+    },
+    "usefulness": {
+     "points": 11.2,
+     "reason": "type 'shiva-painting': devotional need"
+    },
+    "video_fit": {
+     "points": 10.0,
+     "reason": "shows well in a 15-second demo"
+    },
+    "season": {
+     "points": 0.0,
+     "reason": "no seasonal hook"
+    }
+   },
+   "economics": {
+    "fee_category": "Home",
+    "fee_confidence": "likely",
+    "price_inr": {
+     "value": 1699,
+     "kind": "estimate",
+     "note": "selling price seen during verification; internal, not published"
+    },
+    "rate_pct": {
+     "value": 3.61,
+     "kind": "actual",
+     "note": "Home (likely). wall art sits under Home & Kitchen > Home Decor on amazon.in"
+    },
+    "est_commission_per_order": {
+     "value": 61.33,
+     "kind": "estimate",
+     "note": "price x rate for this item alone; Amazon pays on the whole basket"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0CPYHZLV5?tag=goingsocialweb-21"
+  },
+  {
+   "key": "B0DDY6MJGR",
+   "title": "999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait",
+   "category": "Shiva Paintings",
+   "type": "shiva-painting",
+   "score": 58.0,
+   "factors": {
+    "demand": {
+     "points": 14.0,
+     "reason": "trend signal: festival; pool trend score 0"
+    },
+    "social_proof": {
+     "points": 10.0,
+     "reason": "4.5★ from 9 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 20.0,
+     "reason": "≈₹101/order (estimate: price x 3.61%)"
+    },
+    "category_rate": {
+     "points": 2.8,
+     "reason": "Home 3.61% (likely)"
+    },
+    "usefulness": {
+     "points": 11.2,
+     "reason": "type 'shiva-painting': devotional need"
+    },
+    "video_fit": {
+     "points": 10.0,
+     "reason": "shows well in a 15-second demo"
+    },
+    "season": {
+     "points": 0.0,
+     "reason": "no seasonal hook"
+    },
+    "penalties": {
+     "points": -10,
+     "reason": "only 9 reviews"
+    }
+   },
+   "economics": {
+    "fee_category": "Home",
+    "fee_confidence": "likely",
+    "price_inr": {
+     "value": 2799,
+     "kind": "estimate",
+     "note": "selling price seen during verification; internal, not published"
+    },
+    "rate_pct": {
+     "value": 3.61,
+     "kind": "actual",
+     "note": "Home (likely). wall art sits under Home & Kitchen > Home Decor on amazon.in"
+    },
+    "est_commission_per_order": {
+     "value": 101.04,
+     "kind": "estimate",
+     "note": "price x rate for this item alone; Amazon pays on the whole basket"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0DDY6MJGR?tag=goingsocialweb-21"
+  },
+  {
+   "key": "B0CJTKBMK7",
+   "title": "amazon basics Electric Multipurpose Kettle Stainless Steel Auto Shut-off",
+   "category": "Home & Kitchen",
+   "type": "kettle",
+   "score": 57.0,
+   "factors": {
+    "demand": {
+     "points": 14.0,
+     "reason": "trend signal: season; pool trend score 0"
+    },
+    "social_proof": {
+     "points": 5.6,
+     "reason": "4.2★ from 0 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 9.9,
+     "reason": "≈₹30/order (estimate: price x 3.2%)"
+    },
+    "category_rate": {
+     "points": 2.5,
+     "reason": "Kitchen 3.2% (likely)"
+    },
+    "usefulness": {
+     "points": 15.0,
+     "reason": "type 'kettle': everyday / solves a problem"
+    },
+    "video_fit": {
+     "points": 10.0,
+     "reason": "shows well in a 15-second demo"
+    },
+    "season": {
+     "points": 10.0,
+     "reason": "matches an upcoming festival/campaign or winter need"
+    },
+    "penalties": {
+     "points": -10,
+     "reason": "only 0 reviews"
+    }
+   },
+   "economics": {
+    "fee_category": "Kitchen",
+    "fee_confidence": "likely",
+    "price_inr": {
+     "value": 931,
+     "kind": "estimate",
+     "note": "selling price seen during verification; internal, not published"
+    },
+    "rate_pct": {
+     "value": 3.2,
+     "kind": "actual",
+     "note": "Kitchen (likely). kettles, mixers, storage; bulbs are Home Improvement 3.61%"
+    },
+    "est_commission_per_order": {
+     "value": 29.79,
+     "kind": "estimate",
+     "note": "price x rate for this item alone; Amazon pays on the whole basket"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0CJTKBMK7?tag=goingsocialweb-21"
+  },
+  {
+   "key": "B0756K5DYZ",
+   "title": "Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar",
+   "category": "Home & Kitchen",
+   "type": "mixer",
+   "score": 55.9,
+   "factors": {
+    "demand": {
+     "points": 5.0,
+     "reason": "no trend signal (evergreen baseline)"
+    },
+    "social_proof": {
+     "points": 10.4,
+     "reason": "3.8★ from 75439 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 8.0,
+     "reason": "price unknown: partial credit"
+    },
+    "category_rate": {
+     "points": 2.5,
+     "reason": "Kitchen 3.2% (likely)"
+    },
+    "usefulness": {
+     "points": 15.0,
+     "reason": "type 'mixer': everyday / solves a problem"
+    },
+    "video_fit": {
+     "points": 10.0,
+     "reason": "shows well in a 15-second demo"
+    },
+    "season": {
+     "points": 10.0,
+     "reason": "matches an upcoming festival/campaign or winter need"
+    },
+    "penalties": {
+     "points": -5,
+     "reason": "unknown price"
+    }
+   },
+   "economics": {
+    "fee_category": "Kitchen",
+    "fee_confidence": "likely",
+    "price_inr": {
+     "value": null,
+     "kind": "missing"
+    },
+    "rate_pct": {
+     "value": 3.2,
+     "kind": "actual",
+     "note": "Kitchen (likely). kettles, mixers, storage; bulbs are Home Improvement 3.61%"
+    },
+    "est_commission_per_order": {
+     "value": null,
+     "kind": "missing",
+     "note": "price unknown"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0756K5DYZ?tag=goingsocialweb-21"
+  },
+  {
+   "key": "B0DT1PCM7F",
+   "title": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
+   "category": "Devotional",
+   "type": "idol",
+   "score": 53.0,
+   "factors": {
+    "demand": {
+     "points": 14.0,
+     "reason": "trend signal: season; pool trend score 0"
+    },
+    "social_proof": {
+     "points": 12.0,
+     "reason": "5.0★ from 0 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 8.0,
+     "reason": "price unknown: partial credit"
+    },
+    "category_rate": {
+     "points": 2.8,
+     "reason": "Home 3.61% (uncertain)"
+    },
+    "usefulness": {
+     "points": 11.2,
+     "reason": "type 'idol': devotional need"
+    },
+    "video_fit": {
+     "points": 10.0,
+     "reason": "shows well in a 15-second demo"
+    },
+    "season": {
+     "points": 10.0,
+     "reason": "matches an upcoming festival/campaign or winter need"
+    },
+    "penalties": {
+     "points": -15,
+     "reason": "only 0 reviews; unknown price"
+    }
+   },
+   "economics": {
+    "fee_category": "Home",
+    "fee_confidence": "uncertain",
+    "price_inr": {
+     "value": null,
+     "kind": "missing"
+    },
+    "rate_pct": {
+     "value": 3.61,
+     "kind": "estimate",
+     "note": "Home (uncertain). pooja items/incense usually Home; some may be Health & Personal Care 3.4%"
+    },
+    "est_commission_per_order": {
+     "value": null,
+     "kind": "missing",
+     "note": "price unknown"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0DT1PCM7F?tag=goingsocialweb-21"
+  },
+  {
+   "key": "B0DF5D9241",
+   "title": "Nozvera Radha Krishna Painting, Round Golden Frame",
+   "category": "Deity Paintings",
+   "type": "painting",
+   "score": 51.8,
+   "factors": {
+    "demand": {
+     "points": 5.0,
+     "reason": "no trend signal (evergreen baseline)"
+    },
+    "social_proof": {
+     "points": 12.6,
+     "reason": "4.6★ from 80 reviews (verified on the store)"
+    },
+    "commission": {
+     "points": 10.2,
+     "reason": "≈₹31/order (estimate: price x 3.61%)"
+    },
+    "category_rate": {
+     "points": 2.8,
+     "reason": "Home 3.61% (likely)"
+    },
+    "usefulness": {
+     "points": 11.2,
+     "reason": "type 'painting': devotional need"
+    },
+    "video_fit": {
+     "points": 10.0,
+     "reason": "shows well in a 15-second demo"
+    },
+    "season": {
+     "points": 0.0,
+     "reason": "no seasonal hook"
+    }
+   },
+   "economics": {
+    "fee_category": "Home",
+    "fee_confidence": "likely",
+    "price_inr": {
+     "value": 849,
+     "kind": "estimate",
+     "note": "selling price seen during verification; internal, not published"
+    },
+    "rate_pct": {
+     "value": 3.61,
+     "kind": "actual",
+     "note": "Home (likely). wall art"
+    },
+    "est_commission_per_order": {
+     "value": 30.65,
+     "kind": "estimate",
+     "note": "price x rate for this item alone; Amazon pays on the whole basket"
+    }
+   },
+   "link": "https://www.amazon.in/dp/B0DF5D9241?tag=goingsocialweb-21"
+  }
+ ],
+ "excluded": []
+}

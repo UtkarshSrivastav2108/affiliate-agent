@@ -2157,16 +2157,16 @@
  },
  "B0DGTWJCBR": {
   "attempts": 1,
-  "last": "2026-12-10",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-12",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B09Z6T5DQ5": {
   "attempts": 1,
-  "last": "2026-12-10",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-12",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B082BHK4D7": {
@@ -2378,5 +2378,201 @@
   "outcome": "reject",
   "detail": "not confirmed by search twice",
   "evidence": null
+ },
+ "B0FPM75SCH": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BGMCB4L6": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CW9J6J3C": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07PSBB8BH": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0D927XTPM": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07F9RXB1Q": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FJW8CC52": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07QX71HS8": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desertcart.co/products/130626913"
+ },
+ "B07QLF1C82": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08Y6YKXM2": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09175YYK1": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0H3769V5P": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09961Q2KF": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0F3TZHZX4": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07FWWMJ6N": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07ZQBTZJ6": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B01AGJBLYS": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B081WY4GBS": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0D3PWW2G5": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://swadesii.com/collections/throws/products/urban-space-handmade-pure-cotton-sofa-throw-blanket-soft-decorative-throw-for-living-room-sofa-chair-and-couch-reversible-and-breathable-throw-with-tassels"
+ },
+ "B09YRBNY3K": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none: no amazon.in result found"
+ },
+ "B0DDCCJH89": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none: no amazon.in result found"
+ },
+ "B0BCDRBZF5": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none: no amazon.in result found"
+ },
+ "B0HM7DG7LC": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none: no amazon.in result found"
+ },
+ "B0F3DGC6NT": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.etsy.com/mx/listing/1888654138"
+ },
+ "B0BVRZLZV6": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.flipkart.com/rexmon-5-compartments-wooden-pen-pencil-stand-drawer/p/itmfdff2f7dbf9b3"
+ },
+ "B0H1M3XB46": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.flipkart.com/primecode-2-compartments-pine-wood-pen-holder/p/itmd6811319f2cfa"
+ },
+ "B095PWB3B4": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://melodysusie.com/products/scented-candle-set"
+ },
+ "B0BNH5ZK2K": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.flipkart.com/floryn-decor-jar-scented-candles-gift-set-candle-6/p/itm234dfadf6be07"
  }
 }
