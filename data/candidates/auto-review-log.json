@@ -2578,15 +2578,211 @@
  "B0GGRDBBDS": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B00K7W24ZA": {
   "attempts": 1,
   "last": "2026-12-12",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
+ },
+ "B0FBGJ2DDG": {
+  "attempts": 1,
+  "last": "2026-12-12",
   "outcome": "retry",
   "detail": "not confirmed in search results",
   "evidence": null
+ },
+ "B07XB5PCKK": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0GDV5W2NP": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B087N34NLD": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09MJ1CV2N": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BL77RG7T": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08NCF5KKX": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0B6T62PHX": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DC9LRG8B": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result; searched B0DC9LRG8B amazon.in"
+ },
+ "B097RPK7BV": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desertcart.nz/products/332012563"
+ },
+ "B0FDH746MN": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result; searched B0FDH746MN amazon.in"
+ },
+ "B0D8YN9XLB": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result; searched B0D8YN9XLB amazon.in"
+ },
+ "B0HF83FVWX": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result; searched B0HF83FVWX amazon.in"
+ },
+ "B0GJD4J681": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FLDH1HLW": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0B5RJDWMT": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08X4GYCZJ": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CT2VFZMT": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08GD2S1TX": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DBG3P5ZJ": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FPZVGJCW": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BMQ4SPGN": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07Z62FXDZ": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B077PTFWJ4": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://magicdrop.in/drops/christmas-hat"
+ },
+ "B0CN3D89YB": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
+ },
+ "B077KB2H8F": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://magicdrop.in/drops/christmas-hat"
+ },
+ "B0DMKCZ6LF": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://magicdrop.in/drops/christmas-hat"
+ },
+ "B0BKQSTC6Z": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
  }
 }

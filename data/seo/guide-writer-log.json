@@ -271,5 +271,12 @@
   "lang": "hi",
   "status": "published",
   "slug": "rudraksha-mala-kaise-pahne-aur-pahchane"
+ },
+ {
+  "date": "2026-12-12",
+  "cluster": "kitchen-containers",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

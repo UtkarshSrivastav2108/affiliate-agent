@@ -1,9 +1,9 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T00:32:50",
+ "generated_at": "2026-12-12T23:15:29",
  "notes": [
   "reddit api NOT_CONFIGURED (missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME); web agent used for Reddit threads",
-  "agent: no threads returned; agent said: I couldn't find any real Reddit or Quora question threads, so the array is empty. Five searches covered pooja room décor, car dashboard idols, mixer grinders, shawls and wall clocks, Diwali gifts, and living room wall décor. None returned a…"
+  "agent: no threads returned; agent said: I couldn't find any real Reddit or Quora threads to report, so the array is empty. Every search came back with retailer pages, blogs and forum posts instead of thread pages from either site. That covered pooja room décor, Shiva paintings, c…"
  ],
  "ids": []
 }
