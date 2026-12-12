@@ -257,5 +257,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "car-me-hanuman-ji-ki-murti-kaisi-chune"
+ },
+ {
+  "date": "2026-12-12",
+  "cluster": "tiffin-box",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-12",
+  "cluster": "rudraksha-mala",
+  "lang": "hi",
+  "status": "published",
+  "slug": "rudraksha-mala-kaise-pahne-aur-pahchane"
  }
 ]

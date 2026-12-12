@@ -2382,197 +2382,211 @@
  "B0FPM75SCH": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0BGMCB4L6": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0CW9J6J3C": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B07PSBB8BH": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0D927XTPM": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B07F9RXB1Q": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/dove-almond-cream-and-hibiscus-body-wash-190ml-75a74399-2dd4-4618-87fd-63498dce1458"
  },
  "B0FJW8CC52": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/laptop-days-asus-days-19-22-dec"
  },
  "B07QX71HS8": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desertcart.co/products/130626913"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/apply-upto-2000-off-coupon-on-iqoo-realme-mobiles"
  },
  "B07QLF1C82": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/dove-almond-cream-and-hibiscus-body-wash-190ml-75a74399-2dd4-4618-87fd-63498dce1458"
  },
  "B08Y6YKXM2": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/laptop-days-asus-days-19-22-dec"
  },
  "B09175YYK1": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0H3769V5P": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B09961Q2KF": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0F3TZHZX4": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B07FWWMJ6N": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B07ZQBTZJ6": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.woodenstreet.com/product/funny-doorbell-broken-yell-ding-dong-really-loud-printed-natural-coir-door-mat"
  },
  "B01AGJBLYS": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.woodenstreet.com/product/home-sweet-home-printed-natural-coir-indoor-floor-mat"
  },
  "B081WY4GBS": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": ""
  },
  "B0D3PWW2G5": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://swadesii.com/collections/throws/products/urban-space-handmade-pure-cotton-sofa-throw-blanket-soft-decorative-throw-for-living-room-sofa-chair-and-couch-reversible-and-breathable-throw-with-tassels"
  },
  "B09YRBNY3K": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in result found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": ""
  },
  "B0DDCCJH89": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in result found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0BCDRBZF5": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in result found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0HM7DG7LC": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in result found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0F3DGC6NT": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.etsy.com/mx/listing/1888654138"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0BVRZLZV6": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.flipkart.com/rexmon-5-compartments-wooden-pen-pencil-stand-drawer/p/itmfdff2f7dbf9b3"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0H1M3XB46": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.flipkart.com/primecode-2-compartments-pine-wood-pen-holder/p/itmd6811319f2cfa"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B095PWB3B4": {
   "attempts": 1,
   "last": "2026-12-12",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://melodysusie.com/products/scented-candle-set"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0BNH5ZK2K": {
   "attempts": 1,
   "last": "2026-12-12",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
+ },
+ "B0GGRDBBDS": {
+  "attempts": 1,
+  "last": "2026-12-12",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "https://www.flipkart.com/floryn-decor-jar-scented-candles-gift-set-candle-6/p/itm234dfadf6be07"
+  "evidence": null
+ },
+ "B00K7W24ZA": {
+  "attempts": 1,
+  "last": "2026-12-12",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
  }
 }

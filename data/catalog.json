@@ -1335,7 +1335,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-12T13:51:37"
   },
   "title": "Prestige Astra 750W Mixer Grinder with 5 Jars",
   "category": "Home & Kitchen",
@@ -1378,7 +1379,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0756K5DYZ": {
   "key": "B0756K5DYZ",
@@ -4280,6 +4282,18 @@
     "at": "2026-12-12T00:29:46",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4288,7 +4302,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-12T00:29:46",
+  "status_at": "2026-12-12T13:51:37",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4529,6 +4543,18 @@
     "at": "2026-12-12T00:29:46",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4537,7 +4563,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-12T00:29:46",
+  "status_at": "2026-12-12T13:51:37",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5146,6 +5172,18 @@
     "at": "2026-12-12T00:29:46",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5154,7 +5192,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-12T00:29:46",
+  "status_at": "2026-12-12T13:51:37",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5833,6 +5871,18 @@
     "at": "2026-12-12T00:29:46",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5841,7 +5891,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-12T00:29:46",
+  "status_at": "2026-12-12T13:51:37",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6480,6 +6530,18 @@
     "at": "2026-12-12T00:29:46",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6488,7 +6550,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-12T00:29:46",
+  "status_at": "2026-12-12T13:51:37",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -8750,13 +8812,19 @@
  },
  "B09YRBNY3K": {
   "key": "B09YRBNY3K",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -8765,8 +8833,8 @@
   "title": "HOMEMONDE Cotton Knitted Throw with Tassels, Grey",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-12T13:51:37",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B09YRBNY3K",
@@ -8932,13 +9000,19 @@
  },
  "B0HM7DG7LC": {
   "key": "B0HM7DG7LC",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -8947,8 +9021,8 @@
   "title": "Wooden Round Key Holder for Wall with Shelf",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-12T13:51:37",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0HM7DG7LC",
@@ -9262,13 +9336,19 @@
  },
  "B0BNH5ZK2K": {
   "key": "B0BNH5ZK2K",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9277,8 +9357,8 @@
   "title": "Scented Candles Gift Set, 20 Pack, 10 Fragrances",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-12T13:51:37",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0BNH5ZK2K",
@@ -29980,21 +30060,27 @@
  },
  "B0FPM75SCH": {
   "key": "B0FPM75SCH",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "anujarusiya Christmas Gift Boxes",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-12T13:51:37",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FPM75SCH",
    "name": "anujarusiya Christmas Gift Boxes",
@@ -30024,21 +30110,27 @@
  },
  "B0BGMCB4L6": {
   "key": "B0BGMCB4L6",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "VESTTA - ELEGANCE REDEFINED Gift Box (30x20x10cm)",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-12T13:51:37",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BGMCB4L6",
    "name": "VESTTA - ELEGANCE REDEFINED Gift Box (30x20x10cm)",
@@ -30068,21 +30160,27 @@
  },
  "B0CW9J6J3C": {
   "key": "B0CW9J6J3C",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "VESTTA - ELEGANCE REDEFINED Gift Box (20x20x10cm)",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-12T13:51:37",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CW9J6J3C",
    "name": "VESTTA - ELEGANCE REDEFINED Gift Box (20x20x10cm)",
@@ -30112,21 +30210,27 @@
  },
  "B07PSBB8BH": {
   "key": "B07PSBB8BH",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Best Friend Mug Gifts Cup",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-12T13:51:37",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "offer": {
    "offer_id": "amzn:B07PSBB8BH",
    "name": "Best Friend Mug Gifts Cup",
@@ -30156,21 +30260,27 @@
  },
  "B0D927XTPM": {
   "key": "B0D927XTPM",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Gossby Friend Coffee Mug",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-12T13:51:37",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "offer": {
    "offer_id": "amzn:B0D927XTPM",
    "name": "Gossby Friend Coffee Mug",
@@ -30200,21 +30310,27 @@
  },
  "B07F9RXB1Q": {
   "key": "B07F9RXB1Q",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Cute Black Labrador Dog Mug",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-12T13:51:37",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "offer": {
    "offer_id": "amzn:B07F9RXB1Q",
    "name": "Cute Black Labrador Dog Mug",
@@ -30244,21 +30360,27 @@
  },
  "B0FJW8CC52": {
   "key": "B0FJW8CC52",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-12T13:51:37",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Sunflower Gifts For Women Men, Emotional Support Plant",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-12T13:51:37",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FJW8CC52",
    "name": "Sunflower Gifts For Women Men, Emotional Support Plant",
