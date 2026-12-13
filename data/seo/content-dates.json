@@ -68,8 +68,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "e389d0bc62973733",
-  "date": "2026-12-12"
+  "hash": "42fba2b779733d00",
+  "date": "2026-12-13"
  },
  "sitemap:/picks.html": {
   "hash": "cde0ece6ea47fa24",
@@ -96,8 +96,8 @@
   "date": "2026-12-12"
  },
  "sitemap:/car.html": {
-  "hash": "d9d6963f763b714b",
-  "date": "2026-12-12"
+  "hash": "58cfa9bf4cb24a90",
+  "date": "2026-12-13"
  },
  "sitemap:/fashion.html": {
   "hash": "1956abc59ef70ddf",
@@ -124,8 +124,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "3ac0168670443bbb",
-  "date": "2026-12-12"
+  "hash": "b138cd7b06de23fb",
+  "date": "2026-12-13"
  },
  "sitemap:/about.html": {
   "hash": "decae9ee520aa564",
@@ -272,16 +272,16 @@
   "date": "2026-12-12"
  },
  "sitemap:/hindi-guides.html": {
-  "hash": "f42922aac4b61b1f",
-  "date": "2026-12-12"
+  "hash": "b2a9c8e98cc3212a",
+  "date": "2026-12-13"
  },
  "sitemap:/shiv-ji-ki-painting-aur-murti.html": {
   "hash": "6f5344df97882cbc",
   "date": "2026-12-12"
  },
  "sitemap:/car-dashboard-murti.html": {
-  "hash": "948d6835313a48ab",
-  "date": "2026-12-12"
+  "hash": "a5f1a47af0225f16",
+  "date": "2026-12-13"
  },
  "sitemap:/ghar-sajane-ka-saman.html": {
   "hash": "6e569beb888973fa",
@@ -1046,5 +1046,13 @@
  "sitemap:/guides/rudraksha-mala-kaise-pahne-aur-pahchane.html": {
   "hash": "5720b7a8395f024b",
   "date": "2026-12-12"
+ },
+ "/guides/shiv-parivar-ki-murti-kaise-chune.html": {
+  "hash": "7816ffd9923d1791",
+  "date": "2026-12-13"
+ },
+ "sitemap:/guides/shiv-parivar-ki-murti-kaise-chune.html": {
+  "hash": "3c9aaf32af9adc68",
+  "date": "2026-12-13"
  }
 }

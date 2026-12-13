@@ -1,54 +1,54 @@
 {
- "checked_at": "2026-12-12T13:51",
+ "checked_at": "2026-12-13T12:05",
  "jobs": [
   {
    "job": "Blogger posts",
    "label": "github",
    "schedule": [],
    "status": "failed",
-   "detail": "failure at 11 Dec 21:38 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/48821495388"
+   "detail": "failure at 12 Dec 20:54 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/48991223984"
   },
   {
    "job": "Coupon refresh",
    "label": "github",
    "schedule": [],
    "status": "ok",
-   "detail": "success at 11 Dec 21:00 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/48814388109"
+   "detail": "success at 12 Dec 20:28 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/48988514861"
   },
   {
    "job": "Evening run",
    "label": "github",
    "schedule": [],
    "status": "running",
-   "detail": "in_progress at 12 Dec 13:30 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/48949919452"
+   "detail": "in_progress at 13 Dec 11:43 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/49075575966"
   },
   {
    "job": "Facebook posts",
    "label": "github",
    "schedule": [],
    "status": "ok",
-   "detail": "success at 11 Dec 23:32 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/48842950364"
+   "detail": "success at 13 Dec 07:28 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/49053882628"
   },
   {
    "job": "Morning run",
    "label": "github",
    "schedule": [],
    "status": "ok",
-   "detail": "success at 12 Dec 00:28 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/48853080279"
+   "detail": "success at 12 Dec 23:11 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/49005289081"
   },
   {
    "job": "SEO agent",
    "label": "github",
    "schedule": [],
    "status": "ok",
-   "detail": "success at 12 Dec 07:24 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/48915865811"
+   "detail": "success at 13 Dec 06:03 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/49046250053"
   },
   {
    "job": "Telegram posts",
    "label": "github",
    "schedule": [],
    "status": "ok",
-   "detail": "success at 12 Dec 01:23 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/48863016584"
+   "detail": "success at 13 Dec 00:07 https://github.com/UtkarshSrivastav2108/affiliate-agent/actions/runs/49011129558"
   }
  ],
  "not_installed_from_ops": [],

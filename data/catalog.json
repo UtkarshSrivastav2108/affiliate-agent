@@ -2233,7 +2233,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-13T12:05:48"
   },
   "title": "Nova NHP 8105 1200W Hot & Cold Foldable Hair Dryer",
   "category": "Personal Care",
@@ -2272,7 +2273,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B07LF3PQYF": {
   "key": "B07LF3PQYF",
@@ -4308,6 +4310,18 @@
     "at": "2026-12-12T23:12:41",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4316,7 +4330,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-12T23:12:41",
+  "status_at": "2026-12-13T12:05:48",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4581,6 +4595,18 @@
     "at": "2026-12-12T23:12:41",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4589,7 +4615,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-12T23:12:41",
+  "status_at": "2026-12-13T12:05:48",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5222,6 +5248,18 @@
     "at": "2026-12-12T23:12:41",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5230,7 +5268,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-12T23:12:41",
+  "status_at": "2026-12-13T12:05:48",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5933,6 +5971,18 @@
     "at": "2026-12-12T23:12:41",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5941,7 +5991,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-12T23:12:41",
+  "status_at": "2026-12-13T12:05:48",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6604,6 +6654,18 @@
     "at": "2026-12-12T23:12:41",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6612,7 +6674,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-12T23:12:41",
+  "status_at": "2026-12-13T12:05:48",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -9455,13 +9517,19 @@
  },
  "B0GGRDBBDS": {
   "key": "B0GGRDBBDS",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9470,8 +9538,8 @@
   "title": "Scentique 6-Piece Scented Candle Set",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0GGRDBBDS",
@@ -9506,13 +9574,19 @@
  },
  "B00K7W24ZA": {
   "key": "B00K7W24ZA",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-12-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9521,8 +9595,8 @@
   "title": "IRIS Lavender Reed Diffuser Set, 60 ml",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-12-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B00K7W24ZA",
@@ -9557,13 +9631,19 @@
  },
  "B0FBGJ2DDG": {
   "key": "B0FBGJ2DDG",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9572,8 +9652,8 @@
   "title": "Bloom & Fragrance Reed Diffuser Set, 50 ml",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0FBGJ2DDG",
@@ -9608,13 +9688,19 @@
  },
  "B07XB5PCKK": {
   "key": "B07XB5PCKK",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9623,8 +9709,8 @@
   "title": "IRIS Lavender Reed Diffuser with Ceramic Pot",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B07XB5PCKK",
@@ -9659,13 +9745,19 @@
  },
  "B0GDV5W2NP": {
   "key": "B0GDV5W2NP",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9674,8 +9766,8 @@
   "title": "Handmade Boho Dream Catcher with Feathers",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0GDV5W2NP",
@@ -9710,13 +9802,19 @@
  },
  "B087N34NLD": {
   "key": "B087N34NLD",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9725,8 +9823,8 @@
   "title": "MoonFly Boho Macrame Dream Catcher, Moon Design",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B087N34NLD",
@@ -9761,13 +9859,19 @@
  },
  "B09MJ1CV2N": {
   "key": "B09MJ1CV2N",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9776,8 +9880,8 @@
   "title": "ILU Dream Catcher with Lights, Purple Feathers",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B09MJ1CV2N",
@@ -9812,13 +9916,19 @@
  },
  "B0BL77RG7T": {
   "key": "B0BL77RG7T",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9827,8 +9937,8 @@
   "title": "LOMOHOO Boho Macrame Wall Hanging",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0BL77RG7T",
@@ -9863,13 +9973,19 @@
  },
  "B08NCF5KKX": {
   "key": "B08NCF5KKX",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9878,8 +9994,8 @@
   "title": "Decazone Macrame Wall Hangings, Pack of 2",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B08NCF5KKX",
@@ -9914,13 +10030,19 @@
  },
  "B0B6T62PHX": {
   "key": "B0B6T62PHX",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9929,8 +10051,8 @@
   "title": "Waterlily House Macrame Wall Hangings, 2 Pcs",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0B6T62PHX",
@@ -9965,13 +10087,19 @@
  },
  "B0DC9LRG8B": {
   "key": "B0DC9LRG8B",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -9980,8 +10108,8 @@
   "title": "Macrame Photo Display Wall Hanging with Clip Lights",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0DC9LRG8B",
@@ -10016,13 +10144,19 @@
  },
  "B097RPK7BV": {
   "key": "B097RPK7BV",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -10031,8 +10165,8 @@
   "title": "Desidiya 20 Photo Clip LED String Lights",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B097RPK7BV",
@@ -10067,13 +10201,19 @@
  },
  "B0FDH746MN": {
   "key": "B0FDH746MN",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -10082,8 +10222,8 @@
   "title": "Craftmind LED Photo Clip String Lights, 3 m",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0FDH746MN",
@@ -10118,13 +10258,19 @@
  },
  "B0D8YN9XLB": {
   "key": "B0D8YN9XLB",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -10133,8 +10279,8 @@
   "title": "Craftribal Black Ceramic Vases, Set of 3",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0D8YN9XLB",
@@ -10796,13 +10942,19 @@
  },
  "B0HF83FVWX": {
   "key": "B0HF83FVWX",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -10811,8 +10963,8 @@
   "title": "ALVISTA 300 LED Curtain Lights, 8 Modes",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0HF83FVWX",
@@ -10847,13 +10999,19 @@
  },
  "B0GJD4J681": {
   "key": "B0GJD4J681",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -10862,8 +11020,8 @@
   "title": "DECOVAA 60 m String Lights, 200 LED",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0GJD4J681",
@@ -10898,13 +11056,19 @@
  },
  "B0FLDH1HLW": {
   "key": "B0FLDH1HLW",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -10913,8 +11077,8 @@
   "title": "EVEREADY Utsav 33 ft String Light, Warm White",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0FLDH1HLW",
@@ -10949,13 +11113,19 @@
  },
  "B0B5RJDWMT": {
   "key": "B0B5RJDWMT",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -10964,8 +11134,8 @@
   "title": "PHILIPS Starlit 12 m 72 LED String Light",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0B5RJDWMT",
@@ -11000,13 +11170,19 @@
  },
  "B08X4GYCZJ": {
   "key": "B08X4GYCZJ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -11015,8 +11191,8 @@
   "title": "Tu Casa Black Metal Table Lamp",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B08X4GYCZJ",
@@ -11051,13 +11227,19 @@
  },
  "B0CT2VFZMT": {
   "key": "B0CT2VFZMT",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -11066,8 +11248,8 @@
   "title": "Nyrwana Rechargeable Table Lamp, 2000 mAh",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0CT2VFZMT",
@@ -11102,13 +11284,19 @@
  },
  "B08GD2S1TX": {
   "key": "B08GD2S1TX",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -11117,8 +11305,8 @@
   "title": "Amazon Brand Solimo Collage Photo Frames, Set of 11",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B08GD2S1TX",
@@ -11153,13 +11341,19 @@
  },
  "B0DBG3P5ZJ": {
   "key": "B0DBG3P5ZJ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -11168,8 +11362,8 @@
   "title": "ArtzFolio Wall Photo Frame",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0DBG3P5ZJ",
@@ -11204,13 +11398,19 @@
  },
  "B0FPZVGJCW": {
   "key": "B0FPZVGJCW",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -11219,8 +11419,8 @@
   "title": "Stylish Metal Keychain with Glossy Print",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0FPZVGJCW",
@@ -29858,21 +30058,27 @@
  },
  "B0BMQ4SPGN": {
   "key": "B0BMQ4SPGN",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Indian Karigar Santa Cap Plush Fur Christmas Cap",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BMQ4SPGN",
    "name": "Indian Karigar Santa Cap Plush Fur Christmas Cap",
@@ -29902,21 +30108,27 @@
  },
  "B07Z62FXDZ": {
   "key": "B07Z62FXDZ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "SATINIOR 2 Santa Hat Christmas Cap Unisex Xmas",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "offer": {
    "offer_id": "amzn:B07Z62FXDZ",
    "name": "SATINIOR 2 Santa Hat Christmas Cap Unisex Xmas",
@@ -29946,21 +30158,27 @@
  },
  "B077PTFWJ4": {
   "key": "B077PTFWJ4",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Kaku Fancy Dresses Santa Claus Hat For Kids",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "offer": {
    "offer_id": "amzn:B077PTFWJ4",
    "name": "Kaku Fancy Dresses Santa Claus Hat For Kids",
@@ -29990,21 +30208,27 @@
  },
  "B0CN3D89YB": {
   "key": "B0CN3D89YB",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "eCraftIndia Red Green Flip Sequin Fancy Merry Christmas",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CN3D89YB",
    "name": "eCraftIndia Red Green Flip Sequin Fancy Merry Christmas",
@@ -30034,21 +30258,27 @@
  },
  "B077KB2H8F": {
   "key": "B077KB2H8F",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Premium Santa Hats, Classic Red and White Christmas",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "offer": {
    "offer_id": "amzn:B077KB2H8F",
    "name": "Premium Santa Hats, Classic Red and White Christmas",
@@ -30078,21 +30308,27 @@
  },
  "B0DMKCZ6LF": {
   "key": "B0DMKCZ6LF",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "BookMyCostume Christmas Set of 2 Santa Caps",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DMKCZ6LF",
    "name": "BookMyCostume Christmas Set of 2 Santa Caps",
@@ -30472,21 +30708,27 @@
  },
  "B0BKQSTC6Z": {
   "key": "B0BKQSTC6Z",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-13T12:05:48",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Starvis Women/Men Winter Fuzzy Snowflake Fleece Fur Thermal",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-13T12:05:48",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BKQSTC6Z",
    "name": "Starvis Women/Men Winter Fuzzy Snowflake Fleece Fur Thermal",
