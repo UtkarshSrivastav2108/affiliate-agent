@@ -250,5 +250,35 @@
   "discovered_at": "2026-12-10T23:24",
   "source": "trending-agent",
   "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0789P186K",
+  "title": "Supersox Christmas Crew Socks for Men & Women",
+  "category": "Fashion",
+  "blurb": "Christmas crew socks for men and women.",
+  "seen_at": "https://magicdrop.in/drops/christmas-socks",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and winter wear demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-10T23:24",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0BHYQ3Y25",
+  "title": "Mint & Oak Printed Christmas Socks For Men",
+  "category": "Fashion",
+  "blurb": "Printed Christmas socks for men.",
+  "seen_at": "https://magicdrop.in/drops/christmas-socks",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and winter wear demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-10T23:24",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
  }
 ]

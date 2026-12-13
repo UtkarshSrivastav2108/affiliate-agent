@@ -2,20 +2,20 @@
 
 - Products: 116
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
-- Representative licensed photos (labelled "Similar item", CC attribution): 26
-- Photo not available (compact panel, title + store button shown): 90
-- Stored locally: 26 · served from the source's URL: 0 · temporary (24 h refresh): 0
+- Representative licensed photos (labelled "Similar item", CC attribution): 27
+- Photo not available (compact panel, title + store button shown): 89
+- Stored locally: 27 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 4 (B0G1BS4QF4 = B07WMS7TWB; B0CJTKBMK7 = B07WMS7TWB; B0GSWKP9Q5 = B08QNDMG8V; B07R6ZBQRW = B0DF5D9241)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 116 (26 representative, 90 tile)
+- Products with a verified image: 116 (27 representative, 89 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 26 representative, 90 unavailable
+- By status: 27 representative, 89 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (90)
+## Products still needing an exact photo (89)
 
 - B0123G8CZ8 Nova NHP 8100 1200W Foldable Hair Dryer
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
@@ -95,7 +95,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0F7LLN5KL Multi-Photo Collage Gallery Wall Set, 11 Frames
 - B0FDKKLYWV Prestige Astra 750W Mixer Grinder with 5 Jars
 - B0FM3NXJP2 Lord Shiva Photo Framed Meditation
-- B0FMRKSLJY boAt Type C to C 65W Fast Charging Cable, Nylon Braided
 - B0FN6BPW8J AmazonBasics Compact Portable Room Heater Electric Convection
 - B0FPD5XHSJ FLYNGO 300 LED Fairy Curtain Lights, Warm White
 - B0FSSTXTX9 Hastcraft Gold Metal African Elephant Showpiece
