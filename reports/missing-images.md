@@ -1,4 +1,4 @@
-# Product images (2026-12-13)
+# Product images (2026-12-14)
 
 - Products: 116
 - Real product photos: 0 (0 official API/owner, 0 brand-official)

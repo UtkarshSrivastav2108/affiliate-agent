@@ -2801,198 +2801,212 @@
  },
  "B0BGSGGP1Y": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://lbb.in/shop/product/ankle-socks-combo-colourful-christmas/"
  },
  "B0BR5ZSW2V": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none (no amazon.in result found)"
  },
  "B08LZHZFWS": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none (no amazon.in result found)"
  },
  "B0CJ7BRZKB": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.daraz.pk/products/winter-woolen-cap-with-neck-warmer-and-gloves-set-for-men-women-i1982308771-s14069971588.html"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none (no amazon.in result found)"
  },
  "B0DJK86R25": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.flipkart.com/amoldo-printed-beanie/p/itmccad6d3bca415"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none (no amazon.in result found)"
  },
  "B0DQ1V69X5": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B08L3QWCRG": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desertcart.co.za/products/248545844-nmfe-moisturising-lip-care-10-gm-spf-40-for-dry"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0DVZ7L6VB": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B07F7DHFS7": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in page for this ASIN appeared in the results. A desertcart.co listing carried the ASIN, but it is not an amazon.in page."
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B09232XNTX": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in page for this ASIN appeared in the results. Only a desertcart.co.za page referenced it: https://www.desertcart.co.za/products/303752214-bella-vita-eau-de-parfum-set-for-women-4x20-ml"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B09231NL5H": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No result mentioned this ASIN."
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B07N6DV5HF": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in page for this ASIN appeared in the results. Only a desertcart.co.th page referenced it: https://www.desertcart.co.th/products/234924232"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0HSWSJH6G": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No result mentioned this ASIN."
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0G2B8YSJZ": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0G5P16D5Y": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0HJ5NBB7T": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result for this ASIN in the search results"
  },
  "B09J12B1GC": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result for this ASIN in the search results"
  },
  "B0FL7XGKGL": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result for this ASIN in the search results"
  },
  "B0B5YFJJDZ": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.flipkart.com/budwill-hollywood-vanity-mirror-lights-white-makeup-table-lamp/p/itm908ce626af5ca"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result for this ASIN in the search results"
  },
  "B0FM82LM2J": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": ""
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result for this ASIN in the search results"
  },
  "B0F6K78Z9Z": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://magicdrop.in/drops/dressing-table-mirror-with-lights"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result found; searched \"B0F6K78Z9Z amazon.in SELLSHO LED Makeup Mirror\""
  },
  "B09MKQ3JP7": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": ""
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result found; searched \"B09MKQ3JP7 amazon.in Women's Winter Wear Woolen Muffler Lines Pack of 2\""
  },
  "B07ZKDTKW2": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": ""
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result found; searched \"B07ZKDTKW2 amazon.in BOXO Winter Accessories Woolen Muffler Military Gloves\""
  },
  "B07L5JGCCC": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/halonix-10-watts-b22d-led-bulb-tube-light-cool-white-pack-of-1-t-bulb-5aa94a55-25d6-4f96-bf85-209537ff8f75"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result found; the only Stylathon result was on Flipkart: https://www.flipkart.com/stylathon-solid-women-muffler/p/itm49b8123a997ae"
  },
  "B01N4EHKLK": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in page for this ASIN in results"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result found; searched \"B01N4EHKLK amazon.in Lotus Herbals Winter Pack AloeSoft Body Lotion Raspberry Lip Balm\""
  },
  "B0DPWWFHCQ": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in page for this ASIN in results"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result found; searched B0DPWWFHCQ amazon.in"
  },
  "B0DFGDMZ6M": {
   "attempts": 1,
-  "last": "2026-12-13",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in page for this ASIN in results"
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.desidime.com/deals/dabur-gulabari-moisturizing-cold-cream-100gm-lip-balm-8gm-free"
  },
  "B09RV2FDF5": {
   "attempts": 1,
-  "last": "2026-12-13",
+  "last": "2026-12-14",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result found; searched B09RV2FDF5 amazon.in"
+ },
+ "B0HGMVZL1P": {
+  "attempts": 1,
+  "last": "2026-12-14",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "none: no amazon.in page for this ASIN in results"
+  "evidence": "No amazon.in result found; searched B0HGMVZL1P amazon.in"
+ },
+ "B0CSZ3BMKD": {
+  "attempts": 1,
+  "last": "2026-12-14",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found; searched B0CSZ3BMKD amazon.in"
  }
 }

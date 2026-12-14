@@ -68,8 +68,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "82c96e9378f7b525",
-  "date": "2026-12-13"
+  "hash": "6b614e340bd22727",
+  "date": "2026-12-14"
  },
  "sitemap:/picks.html": {
   "hash": "537d6d0e8f9f69f9",
@@ -88,8 +88,8 @@
   "date": "2026-12-13"
  },
  "sitemap:/electronics.html": {
-  "hash": "2cade63b4c4a5064",
-  "date": "2026-12-13"
+  "hash": "dce24ac6316895a1",
+  "date": "2026-12-14"
  },
  "sitemap:/grooming.html": {
   "hash": "1d8bcf0fcb985452",
@@ -124,8 +124,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "e818a4adbe64119b",
-  "date": "2026-12-13"
+  "hash": "ce0a8899dbb51625",
+  "date": "2026-12-14"
  },
  "sitemap:/about.html": {
   "hash": "decae9ee520aa564",
@@ -332,8 +332,8 @@
   "date": "2026-12-13"
  },
  "sitemap:/p/b087fxhb6j.html": {
-  "hash": "958091a5d3bce217",
-  "date": "2026-12-13"
+  "hash": "deccc55557add323",
+  "date": "2026-12-14"
  },
  "sitemap:/p/b08bxgnk36.html": {
   "hash": "b072cbe569e21ac7",
@@ -416,8 +416,8 @@
   "date": "2026-12-13"
  },
  "sitemap:/p/b0bvr7pgq7.html": {
-  "hash": "8ca506e0f6c4b176",
-  "date": "2026-12-13"
+  "hash": "13bcb633826be419",
+  "date": "2026-12-14"
  },
  "sitemap:/p/b0bvrzlzv6.html": {
   "hash": "4fcc3326939a579e",
@@ -436,16 +436,16 @@
   "date": "2026-12-13"
  },
  "sitemap:/p/b0cqrqk8l8.html": {
-  "hash": "143e18a7041905c8",
-  "date": "2026-12-13"
+  "hash": "eacfb3cb5a0e11c0",
+  "date": "2026-12-14"
  },
  "sitemap:/p/b0ctq9cz1n.html": {
-  "hash": "d0ed0d8ce7a87197",
-  "date": "2026-12-13"
+  "hash": "a296e5260bd5cc61",
+  "date": "2026-12-14"
  },
  "sitemap:/p/b0cvrxdbfn.html": {
-  "hash": "64019ce6f285b970",
-  "date": "2026-12-13"
+  "hash": "ef73d4002cd27fd6",
+  "date": "2026-12-14"
  },
  "sitemap:/p/b0cwlpd8vp.html": {
   "hash": "27e5dad23fa0ecde",
@@ -576,8 +576,8 @@
   "date": "2026-12-13"
  },
  "sitemap:/p/b07d17r2pp.html": {
-  "hash": "15e15dc222e5b4bd",
-  "date": "2026-12-13"
+  "hash": "224db1462b67ecff",
+  "date": "2026-12-14"
  },
  "sitemap:/p/b07fwwmj6n.html": {
   "hash": "270b729d7c2b7e26",
@@ -640,8 +640,8 @@
   "date": "2026-12-13"
  },
  "sitemap:/p/b0d1r4p5jh.html": {
-  "hash": "96111bd2b2a0eac1",
-  "date": "2026-12-13"
+  "hash": "804c92da1806f7f0",
+  "date": "2026-12-14"
  },
  "sitemap:/p/b0d25c6qp2.html": {
   "hash": "b86d55253d6cc23c",
@@ -664,8 +664,8 @@
   "date": "2026-12-13"
  },
  "sitemap:/p/b0fmrksljy.html": {
-  "hash": "f4138098d95f4e95",
-  "date": "2026-12-13"
+  "hash": "1fa93f4aa96e1dda",
+  "date": "2026-12-14"
  },
  "sitemap:/p/b0fn6bpw8j.html": {
   "hash": "f2536a3c11a65c28",
@@ -1062,5 +1062,13 @@
  "sitemap:/guides/wedding-gift-ideas-indian-couple.html": {
   "hash": "c0b17173e96f4ac2",
   "date": "2026-12-13"
+ },
+ "/guides/gift-for-father-and-car-lovers-india.html": {
+  "hash": "4966bb155acf34fd",
+  "date": "2026-12-14"
+ },
+ "sitemap:/guides/gift-for-father-and-car-lovers-india.html": {
+  "hash": "2449781909f1c190",
+  "date": "2026-12-14"
  }
 }

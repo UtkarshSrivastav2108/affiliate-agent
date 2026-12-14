@@ -4336,6 +4336,18 @@
     "at": "2026-12-13T22:29:32",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4344,7 +4356,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-13T22:29:32",
+  "status_at": "2026-12-14T11:54:25",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4633,6 +4645,18 @@
     "at": "2026-12-13T22:29:32",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4641,7 +4665,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-13T22:29:32",
+  "status_at": "2026-12-14T11:54:25",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5298,6 +5322,18 @@
     "at": "2026-12-13T22:29:32",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5306,7 +5342,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-13T22:29:32",
+  "status_at": "2026-12-14T11:54:25",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6033,6 +6069,18 @@
     "at": "2026-12-13T22:29:32",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6041,7 +6089,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-13T22:29:32",
+  "status_at": "2026-12-14T11:54:25",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6728,6 +6776,18 @@
     "at": "2026-12-13T22:29:32",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6736,7 +6796,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-13T22:29:32",
+  "status_at": "2026-12-14T11:54:25",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -24342,21 +24402,27 @@
  },
  "B09MKQ3JP7": {
   "key": "B09MKQ3JP7",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Women's Winter Wear Woolen Muffler (Color & Design Varies) - Lines (Pack of 2)",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B09MKQ3JP7",
    "name": "Women's Winter Wear Woolen Muffler (Color & Design Varies) - Lines (Pack of 2)",
@@ -24386,21 +24452,27 @@
  },
  "B07ZKDTKW2": {
   "key": "B07ZKDTKW2",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "BOXO Winter Accessories Woolen Muffler With Military Gloves For Men And Women",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B07ZKDTKW2",
    "name": "BOXO Winter Accessories Woolen Muffler With Military Gloves For Men And Women",
@@ -24430,21 +24502,27 @@
  },
  "B07L5JGCCC": {
   "key": "B07L5JGCCC",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Stylathon Winter Combo Self Design Muffler + Woolen Thermal Gloves & Winter Cap",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B07L5JGCCC",
    "name": "Stylathon Winter Combo Self Design Muffler + Woolen Thermal Gloves & Winter Cap",
@@ -24474,21 +24552,27 @@
  },
  "B01N4EHKLK": {
   "key": "B01N4EHKLK",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lotus Herbals Winter Pack AloeSoft SPF 20 Body Lotion 250 ml and Raspberry Lip Balm",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B01N4EHKLK",
    "name": "Lotus Herbals Winter Pack AloeSoft SPF 20 Body Lotion 250 ml and Raspberry Lip Balm",
@@ -24518,21 +24602,27 @@
  },
  "B0DPWWFHCQ": {
   "key": "B0DPWWFHCQ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lotus Herbals Winter Kit Almondnourish Body Lotion 250ml + Cherry Lip Therapy 3.5g",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DPWWFHCQ",
    "name": "Lotus Herbals Winter Kit Almondnourish Body Lotion 250ml + Cherry Lip Therapy 3.5g",
@@ -24562,21 +24652,27 @@
  },
  "B0DFGDMZ6M": {
   "key": "B0DFGDMZ6M",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Dabur Gulabari Moisturizing Cold Cream 100gm + Lip Balm 8gm (Free)",
   "category": "Personal Care",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DFGDMZ6M",
    "name": "Dabur Gulabari Moisturizing Cold Cream 100gm + Lip Balm 8gm (Free)",
@@ -24606,21 +24702,27 @@
  },
  "B09RV2FDF5": {
   "key": "B09RV2FDF5",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-01T22:01:46",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Candes 2 Rod Carbon Room Heater for Winter, 500W/1000W, 180 Degree Oscillating",
   "category": "Electronics",
   "store": "amazon",
-  "status_at": "2026-12-01T22:01:46",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B09RV2FDF5",
    "name": "Candes 2 Rod Carbon Room Heater for Winter, 500W/1000W, 180 Degree Oscillating",
@@ -25350,21 +25452,27 @@
  },
  "B0B5YFJJDZ": {
   "key": "B0B5YFJJDZ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "HOLD UP LED Vanity Mirror Lights Kit",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0B5YFJJDZ",
    "name": "HOLD UP LED Vanity Mirror Lights Kit",
@@ -25544,21 +25652,27 @@
  },
  "B0FM82LM2J": {
   "key": "B0FM82LM2J",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Lifelong LumiLook Rechargeable Makeup Mirror with 68 LED",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FM82LM2J",
    "name": "Lifelong LumiLook Rechargeable Makeup Mirror with 68 LED",
@@ -25588,21 +25702,27 @@
  },
  "B0F6K78Z9Z": {
   "key": "B0F6K78Z9Z",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-02T12:17:13",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "SELLSHO Plastic Rectangular LED Makeup Mirror with Adjustable",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-02T12:17:13",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0F6K78Z9Z",
    "name": "SELLSHO Plastic Rectangular LED Makeup Mirror with Adjustable",
@@ -26896,21 +27016,27 @@
  },
  "B0HSWSJH6G": {
   "key": "B0HSWSJH6G",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-08T10:39:02",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Christmas Keychains Pack of 5, Cute Silicone Xmas Theme Key Rings",
   "category": "Keychains",
   "store": "amazon",
-  "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0HSWSJH6G",
    "name": "Christmas Keychains Pack of 5, Cute Silicone Xmas Theme Key Rings",
@@ -26940,21 +27066,27 @@
  },
  "B0G2B8YSJZ": {
   "key": "B0G2B8YSJZ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-08T10:39:02",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "The Crazy Owls Cute Santa Claus, Reindeer, Christmas Tree & MDF Merry Christmas Keychain",
   "category": "Keychains",
   "store": "amazon",
-  "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0G2B8YSJZ",
    "name": "The Crazy Owls Cute Santa Claus, Reindeer, Christmas Tree & MDF Merry Christmas Keychain",
@@ -26984,21 +27116,27 @@
  },
  "B0G5P16D5Y": {
   "key": "B0G5P16D5Y",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-08T10:39:02",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "GLITREEPROPS 12 Pc Christmas Keychain Decorations, Round keyring Set",
   "category": "Keychains",
   "store": "amazon",
-  "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0G5P16D5Y",
    "name": "GLITREEPROPS 12 Pc Christmas Keychain Decorations, Round keyring Set",
@@ -27028,21 +27166,27 @@
  },
  "B0HJ5NBB7T": {
   "key": "B0HJ5NBB7T",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-08T10:39:02",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Christmas Keychain Blind Bag, 10 Pcs Cute Surprise Charms for Women",
   "category": "Keychains",
   "store": "amazon",
-  "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0HJ5NBB7T",
    "name": "Christmas Keychain Blind Bag, 10 Pcs Cute Surprise Charms for Women",
@@ -27072,21 +27216,27 @@
  },
  "B09J12B1GC": {
   "key": "B09J12B1GC",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-08T10:39:02",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "GLAN Women's Kashmiri Woolen Shawal Warm and soft Stole For Winters (M10)",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B09J12B1GC",
    "name": "GLAN Women's Kashmiri Woolen Shawal Warm and soft Stole For Winters (M10)",
@@ -27116,21 +27266,27 @@
  },
  "B0FL7XGKGL": {
   "key": "B0FL7XGKGL",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-08T10:39:02",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "TWAKNATURE Winter Care Combo (Pack of 8)",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-08T10:39:02",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FL7XGKGL",
    "name": "TWAKNATURE Winter Care Combo (Pack of 8)",
@@ -28000,21 +28156,27 @@
  },
  "B09232XNTX": {
   "key": "B09232XNTX",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-09T07:29:18",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Bella Vita Luxury",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-09T07:29:18",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B09232XNTX",
    "name": "Bella Vita Luxury",
@@ -28044,21 +28206,27 @@
  },
  "B09231NL5H": {
   "key": "B09231NL5H",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-09T07:29:18",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Bella Vita Luxury (for men)",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-09T07:29:18",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B09231NL5H",
    "name": "Bella Vita Luxury (for men)",
@@ -28088,21 +28256,27 @@
  },
  "B07N6DV5HF": {
   "key": "B07N6DV5HF",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-09T07:29:18",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "exciting Lives Vintage Motorbike Pocket Watch Keychain",
   "category": "Keychains",
   "store": "amazon",
-  "status_at": "2026-12-09T07:29:18",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B07N6DV5HF",
    "name": "exciting Lives Vintage Motorbike Pocket Watch Keychain",
@@ -28636,21 +28810,27 @@
  },
  "B08LZHZFWS": {
   "key": "B08LZHZFWS",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-10T11:57:47",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "STYLATHON Combo of Winter Woollen Cap with Muffler and Gloves for Women and Men",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-10T11:57:47",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B08LZHZFWS",
    "name": "STYLATHON Combo of Winter Woollen Cap with Muffler and Gloves for Women and Men",
@@ -28680,21 +28860,27 @@
  },
  "B0CJ7BRZKB": {
   "key": "B0CJ7BRZKB",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-10T11:57:47",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "CRENTILA Woolen Winter Cap Beanie Hat with Neck Muffler, Hand Gloves Set",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-10T11:57:47",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CJ7BRZKB",
    "name": "CRENTILA Woolen Winter Cap Beanie Hat with Neck Muffler, Hand Gloves Set",
@@ -28724,21 +28910,27 @@
  },
  "B0DJK86R25": {
   "key": "B0DJK86R25",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-10T11:57:47",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "AMOLDO Winter Woolen Beanie Cap, Scarf, and Gloves Combo Set for Men and Women",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-10T11:57:47",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DJK86R25",
    "name": "AMOLDO Winter Woolen Beanie Cap, Scarf, and Gloves Combo Set for Men and Women",
@@ -28768,21 +28960,27 @@
  },
  "B0DQ1V69X5": {
   "key": "B0DQ1V69X5",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-10T11:57:47",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "GIFFEMANS Winter Woolen Knit Beanie Cap with Neck Muffler, Sunglasses, Gloves Set of 4",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-10T11:57:47",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DQ1V69X5",
    "name": "GIFFEMANS Winter Woolen Knit Beanie Cap with Neck Muffler, Sunglasses, Gloves Set of 4",
@@ -28812,21 +29010,27 @@
  },
  "B08L3QWCRG": {
   "key": "B08L3QWCRG",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-10T11:57:47",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "NMFe Moisturising Lip Care SPF 40+",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-10T11:57:47",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B08L3QWCRG",
    "name": "NMFe Moisturising Lip Care SPF 40+",
@@ -28856,21 +29060,27 @@
  },
  "B0DVZ7L6VB": {
   "key": "B0DVZ7L6VB",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-10T11:57:47",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "JOJI Pink Balm for Lips & Nipple",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-10T11:57:47",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DVZ7L6VB",
    "name": "JOJI Pink Balm for Lips & Nipple",
@@ -28900,21 +29110,27 @@
  },
  "B07F7DHFS7": {
   "key": "B07F7DHFS7",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-10T11:57:47",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "BoroPlus Ayurvedic Antiseptic Cream with 10 super herbs 24 hrs Moisturisation",
   "category": "Personal Care",
   "store": "amazon",
-  "status_at": "2026-12-10T11:57:47",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B07F7DHFS7",
    "name": "BoroPlus Ayurvedic Antiseptic Cream with 10 super herbs 24 hrs Moisturisation",
@@ -30820,21 +31036,27 @@
  },
  "B0789P186K": {
   "key": "B0789P186K",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Supersox Christmas Crew Socks for Men & Women",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "offer": {
    "offer_id": "amzn:B0789P186K",
    "name": "Supersox Christmas Crew Socks for Men & Women",
@@ -30864,21 +31086,27 @@
  },
  "B0BHYQ3Y25": {
   "key": "B0BHYQ3Y25",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-13-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Mint & Oak Printed Christmas Socks For Men",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-13-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BHYQ3Y25",
    "name": "Mint & Oak Printed Christmas Socks For Men",
@@ -30908,21 +31136,27 @@
  },
  "B0BGSGGP1Y": {
   "key": "B0BGSGGP1Y",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Mint & Oak Ankle Length Women Socks, Christmas",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BGSGGP1Y",
    "name": "Mint & Oak Ankle Length Women Socks, Christmas",
@@ -30952,21 +31186,27 @@
  },
  "B0BR5ZSW2V": {
   "key": "B0BR5ZSW2V",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-11T13:46:33",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-14T11:54:25",
+    "source": "verified-auto-2026-12-14-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Starvis Women/Men Winter Fluffy Snowflake Fleece White Soft",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-11T13:46:33",
-  "source": "research-agent",
+  "status_at": "2026-12-14T11:54:25",
+  "source": "verified-auto-2026-12-14-rejected.json",
   "offer": {
    "offer_id": "amzn:B0BR5ZSW2V",
    "name": "Starvis Women/Men Winter Fluffy Snowflake Fleece White Soft",
