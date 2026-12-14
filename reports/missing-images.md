@@ -1,23 +1,22 @@
-# Product images (2026-12-14)
+# Product images (2026-12-15)
 
 - Products: 116
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
-- Representative licensed photos (labelled "Similar item", CC attribution): 27
-- Photo not available (compact panel, title + store button shown): 89
-- Stored locally: 27 · served from the source's URL: 0 · temporary (24 h refresh): 0
-- Duplicate images across products: 4 (B0G1BS4QF4 = B07WMS7TWB; B0CJTKBMK7 = B07WMS7TWB; B0GSWKP9Q5 = B08QNDMG8V; B07R6ZBQRW = B0DF5D9241)
+- Representative licensed photos (labelled "Similar item", CC attribution): 30
+- Photo not available (compact panel, title + store button shown): 86
+- Stored locally: 30 · served from the source's URL: 0 · temporary (24 h refresh): 0
+- Duplicate images across products: 5 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B0GSWKP9Q5 = B08QNDMG8V; B07R6ZBQRW = B0DF5D9241)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 116 (27 representative, 89 tile)
+- Products with a verified image: 116 (30 representative, 86 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 27 representative, 89 unavailable
+- By status: 30 representative, 86 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (89)
+## Products still needing an exact photo (86)
 
-- B0123G8CZ8 Nova NHP 8100 1200W Foldable Hair Dryer
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
 - B01LWYDEQ7 Pigeon Mini Handy Chopper with 3 Blades
 - B0756K5DYZ Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar
@@ -37,7 +36,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B084FFQK38 U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic
 - B087FXHB6J ZEBRONICS Companion 107 Wireless Keyboard & Mouse Combo
 - B089QT2XKN BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories
-- B08BXGNK36 Nova NHP 8105 1200W Hot & Cold Foldable Hair Dryer
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
 - B08NYJKG4D Awestuffs 3D LED Moon Night Light with Stand
 - B08Y6YKXM2 Yellow Weaves Jute Texture Cushion Covers, Set of 5
@@ -54,7 +52,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09WK9BG2J M Men Style Shiva Trishul Rudraksha Damru Keychain
 - B0B18R54LD Panchmukhi Rudraksha Mala, 108 Beads
 - B0B2LVSH9R Craftribal Decorative Ceramic Flower Vase, Set of 2
-- B0B93PRF8G Havells HD1903 1200W Hair Dryer
 - B0B97N5V97 One94Store Fairy Curtain String Lights
 - B0BCDRBZF5 HOMESTEAD Seagrass Storage Baskets, 2-Pack
 - B0BFCZTYJH Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration

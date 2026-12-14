@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-14T20:11",
+ "checked_at": "2026-12-15T00:07",
  "deploy_allowed": false,
  "checks": {
   "tests": {
    "pass": false,
-   "detail": "FAILED (errors=1, skipped=4); ERROR: test_run_without_network_writes_file_and_report (test_performance_learner.Learn.test_run_without_network_writes_file_and_report)"
+   "detail": "FAILED (errors=1, skipped=2); ERROR: test_run_without_network_writes_file_and_report (test_performance_learner.Learn.test_run_without_network_writes_file_and_report)"
   },
   "site": {
    "pass": true,
@@ -12,7 +12,7 @@
   },
   "feed": {
    "pass": true,
-   "detail": "79 items"
+   "detail": "80 items"
   },
   "schema": {
    "pass": true,
@@ -24,7 +24,7 @@
   },
   "links": {
    "pass": true,
-   "detail": "link audit: 2365 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-12-14.md"
+   "detail": "link audit: 2372 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-12-15.md"
   }
  }
 }

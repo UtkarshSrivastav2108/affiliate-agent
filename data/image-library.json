@@ -248,7 +248,7 @@
  "B0756K5DYZ": {
   "asin": "B0756K5DYZ",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:25+00:00",
+  "checked_at": "2026-12-14T18:34:08+00:00",
   "reasons": [
    "1610a5d3-bbb4-4856-802c-98310617563f: 240x180 too small",
    "7d487db5-cf99-4713-894e-5ce5661d3c06: not relevant (title lacks core keyword)",
@@ -260,7 +260,7 @@
  "B07D2N8FDG": {
   "asin": "B07D2N8FDG",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:27+00:00",
+  "checked_at": "2026-12-14T18:34:09+00:00",
   "reasons": [
    "1610a5d3-bbb4-4856-802c-98310617563f: 240x180 too small",
    "7d487db5-cf99-4713-894e-5ce5661d3c06: not relevant (title lacks core keyword)",
@@ -324,31 +324,31 @@
  "B0BPCQBCNP": {
   "asin": "B0BPCQBCNP",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:32+00:00",
+  "checked_at": "2026-12-14T18:34:23+00:00",
   "reasons": [
-   "306a7763-e08a-4134-a0b5-157b4748f3fc: license by-sa not allowed",
    "83a2a3f3-8d0b-45d9-a8c7-be7d22aef681: license by-sa not allowed",
-   "10686582-debc-443e-985b-1605282a90f8: not relevant (title lacks core keyword)",
    "f3a61c18-fe28-49a1-99f3-6af52ee1f179: not relevant (title lacks core keyword)",
+   "306a7763-e08a-4134-a0b5-157b4748f3fc: license by-sa not allowed",
+   "72761208-e5fb-4d8a-8289-de5abdd0cf88: license by-sa not allowed",
    "1115336a-8710-4666-a547-616704d5b2b2: license by-sa not allowed"
   ]
  },
  "B0FTZB3N91": {
   "asin": "B0FTZB3N91",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:34+00:00",
+  "checked_at": "2026-12-14T18:34:25+00:00",
   "reasons": [
-   "306a7763-e08a-4134-a0b5-157b4748f3fc: license by-sa not allowed",
    "83a2a3f3-8d0b-45d9-a8c7-be7d22aef681: license by-sa not allowed",
-   "10686582-debc-443e-985b-1605282a90f8: not relevant (title lacks core keyword)",
    "f3a61c18-fe28-49a1-99f3-6af52ee1f179: not relevant (title lacks core keyword)",
+   "306a7763-e08a-4134-a0b5-157b4748f3fc: license by-sa not allowed",
+   "72761208-e5fb-4d8a-8289-de5abdd0cf88: license by-sa not allowed",
    "1115336a-8710-4666-a547-616704d5b2b2: license by-sa not allowed"
   ]
  },
  "B01LWYDEQ7": {
   "asin": "B01LWYDEQ7",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:36+00:00",
+  "checked_at": "2026-12-14T18:34:41+00:00",
   "reasons": [
    "b0022c73-5085-41b3-9a9d-0d987121596f: not relevant (title lacks core keyword)",
    "f7e52e2e-8aad-4b73-bdef-74ad5046f4fc: not relevant (title lacks core keyword)",
@@ -360,7 +360,7 @@
  "B083KGR7BC": {
   "asin": "B083KGR7BC",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:37+00:00",
+  "checked_at": "2026-12-14T18:34:53+00:00",
   "reasons": [
    "86936d8f-e9df-46c0-889b-d8e206d50c2f: not relevant (title lacks core keyword)",
    "2aaca680-4ed8-4b6f-b631-982cc3e470ef: license by-sa not allowed",
@@ -372,7 +372,7 @@
  "B0834Q1VK4": {
   "asin": "B0834Q1VK4",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:39+00:00",
+  "checked_at": "2026-12-14T18:34:54+00:00",
   "reasons": [
    "86936d8f-e9df-46c0-889b-d8e206d50c2f: not relevant (title lacks core keyword)",
    "2aaca680-4ed8-4b6f-b631-982cc3e470ef: license by-sa not allowed",
@@ -384,7 +384,7 @@
  "B07D17R2PP": {
   "asin": "B07D17R2PP",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:40+00:00",
+  "checked_at": "2026-12-14T18:35:19+00:00",
   "reasons": [
    "a59f236f-e614-479d-9430-d16f276eb2da: license by-sa not allowed",
    "6b906248-33f8-4a5d-b384-9c29564dfc0a: license by-sa not allowed",
@@ -396,7 +396,7 @@
  "B09GVYMJJ2": {
   "asin": "B09GVYMJJ2",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:42+00:00",
+  "checked_at": "2026-12-14T18:35:21+00:00",
   "reasons": [
    "a59f236f-e614-479d-9430-d16f276eb2da: license by-sa not allowed",
    "6b906248-33f8-4a5d-b384-9c29564dfc0a: license by-sa not allowed",
@@ -407,32 +407,86 @@
  },
  "B0123G8CZ8": {
   "asin": "B0123G8CZ8",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: product not visible (portrait of a person)"
-  ]
+  "path": "/assets/products/openverse/B0123G8CZ8-58bb8c19.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-14T18:35:34+00:00",
+  "validated_at": "2026-12-14T18:35:34+00:00",
+  "sha256": "58bb8c19addf7a90b0393c3b1cd1e2f44f24afd3bb91da50eeee7d04a5bd11e8",
+  "expires_at": null,
+  "openverse_id": "f5a6e1d2-0da6-4f65-bc44-f65b422d73a1",
+  "title": "Old broken hair dryer at an abandoned school",
+  "creator": "Ivan Radic",
+  "creator_url": "https://www.flickr.com/photos/26344495@N05",
+  "foreign_landing_url": "https://www.flickr.com/photos/26344495@N05/48386616136",
+  "provider": "flickr",
+  "attribution": "Image: \"Old broken hair dryer at an abandoned school\" by Ivan Radic, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/26344495@N05/48386616136 (resized)",
+  "relevance": "title has 'hair dryer', tags have 'hairdryer'",
+  "query": "hair dryer"
  },
  "B0B93PRF8G": {
   "asin": "B0B93PRF8G",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: different product (salon hood dryer)"
-  ]
+  "path": "/assets/products/openverse/B0B93PRF8G-c374eed6.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-14T18:35:35+00:00",
+  "validated_at": "2026-12-14T18:35:35+00:00",
+  "sha256": "c374eed6500e8cea94b7f6d418c7201aa5cc6a19218ebede0386a6b04319bf4e",
+  "expires_at": null,
+  "openverse_id": "32a319ed-457d-4131-a086-a61d415371a0",
+  "title": "Hair dryer",
+  "creator": "exfordy",
+  "creator_url": "https://www.flickr.com/photos/32659528@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/32659528@N00/387097735",
+  "provider": "flickr",
+  "attribution": "Image: \"Hair dryer\" by exfordy, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/32659528@N00/387097735 (resized)",
+  "relevance": "title has 'hair dryer', tags have 'hairdryer'",
+  "query": "hair dryer"
  },
  "B08BXGNK36": {
   "asin": "B08BXGNK36",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: another brand visible (Unix box)"
-  ]
+  "path": "/assets/products/openverse/B08BXGNK36-58bb8c19.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-14T18:35:37+00:00",
+  "validated_at": "2026-12-14T18:35:37+00:00",
+  "sha256": "58bb8c19addf7a90b0393c3b1cd1e2f44f24afd3bb91da50eeee7d04a5bd11e8",
+  "expires_at": null,
+  "openverse_id": "f5a6e1d2-0da6-4f65-bc44-f65b422d73a1",
+  "title": "Old broken hair dryer at an abandoned school",
+  "creator": "Ivan Radic",
+  "creator_url": "https://www.flickr.com/photos/26344495@N05",
+  "foreign_landing_url": "https://www.flickr.com/photos/26344495@N05/48386616136",
+  "provider": "flickr",
+  "attribution": "Image: \"Old broken hair dryer at an abandoned school\" by Ivan Radic, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/26344495@N05/48386616136 (resized)",
+  "relevance": "title has 'hair dryer', tags have 'hairdryer'",
+  "query": "hair dryer"
  },
  "B07LF3PQYF": {
   "asin": "B07LF3PQYF",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:50+00:00",
+  "checked_at": "2026-12-14T18:35:52+00:00",
   "reasons": [
    "91a5561e-483b-47a7-8ecb-53fef469bfe8: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
    "f1a0a89e-33e3-4443-8e74-ce902cb58963: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
@@ -444,7 +498,7 @@
  "B09LVJ8C8T": {
   "asin": "B09LVJ8C8T",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:52+00:00",
+  "checked_at": "2026-12-14T18:35:54+00:00",
   "reasons": [
    "91a5561e-483b-47a7-8ecb-53fef469bfe8: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
    "f1a0a89e-33e3-4443-8e74-ce902cb58963: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
@@ -456,7 +510,7 @@
  "B078YVH3VF": {
   "asin": "B078YVH3VF",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:53+00:00",
+  "checked_at": "2026-12-14T18:35:55+00:00",
   "reasons": [
    "91a5561e-483b-47a7-8ecb-53fef469bfe8: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
    "f1a0a89e-33e3-4443-8e74-ce902cb58963: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",

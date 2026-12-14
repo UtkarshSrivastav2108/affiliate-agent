@@ -4,10 +4,11 @@
   "source": "owner",
   "exact": true,
   "files": [
+   "clip.mp4",
    "photo-aac44527.jpg"
   ],
   "status": "READY",
-  "checked_at": "2026-12-14T20:11:16"
+  "checked_at": "2026-12-15T00:07:08"
  },
  "B07PNJGH6Q": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -134,19 +135,19 @@
  },
  "B0CWY34GHS": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-08T10:37:34"
+  "checked_at": "2026-12-15T00:08:51"
  },
  "B0GGRWS65G": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-08T10:37:34"
+  "checked_at": "2026-12-15T00:09:00"
  },
  "B0DF5D9241": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-08T10:37:47"
+  "checked_at": "2026-12-15T00:09:12"
  },
  "B0B18R54LD": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-08T10:37:57"
+  "checked_at": "2026-12-15T00:09:25"
  },
  "B0D7MM7SLT": {
   "source": "openverse",

@@ -502,9 +502,46 @@
      "note": "no public rules quoted yet"
     }
    ]
+  },
+  "c-dealsmagnet-com-tag": {
+   "id": "c-dealsmagnet-com-tag",
+   "name": "Dealsmagnet",
+   "url": "https://www.dealsmagnet.com/tag",
+   "platform": "other",
+   "topic": "Indian deals, coupons and freebies aggregator; unclear whether users can submit deals",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "Footer disclaimer only: \"Deals & Offer Posted here are for Information purpose only\"",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-15T00:08:10",
+   "updated_at": "2026-12-15T00:08:10",
+   "history": [
+    {
+     "at": "2026-12-15T00:08:10",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
   }
  },
- "updated_at": "2026-12-07T18:13:43",
+ "updated_at": "2026-12-15T00:08:10",
  "telegram_refs": [
   "https://t.me/DealsBaba_Best_Loot_Deals_Offers",
   "https://t.me/GrabOnIndiaOfficial",

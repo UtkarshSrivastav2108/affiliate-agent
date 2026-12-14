@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-15",
+ "organic": {
+  "summary": {
+   "value": null,
+   "kind": "unavailable",
+   "source": "search-console",
+   "note": "API error: HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+  }
+ },
+ "indexed_pages": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "url-inspection",
+  "note": "run with --inspect"
+ },
+ "outbound_clicks_today": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "umami",
+  "note": "missing UMAMI_API_KEY, ANALYTICS_UMAMI_WEBSITE_ID"
+ },
+ "outbound_clicks_mtd": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "umami",
+  "note": "missing UMAMI_API_KEY, ANALYTICS_UMAMI_WEBSITE_ID"
+ },
+ "commissions_mtd": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "earnings-log",
+  "note": "no rows for 2026-12"
+ },
+ "technical": {
+  "value": {
+   "ok": true,
+   "errors": [],
+   "warnings": [
+    "WARN  ig.html: heading order skips (first heading is h2)"
+   ]
+  },
+  "kind": "actual",
+  "source": "check_site.py"
+ },
+ "content": {
+  "value": {
+   "commits": [
+    "64a36f2 2026-12-14 SEO agent (14 Dec 23:49 IST, cloud)",
+    "03fb428 2026-12-14 Coupon refresh (14 Dec 20:11 IST, cloud)",
+    "486b412 2026-12-14 Evening run (14 Dec 11:54 IST, cloud)"
+   ],
+   "files": [
+    "deals-site/_redirects",
+    "deals-site/assets/og/guides/gift-for-father-and-car-lovers-india-490990d8.jpg",
+    "deals-site/electronics.html",
+    "deals-site/feed.xml",
+    "deals-site/guides.html",
+    "deals-site/guides/gift-for-father-and-car-lovers-india.html",
+    "deals-site/guides/naye-saal-ka-gift-kaise-chune.html",
+    "deals-site/guides/new-year-gift-ideas-for-everyone.html",
+    "deals-site/index.html",
+    "deals-site/llms-full.txt",
+    "deals-site/llms.txt",
+    "deals-site/p/b07d17r2pp.html",
+    "deals-site/p/b087fxhb6j.html",
+    "deals-site/p/b0bvr7pgq7.html",
+    "deals-site/p/b0cqrqk8l8.html",
+    "deals-site/p/b0ctq9cz1n.html",
+    "deals-site/p/b0cvrxdbfn.html",
+    "deals-site/p/b0d1r4p5jh.html",
+    "deals-site/p/b0fmrksljy.html",
+    "deals-site/search-index.json",
+    "deals-site/sitemap.xml"
+   ]
+  },
+  "kind": "actual",
+  "source": "git log",
+  "note": "committed changes only; local uncommitted edits are not live"
+ },
+ "revenue_per_outbound_click": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "earnings-log + umami",
+  "note": "needs both commissions and outbound clicks"
+ }
+}

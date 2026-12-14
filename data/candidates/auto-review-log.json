@@ -2997,16 +2997,212 @@
  },
  "B0HGMVZL1P": {
   "attempts": 1,
-  "last": "2026-12-14",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in result found; searched B0HGMVZL1P amazon.in"
+  "last": "2026-12-15",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0CSZ3BMKD": {
   "attempts": 1,
-  "last": "2026-12-14",
+  "last": "2026-12-15",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
+ },
+ "B0GCT5KPDS": {
+  "attempts": 1,
+  "last": "2026-12-15",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "No amazon.in result found; searched B0CSZ3BMKD amazon.in"
+  "evidence": null
+ },
+ "B0919XBLF5": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08RSDMVS3": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FMYV7M6P": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09WGBGP7X": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0FXRXB1FZ": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desidime.com/deals/shri-ganesha-idol-for-car-2164513"
+ },
+ "B0HKSCN72B": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "no amazon.in result found"
+ },
+ "B08HRVL6J1": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desertcart.nz/products/299684555"
+ },
+ "B0H22JPZMP": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "no amazon.in result found"
+ },
+ "B0D39W4ZP8": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "no amazon.in result found"
+ },
+ "B0B2SBK18B": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desidime.com/deals/palmolive-brightening-range-with-beauty-pouch-gel-face-wash-100-ml-and-face-masque-100-ml-combo"
+ },
+ "B0B4G4PLYW": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "no amazon.in result for this ASIN found"
+ },
+ "B09N4387WL": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "no amazon.in result for this ASIN found"
+ },
+ "B09H5KX7S6": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "no amazon.in result for this ASIN found"
+ },
+ "B09JGRJ1FC": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "no amazon.in result for this ASIN found"
+ },
+ "B07X4HFRM4": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desertcart.com.sa/products/155629060-fizzytech-30-led-3-meter-copper-wire-string-lights-bedroom.md"
+ },
+ "B0BLHBMLB3": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
+ },
+ "B0BMQ9138W": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
+ },
+ "B0GD8LWZ1L": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
+ },
+ "B0D9BH1735": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "none"
+ },
+ "B08M4QF7V9": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0G3NZN86L": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0D5VL68ZS": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0D6KWDNGZ": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found; closest was https://m.indiamart.com/impcat/calendar-keychain.html (not Amazon)"
+ },
+ "B0D5VJK131": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found; closest was https://www.globallinker.com/products/personalized-double-side-heart-metal-photo-keychain-custom-heart-keychain-7846997 (not Amazon)"
+ },
+ "B0772X7KT6": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desertcart.vn/products/64571164 (non-Amazon page listing this ASIN; no amazon.in page in results)"
+ },
+ "B0G2LPTQC1": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.hunarsetu.com/en/product/winter-cherry-body-lotion (non-Amazon; no amazon.in page in results)"
+ },
+ "B08LQRXXNB": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desertcart.co.th/products/338077734 (non-Amazon page listing this ASIN; no amazon.in page in results)"
  }
 }

@@ -313,5 +313,12 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-14",
+  "cluster": "shivling-ghar-mein",
+  "lang": "hi",
+  "status": "published",
+  "slug": "shivling-ghar-me-kaise-rakhe"
  }
 ]
