@@ -1144,8 +1144,16 @@
   "49137414837": {
    "name": "Morning run",
    "minutes": 7
+  },
+  "49183052854": {
+   "name": "SEO agent",
+   "minutes": 1
+  },
+  "49144534839": {
+   "name": "Telegram posts",
+   "minutes": 1
   }
  },
- "used": 1153,
- "checked_at": "2026-12-13T23:35"
+ "used": 1155,
+ "checked_at": "2026-12-14T11:53"
 }
