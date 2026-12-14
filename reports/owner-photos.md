@@ -1,4 +1,4 @@
-# Owner photos (2026-12-13)
+# Owner photos (2026-12-14)
 
 - Imported (exact product photos, metadata removed): 1
 - Not imported: 0
