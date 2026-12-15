@@ -87,9 +87,75 @@
    "url": "https://www.youtube.com/channel/UCJSuvL_dMcLSI4-bLodNm8A",
    "added": "2026-12-02",
    "seed": true
+  },
+  {
+   "id": "UCcEemKX91VohoKl6uRBAPyQ",
+   "name": "SimpleGhar Hindi",
+   "url": "youtube.com/channel/UCcEemKX91VohoKl6uRBAPyQ",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "UCdhyGLBRk_oHt3zrlYyn8-w",
+   "name": "TECH WITH AR",
+   "url": "youtube.com/@techwith_ar",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "UCz5zE1lrZB0xlr2ZEAU5Gww",
+   "name": "Shiva TV Show Hindi",
+   "url": "youtube.com/@shivatvshow2025hindi-cu5cj",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "UCIyDEIRwdDJqV1DbpVjzBjA",
+   "name": "Bhakti Shorts",
+   "url": "youtube.com/channel/UCIyDEIRwdDJqV1DbpVjzBjA",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "UCO6ZCUQ0t0FYFmdCX1_WyPw",
+   "name": "VIG AUTO ACCESSORIES",
+   "url": "youtube.com/channel/UCO6ZCUQ0t0FYFmdCX1_WyPw",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "UCyoPv7PNj38RWZkT2a4aMWA",
+   "name": "Meri Wali Carr",
+   "url": "youtube.com/channel/UCyoPv7PNj38RWZkT2a4aMWA",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "UCb-TR_pvKXDidWJemHejqvw",
+   "name": "The Car Show",
+   "url": "youtube.com/channel/UCb-TR_pvKXDidWJemHejqvw",
+   "added": "2026-12-16"
   }
  ],
  "outliers": [
+  {
+   "video_id": "G6xLnLTAnZY",
+   "title": "3 Amazing Cycle Gadgets💥🔥#cyclegadgets #gadgets",
+   "views": 9015027,
+   "median": 27480,
+   "ratio": 328.1,
+   "channel": "TECH WITH AR",
+   "published": "2026-05-04",
+   "hook": "3 Amazing Cycle Gadgets",
+   "pattern": "curiosity",
+   "found": "2026-12-16"
+  },
+  {
+   "video_id": "VI40cLT7mT4",
+   "title": "Top Best Useful Cycle Gadgets 😎#gadgets #cycling",
+   "views": 1943106,
+   "median": 27480,
+   "ratio": 70.7,
+   "channel": "TECH WITH AR",
+   "published": "2026-11-29",
+   "hook": "Top Best Useful Cycle Gadgets",
+   "pattern": "benefit",
+   "found": "2026-12-16"
+  },
   {
    "video_id": "zaLcAzdESy4",
    "title": "Marble-Look Floor Coating for Just ₹500! 😍✨ #Shorts #HomeDecor #AmazingHacks",
@@ -101,6 +167,18 @@
    "hook": "Marble-Look Floor Coating for Just ₹500!",
    "pattern": "benefit",
    "found": "2026-12-02"
+  },
+  {
+   "video_id": "GOoUhpM1AWE",
+   "title": "5 Super Cool Cycle Gadgets 😎 #cyclegadgets #gadgets #shortvideo #products",
+   "views": 822850,
+   "median": 27480,
+   "ratio": 29.9,
+   "channel": "TECH WITH AR",
+   "published": "2026-11-10",
+   "hook": "5 Super Cool Cycle Gadgets",
+   "pattern": "curiosity",
+   "found": "2026-12-16"
   },
   {
    "video_id": "no46BtAlC5Q",
@@ -199,6 +277,18 @@
    "found": "2026-12-13"
   },
   {
+   "video_id": "54gtTdZ55Cw",
+   "title": "Kite Flying Thief | पतंग उड़ाने वाला चोर | Shiva TV Show Hindi 2026 | Super Action Animation",
+   "views": 91586,
+   "median": 10472,
+   "ratio": 8.7,
+   "channel": "Shiva TV Show Hindi",
+   "published": "2026-11-14",
+   "hook": "पतंग उड़ाने वाला चोर",
+   "pattern": "curiosity",
+   "found": "2026-12-16"
+  },
+  {
    "video_id": "1QY0n95bi90",
    "title": "Don't Buy New Smartphone Now!🔥🔥🔥",
    "views": 603325,
@@ -223,6 +313,18 @@
    "found": "2026-12-02"
   },
   {
+   "video_id": "ov86SnBxmcc",
+   "title": "Top reasons : Why is the Mg Majestor best in the segment? 🔥 #shorts #mg #majestor",
+   "views": 99785,
+   "median": 12863,
+   "ratio": 7.8,
+   "channel": "The Car Show",
+   "published": "2026-10-21",
+   "hook": "Why is the Mg Majestor best in the segment?",
+   "pattern": "question",
+   "found": "2026-12-16"
+  },
+  {
    "video_id": "n8BO9I8guqM",
    "title": "Aaj ki raat #GTA6 ke naam...#TGFamily #shorts  🔥 🔥 🔥",
    "views": 975236,
@@ -233,6 +335,18 @@
    "hook": "Aaj ki raat GTA6 ke naam...",
    "pattern": "placement",
    "found": "2026-12-02"
+  },
+  {
+   "video_id": "A48FUB6vnu0",
+   "title": "Horse ki Power | Rubicon | Jeep Car",
+   "views": 25425,
+   "median": 3490,
+   "ratio": 7.3,
+   "channel": "Meri Wali Carr",
+   "published": "2026-12-15",
+   "hook": "Horse ki Power, Rubicon Jeep Car",
+   "pattern": "curiosity",
+   "found": "2026-12-16"
   },
   {
    "video_id": "t-Md1EDmw6w",
@@ -257,6 +371,18 @@
    "hook": "महाराज जी के सानिध्य में हुई पक्षियों की सेवा, अद्भुत दृश्य",
    "pattern": "secret",
    "found": "2026-12-07"
+  },
+  {
+   "video_id": "jvtyOVSHFuE",
+   "title": "New Hyundai Bayon 2026 🔥 Rs 9.99L | First Look - Top Model HX10 | Detailed Review!",
+   "views": 87787,
+   "median": 12863,
+   "ratio": 6.8,
+   "channel": "The Car Show",
+   "published": "2026-10-29",
+   "hook": "New Hyundai Bayon 2026 sirf Rs 9.99L, First Look",
+   "pattern": "curiosity",
+   "found": "2026-12-16"
   },
   {
    "video_id": "urGf7PFM3Ko",
@@ -317,6 +443,18 @@
    "hook": "ब्रजवासियों ने महाराज जी से राधा केलि कुंज चलने का निवेदन किया",
    "pattern": "secret",
    "found": "2026-12-05"
+  },
+  {
+   "video_id": "h84wT22ER3c",
+   "title": "#05 Yamuna Vihar Kunj Ekantik Vartalaap & Darshan/14-12-2026/ Shri Hit Premanand Govind Sharan Ji",
+   "views": 643161,
+   "median": 126113,
+   "ratio": 5.1,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-14",
+   "hook": "Yamuna Vihar Kunj mein Ekantik Vartalaap & Darshan",
+   "pattern": "curiosity",
+   "found": "2026-12-16"
   },
   {
    "video_id": "TQuoBocgkRo",
@@ -427,6 +565,18 @@
    "found": "2026-12-03"
   },
   {
+   "video_id": "A5wO5Ko0FHs",
+   "title": "The Wonder of Shiva’s Flying Bicycle | शिवा की उड़ती साइकिल का कमाल | Shiva TV Show Hindi 2026",
+   "views": 43512,
+   "median": 10472,
+   "ratio": 4.2,
+   "channel": "Shiva TV Show Hindi",
+   "published": "2026-12-08",
+   "hook": "शिवा की उड़ती साइकिल का कमाल",
+   "pattern": "curiosity",
+   "found": "2026-12-16"
+  },
+  {
    "video_id": "yUH7oda_o-I",
    "title": "Finally.. India’s Bullet Train 'Color' is Revealed! Huge Bullet Train Update #shorts",
    "views": 5499396,
@@ -449,6 +599,18 @@
    "hook": "पृथ्वी से दूर क्यों खिसक रहा है चाँद?",
    "pattern": "question",
    "found": "2026-12-02"
+  },
+  {
+   "video_id": "4qgmh2jawg0",
+   "title": "MG Hector Tomahawk Base variant 🔥 Rs 19.50L | Base bhi full luxury hai #shorts",
+   "views": 52231,
+   "median": 12863,
+   "ratio": 4.1,
+   "channel": "The Car Show",
+   "published": "2026-11-07",
+   "hook": "Base bhi full luxury hai",
+   "pattern": "curiosity",
+   "found": "2026-12-16"
   },
   {
    "video_id": "p9j-h5VhFzo",
@@ -545,6 +707,18 @@
    "hook": "Shiva Tandava Stotram",
    "pattern": "curiosity",
    "found": "2026-12-02"
+  },
+  {
+   "video_id": "upAw5VMD87c",
+   "title": "Top 4 Useful Car Gadgets 😎#gadgets#cargadgets#shortvideo",
+   "views": 100891,
+   "median": 27480,
+   "ratio": 3.7,
+   "channel": "TECH WITH AR",
+   "published": "2026-12-01",
+   "hook": "Top 4 Useful Car Gadgets",
+   "pattern": "benefit",
+   "found": "2026-12-16"
   },
   {
    "video_id": "bHm4FSHGlUs",
@@ -761,6 +935,18 @@
    "hook": "राधावल्लभ जी के पूज्य गोसाईं गौरव गोस्वामी जी से महाराज जी की क्या वार्ता हुई?",
    "pattern": "question",
    "found": "2026-12-09"
+  },
+  {
+   "video_id": "sBUuKMRCFYo",
+   "title": "Top 4 Amazing 🤩 Student Gadgets 😎# #gadgets#students#shortvideo",
+   "views": 83433,
+   "median": 27480,
+   "ratio": 3.0,
+   "channel": "TECH WITH AR",
+   "published": "2026-12-04",
+   "hook": "Top 4 Amazing Student Gadgets",
+   "pattern": "benefit",
+   "found": "2026-12-16"
   }
  ],
  "patterns": {
@@ -803,10 +989,10 @@
  },
  "lessons": [],
  "uses": {},
- "discovered_at": "2026-12-02",
- "researched_at": "2026-12-15",
+ "discovered_at": "2026-12-16",
+ "researched_at": "2026-12-16",
  "dropped": [
   "UCLCrOOvXHM0GvivUuIc9M5g"
  ],
- "learned_at": "2026-12-15"
+ "learned_at": "2026-12-16"
 }

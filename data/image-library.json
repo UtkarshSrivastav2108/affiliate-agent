@@ -574,7 +574,7 @@
  "B0DB2R2HXX": {
   "asin": "B0DB2R2HXX",
   "status": "none",
-  "checked_at": "2026-11-29T12:42:58+00:00",
+  "checked_at": "2026-12-15T22:39:09+00:00",
   "reasons": [
    "3217ea0c-9580-4e31-87fb-4a46e17a64f0: 333x500 too small",
    "3f76f0b4-61f8-42a2-9624-c66d7328e36a: license by-sa not allowed",
@@ -586,7 +586,7 @@
  "B09RXY328G": {
   "asin": "B09RXY328G",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:00+00:00",
+  "checked_at": "2026-12-15T22:39:10+00:00",
   "reasons": [
    "3217ea0c-9580-4e31-87fb-4a46e17a64f0: 333x500 too small",
    "3f76f0b4-61f8-42a2-9624-c66d7328e36a: license by-sa not allowed",
@@ -597,16 +597,34 @@
  },
  "B08NYJKG4D": {
   "asin": "B08NYJKG4D",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: not a moon lamp (plant silhouette)"
-  ]
+  "path": "/assets/products/openverse/B08NYJKG4D-5be517c9.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-15T22:39:13+00:00",
+  "validated_at": "2026-12-15T22:39:13+00:00",
+  "sha256": "5be517c991e7805f7e891a405df93bae4c0de4bc294080f7bb71a5237a58d6d4",
+  "expires_at": null,
+  "openverse_id": "6a92fced-9177-40fa-ab96-b83654a0464c",
+  "title": "moon lamp",
+  "creator": "OiMax",
+  "creator_url": "https://www.flickr.com/photos/72396314@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/72396314@N00/2504507951",
+  "provider": "flickr",
+  "attribution": "Image: \"moon lamp\" by OiMax, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/72396314@N00/2504507951 (resized)",
+  "relevance": "title has 'moon lamp', tags have 'lamp'",
+  "query": "moon lamp"
  },
  "B0FN6BPW8J": {
   "asin": "B0FN6BPW8J",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:03+00:00",
+  "checked_at": "2026-12-15T22:39:16+00:00",
   "reasons": [
    "bc3b2ee8-3422-46f0-a924-75065072dee4: license by-sa not allowed",
    "8d7c1294-28ba-4825-a4e7-68e875390def: not relevant (title lacks core keyword)",
@@ -618,7 +636,7 @@
  "B0DPVCGGXJ": {
   "asin": "B0DPVCGGXJ",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:05+00:00",
+  "checked_at": "2026-12-15T22:39:18+00:00",
   "reasons": [
    "bc3b2ee8-3422-46f0-a924-75065072dee4: license by-sa not allowed",
    "8d7c1294-28ba-4825-a4e7-68e875390def: not relevant (title lacks core keyword)",
@@ -708,7 +726,7 @@
  "B0DDY6MJGR": {
   "asin": "B0DDY6MJGR",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:12+00:00",
+  "checked_at": "2026-12-15T22:39:20+00:00",
   "reasons": [
    "43649f7c-f1b1-4234-89e0-3cd09c69cbce: not relevant (title names a place/landmark ('temple'), not a product)",
    "ec5e3ec3-8446-4894-87cb-37ab297a7d9e: not relevant (title names a place/landmark ('temple'), not a product)",
@@ -720,38 +738,60 @@
  "B0C5MT21KB": {
   "asin": "B0C5MT21KB",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:14+00:00",
+  "checked_at": "2026-12-15T22:39:23+00:00",
   "reasons": [
    "8a3a998d-ca5e-4922-8247-7fa97782c509: license by-sa not allowed",
    "b04161f3-d3e9-4b9c-8fd6-ecfc256647c0: not relevant (title lacks core keyword)",
+   "bc896770-73c7-4ebf-ba43-1333f97c42b0: license by-sa not allowed",
    "8a62d332-6700-4294-999a-1063ef90a67e: license by-sa not allowed",
-   "33458ab1-a7b7-466d-ae82-8683a7fe0aba: license by-sa not allowed",
-   "cd20987e-5b58-40dc-96c8-2f1d1c760575: not relevant (tags lack product keywords)"
+   "aa2aacf2-7480-44cc-88fe-31a0479e1f0f: license by-sa not allowed"
   ]
  },
  "B0FWKK76M1": {
   "asin": "B0FWKK76M1",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-15T22:39:25+00:00",
   "reasons": [
-   "audit rejected similar photo: design mismatch: rows of church tealights for a lotus diya stand"
+   "f0d6b263-8dbd-4777-97eb-45a4e23d79dc: 500x375 too small",
+   "f38eeaf1-0f70-447d-9a22-01cf183b9754: not relevant (title names a place/landmark ('exhibition'), not a product)",
+   "60b4b494-4cfc-4c1c-98ee-0be8121ec7bc: not relevant (title lacks core keyword)",
+   "1c08c268-2ed6-4bf7-9f82-df5fed392ba2: title does not name the product type (tealight candle holder)",
+   "9e7eb82f-707b-429b-81d6-45ca806d1055: title does not name the product type (tealight candle holder)"
   ]
  },
  "B0BFCZTYJH": {
   "asin": "B0BFCZTYJH",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:18+00:00",
+  "checked_at": "2026-12-15T22:39:27+00:00",
   "reasons": [
    "no results"
   ]
  },
  "B0CWLPD8VP": {
   "asin": "B0CWLPD8VP",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: another brand visible (Westclox dial)"
-  ]
+  "path": "/assets/products/openverse/B0CWLPD8VP-5bb7a09f.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "pdm",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-15T22:39:29+00:00",
+  "validated_at": "2026-12-15T22:39:29+00:00",
+  "sha256": "5bb7a09fff226263d477e56cf864227cdb2a2881ced2aef909b1ab17d29b870f",
+  "expires_at": null,
+  "openverse_id": "1658fb8a-cd19-44b7-844e-bfa2f17697c3",
+  "title": "Wall clock, nearby Santa Maria del Fiore Basilica in Florence",
+  "creator": "Carlo Raso",
+  "creator_url": "https://www.flickr.com/photos/70125105@N06",
+  "foreign_landing_url": "https://www.flickr.com/photos/70125105@N06/26118585335",
+  "provider": "flickr",
+  "attribution": "Image: \"Wall clock, nearby Santa Maria del Fiore Basilica in Florence\" by Carlo Raso, Public Domain Mark (https://creativecommons.org/publicdomain/mark/1.0/), via Openverse: https://www.flickr.com/photos/70125105@N06/26118585335 (resized)",
+  "relevance": "title has 'clock', tags have 'clock'",
+  "query": "wall clock"
  },
  "B0BGM5VH4S": {
   "asin": "B0BGM5VH4S",
@@ -781,11 +821,29 @@
  },
  "B0CP9VC4TY": {
   "asin": "B0CP9VC4TY",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: product not visible (person making incense)"
-  ]
+  "path": "/assets/products/openverse/B0CP9VC4TY-44d2f0a7.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-15T22:39:32+00:00",
+  "validated_at": "2026-12-15T22:39:32+00:00",
+  "sha256": "44d2f0a760490dc2d5cbf54feaac7278331da736fcc5a32a3eed1a8c5b6c9f94",
+  "expires_at": null,
+  "openverse_id": "daa5e8fe-014c-41c7-9452-24e4e015aece",
+  "title": "Smoking Incense Stick",
+  "creator": "zeevveez",
+  "creator_url": "https://www.flickr.com/photos/29001414@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/29001414@N00/9526246113",
+  "provider": "flickr",
+  "attribution": "Image: \"Smoking Incense Stick\" by zeevveez, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/29001414@N00/9526246113 (resized)",
+  "relevance": "title has 'incense', tags have 'smoke'",
+  "query": "incense sticks"
  },
  "B0HDXVTY9V": {
   "asin": "B0HDXVTY9V",
@@ -842,9 +900,13 @@
  "B0CR1851X8": {
   "asin": "B0CR1851X8",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-15T22:39:34+00:00",
   "reasons": [
-   "audit rejected similar photo: not a product (grunge frame texture)"
+   "5dc6bc63-afd7-4fc4-8303-0098a2ca2ea8: not relevant (title lacks core keyword)",
+   "5aa53805-d900-4f5c-b32b-a34b21932416: not relevant (title lacks core keyword)",
+   "9aceacd1-076f-412c-8831-bc7c75035b46: not relevant (title lacks core keyword)",
+   "0983c6fb-74ba-4b07-853b-ea7ce6a00318: not relevant (title lacks core keyword)",
+   "46eb2cc8-251a-4090-8815-c0a5c93efa88: not relevant (title lacks core keyword)"
   ]
  },
  "B0HBR7B2WZ": {
@@ -902,7 +964,7 @@
  "B0CPYHZLV5": {
   "asin": "B0CPYHZLV5",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:34+00:00",
+  "checked_at": "2026-12-15T22:39:36+00:00",
   "reasons": [
    "43649f7c-f1b1-4234-89e0-3cd09c69cbce: not relevant (title names a place/landmark ('temple'), not a product)",
    "ec5e3ec3-8446-4894-87cb-37ab297a7d9e: not relevant (title names a place/landmark ('temple'), not a product)",
@@ -914,13 +976,13 @@
  "B0G1YBM73M": {
   "asin": "B0G1YBM73M",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:35+00:00",
+  "checked_at": "2026-12-15T22:39:38+00:00",
   "reasons": [
    "b9eec48f-ab3d-4f59-923e-70a9a694f1ca: not relevant (title names a place/landmark ('temple'), not a product)",
    "e416d513-8fe5-40c3-84dc-da1a251f8602: 500x375 too small",
    "e47807bb-1cef-4ab1-96d8-3960d3b45003: not relevant (no bronze/figurine/handicraft/idol in the title (may be the wrong kind of object))",
-   "25a32b90-0bb8-4873-9fe2-f506ad3cd754: not relevant (title names a place/landmark ('temple'), not a product)",
-   "884ec493-bf2b-4d47-89a0-34804e33b4f1: not relevant (title names a place/landmark ('temple'), not a product)"
+   "5edc1e04-b47a-47a1-a3f1-908abd086651: not relevant (tags lack product keywords)",
+   "5579c53c-62fd-415d-a1fb-a1ce4909f57a: not relevant (title names a place/landmark ('temple'), not a product)"
   ]
  },
  "B0DF5D9241": {
@@ -952,7 +1014,7 @@
  "B084FFQK38": {
   "asin": "B084FFQK38",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:39+00:00",
+  "checked_at": "2026-12-15T22:39:40+00:00",
   "reasons": [
    "949a168f-80db-426c-94f7-abde4cfb1dc5: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
    "23c8ce01-061b-448b-8bb6-faf3f8fa0a61: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",

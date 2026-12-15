@@ -879,10 +879,12 @@
     "amazon-republic-day-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-15T18:20:07"
    },
    "clicks": null,
    "orders": null,
@@ -4374,6 +4376,18 @@
     "at": "2026-12-15T18:20:07",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T04:06:55",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-16T04:06:55",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4382,7 +4396,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-15T18:20:07",
+  "status_at": "2026-12-16T04:06:55",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4707,6 +4721,18 @@
     "at": "2026-12-15T18:20:07",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T04:06:55",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-16T04:06:55",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4715,7 +4741,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-15T18:20:07",
+  "status_at": "2026-12-16T04:06:55",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5408,6 +5434,18 @@
     "at": "2026-12-15T18:20:07",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T04:06:55",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-16T04:06:55",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5416,7 +5454,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-15T18:20:07",
+  "status_at": "2026-12-16T04:06:55",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6179,6 +6217,18 @@
     "at": "2026-12-15T18:20:07",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T04:06:55",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-16T04:06:55",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6187,7 +6237,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-15T18:20:07",
+  "status_at": "2026-12-16T04:06:55",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6910,6 +6960,18 @@
     "at": "2026-12-15T18:20:07",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T04:06:55",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-16T04:06:55",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6918,7 +6980,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-15T18:20:07",
+  "status_at": "2026-12-16T04:06:55",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -32678,7 +32740,33 @@
   "channels": {},
   "title": "NYSHIRA Brass Radha Krishna Idol Murti for Pooja",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0GCT5KPDS",
+   "name": "NYSHIRA Brass Radha Krishna Idol Murti for Pooja",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0919XBLF5": {
   "key": "B0919XBLF5",
@@ -32694,7 +32782,33 @@
   "channels": {},
   "title": "Radha Krishna Idol Radha Krishna Murti for Home Temple Pooja Room (8 Inch) AAB1",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0919XBLF5",
+   "name": "Radha Krishna Idol Radha Krishna Murti for Home Temple Pooja Room (8 Inch) AAB1",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08RSDMVS3": {
   "key": "B08RSDMVS3",
@@ -32710,7 +32824,33 @@
   "channels": {},
   "title": "Radha Krishna Idol Radha Krishna Murti for Home Temple Pooja Room (8 Inch) 1797",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B08RSDMVS3",
+   "name": "Radha Krishna Idol Radha Krishna Murti for Home Temple Pooja Room (8 Inch) 1797",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FMYV7M6P": {
   "key": "B0FMYV7M6P",
@@ -32726,7 +32866,33 @@
   "channels": {},
   "title": "Lord Ganesh Car Dashboard Idol Figurine Decorative Showpiece with Black Base",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FMYV7M6P",
+   "name": "Lord Ganesh Car Dashboard Idol Figurine Decorative Showpiece with Black Base",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09WGBGP7X": {
   "key": "B09WGBGP7X",
@@ -32742,7 +32908,33 @@
   "channels": {},
   "title": "SHARVIL Ganesh Idol Car Dashboard - Hindu Ganesha Statue (Height 3.5 inch) (Red)",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09WGBGP7X",
+   "name": "SHARVIL Ganesh Idol Car Dashboard - Hindu Ganesha Statue (Height 3.5 inch) (Red)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FXRXB1FZ": {
   "key": "B0FXRXB1FZ",
@@ -32758,7 +32950,33 @@
   "channels": {},
   "title": "Ganesh Idol for car Dashboard and Home, Ganpati Ganesha Idol Multicolor",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FXRXB1FZ",
+   "name": "Ganesh Idol for car Dashboard and Home, Ganpati Ganesha Idol Multicolor",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HKSCN72B": {
   "key": "B0HKSCN72B",
@@ -32774,7 +32992,33 @@
   "channels": {},
   "title": "Ganesha Idol Car Dashboard Decor, Round Wooden Frame, Blue",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HKSCN72B",
+   "name": "Ganesha Idol Car Dashboard Decor, Round Wooden Frame, Blue",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08HRVL6J1": {
   "key": "B08HRVL6J1",
@@ -32790,7 +33034,33 @@
   "channels": {},
   "title": "Hindu Ganesh for Car Dashboard - Indian Mini Ganesha Statue Decor - Pooja Murti",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B08HRVL6J1",
+   "name": "Hindu Ganesh for Car Dashboard - Indian Mini Ganesha Statue Decor - Pooja Murti",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0H22JPZMP": {
   "key": "B0H22JPZMP",
@@ -32806,7 +33076,33 @@
   "channels": {},
   "title": "Eminent Hanuman Idol for Car Dashboard, Home, Office Desk",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0H22JPZMP",
+   "name": "Eminent Hanuman Idol for Car Dashboard, Home, Office Desk",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0D39W4ZP8": {
   "key": "B0D39W4ZP8",
@@ -32822,7 +33118,33 @@
   "channels": {},
   "title": "Amazon Basics Car Neck Rest Pillow - Large",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0D39W4ZP8",
+   "name": "Amazon Basics Car Neck Rest Pillow - Large",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0B2SBK18B": {
   "key": "B0B2SBK18B",
@@ -32838,7 +33160,33 @@
   "channels": {},
   "title": "GOLWYN Air Tight Containers For Kitchen Storage Set (1100 Ml, Set of 8)",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0B2SBK18B",
+   "name": "GOLWYN Air Tight Containers For Kitchen Storage Set (1100 Ml, Set of 8)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0B4G4PLYW": {
   "key": "B0B4G4PLYW",
@@ -32854,7 +33202,33 @@
   "channels": {},
   "title": "GOLWYN Air Tight Containers For Kitchen Storage Set - Multi-Colour",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0B4G4PLYW",
+   "name": "GOLWYN Air Tight Containers For Kitchen Storage Set - Multi-Colour",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09N4387WL": {
   "key": "B09N4387WL",
@@ -32870,7 +33244,33 @@
   "channels": {},
   "title": "Pamper yourself - gift set hampers for women, birthday, christmas, diwali, new year",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09N4387WL",
+   "name": "Pamper yourself - gift set hampers for women, birthday, christmas, diwali, new year",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09H5KX7S6": {
   "key": "B09H5KX7S6",
@@ -32886,7 +33286,33 @@
   "channels": {},
   "title": "PESCA Flower Fairy String Lights, 3 Meter 15 Led for Home Decoration (Warm White)",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09H5KX7S6",
+   "name": "PESCA Flower Fairy String Lights, 3 Meter 15 Led for Home Decoration (Warm White)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09JGRJ1FC": {
   "key": "B09JGRJ1FC",
@@ -32902,7 +33328,33 @@
   "channels": {},
   "title": "One94Store Crystal Diya LED String Fairy Lights",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09JGRJ1FC",
+   "name": "One94Store Crystal Diya LED String Fairy Lights",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07X4HFRM4": {
   "key": "B07X4HFRM4",
@@ -32918,7 +33370,33 @@
   "channels": {},
   "title": "fizzytech 30 LED 3 Meter Copper String Lights",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B07X4HFRM4",
+   "name": "fizzytech 30 LED 3 Meter Copper String Lights",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BLHBMLB3": {
   "key": "B0BLHBMLB3",
@@ -32934,7 +33412,33 @@
   "channels": {},
   "title": "INFISPACE Men & Women Woolen Cap with Gloves & Neck Muffler",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BLHBMLB3",
+   "name": "INFISPACE Men & Women Woolen Cap with Gloves & Neck Muffler",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BMQ9138W": {
   "key": "B0BMQ9138W",
@@ -32950,7 +33454,33 @@
   "channels": {},
   "title": "BeFall Woolen Beanie/Winter Cap & Neck Warmer (Muffler) Touchscreen Gloves Set",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BMQ9138W",
+   "name": "BeFall Woolen Beanie/Winter Cap & Neck Warmer (Muffler) Touchscreen Gloves Set",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GD8LWZ1L": {
   "key": "B0GD8LWZ1L",
@@ -32966,7 +33496,33 @@
   "channels": {},
   "title": "K D Winter Wear 3-in-1 Cap Muffler Gloves Set for Adults",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0GD8LWZ1L",
+   "name": "K D Winter Wear 3-in-1 Cap Muffler Gloves Set for Adults",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0D9BH1735": {
   "key": "B0D9BH1735",
@@ -32982,7 +33538,33 @@
   "channels": {},
   "title": "Women's Indian Wedding Jewelry Set - Bridal Necklace, Earrings, Red (green)",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0D9BH1735",
+   "name": "Women's Indian Wedding Jewelry Set - Bridal Necklace, Earrings, Red (green)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08M4QF7V9": {
   "key": "B08M4QF7V9",
@@ -32998,7 +33580,33 @@
   "channels": {},
   "title": "Vaseline Deep Moisture Body Lotion | For Dry Skin",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B08M4QF7V9",
+   "name": "Vaseline Deep Moisture Body Lotion | For Dry Skin",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G3NZN86L": {
   "key": "B0G3NZN86L",
@@ -33014,6 +33622,32 @@
   "channels": {},
   "title": "Moisture Lock Body Lotion Roll-On",
   "status_at": "2026-12-15T18:20:07",
-  "source": "verified-auto-2026-12-15-rejected.json"
+  "source": "verified-auto-2026-12-15-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0G3NZN86L",
+   "name": "Moisture Lock Body Lotion Roll-On",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }

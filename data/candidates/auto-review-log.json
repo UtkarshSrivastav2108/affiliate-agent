@@ -3207,16 +3207,212 @@
  },
  "B01CCGW4OE": {
   "attempts": 1,
-  "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in result for this ASIN. It appeared only on https://www.desertcart.com.au/products/64740954-gentle-skin-hydrating-face-wash-118ml-paraben-free-sulphate-free"
+  "last": "2026-12-16",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B000LQUA6M": {
   "attempts": 1,
-  "last": "2026-12-15",
+  "last": "2026-12-16",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
+ },
+ "B0CPJKQ1PH": {
+  "attempts": 1,
+  "last": "2026-12-16",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "No amazon.in result for this ASIN. It appeared only on https://www.desertcart.co.za/products/142264201-kind-to-skin-refreshing-facial-wash-150-ml-100-soap"
+  "evidence": null
+ },
+ "B0CTSVKJ2N": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0BYF824WZ": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0GPX3LMCL": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0D7NPCFMV": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HH6R51HC": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09C28V794": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CJJKSXW1": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DK7CPX1S": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DPG3DZM9": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HF4NHT5Y": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found; search returned only non-Amazon pages (e.g. https://www.target.com/p/sugift-6ft-artificial-christmas-tree-with-metal-stand-green/-/A-1000940130)"
+ },
+ "B0DPG5DFFQ": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found; closest was a similar JioMart listing: https://www.jiomart.com/product/wanna-party-artificial-6-feet-christmas-tree-xmas-tree-with-solid-iron-metal-legs-light-weight-260-tips-perfect-for-christmas-decoration-mj6xxs-49801144"
+ },
+ "B09NF4T9CB": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found; only unrelated listings such as https://www.flipkart.com/tied-ribbons-fir-182-88-cm-6-0-ft-artificial-christmas-tree/p/itmcaef18d9b5afb"
+ },
+ "B0G1KM138Y": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found; only non-Amazon pages such as https://www.ebay.com/itm/396017348024"
+ },
+ "B0FYN82RYZ": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found; only unrelated Santa figurine listings such as https://www.ebay.com/itm/336308192552"
+ },
+ "B09N45MMXJ": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07L5TNQ1K": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0G2RP6MN2": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HNN97V3R": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B09PDHGMX5": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0F3D9LY52": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found in search results"
+ },
+ "B0CSKD2S3R": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in page for this ASIN in results; only other retailers (e.g. https://www.bigbasket.com/pd/40326589/engage-luxury-perfume-gift-set-for-men-assorted-fragrances-1-pc/)"
+ },
+ "B0GVT2TWMG": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found in search results"
+ },
+ "B08N69P1WQ": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found in search results"
+ },
+ "B0F746T8MZ": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result found in search results"
+ },
+ "B0GYCT961V": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B08M4T5FJG": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B07VKM2HR5": {
+  "attempts": 1,
+  "last": "2026-12-16",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
  }
 }

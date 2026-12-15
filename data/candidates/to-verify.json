@@ -1,30 +1,352 @@
 [
  {
-  "asin": "B01CCGW4OE",
-  "title": "Cetaphil Gentle Skin Hydrating Face Wash (118ml)",
-  "category": "Beauty",
-  "blurb": "A 118ml hydrating face wash for sensitive skin.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/",
+  "asin": "B0DK7CPX1S",
+  "title": "Artificial 6 feet Long Christmas Tree -D- Xmas Tree with Solid Iron Metal Legs",
+  "category": "Home Decor",
+  "blurb": "A 6-foot artificial Christmas tree with solid iron metal legs.",
+  "seen_at": "https://www.amazon.in/Artificial-Christmas-Decoration-Included-Accessories/dp/B0DK7CPX1S",
   "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Beauty bestseller report (MetricsCart tracker). Winter skincare demand adds to it.",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/"
+   "source": "season",
+   "detail": "Christmas décor demand peaks in the week before Dec 25",
+   "evidence_url": ""
   },
-  "discovered_at": "2026-11-29T16:49",
+  "discovered_at": "2026-12-16T04:13",
   "source": "trending-agent"
  },
  {
-  "asin": "B000LQUA6M",
-  "title": "Simple Kind To Skin Refreshing Facial Wash (150ml)",
-  "category": "Beauty",
-  "blurb": "A 150ml refreshing facial wash.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/",
+  "asin": "B0DPG3DZM9",
+  "title": "Artificial 6 feet Tall Christmas Tree -R- Xmas Tree with Solid Iron Metal Legs",
+  "category": "Home Decor",
+  "blurb": "A 6-foot tall artificial Christmas tree with iron metal legs.",
+  "seen_at": "https://www.amazon.in/Artificial-Christmas-Decoration-Included-Pictures/dp/B0DPG3DZM9",
   "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Beauty bestseller report (MetricsCart tracker).",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/"
+   "source": "season",
+   "detail": "Christmas décor demand peaks in December",
+   "evidence_url": ""
   },
-  "discovered_at": "2026-11-29T16:49",
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0HF4NHT5Y",
+  "title": "6 Feet Green Christmas Tree with Metal Legs",
+  "category": "Home Decor",
+  "blurb": "A lightweight green artificial Christmas tree with metal legs.",
+  "seen_at": "https://www.amazon.in/Christmas-Lightweight-Artificial-Decoration-Decorative/dp/B0HF4NHT5Y",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand peaks in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0DPG5DFFQ",
+  "title": "6 feet Long Artificial Christmas Tree -L- Christmas Tree with Solid Iron Metal Legs",
+  "category": "Home Decor",
+  "blurb": "A 6-foot artificial Christmas tree with solid iron metal legs, sold without tree decorations.",
+  "seen_at": "https://www.amazon.in/feet-Artificial-Christmas-Solid-Metal/dp/B0DPG5DFFQ",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand peaks in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B09NF4T9CB",
+  "title": "PartyFlex Artificial 6 feet Christmas Tree Xmas Tree with Solid Metal Legs",
+  "category": "Home Decor",
+  "blurb": "A light-weight green 6-foot artificial Christmas tree with solid metal legs.",
+  "seen_at": "https://www.amazon.in/PartyFlex-Artificial-Christmas-Perfect-Decoration/dp/B09NF4T9CB",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand peaks in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0G1KM138Y",
+  "title": "Parkash Store 6 Feet Tall Green Artificial Christmas Tree with Solid Iron Metal Legs",
+  "category": "Home Decor",
+  "blurb": "A 6-foot green artificial Christmas tree with solid iron metal legs.",
+  "seen_at": "https://www.amazon.in/Parkash-Store-Green-Artificial-Christmas/dp/B0G1KM138Y",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand peaks in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0FYN82RYZ",
+  "title": "Handmade Clay Santa Claus Figurines Set of 3",
+  "category": "Gifts & Decor",
+  "blurb": "A set of three handmade clay Santa Claus figurines for Christmas decoration.",
+  "seen_at": "https://www.amazon.in/Figurines-Christmas-Decoration-Showpiece-Multicolor/dp/B0FYN82RYZ",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor and gifting in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B09N45MMXJ",
+  "title": "BHOOLU&GOOLU Santa Claus Lover Couple for Christmas Decoration - 2 Pcs Set",
+  "category": "Gifts & Decor",
+  "blurb": "A two-piece Santa Claus couple figurine set for Christmas decoration.",
+  "seen_at": "https://www.amazon.in/BHOOLU-GOOLU-Couple-Christmas-Decoration/dp/B09N45MMXJ",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor and gifting in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B07L5TNQ1K",
+  "title": "Decorative Buckets: Set of 4 Santa Claus Candy Pens & Stand Christmas Decorations",
+  "category": "Gifts & Decor",
+  "blurb": "A set of four Santa Claus candy pens with a stand, for Christmas decoration and gifting.",
+  "seen_at": "https://www.amazon.in/Decorative-Buckets-Christmas-Gifts-Decorations/dp/B07L5TNQ1K",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas gifting for kids in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0G2RP6MN2",
+  "title": "6Pc Santa Claus Christmas Decoration Combo Pack",
+  "category": "Gifts & Decor",
+  "blurb": "A six-piece Santa Claus Christmas decoration combo pack.",
+  "seen_at": "https://www.amazon.in/Christmas-Decoration-Ornaments-PoPo-Toys/dp/B0G2RP6MN2",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas décor demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0HNN97V3R",
+  "title": "Christmas Poster Set of 50 for Room Decoration",
+  "category": "Home Decor",
+  "blurb": "A set of 50 Christmas posters for room decoration.",
+  "seen_at": "https://www.amazon.in/dp/B0HNN97V3R",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas room décor in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B09PDHGMX5",
+  "title": "Fairy Lights Battery Operated String Lights - 60 LED with Remote Timer, 20FT, Warm White",
+  "category": "Home Decor",
+  "blurb": "A 20-foot, 60-LED battery-powered warm white string light with remote and timer for Christmas and party decor.",
+  "seen_at": "https://www.amazon.in/Fairy-Lights-Battery-Operated-String/dp/B09PDHGMX5",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and New Year lighting demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0HH6R51HC",
+  "title": "Lord Ganesha Idol for Car Dashboard, Home Decor & Gifting",
+  "category": "Car Dashboard Idols",
+  "blurb": "A Lord Ganesha idol with intricate detailing for a car dashboard, home decor or gifting.",
+  "seen_at": "https://www.amazon.in/Dashboard-intricate-detailing-dashboard-gifting/dp/B0HH6R51HC",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding season and year-end gifting, plus new-car purchases before the year ends",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B09C28V794",
+  "title": "SAUDEEP INDIA Lord Ganpati/Ganesha Idol for Car Dashboard, Desk, Home Decor, Office Table",
+  "category": "Car Dashboard Idols",
+  "blurb": "A Lord Ganesha idol for a car dashboard, desk, home or office table.",
+  "seen_at": "https://www.amazon.in/SAUDEEP-INDIA-Ganesha-Figurine-Dashboard/dp/B09C28V794",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding season and year-end gifting, plus new-car purchases before the year ends",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0CPJKQ1PH",
+  "title": "The Castle Decor Shiva Mahadev painting with frame Big Size(36x60'')",
+  "category": "Shiva Paintings",
+  "blurb": "A large wooden-framed Shiva Mahadev digital painting for living room, bedroom or hotels.",
+  "seen_at": "https://www.amazon.in/Castle-Decor-painting-Hotels-Wooden-Framed-Digital/dp/B0CPJKQ1PH",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding-season and winter home décor and gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0CTSVKJ2N",
+  "title": "HELGA Lord Shiv Ji Mahadev Painting for Living Room, Drawing Room",
+  "category": "Shiva Paintings",
+  "blurb": "A framed Lord Shiva Mahadev wall painting for living or drawing rooms.",
+  "seen_at": "https://www.amazon.in/HELGA-Mahadev-Painting-Living-Drawing/dp/B0CTSVKJ2N",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding-season and winter home décor and gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0BYF824WZ",
+  "title": "CROWN Mahadev Shiva by Jamini roy painting Photo Frame with acrylic Glass (12 x 18 inch)",
+  "category": "Shiva Paintings",
+  "blurb": "A framed Mahadev Shiva painting in Jamini Roy style with acrylic glass.",
+  "seen_at": "https://www.amazon.in/Mahadev-painting-acrylic-Painting-Synthetic/dp/B0BYF824WZ",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding-season and winter home décor and gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0GPX3LMCL",
+  "title": "Pital Nagri Arts Brass Pooja Thali Set 10 Pieces, 12 Inch Pure Brass Aarti Thali",
+  "category": "Devotional",
+  "blurb": "A 10-piece pure brass pooja thali set with ghanti, kalash, chaumukha diya and incense burner.",
+  "seen_at": "https://www.amazon.in/Pooja-Thali-Set-Chaumukha-Incense/dp/B0GPX3LMCL",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding season and gifting demand for pooja sets in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0D7NPCFMV",
+  "title": "Brass Pooja Thali Set Lite (Pack of 7)",
+  "category": "Devotional",
+  "blurb": "A seven-piece brass pooja thali set.",
+  "seen_at": "https://www.amazon.in/Brass-Pooja-Thali-Lite-Pack/dp/B0D7NPCFMV",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding season and gifting demand for pooja sets in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0F3D9LY52",
+  "title": "Perfume Gift Set for Men and Women",
+  "category": "Beauty",
+  "blurb": "A long-lasting citrus fragrance perfume gift set for men and women.",
+  "seen_at": "https://www.amazon.in/Perfume-Parfum-Long-Lasting-Citrus-Fragrance/dp/B0F3D9LY52",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and New Year gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0CSKD2S3R",
+  "title": "Engage Perfume Gift Set for Men and Women",
+  "category": "Beauty",
+  "blurb": "An assorted Engage perfume gift set for men and women, suited to weddings and anniversaries.",
+  "seen_at": "https://www.amazon.in/Engage-Perfume-Assorted-Wedding-Anniversary/dp/B0CSKD2S3R",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas, New Year and wedding-season gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0GVT2TWMG",
+  "title": "Adilqadri Perfume Gift Set for Men & Women (Pack of 4 x 10ml)",
+  "category": "Beauty",
+  "blurb": "A pack of four 10ml perfumes for men and women.",
+  "seen_at": "https://www.amazon.in/Adilqadri-Perfume-Lasting-Fragrance-Floral/dp/B0GVT2TWMG",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and New Year gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B08N69P1WQ",
+  "title": "Sebolin Lip & Dry Skin Care Winter Cream",
+  "category": "Personal Care",
+  "blurb": "A winter cream for lips and dry skin.",
+  "seen_at": "https://www.amazon.in/Sebolin-Skin-Winter-Cream-GRAMS/dp/B08N69P1WQ",
+  "trend": {
+   "source": "season",
+   "detail": "Winter dry-skin care demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0F746T8MZ",
+  "title": "Body Booze Natural Moisturising Lip Balm (100g, Mint)",
+  "category": "Personal Care",
+  "blurb": "A natural moisturising mint lip balm.",
+  "seen_at": "https://www.amazon.in/Body-Booze-Natural-Moisturising-Balm/dp/B0F746T8MZ",
+  "trend": {
+   "source": "season",
+   "detail": "Winter lip care demand in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0CJJKSXW1",
+  "title": "Ross Electric Hot Water Bag & Heating Pad",
+  "category": "Home & Kitchen",
+  "blurb": "A rechargeable electric hot water bag and heating pad.",
+  "seen_at": "https://www.amazon.in/Ross-Heating-Pad-Heat-Electric-Multicolor/dp/B0CJJKSXW1",
+  "trend": {
+   "source": "season",
+   "detail": "Winter warmth products in December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T04:13",
   "source": "trending-agent"
  },
  {

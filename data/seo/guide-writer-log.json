@@ -334,5 +334,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-16",
+  "cluster": "rudraksha-mala",
+  "lang": "en",
+  "status": "published",
+  "slug": "how-to-wear-rudraksha-mala"
+ },
+ {
+  "date": "2026-12-16",
+  "cluster": "power-bank",
+  "lang": "hi",
+  "status": "published",
+  "slug": "power-bank-kaise-chune"
  }
 ]

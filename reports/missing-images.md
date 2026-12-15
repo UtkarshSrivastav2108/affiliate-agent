@@ -2,20 +2,20 @@
 
 - Products: 116
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
-- Representative licensed photos (labelled "Similar item", CC attribution): 30
-- Photo not available (compact panel, title + store button shown): 86
-- Stored locally: 30 · served from the source's URL: 0 · temporary (24 h refresh): 0
-- Duplicate images across products: 5 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B0GSWKP9Q5 = B08QNDMG8V; B07R6ZBQRW = B0DF5D9241)
+- Representative licensed photos (labelled "Similar item", CC attribution): 33
+- Photo not available (compact panel, title + store button shown): 83
+- Stored locally: 33 · served from the source's URL: 0 · temporary (24 h refresh): 0
+- Duplicate images across products: 6 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0GSWKP9Q5 = B08QNDMG8V)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 116 (30 representative, 86 tile)
+- Products with a verified image: 116 (33 representative, 83 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 30 representative, 86 unavailable
+- By status: 33 representative, 83 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (86)
+## Products still needing an exact photo (83)
 
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
 - B01LWYDEQ7 Pigeon Mini Handy Chopper with 3 Blades
@@ -37,7 +37,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B087FXHB6J ZEBRONICS Companion 107 Wireless Keyboard & Mouse Combo
 - B089QT2XKN BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
-- B08NYJKG4D Awestuffs 3D LED Moon Night Light with Stand
 - B08Y6YKXM2 Yellow Weaves Jute Texture Cushion Covers, Set of 5
 - B0913LWRKP Chhariya Golden Metal Elephant Showpiece, Set of 2
 - B09175YYK1 RD TREND Printed Jute Cushion Covers 16x16
@@ -66,14 +65,12 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CHN76Y2H Sikhash Modern Art Canvas Paintings, Lord Shiva, Mahadev, Unframed, 27 X 15 inch
 - B0CHWD6M18 SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272
 - B0CHWFS59C SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273
-- B0CP9VC4TY Deepam Multi Fragrance Agarbatti for Puja 6 Fragrance 100 Sticks
 - B0CPYHZLV5 Ritwika's Abstract Lord Shiva Canvas, Brown
 - B0CQRQK8L8 Noise ColorFit Pulse 3 Bluetooth Calling Smart Watch, 1.96" Display
 - B0CR1851X8 Incredible Gifts India Personalized Wedding Photo Frame Acrylic
 - B0CTFD4MGD Brass Design Studio Large Metal Flower Wall Art
 - B0CTQ9CZ1N Ambrane 10000mAh Power Bank, 22.5W Fast Charging, USB Type-C
 - B0CVRXDBFN Ambrane 10000mAh Slim Power Bank, 22.5W, with Type-C Cable (Stylo 10)
-- B0CWLPD8VP THE DECOR COMPANY Metal Analog Wall Clock Floral Design
 - B0CWY34GHS SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.2 x 45 cm)
 - B0CYHG36QS House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in
 - B0D1R4P5JH M Men Style Lord Shiv Mahadev Bronze Keychain
