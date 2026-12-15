@@ -847,7 +847,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-15T18:20:07"
   },
   "title": "Ambrane 10000mAh Power Bank, 22.5W Fast Charging, USB Type-C",
   "category": "Electronics",
@@ -887,7 +888,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0CVRXDBFN": {
   "key": "B0CVRXDBFN",
@@ -4360,6 +4362,18 @@
     "at": "2026-12-14T23:59:20",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4368,7 +4382,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-14T23:59:20",
+  "status_at": "2026-12-15T18:20:07",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4681,6 +4695,18 @@
     "at": "2026-12-14T23:59:20",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4689,7 +4715,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-14T23:59:20",
+  "status_at": "2026-12-15T18:20:07",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5370,6 +5396,18 @@
     "at": "2026-12-14T23:59:20",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5378,7 +5416,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-14T23:59:20",
+  "status_at": "2026-12-15T18:20:07",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6129,6 +6167,18 @@
     "at": "2026-12-14T23:59:20",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6137,7 +6187,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-14T23:59:20",
+  "status_at": "2026-12-15T18:20:07",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6848,6 +6898,18 @@
     "at": "2026-12-14T23:59:20",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6856,7 +6918,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-14T23:59:20",
+  "status_at": "2026-12-15T18:20:07",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -20735,21 +20797,27 @@
  },
  "B08LQRXXNB": {
   "key": "B08LQRXXNB",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Homestrap Non-Woven Saree Cover Set of 6",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json",
   "offer": {
    "offer_id": "amzn:B08LQRXXNB",
    "name": "Homestrap Non-Woven Saree Cover Set of 6",
@@ -21960,21 +22028,27 @@
  },
  "B0772X7KT6": {
   "key": "B0772X7KT6",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T04:07:25",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "ST. D'VENCE Bordelais Autumn Moisturiser Body Lotion for Dry Skin Women & Men",
   "category": "Personal Care",
   "store": "amazon",
-  "status_at": "2026-11-30T04:07:25",
-  "source": "research-agent",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json",
   "offer": {
    "offer_id": "amzn:B0772X7KT6",
    "name": "ST. D'VENCE Bordelais Autumn Moisturiser Body Lotion for Dry Skin Women & Men",
@@ -22004,21 +22078,27 @@
  },
  "B0G2LPTQC1": {
   "key": "B0G2LPTQC1",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T04:07:25",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Ningen Winter Cherry Body Lotion, 24h Deep Moisture Care, 400g",
   "category": "Personal Care",
   "store": "amazon",
-  "status_at": "2026-11-30T04:07:25",
-  "source": "research-agent",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json",
   "offer": {
    "offer_id": "amzn:B0G2LPTQC1",
    "name": "Ningen Winter Cherry Body Lotion, 24h Deep Moisture Care, 400g",
@@ -23192,21 +23272,27 @@
  },
  "B0HGMVZL1P": {
   "key": "B0HGMVZL1P",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Aalume Custom Wooden Photo Engraved Keychain Personalized Face Portrait Key Ring",
   "category": "Keychains",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json",
   "offer": {
    "offer_id": "amzn:B0HGMVZL1P",
    "name": "Aalume Custom Wooden Photo Engraved Keychain Personalized Face Portrait Key Ring",
@@ -23236,21 +23322,27 @@
  },
  "B0CSZ3BMKD": {
   "key": "B0CSZ3BMKD",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "StarLaser Customized Wooden Keychain for Friends and Couples",
   "category": "Keychains",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CSZ3BMKD",
    "name": "StarLaser Customized Wooden Keychain for Friends and Couples",
@@ -23280,21 +23372,27 @@
  },
  "B0D5VL68ZS": {
   "key": "B0D5VL68ZS",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "MAKEPHOTOGIFTS Customized Keychain With Name Personalized Anniversary gift",
   "category": "Keychains",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json",
   "offer": {
    "offer_id": "amzn:B0D5VL68ZS",
    "name": "MAKEPHOTOGIFTS Customized Keychain With Name Personalized Anniversary gift",
@@ -23324,21 +23422,27 @@
  },
  "B0D6KWDNGZ": {
   "key": "B0D6KWDNGZ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "MAKEPHOTOGIFTS Personalized Calendar keychain Customised Date Highlighted",
   "category": "Keychains",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json",
   "offer": {
    "offer_id": "amzn:B0D6KWDNGZ",
    "name": "MAKEPHOTOGIFTS Personalized Calendar keychain Customised Date Highlighted",
@@ -23368,21 +23472,27 @@
  },
  "B0D5VJK131": {
   "key": "B0D5VJK131",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-30T18:24:15",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "MAKEPHOTOGIFTS Customized Photo Keychain Double side Personalized Keychain",
   "category": "Keychains",
   "store": "amazon",
-  "status_at": "2026-11-30T18:24:15",
-  "source": "research-agent",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json",
   "offer": {
    "offer_id": "amzn:B0D5VJK131",
    "name": "MAKEPHOTOGIFTS Customized Photo Keychain Double side Personalized Keychain",
@@ -32553,5 +32663,357 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B0GCT5KPDS": {
+  "key": "B0GCT5KPDS",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "NYSHIRA Brass Radha Krishna Idol Murti for Pooja",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0919XBLF5": {
+  "key": "B0919XBLF5",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Radha Krishna Idol Radha Krishna Murti for Home Temple Pooja Room (8 Inch) AAB1",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B08RSDMVS3": {
+  "key": "B08RSDMVS3",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Radha Krishna Idol Radha Krishna Murti for Home Temple Pooja Room (8 Inch) 1797",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0FMYV7M6P": {
+  "key": "B0FMYV7M6P",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Lord Ganesh Car Dashboard Idol Figurine Decorative Showpiece with Black Base",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B09WGBGP7X": {
+  "key": "B09WGBGP7X",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "SHARVIL Ganesh Idol Car Dashboard - Hindu Ganesha Statue (Height 3.5 inch) (Red)",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0FXRXB1FZ": {
+  "key": "B0FXRXB1FZ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Ganesh Idol for car Dashboard and Home, Ganpati Ganesha Idol Multicolor",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0HKSCN72B": {
+  "key": "B0HKSCN72B",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Ganesha Idol Car Dashboard Decor, Round Wooden Frame, Blue",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B08HRVL6J1": {
+  "key": "B08HRVL6J1",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Hindu Ganesh for Car Dashboard - Indian Mini Ganesha Statue Decor - Pooja Murti",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0H22JPZMP": {
+  "key": "B0H22JPZMP",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Eminent Hanuman Idol for Car Dashboard, Home, Office Desk",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0D39W4ZP8": {
+  "key": "B0D39W4ZP8",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Amazon Basics Car Neck Rest Pillow - Large",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0B2SBK18B": {
+  "key": "B0B2SBK18B",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "GOLWYN Air Tight Containers For Kitchen Storage Set (1100 Ml, Set of 8)",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0B4G4PLYW": {
+  "key": "B0B4G4PLYW",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "GOLWYN Air Tight Containers For Kitchen Storage Set - Multi-Colour",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B09N4387WL": {
+  "key": "B09N4387WL",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Pamper yourself - gift set hampers for women, birthday, christmas, diwali, new year",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B09H5KX7S6": {
+  "key": "B09H5KX7S6",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "PESCA Flower Fairy String Lights, 3 Meter 15 Led for Home Decoration (Warm White)",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B09JGRJ1FC": {
+  "key": "B09JGRJ1FC",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "One94Store Crystal Diya LED String Fairy Lights",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B07X4HFRM4": {
+  "key": "B07X4HFRM4",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "fizzytech 30 LED 3 Meter Copper String Lights",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0BLHBMLB3": {
+  "key": "B0BLHBMLB3",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "INFISPACE Men & Women Woolen Cap with Gloves & Neck Muffler",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0BMQ9138W": {
+  "key": "B0BMQ9138W",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "BeFall Woolen Beanie/Winter Cap & Neck Warmer (Muffler) Touchscreen Gloves Set",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0GD8LWZ1L": {
+  "key": "B0GD8LWZ1L",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "K D Winter Wear 3-in-1 Cap Muffler Gloves Set for Adults",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0D9BH1735": {
+  "key": "B0D9BH1735",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Women's Indian Wedding Jewelry Set - Bridal Necklace, Earrings, Red (green)",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B08M4QF7V9": {
+  "key": "B08M4QF7V9",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Vaseline Deep Moisture Body Lotion | For Dry Skin",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
+ },
+ "B0G3NZN86L": {
+  "key": "B0G3NZN86L",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-15T18:20:07",
+    "source": "verified-auto-2026-12-15-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Moisture Lock Body Lotion Roll-On",
+  "status_at": "2026-12-15T18:20:07",
+  "source": "verified-auto-2026-12-15-rejected.json"
  }
 }

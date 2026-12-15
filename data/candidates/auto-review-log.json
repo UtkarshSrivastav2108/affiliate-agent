@@ -3012,197 +3012,211 @@
  "B0GCT5KPDS": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0919XBLF5": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B08RSDMVS3": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0FMYV7M6P": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B09WGBGP7X": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": null
  },
  "B0FXRXB1FZ": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desidime.com/deals/shri-ganesha-idol-for-car-2164513"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0HKSCN72B": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "no amazon.in result found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B08HRVL6J1": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desertcart.nz/products/299684555"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0H22JPZMP": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "no amazon.in result found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0D39W4ZP8": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "no amazon.in result found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0B2SBK18B": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.desidime.com/deals/palmolive-brightening-range-with-beauty-pouch-gel-face-wash-100-ml-and-face-masque-100-ml-combo"
  },
  "B0B4G4PLYW": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "no amazon.in result for this ASIN found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none - no amazon.in page for this ASIN in results"
  },
  "B09N4387WL": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "no amazon.in result for this ASIN found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none - no amazon.in page for this ASIN in results"
  },
  "B09H5KX7S6": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "no amazon.in result for this ASIN found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none - no amazon.in page for this ASIN in results"
  },
  "B09JGRJ1FC": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "no amazon.in result for this ASIN found"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "none - no amazon.in page for this ASIN in results"
  },
  "B07X4HFRM4": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.desertcart.com.sa/products/155629060-fizzytech-30-led-3-meter-copper-wire-string-lights-bedroom.md"
  },
  "B0BLHBMLB3": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0BMQ9138W": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0GD8LWZ1L": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0D9BH1735": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "none"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B08M4QF7V9": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.flipkart.com/vaseline-deep-moisture-body-lotion-405-ml-new-pc-1/p/itma6f92300209eb"
  },
  "B0G3NZN86L": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": ""
  },
  "B0D5VL68ZS": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": ""
  },
  "B0D6KWDNGZ": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in result found; closest was https://m.indiamart.com/impcat/calendar-keychain.html (not Amazon)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": ""
  },
  "B0D5VJK131": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in result found; closest was https://www.globallinker.com/products/personalized-double-side-heart-metal-photo-keychain-custom-heart-keychain-7846997 (not Amazon)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": ""
  },
  "B0772X7KT6": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desertcart.vn/products/64571164 (non-Amazon page listing this ASIN; no amazon.in page in results)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result for this ASIN. It appeared only on https://www.desertcart.vn/products/64571164"
  },
  "B0G2LPTQC1": {
   "attempts": 1,
   "last": "2026-12-15",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.hunarsetu.com/en/product/winter-cherry-body-lotion (non-Amazon; no amazon.in page in results)"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result for this ASIN in either search"
  },
  "B08LQRXXNB": {
   "attempts": 1,
   "last": "2026-12-15",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "No amazon.in result for this ASIN. It appeared only on https://www.desertcart.pl/products/338077734"
+ },
+ "B01CCGW4OE": {
+  "attempts": 1,
+  "last": "2026-12-15",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "https://www.desertcart.co.th/products/338077734 (non-Amazon page listing this ASIN; no amazon.in page in results)"
+  "evidence": "No amazon.in result for this ASIN. It appeared only on https://www.desertcart.com.au/products/64740954-gentle-skin-hydrating-face-wash-118ml-paraben-free-sulphate-free"
+ },
+ "B000LQUA6M": {
+  "attempts": 1,
+  "last": "2026-12-15",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result for this ASIN. It appeared only on https://www.desertcart.co.za/products/142264201-kind-to-skin-refreshing-facial-wash-150-ml-100-soap"
  }
 }
