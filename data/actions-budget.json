@@ -1252,8 +1252,12 @@
   "49822282484": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "49910183007": {
+   "name": "Blogger posts",
+   "minutes": 4
   }
  },
- "used": 1312,
- "checked_at": "2026-12-17T03:03"
+ "used": 1316,
+ "checked_at": "2026-12-17T03:41"
 }
