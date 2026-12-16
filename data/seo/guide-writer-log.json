@@ -348,5 +348,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "power-bank-kaise-chune"
+ },
+ {
+  "date": "2026-12-16",
+  "cluster": "radha-krishna-painting",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-16",
+  "cluster": "kitchen-storage",
+  "lang": "hi",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

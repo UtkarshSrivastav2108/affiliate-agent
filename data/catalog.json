@@ -4388,6 +4388,18 @@
     "at": "2026-12-16T04:06:55",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4396,7 +4408,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-16T04:06:55",
+  "status_at": "2026-12-16T13:29:57",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4733,6 +4745,18 @@
     "at": "2026-12-16T04:06:55",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4741,7 +4765,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-16T04:06:55",
+  "status_at": "2026-12-16T13:29:57",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5446,6 +5470,18 @@
     "at": "2026-12-16T04:06:55",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5454,7 +5490,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-16T04:06:55",
+  "status_at": "2026-12-16T13:29:57",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6229,6 +6265,18 @@
     "at": "2026-12-16T04:06:55",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6237,7 +6285,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-16T04:06:55",
+  "status_at": "2026-12-16T13:29:57",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6972,6 +7020,18 @@
     "at": "2026-12-16T04:06:55",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6980,7 +7040,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-16T04:06:55",
+  "status_at": "2026-12-16T13:29:57",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -21259,21 +21319,27 @@
  },
  "B01CCGW4OE": {
   "key": "B01CCGW4OE",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Cetaphil Gentle Skin Hydrating Face Wash (118ml)",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json",
   "offer": {
    "offer_id": "amzn:B01CCGW4OE",
    "name": "Cetaphil Gentle Skin Hydrating Face Wash (118ml)",
@@ -21303,21 +21369,27 @@
  },
  "B000LQUA6M": {
   "key": "B000LQUA6M",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Simple Kind To Skin Refreshing Facial Wash (150ml)",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json",
   "offer": {
    "offer_id": "amzn:B000LQUA6M",
    "name": "Simple Kind To Skin Refreshing Facial Wash (150ml)",
@@ -21347,21 +21419,27 @@
  },
  "B0GYCT961V": {
   "key": "B0GYCT961V",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Ghar Soaps De-Tan Face Wash (100ml)",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GYCT961V",
    "name": "Ghar Soaps De-Tan Face Wash (100ml)",
@@ -21391,21 +21469,27 @@
  },
  "B08M4T5FJG": {
   "key": "B08M4T5FJG",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Vaseline Deep Moisture Body Lotion (600ml)",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json",
   "offer": {
    "offer_id": "amzn:B08M4T5FJG",
    "name": "Vaseline Deep Moisture Body Lotion (600ml)",
@@ -21435,21 +21519,27 @@
  },
  "B07VKM2HR5": {
   "key": "B07VKM2HR5",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "NIVEA Nourishing Body Milk (600ml)",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json",
   "offer": {
    "offer_id": "amzn:B07VKM2HR5",
    "name": "NIVEA Nourishing Body Milk (600ml)",
@@ -33649,5 +33739,405 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B0CPJKQ1PH": {
+  "key": "B0CPJKQ1PH",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "The Castle Decor Shiva Mahadev painting with frame Big Size(36x60'')",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0CTSVKJ2N": {
+  "key": "B0CTSVKJ2N",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "HELGA Lord Shiv Ji Mahadev Painting for Living Room, Drawing Room",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0BYF824WZ": {
+  "key": "B0BYF824WZ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CROWN Mahadev Shiva by Jamini roy painting Photo Frame with acrylic Glass (12 x 18 inch)",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0GPX3LMCL": {
+  "key": "B0GPX3LMCL",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Pital Nagri Arts Brass Pooja Thali Set 10 Pieces, 12 Inch Pure Brass Aarti Thali",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0D7NPCFMV": {
+  "key": "B0D7NPCFMV",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Brass Pooja Thali Set Lite (Pack of 7)",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0HH6R51HC": {
+  "key": "B0HH6R51HC",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Lord Ganesha Idol for Car Dashboard, Home Decor & Gifting",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B09C28V794": {
+  "key": "B09C28V794",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "SAUDEEP INDIA Lord Ganpati/Ganesha Idol for Car Dashboard, Desk, Home Decor, Office Table",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0CJJKSXW1": {
+  "key": "B0CJJKSXW1",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Ross Electric Hot Water Bag & Heating Pad",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0DK7CPX1S": {
+  "key": "B0DK7CPX1S",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Artificial 6 feet Long Christmas Tree -D- Xmas Tree with Solid Iron Metal Legs",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0DPG3DZM9": {
+  "key": "B0DPG3DZM9",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Artificial 6 feet Tall Christmas Tree -R- Xmas Tree with Solid Iron Metal Legs",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0HF4NHT5Y": {
+  "key": "B0HF4NHT5Y",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "6 Feet Green Christmas Tree with Metal Legs",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0DPG5DFFQ": {
+  "key": "B0DPG5DFFQ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "6 feet Long Artificial Christmas Tree -L- Christmas Tree with Solid Iron Metal Legs",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B09NF4T9CB": {
+  "key": "B09NF4T9CB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "PartyFlex Artificial 6 feet Christmas Tree Xmas Tree with Solid Metal Legs",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0G1KM138Y": {
+  "key": "B0G1KM138Y",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Parkash Store 6 Feet Tall Green Artificial Christmas Tree with Solid Iron Metal Legs",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0FYN82RYZ": {
+  "key": "B0FYN82RYZ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Handmade Clay Santa Claus Figurines Set of 3",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B09N45MMXJ": {
+  "key": "B09N45MMXJ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "BHOOLU&GOOLU Santa Claus Lover Couple for Christmas Decoration - 2 Pcs Set",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B07L5TNQ1K": {
+  "key": "B07L5TNQ1K",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Decorative Buckets: Set of 4 Santa Claus Candy Pens & Stand Christmas Decorations",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0G2RP6MN2": {
+  "key": "B0G2RP6MN2",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "6Pc Santa Claus Christmas Decoration Combo Pack",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0HNN97V3R": {
+  "key": "B0HNN97V3R",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Poster Set of 50 for Room Decoration",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B09PDHGMX5": {
+  "key": "B09PDHGMX5",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Fairy Lights Battery Operated String Lights - 60 LED with Remote Timer, 20FT, Warm White",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0F3D9LY52": {
+  "key": "B0F3D9LY52",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Perfume Gift Set for Men and Women",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0CSKD2S3R": {
+  "key": "B0CSKD2S3R",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Engage Perfume Gift Set for Men and Women",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0GVT2TWMG": {
+  "key": "B0GVT2TWMG",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Adilqadri Perfume Gift Set for Men & Women (Pack of 4 x 10ml)",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B08N69P1WQ": {
+  "key": "B08N69P1WQ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Sebolin Lip & Dry Skin Care Winter Cream",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
+ },
+ "B0F746T8MZ": {
+  "key": "B0F746T8MZ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-16T13:29:57",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Body Booze Natural Moisturising Lip Balm (100g, Mint)",
+  "status_at": "2026-12-16T13:29:57",
+  "source": "verified-auto-2026-12-16-rejected.json"
  }
 }
