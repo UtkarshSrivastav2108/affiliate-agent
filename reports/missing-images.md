@@ -2,20 +2,20 @@
 
 - Products: 116
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
-- Representative licensed photos (labelled "Similar item", CC attribution): 33
-- Photo not available (compact panel, title + store button shown): 83
-- Stored locally: 33 · served from the source's URL: 0 · temporary (24 h refresh): 0
-- Duplicate images across products: 6 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0GSWKP9Q5 = B08QNDMG8V)
+- Representative licensed photos (labelled "Similar item", CC attribution): 34
+- Photo not available (compact panel, title + store button shown): 82
+- Stored locally: 34 · served from the source's URL: 0 · temporary (24 h refresh): 0
+- Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 116 (33 representative, 83 tile)
+- Products with a verified image: 116 (34 representative, 82 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 33 representative, 83 unavailable
+- By status: 34 representative, 82 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (83)
+## Products still needing an exact photo (82)
 
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
 - B01LWYDEQ7 Pigeon Mini Handy Chopper with 3 Blades
@@ -95,7 +95,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0FTZB3N91 CELLO Airlock Storage Canister Set of 6
 - B0FWKK76M1 Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting
 - B0G1YBM73M Livin'luxe Nataraja Round Embossed Wall Art
-- B0G5FQJDP2 3D Moon Crystal Globe Night Light with Wooden Base
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
 - B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable

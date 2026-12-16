@@ -1,30 +1,44 @@
 [
  {
-  "asin": "B006QHB88O",
-  "title": "L'Oréal Paris Permanent Hair Colour (3 Natural Darkest Brown)",
-  "category": "Beauty",
-  "blurb": "A permanent hair colour in the shade Natural Darkest Brown.",
-  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/",
+  "asin": "B07SM98M29",
+  "title": "Quace Battery Operated 20 LED String Lights for Bedroom and Indoor Christmas Tree",
+  "category": "Home Decor",
+  "blurb": "Battery-operated warm yellow 20-LED string lights for decorating bedrooms and Christmas trees.",
+  "seen_at": "https://www.amazon.in/Quace-Battery-Operated-Blossom-Christmas/dp/B07SM98M29",
   "trend": {
-   "source": "bestseller",
-   "detail": "Ranked in the top 10 of the amazon.in Beauty bestseller report (MetricsCart tracker). Wedding season grooming demand adds to it.",
-   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/"
+   "source": "season",
+   "detail": "December Christmas and New Year decoration demand; fairy lights are a staple of festive home décor",
+   "evidence_url": ""
   },
-  "discovered_at": "2026-11-29T16:49",
+  "discovered_at": "2026-12-16T19:34",
   "source": "trending-agent"
  },
  {
-  "asin": "B003Q8RTAW",
-  "title": "Himalaya Lip Balm",
-  "category": "Personal Care",
-  "blurb": "Lip balm for soothing dry and cracked lips.",
-  "seen_at": "https://www.amazon.in/Himalaya-Herbals-Lip-Balm-grams/dp/B003Q8RTAW",
+  "asin": "B0G2SVJ3Z4",
+  "title": "The Purple Tree Decorative Christmas Star and Ring Curtain Lights (2.5 mtr, 138 LED)",
+  "category": "Home Decor",
+  "blurb": "Multicolor star-and-ring LED curtain string lights with 8 flashing modes for Christmas decoration.",
+  "seen_at": "https://www.amazon.in/Purple-Tree-Decorative-Christmas-Multicolor/dp/B0G2SVJ3Z4",
   "trend": {
    "source": "season",
-   "detail": "Winter dry-lip care demand",
+   "detail": "December Christmas decoration demand; curtain lights suit festive and wedding-season decor",
    "evidence_url": ""
   },
-  "discovered_at": "2026-11-29T14:47",
+  "discovered_at": "2026-12-16T19:34",
+  "source": "trending-agent"
+ },
+ {
+  "asin": "B0HKPX2DD3",
+  "title": "CALANDIS Christmas Light LED C7 String Lights for Indoor Outdoor Party Christmas Tree",
+  "category": "Home Decor",
+  "blurb": "A 5 metre, 20-light C7 LED string set for Christmas trees and party decoration.",
+  "seen_at": "https://www.amazon.in/CALANDIS-Christmas-String-Lights-Outdoor/dp/B0HKPX2DD3",
+  "trend": {
+   "source": "season",
+   "detail": "December Christmas decoration demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-16T19:34",
   "source": "trending-agent"
  },
  {

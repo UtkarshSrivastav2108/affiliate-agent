@@ -448,5 +448,35 @@
   "discovered_at": "2026-11-29T16:49",
   "source": "trending-agent",
   "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B006QHB88O",
+  "title": "L'Oréal Paris Permanent Hair Colour (3 Natural Darkest Brown)",
+  "category": "Beauty",
+  "blurb": "A permanent hair colour in the shade Natural Darkest Brown.",
+  "seen_at": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/",
+  "trend": {
+   "source": "bestseller",
+   "detail": "Ranked in the top 10 of the amazon.in Beauty bestseller report (MetricsCart tracker). Wedding season grooming demand adds to it.",
+   "evidence_url": "https://metricscart.com/bestseller-reports/amazon-in/categories/Beauty/"
+  },
+  "discovered_at": "2026-11-29T16:49",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B003Q8RTAW",
+  "title": "Himalaya Lip Balm",
+  "category": "Personal Care",
+  "blurb": "Lip balm for soothing dry and cracked lips.",
+  "seen_at": "https://www.amazon.in/Himalaya-Herbals-Lip-Balm-grams/dp/B003Q8RTAW",
+  "trend": {
+   "source": "season",
+   "detail": "Winter dry-lip care demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-11-29T14:47",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
  }
 ]

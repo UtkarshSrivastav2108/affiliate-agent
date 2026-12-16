@@ -1026,41 +1026,49 @@
  "B07XJYFM5V": {
   "asin": "B07XJYFM5V",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:40+00:00",
+  "checked_at": "2026-12-16T14:00:03+00:00",
   "reasons": [
    "8a3a998d-ca5e-4922-8247-7fa97782c509: license by-sa not allowed",
    "b04161f3-d3e9-4b9c-8fd6-ecfc256647c0: not relevant (title lacks core keyword)",
+   "bc896770-73c7-4ebf-ba43-1333f97c42b0: license by-sa not allowed",
    "8a62d332-6700-4294-999a-1063ef90a67e: license by-sa not allowed",
-   "33458ab1-a7b7-466d-ae82-8683a7fe0aba: license by-sa not allowed",
-   "cd20987e-5b58-40dc-96c8-2f1d1c760575: not relevant (tags lack product keywords)"
+   "aa2aacf2-7480-44cc-88fe-31a0479e1f0f: license by-sa not allowed"
   ]
  },
  "B09WK9BG2J": {
   "asin": "B09WK9BG2J",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-16T14:00:10+00:00",
   "reasons": [
-   "audit rejected similar photo: design mismatch: Eiffel-tower keychain for a Shiva Trishul keychain"
+   "f1831bad-a588-4ff8-8148-a2e9b04259e0: shows another brand/logo (bitcoin)",
+   "9a68b359-5cb8-4003-b144-340f164815d1: not relevant (title lacks core keyword)",
+   "386b2387-47a5-4e8d-af54-ad53bde61891: 500x299 too small",
+   "669dc70d-79dd-401f-a882-f477abb4ab09: 377x500 too small",
+   "d9346536-e621-47c6-8f2b-ffe6cbe18df1: 333x500 too small"
   ]
  },
  "B0D1R4P5JH": {
   "asin": "B0D1R4P5JH",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-16T14:00:11+00:00",
   "reasons": [
-   "audit rejected similar photo: design mismatch: propeller keychain for a Mahadev keychain"
+   "f1831bad-a588-4ff8-8148-a2e9b04259e0: shows another brand/logo (bitcoin)",
+   "9a68b359-5cb8-4003-b144-340f164815d1: not relevant (title lacks core keyword)",
+   "386b2387-47a5-4e8d-af54-ad53bde61891: 500x299 too small",
+   "669dc70d-79dd-401f-a882-f477abb4ab09: 377x500 too small",
+   "d9346536-e621-47c6-8f2b-ffe6cbe18df1: 333x500 too small"
   ]
  },
  "B0B18R54LD": {
   "asin": "B0B18R54LD",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:45+00:00",
+  "checked_at": "2026-12-16T14:00:16+00:00",
   "reasons": [
    "b1098c74-8606-47aa-8178-4bdb92f7fe23: title does not name the product type (rudraksha mala)",
    "291d8cb2-5ab5-4264-87fd-c957c0076240: license by-sa not allowed",
+   "363bdc75-6d26-4ad6-b7d9-f8c77fb0fcc2: not relevant (title names a place/landmark ('temple'), not a product)",
    "8f68651b-1395-4c8c-bd2f-f66b3795d33c: not relevant (title lacks core keyword)",
-   "ef43358b-25f1-4938-ad40-8e6e2b691c75: license by-sa not allowed",
-   "363bdc75-6d26-4ad6-b7d9-f8c77fb0fcc2: not relevant (title names a place/landmark ('temple'), not a product)"
+   "ef43358b-25f1-4938-ad40-8e6e2b691c75: license by-sa not allowed"
   ]
  },
  "B0D7MM7SLT": {
@@ -1118,7 +1126,7 @@
  "B0CH4Q3M2D": {
   "asin": "B0CH4Q3M2D",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:51+00:00",
+  "checked_at": "2026-12-16T14:00:22+00:00",
   "reasons": [
    "ec6c8253-032c-449e-8b5f-3b0f6c7b2750: license by-sa not allowed",
    "96f86884-e7af-4dfd-867d-67d1b47fa40a: not relevant (title lacks core keyword)",
@@ -1130,7 +1138,7 @@
  "B0G8KJRDMM": {
   "asin": "B0G8KJRDMM",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:52+00:00",
+  "checked_at": "2026-12-16T14:00:24+00:00",
   "reasons": [
    "ec6c8253-032c-449e-8b5f-3b0f6c7b2750: license by-sa not allowed",
    "96f86884-e7af-4dfd-867d-67d1b47fa40a: not relevant (title lacks core keyword)",
@@ -1142,7 +1150,7 @@
  "B0CTFD4MGD": {
   "asin": "B0CTFD4MGD",
   "status": "none",
-  "checked_at": "2026-11-29T12:43:54+00:00",
+  "checked_at": "2026-12-16T14:00:26+00:00",
   "reasons": [
    "ec6c8253-032c-449e-8b5f-3b0f6c7b2750: license by-sa not allowed",
    "96f86884-e7af-4dfd-867d-67d1b47fa40a: not relevant (title lacks core keyword)",
@@ -1154,25 +1162,37 @@
  "B0H6G1TFF6": {
   "asin": "B0H6G1TFF6",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-16T14:00:32+00:00",
   "reasons": [
-   "audit rejected similar photo: not a product (grunge frame texture)"
+   "5dc6bc63-afd7-4fc4-8303-0098a2ca2ea8: not relevant (title lacks core keyword)",
+   "5aa53805-d900-4f5c-b32b-a34b21932416: not relevant (title lacks core keyword)",
+   "9aceacd1-076f-412c-8831-bc7c75035b46: not relevant (title lacks core keyword)",
+   "0983c6fb-74ba-4b07-853b-ea7ce6a00318: not relevant (title lacks core keyword)",
+   "46eb2cc8-251a-4090-8815-c0a5c93efa88: not relevant (title lacks core keyword)"
   ]
  },
  "B09RB7BR2C": {
   "asin": "B09RB7BR2C",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-16T14:00:34+00:00",
   "reasons": [
-   "audit rejected similar photo: not a product (grunge frame texture)"
+   "5dc6bc63-afd7-4fc4-8303-0098a2ca2ea8: not relevant (title lacks core keyword)",
+   "5aa53805-d900-4f5c-b32b-a34b21932416: not relevant (title lacks core keyword)",
+   "9aceacd1-076f-412c-8831-bc7c75035b46: not relevant (title lacks core keyword)",
+   "0983c6fb-74ba-4b07-853b-ea7ce6a00318: not relevant (title lacks core keyword)",
+   "46eb2cc8-251a-4090-8815-c0a5c93efa88: not relevant (title lacks core keyword)"
   ]
  },
  "B0F7LLN5KL": {
   "asin": "B0F7LLN5KL",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-16T14:00:35+00:00",
   "reasons": [
-   "audit rejected similar photo: not a product (grunge frame texture)"
+   "5dc6bc63-afd7-4fc4-8303-0098a2ca2ea8: not relevant (title lacks core keyword)",
+   "5aa53805-d900-4f5c-b32b-a34b21932416: not relevant (title lacks core keyword)",
+   "9aceacd1-076f-412c-8831-bc7c75035b46: not relevant (title lacks core keyword)",
+   "0983c6fb-74ba-4b07-853b-ea7ce6a00318: not relevant (title lacks core keyword)",
+   "46eb2cc8-251a-4090-8815-c0a5c93efa88: not relevant (title lacks core keyword)"
   ]
  },
  "B08L1WH5WH": {
@@ -1204,23 +1224,41 @@
  "B09NRBHC8C": {
   "asin": "B09NRBHC8C",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-16T14:00:42+00:00",
   "reasons": [
-   "audit rejected similar photo: not a moon lamp (city at night)"
+   "openverse search failed: HTTP Error 500: Internal Server Error"
   ]
  },
  "B0G5FQJDP2": {
   "asin": "B0G5FQJDP2",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: not a moon lamp (plant silhouette)"
-  ]
+  "path": "/assets/products/openverse/B0G5FQJDP2-5be517c9.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-16T14:00:53+00:00",
+  "validated_at": "2026-12-16T14:00:53+00:00",
+  "sha256": "5be517c991e7805f7e891a405df93bae4c0de4bc294080f7bb71a5237a58d6d4",
+  "expires_at": null,
+  "openverse_id": "6a92fced-9177-40fa-ab96-b83654a0464c",
+  "title": "moon lamp",
+  "creator": "OiMax",
+  "creator_url": "https://www.flickr.com/photos/72396314@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/72396314@N00/2504507951",
+  "provider": "flickr",
+  "attribution": "Image: \"moon lamp\" by OiMax, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/72396314@N00/2504507951 (resized)",
+  "relevance": "title has 'moon lamp', tags have 'lamp'",
+  "query": "moon lamp"
  },
  "B0913LWRKP": {
   "asin": "B0913LWRKP",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:07+00:00",
+  "checked_at": "2026-12-16T14:01:01+00:00",
   "reasons": [
    "d6512993-fc07-476e-9670-470f682360b5: not relevant (title names a place/landmark ('temple'), not a product)",
    "727d9dd2-b813-49dc-8d31-a8a0db461bb0: not relevant (title lacks core keyword)",
@@ -1232,7 +1270,7 @@
  "B0FSSTXTX9": {
   "asin": "B0FSSTXTX9",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:08+00:00",
+  "checked_at": "2026-12-16T14:01:03+00:00",
   "reasons": [
    "d6512993-fc07-476e-9670-470f682360b5: not relevant (title names a place/landmark ('temple'), not a product)",
    "727d9dd2-b813-49dc-8d31-a8a0db461bb0: not relevant (title lacks core keyword)",
@@ -1244,9 +1282,13 @@
  "B0C53VDCF7": {
   "asin": "B0C53VDCF7",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-16T14:01:07+00:00",
   "reasons": [
-   "audit rejected similar photo: design mismatch: cat memorial figurine for a couple figurine"
+   "1a751f66-eabb-4216-a774-e06bf8c1d419: not relevant (title lacks core keyword)",
+   "90e744ef-d9a1-4206-8072-13bfc94e987c: not relevant (title lacks core keyword)",
+   "da181fc7-672b-404f-95d0-da609adcc0e7: not relevant (title lacks core keyword)",
+   "db312115-534f-4055-9331-3451cbba829b: license by-sa not allowed",
+   "8475657b-b573-41aa-bfee-a33c608f5065: not relevant (title lacks core keyword)"
   ]
  },
  "B0965L8WVH": {

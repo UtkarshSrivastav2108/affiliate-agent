@@ -1232,8 +1232,16 @@
   "49792697706": {
    "name": "Blogger posts",
    "minutes": 4
+  },
+  "49811168913": {
+   "name": "SEO agent",
+   "minutes": 1
+  },
+  "49807295441": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 1298,
- "checked_at": "2026-12-16T18:55"
+ "used": 1300,
+ "checked_at": "2026-12-16T19:34"
 }
