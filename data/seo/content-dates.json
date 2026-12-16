@@ -68,8 +68,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "13fe7d8db8b06fb2",
-  "date": "2026-12-16"
+  "hash": "8f20ab5fca274f7a",
+  "date": "2026-12-17"
  },
  "sitemap:/picks.html": {
   "hash": "459640632fb26a11",
@@ -84,8 +84,8 @@
   "date": "2026-12-16"
  },
  "sitemap:/home-kitchen.html": {
-  "hash": "1f3461db1e4203ce",
-  "date": "2026-12-16"
+  "hash": "179530b5cc7ed921",
+  "date": "2026-12-17"
  },
  "sitemap:/electronics.html": {
   "hash": "18c969044d76519a",
@@ -124,8 +124,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "4e68f3f7bfaec62b",
-  "date": "2026-12-16"
+  "hash": "35c72d8888263d40",
+  "date": "2026-12-17"
  },
  "sitemap:/about.html": {
   "hash": "decae9ee520aa564",
@@ -272,8 +272,8 @@
   "date": "2026-12-16"
  },
  "sitemap:/hindi-guides.html": {
-  "hash": "8422a17690bc0391",
-  "date": "2026-12-16"
+  "hash": "3ac61eb7e9552533",
+  "date": "2026-12-17"
  },
  "sitemap:/shiv-ji-ki-painting-aur-murti.html": {
   "hash": "e809bc23dd8d0428",
@@ -1098,5 +1098,13 @@
  "sitemap:/stories/shivling-ghar-me-kaise-rakhe.html": {
   "hash": "db2450067d7c9ad4",
   "date": "2026-12-16"
+ },
+ "/guides/electric-kettle-kaise-chune.html": {
+  "hash": "e31af28abc9a6466",
+  "date": "2026-12-17"
+ },
+ "sitemap:/guides/electric-kettle-kaise-chune.html": {
+  "hash": "d50a83382c21c610",
+  "date": "2026-12-17"
  }
 }

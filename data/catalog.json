@@ -2501,7 +2501,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-17T04:46:52"
   },
   "title": "URBAN INSPIRATIONS Antique Decorative Metal Wall Clock",
   "category": "Home Decor",
@@ -2544,7 +2545,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0FXH6VM1W": {
   "key": "B0FXH6VM1W",
@@ -4412,6 +4414,18 @@
     "at": "2026-12-16T19:27:36",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4420,7 +4434,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-16T19:27:36",
+  "status_at": "2026-12-17T04:46:52",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4781,6 +4795,18 @@
     "at": "2026-12-16T19:27:36",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4789,7 +4815,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-16T19:27:36",
+  "status_at": "2026-12-17T04:46:52",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5518,6 +5544,18 @@
     "at": "2026-12-16T19:27:36",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5526,7 +5564,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-16T19:27:36",
+  "status_at": "2026-12-17T04:46:52",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6325,6 +6363,18 @@
     "at": "2026-12-16T19:27:36",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6333,7 +6383,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-16T19:27:36",
+  "status_at": "2026-12-17T04:46:52",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7092,6 +7142,18 @@
     "at": "2026-12-16T19:27:36",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7100,7 +7162,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-16T19:27:36",
+  "status_at": "2026-12-17T04:46:52",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -11881,13 +11943,19 @@
  },
  "B0GPN9GHP9": {
   "key": "B0GPN9GHP9",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -11896,8 +11964,8 @@
   "title": "American Tourister Brett 4.0 31 L Backpack",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0GPN9GHP9",
@@ -11932,13 +12000,19 @@
  },
  "B0FKH2LW8Q": {
   "key": "B0FKH2LW8Q",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -11947,8 +12021,8 @@
   "title": "American Tourister Nexa Style 01 36 L Backpack",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0FKH2LW8Q",
@@ -11983,13 +12057,19 @@
  },
  "B0BTD4S4XF": {
   "key": "B0BTD4S4XF",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -11998,8 +12078,8 @@
   "title": "American Tourister Valex 28 L Laptop Backpack",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0BTD4S4XF",
@@ -12034,13 +12114,19 @@
  },
  "B0FFT7M2L3": {
   "key": "B0FFT7M2L3",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -12049,8 +12135,8 @@
   "title": "American Tourister Valex 36 L Laptop Backpack",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0FFT7M2L3",
@@ -12085,13 +12171,19 @@
  },
  "B0D62TZQH2": {
   "key": "B0D62TZQH2",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -12100,8 +12192,8 @@
   "title": "WildHorn RFID Protected Leather Wallet for Men",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0D62TZQH2",
@@ -12136,13 +12228,19 @@
  },
  "B0HLYJKMD5": {
   "key": "B0HLYJKMD5",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -12151,8 +12249,8 @@
   "title": "Caballus Leather Wallet for Men with Card Slots",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0HLYJKMD5",
@@ -12187,13 +12285,19 @@
  },
  "B0G6THNJ6W": {
   "key": "B0G6THNJ6W",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -12202,8 +12306,8 @@
   "title": "WildHorn Men's Genuine Leather Belt",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0G6THNJ6W",
@@ -12238,13 +12342,19 @@
  },
  "B076FQMZZ1": {
   "key": "B076FQMZZ1",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -12253,8 +12363,8 @@
   "title": "Hornbull Men's Brown Wallet & Belt Gift Set",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B076FQMZZ1",
@@ -12289,13 +12399,19 @@
  },
  "B0CW1KVNL8": {
   "key": "B0CW1KVNL8",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -12304,8 +12420,8 @@
   "title": "Minimalist 2% Alpha Arbutin Serum for Dark Spots",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0CW1KVNL8",
@@ -12340,13 +12456,19 @@
  },
  "B0B97B7GLK": {
   "key": "B0B97B7GLK",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T01:59:57",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {
@@ -12355,8 +12477,8 @@
   "title": "NIVEA Derma Skin Clear Face Toner",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-11-29T01:59:57",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "published_unverified": true,
   "offer": {
    "offer_id": "amzn:B0B97B7GLK",
@@ -17497,21 +17619,27 @@
  },
  "B074SGSPYT": {
   "key": "B074SGSPYT",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "ST. D'VENCE Alpine Winter Edition Body Lotion for Dry Skin Women & Men",
   "category": "Personal Care",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "offer": {
    "offer_id": "amzn:B074SGSPYT",
    "name": "ST. D'VENCE Alpine Winter Edition Body Lotion for Dry Skin Women & Men",
@@ -17541,21 +17669,27 @@
  },
  "B0DNFNQJC3": {
   "key": "B0DNFNQJC3",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "ST. D'VENCE Alpine Winter Edition Body Lotion for Dry Skin Women & Men",
   "category": "Personal Care",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DNFNQJC3",
    "name": "ST. D'VENCE Alpine Winter Edition Body Lotion for Dry Skin Women & Men",
@@ -17585,21 +17719,27 @@
  },
  "B00WIX0CUK": {
   "key": "B00WIX0CUK",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:07:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "ST. D'VENCE All Seasons Original Moisturizer Body Lotion for Winter with Almond Oil",
   "category": "Personal Care",
   "store": "amazon",
-  "status_at": "2026-11-29T14:07:19",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "offer": {
    "offer_id": "amzn:B00WIX0CUK",
    "name": "ST. D'VENCE All Seasons Original Moisturizer Body Lotion for Winter with Almond Oil",
@@ -20553,21 +20693,27 @@
  },
  "B003Q8RTAW": {
   "key": "B003Q8RTAW",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Himalaya Lip Balm",
   "category": "Personal Care",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-16-rejected.json",
   "offer": {
    "offer_id": "amzn:B003Q8RTAW",
    "name": "Himalaya Lip Balm",
@@ -20597,21 +20743,27 @@
  },
  "B0CKHWSXM3": {
   "key": "B0CKHWSXM3",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "BAAL Woolen White Stole/Muffler For Women and Girls for Winter Season",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CKHWSXM3",
    "name": "BAAL Woolen White Stole/Muffler For Women and Girls for Winter Season",
@@ -20641,21 +20793,27 @@
  },
  "B0CN9H1V7C": {
   "key": "B0CN9H1V7C",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Confidence Printed Designer Stole Warm and Cozy Winter Wear Shawl for Girls and Women",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CN9H1V7C",
    "name": "Confidence Printed Designer Stole Warm and Cozy Winter Wear Shawl for Girls and Women",
@@ -20685,21 +20843,27 @@
  },
  "B0CMD63CXN": {
   "key": "B0CMD63CXN",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T14:49:00",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Confidence Designer Winter Wear Stole/Muffler for Girls and Women",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-11-29T14:49:00",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CMD63CXN",
    "name": "Confidence Designer Winter Wear Stole/Muffler for Girls and Women",
@@ -21629,21 +21793,27 @@
  },
  "B006QHB88O": {
   "key": "B006QHB88O",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-11-29T16:58:36",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-16-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "L'Oréal Paris Permanent Hair Colour (3 Natural Darkest Brown)",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-11-29T16:58:36",
-  "source": "research-agent",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-16-rejected.json",
   "offer": {
    "offer_id": "amzn:B006QHB88O",
    "name": "L'Oréal Paris Permanent Hair Colour (3 Natural Darkest Brown)",
@@ -34849,5 +35019,53 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B07SM98M29": {
+  "key": "B07SM98M29",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Quace Battery Operated 20 LED String Lights for Bedroom and Indoor Christmas Tree",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json"
+ },
+ "B0G2SVJ3Z4": {
+  "key": "B0G2SVJ3Z4",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "The Purple Tree Decorative Christmas Star and Ring Curtain Lights (2.5 mtr, 138 LED)",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json"
+ },
+ "B0HKPX2DD3": {
+  "key": "B0HKPX2DD3",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-17T04:46:52",
+    "source": "verified-auto-2026-12-17-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CALANDIS Christmas Light LED C7 String Lights for Indoor Outdoor Party Christmas Tree",
+  "status_at": "2026-12-17T04:46:52",
+  "source": "verified-auto-2026-12-17-rejected.json"
  }
 }
