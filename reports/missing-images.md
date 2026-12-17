@@ -2,20 +2,20 @@
 
 - Products: 116
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
-- Representative licensed photos (labelled "Similar item", CC attribution): 34
-- Photo not available (compact panel, title + store button shown): 82
-- Stored locally: 34 · served from the source's URL: 0 · temporary (24 h refresh): 0
+- Representative licensed photos (labelled "Similar item", CC attribution): 39
+- Photo not available (compact panel, title + store button shown): 77
+- Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 116 (34 representative, 82 tile)
+- Products with a verified image: 116 (39 representative, 77 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 34 representative, 82 unavailable
+- By status: 39 representative, 77 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (82)
+## Products still needing an exact photo (77)
 
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
 - B01LWYDEQ7 Pigeon Mini Handy Chopper with 3 Blades
@@ -26,8 +26,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B07FWWMJ6N ATMAH "Oh Not You Again" Coir Doormat
 - B07LF3PQYF Global Grabbers Meditating Sitting Buddha Idol Statue Showpiece
 - B07PNJGH6Q Tamatina Religious Art Canvas Painting - Shiva Mahadev - Lord Shiva - Large Wall
-- B07QLF1C82 STITCHNEST Jute Cushion Covers, Set of 5, Yellow Print
-- B07QX71HS8 AEROHAVEN Handmade Jute Cushion Covers, Set of 5 (16x16)
 - B07XJYFM5V Gold Plated Apple Shaped Ganesha Car Dashboard Idol
 - B07ZQBTZJ6 Onlymat "Don't Ring Bell" Coir Doormat
 - B081WY4GBS Onlymat "Scrub The Floor" Coir Doormat
@@ -37,9 +35,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B087FXHB6J ZEBRONICS Companion 107 Wireless Keyboard & Mouse Combo
 - B089QT2XKN BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
-- B08Y6YKXM2 Yellow Weaves Jute Texture Cushion Covers, Set of 5
 - B0913LWRKP Chhariya Golden Metal Elephant Showpiece, Set of 2
-- B09175YYK1 RD TREND Printed Jute Cushion Covers 16x16
 - B0965L8WVH Sawcart Couple on Scooter Figurine Showpiece, 23 cm
 - B09961Q2KF Home Self Design Cotton Table Runner, 4 Seater
 - B09GVYMJJ2 Xiaomi Mi Beard Trimmer 2, Type-C Charging, LED Display
@@ -55,7 +51,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0BCDRBZF5 HOMESTEAD Seagrass Storage Baskets, 2-Pack
 - B0BFCZTYJH Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration
 - B0BPCQBCNP CELLO Diamond Kitchen Storage Containers, Set of 24 with Lids
-- B0BT25NYVR ARTSY Artificial Rose Flower Bunch, Cream Pink, 70 cm
 - B0BVR7PGQ7 Noise ColorFit Ultra 3 Bluetooth Calling Smart Watch, 1.96" AMOLED
 - B0C46R8KMK Art Street Green Ceramic Flower Vase with Groove
 - B0C53VDCF7 SATYAM KRAFT Romantic Couple Figurine

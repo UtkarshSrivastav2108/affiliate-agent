@@ -959,6 +959,30 @@
    "hook": "Top 4 Amazing Student Gadgets",
    "pattern": "benefit",
    "found": "2026-12-16"
+  },
+  {
+   "video_id": "7v8j0gcZvwA",
+   "title": "Scam Alert ⚠️ #shorts",
+   "views": 1831077,
+   "median": 608074,
+   "ratio": 3.0,
+   "channel": "Gyan Therapy",
+   "published": "2026-12-02",
+   "hook": "Scam Alert ⚠️",
+   "pattern": "curiosity",
+   "found": "2026-12-17"
+  },
+  {
+   "video_id": "chcdADl4HkE",
+   "title": "I Tried Most Safe & Secure Android UI - Graphene OS !",
+   "views": 1831935,
+   "median": 608074,
+   "ratio": 3.0,
+   "channel": "Gyan Therapy",
+   "published": "2026-12-01",
+   "hook": "I Tried Most Safe & Secure Android UI - Graphene OS",
+   "pattern": "benefit",
+   "found": "2026-12-17"
   }
  ],
  "patterns": {
@@ -1002,9 +1026,9 @@
  "lessons": [],
  "uses": {},
  "discovered_at": "2026-12-16",
- "researched_at": "2026-12-16",
+ "researched_at": "2026-12-17",
  "dropped": [
   "UCLCrOOvXHM0GvivUuIc9M5g"
  ],
- "learned_at": "2026-12-16"
+ "learned_at": "2026-12-17"
 }

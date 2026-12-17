@@ -3589,5 +3589,54 @@
   "outcome": "reject",
   "detail": "not confirmed by search twice",
   "evidence": "https://www.desertcart.co.za/products/505015495-derma-skin-clear-toner-200ml-cleansing-and-hydrating-salicylic-acid"
+ },
+ "B09MS3T43L": {
+  "attempts": 1,
+  "last": "2026-12-17",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HKWN5MKK": {
+  "attempts": 1,
+  "last": "2026-12-17",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HCNFXDYB": {
+  "attempts": 1,
+  "last": "2026-12-17",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HS53SRNQ": {
+  "attempts": 1,
+  "last": "2026-12-17",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CP3MLTXB": {
+  "attempts": 1,
+  "last": "2026-12-17",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CQ8Q1RM3": {
+  "attempts": 1,
+  "last": "2026-12-17",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CNLP4HHR": {
+  "attempts": 1,
+  "last": "2026-12-17",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
  }
 }

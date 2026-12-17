@@ -1294,9 +1294,13 @@
  "B0965L8WVH": {
   "asin": "B0965L8WVH",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-17T09:15:28+00:00",
   "reasons": [
-   "audit rejected similar photo: design mismatch: cat memorial figurine for a couple-on-scooter figurine"
+   "19f167e7-90c4-4021-bbf3-26e68d522331: not relevant (title lacks core keyword)",
+   "0ce28bc7-d039-41e2-b091-dd7bdd134f96: not relevant (title lacks core keyword)",
+   "da181fc7-672b-404f-95d0-da609adcc0e7: not relevant (title lacks core keyword)",
+   "8475657b-b573-41aa-bfee-a33c608f5065: not relevant (title lacks core keyword)",
+   "db312115-534f-4055-9331-3451cbba829b: license by-sa not allowed"
   ]
  },
  "B08QNDMG8V": {
@@ -1354,7 +1358,7 @@
  "B0B97N5V97": {
   "asin": "B0B97N5V97",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:17+00:00",
+  "checked_at": "2026-12-17T09:15:30+00:00",
   "reasons": [
    "no results"
   ]
@@ -1362,7 +1366,7 @@
  "B08L7HY8CZ": {
   "asin": "B08L7HY8CZ",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:19+00:00",
+  "checked_at": "2026-12-17T09:15:31+00:00",
   "reasons": [
    "no results"
   ]
@@ -1370,7 +1374,7 @@
  "B0DNJXG174": {
   "asin": "B0DNJXG174",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:20+00:00",
+  "checked_at": "2026-12-17T09:15:33+00:00",
   "reasons": [
    "no results"
   ]
@@ -1378,7 +1382,7 @@
  "B0FPD5XHSJ": {
   "asin": "B0FPD5XHSJ",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:22+00:00",
+  "checked_at": "2026-12-17T09:15:34+00:00",
   "reasons": [
    "no results"
   ]
@@ -1386,22 +1390,40 @@
  "B0D25C6QP2": {
   "asin": "B0D25C6QP2",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:23+00:00",
+  "checked_at": "2026-12-17T09:15:37+00:00",
   "reasons": [
+   "46500f84-3b84-4b1c-9f43-de7d0d70f062: not relevant (title lacks core keyword)",
    "ded2ad0a-beb1-4eaa-a891-f758cbf2cabb: not relevant (title lacks core keyword)",
    "873431a8-d180-410e-8ead-9559aee728c2: not relevant (title lacks core keyword)",
    "4338ab4d-1a85-4066-9d21-ec042b5e17c1: not relevant (title lacks core keyword)",
-   "d5b3925a-7d1a-4d95-bb75-5a5a9bc6ff5c: not relevant (title lacks core keyword)",
-   "3f3f179e-69ee-4069-a353-519fe9f3b91c: not relevant (title lacks core keyword)"
+   "d5b3925a-7d1a-4d95-bb75-5a5a9bc6ff5c: not relevant (title lacks core keyword)"
   ]
  },
  "B0BT25NYVR": {
   "asin": "B0BT25NYVR",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: product not prominent (flower shop with a person)"
-  ]
+  "path": "/assets/products/openverse/B0BT25NYVR-55487ca5.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "pdm",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-17T09:15:39+00:00",
+  "validated_at": "2026-12-17T09:15:39+00:00",
+  "sha256": "55487ca5e11e783d7600d9104695459f88de2c4972a6ebf67bfb84154fb5787f",
+  "expires_at": null,
+  "openverse_id": "92c68687-e5b9-44bc-abe8-f1e463f9fa48",
+  "title": "Artificial flowers",
+  "creator": "Soeradjoen",
+  "creator_url": "https://www.flickr.com/photos/35458824@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/35458824@N00/460250404",
+  "provider": "flickr",
+  "attribution": "Image: \"Artificial flowers\" by Soeradjoen, Public Domain Mark (https://creativecommons.org/publicdomain/mark/1.0/), via Openverse: https://www.flickr.com/photos/35458824@N00/460250404 (resized)",
+  "relevance": "title has 'artificial flower', tags have 'artificial flower'",
+  "query": "artificial flowers"
  },
  "B08PDH9PWZ": {
   "asin": "B08PDH9PWZ",
@@ -1458,11 +1480,11 @@
  "B0C46R8KMK": {
   "asin": "B0C46R8KMK",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:31+00:00",
+  "checked_at": "2026-12-17T09:15:42+00:00",
   "reasons": [
    "da153ff9-1f5c-48c2-bc25-ea48fe9421ec: title does not name the product type (ceramic flower vase)",
-   "667bf4e2-114d-47a3-9cc6-3db56e40af71: license by-sa not allowed",
    "dc0be824-2875-4918-9eb9-eeb4ba12c43c: license by-sa not allowed",
+   "667bf4e2-114d-47a3-9cc6-3db56e40af71: license by-sa not allowed",
    "6500901e-1257-4989-985c-39827c56f7e2: not relevant (title lacks core keyword)",
    "701fc300-efef-4b50-957c-05493e1a3a5e: title does not name the product type (ceramic flower vase)"
   ]
@@ -1470,11 +1492,11 @@
  "B0B2LVSH9R": {
   "asin": "B0B2LVSH9R",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:33+00:00",
+  "checked_at": "2026-12-17T09:15:43+00:00",
   "reasons": [
    "da153ff9-1f5c-48c2-bc25-ea48fe9421ec: title does not name the product type (ceramic flower vase)",
-   "667bf4e2-114d-47a3-9cc6-3db56e40af71: license by-sa not allowed",
    "dc0be824-2875-4918-9eb9-eeb4ba12c43c: license by-sa not allowed",
+   "667bf4e2-114d-47a3-9cc6-3db56e40af71: license by-sa not allowed",
    "6500901e-1257-4989-985c-39827c56f7e2: not relevant (title lacks core keyword)",
    "701fc300-efef-4b50-957c-05493e1a3a5e: title does not name the product type (ceramic flower vase)"
   ]
@@ -1482,53 +1504,129 @@
  "B0DGTWJCBR": {
   "asin": "B0DGTWJCBR",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:34+00:00",
+  "checked_at": "2026-12-17T09:15:45+00:00",
   "reasons": [
    "da153ff9-1f5c-48c2-bc25-ea48fe9421ec: title does not name the product type (ceramic flower vase)",
-   "667bf4e2-114d-47a3-9cc6-3db56e40af71: license by-sa not allowed",
    "dc0be824-2875-4918-9eb9-eeb4ba12c43c: license by-sa not allowed",
+   "667bf4e2-114d-47a3-9cc6-3db56e40af71: license by-sa not allowed",
    "6500901e-1257-4989-985c-39827c56f7e2: not relevant (title lacks core keyword)",
    "701fc300-efef-4b50-957c-05493e1a3a5e: title does not name the product type (ceramic flower vase)"
   ]
  },
  "B07QX71HS8": {
   "asin": "B07QX71HS8",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: material mismatch: white lace for jute cushion covers"
-  ]
+  "path": "/assets/products/openverse/B07QX71HS8-253cf5ce.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-17T09:15:47+00:00",
+  "validated_at": "2026-12-17T09:15:47+00:00",
+  "sha256": "253cf5ce7ec2fdf6eb35c15f519e757618b4114a1533ebbd3370a235abf721e4",
+  "expires_at": null,
+  "openverse_id": "d72ffc21-a35f-4af0-b82a-4c4ee1aade7f",
+  "title": "lace cushion cover",
+  "creator": "Mr Thinktank",
+  "creator_url": "https://www.flickr.com/photos/34621580@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/34621580@N00/4048700158",
+  "provider": "flickr",
+  "attribution": "Image: \"lace cushion cover\" by Mr Thinktank, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/34621580@N00/4048700158 (resized)",
+  "relevance": "title has 'cushion', tags have 'textile'",
+  "query": "cushion covers"
  },
  "B07QLF1C82": {
   "asin": "B07QLF1C82",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: material mismatch: white lace for jute cushion covers"
-  ]
+  "path": "/assets/products/openverse/B07QLF1C82-34684184.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-17T09:15:49+00:00",
+  "validated_at": "2026-12-17T09:15:49+00:00",
+  "sha256": "34684184e41000f6e1458e9632ed300470c91a2367d1a320d72328e52e56f681",
+  "expires_at": null,
+  "openverse_id": "5b8c0cb1-55d5-488e-9e64-916484ad33a3",
+  "title": "CUSHION COVER",
+  "creator": "RubyGoes",
+  "creator_url": "https://www.flickr.com/photos/61997808@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/61997808@N00/4911344963",
+  "provider": "flickr",
+  "attribution": "Image: \"CUSHION COVER\" by RubyGoes, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/61997808@N00/4911344963 (resized)",
+  "relevance": "title has 'cushion', tags have 'cushion'",
+  "query": "cushion covers"
  },
  "B08Y6YKXM2": {
   "asin": "B08Y6YKXM2",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: material mismatch: white lace for jute cushion covers"
-  ]
+  "path": "/assets/products/openverse/B08Y6YKXM2-bc80e204.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-17T09:15:51+00:00",
+  "validated_at": "2026-12-17T09:15:51+00:00",
+  "sha256": "bc80e20434c3f560d31d069115d2cd57db5436e4f3f5666efed7224e0e6c626c",
+  "expires_at": null,
+  "openverse_id": "3cd170fa-14a0-48c6-9c30-1411de2059d2",
+  "title": "PURE SILK CUSHION COVER",
+  "creator": "RubyGoes",
+  "creator_url": "https://www.flickr.com/photos/61997808@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/61997808@N00/4270594564",
+  "provider": "flickr",
+  "attribution": "Image: \"PURE SILK CUSHION COVER\" by RubyGoes, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/61997808@N00/4270594564 (resized)",
+  "relevance": "title has 'cushion', tags have 'cushion'",
+  "query": "cushion covers"
  },
  "B09175YYK1": {
   "asin": "B09175YYK1",
-  "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
-  "reasons": [
-   "audit rejected similar photo: material mismatch: white lace for printed jute covers"
-  ]
+  "path": "/assets/products/openverse/B09175YYK1-726a7afa.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2026-12-17T09:15:53+00:00",
+  "validated_at": "2026-12-17T09:15:53+00:00",
+  "sha256": "726a7afa835a082471fc7ffe17f91d34131684b700ad0d36fe897f8a5e623bdc",
+  "expires_at": null,
+  "openverse_id": "e2d529a0-553c-40e1-a72f-fc3386a9410d",
+  "title": "PURE SILK CUSHION COVER",
+  "creator": "RubyGoes",
+  "creator_url": "https://www.flickr.com/photos/61997808@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/61997808@N00/4270607782",
+  "provider": "flickr",
+  "attribution": "Image: \"PURE SILK CUSHION COVER\" by RubyGoes, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/61997808@N00/4270607782 (resized)",
+  "relevance": "title has 'cushion', tags have 'cushion'",
+  "query": "cushion covers"
  },
  "B0H3769V5P": {
   "asin": "B0H3769V5P",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-17T09:15:56+00:00",
   "reasons": [
-   "audit rejected similar photo: design mismatch: Christmas runner for a plain cotton runner"
+   "3482a60c-f927-47aa-96f5-d349605a6930: not relevant (tags lack product keywords)",
+   "71148651-df97-494d-8ae7-de9d6bcdf045: not relevant (tags lack product keywords)",
+   "6d29d005-3803-46e2-baa6-bebce166c85c: not relevant (tags lack product keywords)",
+   "cf563b73-b9c5-40c2-9544-6c5afe27ce40: not relevant (tags lack product keywords)",
+   "790a8424-4e0c-4a4c-bcb1-7505728edf03: 240x226 too small"
   ]
  },
  "B09961Q2KF": {
