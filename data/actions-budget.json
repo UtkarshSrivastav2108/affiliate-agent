@@ -1288,8 +1288,12 @@
   "50014793327": {
    "name": "SEO agent",
    "minutes": 22
+  },
+  "50018010893": {
+   "name": "Morning run",
+   "minutes": 7
   }
  },
- "used": 1374,
- "checked_at": "2026-12-17T14:48"
+ "used": 1381,
+ "checked_at": "2026-12-17T15:41"
 }
