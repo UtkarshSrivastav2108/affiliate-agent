@@ -68,8 +68,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "7b0b3534cf20dfc8",
-  "date": "2026-12-17"
+  "hash": "e40891e7147dc922",
+  "date": "2026-12-18"
  },
  "sitemap:/picks.html": {
   "hash": "6356b2d1072b72e2",
@@ -80,8 +80,8 @@
   "date": "2026-12-17"
  },
  "sitemap:/home-decor.html": {
-  "hash": "252c2a9246bc2d3d",
-  "date": "2026-12-17"
+  "hash": "1644d711e73a56de",
+  "date": "2026-12-18"
  },
  "sitemap:/home-kitchen.html": {
   "hash": "bd322723fd65433c",
@@ -124,8 +124,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "448e04058eb039d2",
-  "date": "2026-12-17"
+  "hash": "9c2ec3e9bf8825a7",
+  "date": "2026-12-18"
  },
  "sitemap:/about.html": {
   "hash": "decae9ee520aa564",
@@ -340,8 +340,8 @@
   "date": "2026-12-17"
  },
  "sitemap:/p/b08l1wh5wh.html": {
-  "hash": "ffd38971d4c69ae2",
-  "date": "2026-12-17"
+  "hash": "dacd7f3e7556565c",
+  "date": "2026-12-18"
  },
  "sitemap:/p/b08nyjkg4d.html": {
   "hash": "2894f3de6dc3d84b",
@@ -364,8 +364,8 @@
   "date": "2026-12-17"
  },
  "sitemap:/p/b095pwb3b4.html": {
-  "hash": "52f0f1e6c764f6d2",
-  "date": "2026-12-17"
+  "hash": "54c17366fb1f521d",
+  "date": "2026-12-18"
  },
  "sitemap:/p/b095swyf6m.html": {
   "hash": "6888911c6d9a99ca",
@@ -416,8 +416,8 @@
   "date": "2026-12-17"
  },
  "sitemap:/p/b0bvr7pgq7.html": {
-  "hash": "13bcb633826be419",
-  "date": "2026-12-17"
+  "hash": "3c742e32bce1294a",
+  "date": "2026-12-18"
  },
  "sitemap:/p/b0bvrzlzv6.html": {
   "hash": "4fcc3326939a579e",
@@ -480,8 +480,8 @@
   "date": "2026-12-17"
  },
  "sitemap:/p/b0dh2bx11x.html": {
-  "hash": "bc881233258575c8",
-  "date": "2026-12-17"
+  "hash": "f7d9a32d745bab41",
+  "date": "2026-12-18"
  },
  "sitemap:/p/b0dpvcggxj.html": {
   "hash": "0a17b42bad719a6a",
@@ -552,8 +552,8 @@
   "date": "2026-12-17"
  },
  "sitemap:/p/b0h6g1tff6.html": {
-  "hash": "c03def602363eec6",
-  "date": "2026-12-17"
+  "hash": "f1caca9f211c58a8",
+  "date": "2026-12-18"
  },
  "sitemap:/p/b0hcvpf14l.html": {
   "hash": "fc3913f5fbfa3d2c",
@@ -628,8 +628,8 @@
   "date": "2026-12-17"
  },
  "sitemap:/p/b0cr1851x8.html": {
-  "hash": "b41efa3fd88520c3",
-  "date": "2026-12-17"
+  "hash": "47e5f0bcebd4eed9",
+  "date": "2026-12-18"
  },
  "sitemap:/p/b0ctfd4mgd.html": {
   "hash": "36ffbdd37ff9b93a",
@@ -840,8 +840,8 @@
   "date": "2026-12-17"
  },
  "sitemap:/p/b0dt1pcm7f.html": {
-  "hash": "f81a6e6419d7e681",
-  "date": "2026-12-17"
+  "hash": "87e9a582db55f9a2",
+  "date": "2026-12-18"
  },
  "sitemap:/p/b0fm3nxjp2.html": {
   "hash": "4cddec8f3cea102c",
@@ -1118,5 +1118,13 @@
  "sitemap:/stories/how-to-choose-tea-light-holder.html": {
   "hash": "4e3d433d0c62fb2c",
   "date": "2026-12-17"
+ },
+ "/guides/anniversary-gift-ideas-india.html": {
+  "hash": "4f3db27bef9b1326",
+  "date": "2026-12-18"
+ },
+ "sitemap:/guides/anniversary-gift-ideas-india.html": {
+  "hash": "28e1114e3b656b63",
+  "date": "2026-12-18"
  }
 }

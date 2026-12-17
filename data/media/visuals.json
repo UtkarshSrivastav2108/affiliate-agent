@@ -733,5 +733,21 @@
  "B08L1WH5WH": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
   "checked_at": "2026-12-10T23:21:52"
+ },
+ "B0D25C6QP2": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-18T02:08:01"
+ },
+ "B0BT25NYVR": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-18T02:08:01"
+ },
+ "B08PDH9PWZ": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-18T02:08:02"
+ },
+ "B0FMRD4Z3C": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-18T02:08:02"
  }
 }
