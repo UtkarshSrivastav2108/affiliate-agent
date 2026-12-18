@@ -404,5 +404,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-19",
+  "cluster": "kitchen-storage",
+  "lang": "en",
+  "status": "writer error",
+  "reason": "claude exit 1"
+ },
+ {
+  "date": "2026-12-19",
+  "cluster": "room-heater",
+  "lang": "hi",
+  "status": "writer error",
+  "reason": "claude exit 1"
  }
 ]
