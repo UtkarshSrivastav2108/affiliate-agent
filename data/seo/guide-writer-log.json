@@ -397,5 +397,12 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-18",
+  "cluster": "kitchen-containers",
+  "lang": "hi",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

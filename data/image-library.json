@@ -1632,81 +1632,57 @@
  "B09961Q2KF": {
   "asin": "B09961Q2KF",
   "status": "none",
-  "checked_at": "2026-11-29T12:48:54+00:00",
+  "checked_at": "2026-12-18T09:09:18+00:00",
   "reasons": [
-   "audit rejected similar photo: design mismatch: Christmas runner for a cotton runner"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B07FWWMJ6N": {
   "asin": "B07FWWMJ6N",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:48+00:00",
+  "checked_at": "2026-12-18T09:09:20+00:00",
   "reasons": [
-   "5f013e5d-35ba-4c7b-82b9-2ac0957f5d39: not relevant (title lacks core keyword)",
-   "0725e15a-abd8-4173-8d1c-5849bd060476: license by-sa not allowed",
-   "a8215427-554b-4b31-855f-65366c2d8d56: license by-sa not allowed",
-   "6b8ee58a-0823-4844-94ed-9e9150321a31: license by-sa not allowed",
-   "652a7f7a-5aba-408c-9f41-2283d83ed833: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B07ZQBTZJ6": {
   "asin": "B07ZQBTZJ6",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:49+00:00",
+  "checked_at": "2026-12-18T09:09:21+00:00",
   "reasons": [
-   "5f013e5d-35ba-4c7b-82b9-2ac0957f5d39: not relevant (title lacks core keyword)",
-   "0725e15a-abd8-4173-8d1c-5849bd060476: license by-sa not allowed",
-   "a8215427-554b-4b31-855f-65366c2d8d56: license by-sa not allowed",
-   "6b8ee58a-0823-4844-94ed-9e9150321a31: license by-sa not allowed",
-   "652a7f7a-5aba-408c-9f41-2283d83ed833: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B01AGJBLYS": {
   "asin": "B01AGJBLYS",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:51+00:00",
+  "checked_at": "2026-12-18T09:09:23+00:00",
   "reasons": [
-   "5f013e5d-35ba-4c7b-82b9-2ac0957f5d39: not relevant (title lacks core keyword)",
-   "0725e15a-abd8-4173-8d1c-5849bd060476: license by-sa not allowed",
-   "a8215427-554b-4b31-855f-65366c2d8d56: license by-sa not allowed",
-   "6b8ee58a-0823-4844-94ed-9e9150321a31: license by-sa not allowed",
-   "652a7f7a-5aba-408c-9f41-2283d83ed833: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B081WY4GBS": {
   "asin": "B081WY4GBS",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:52+00:00",
+  "checked_at": "2026-12-18T09:09:25+00:00",
   "reasons": [
-   "5f013e5d-35ba-4c7b-82b9-2ac0957f5d39: not relevant (title lacks core keyword)",
-   "0725e15a-abd8-4173-8d1c-5849bd060476: license by-sa not allowed",
-   "a8215427-554b-4b31-855f-65366c2d8d56: license by-sa not allowed",
-   "6b8ee58a-0823-4844-94ed-9e9150321a31: license by-sa not allowed",
-   "652a7f7a-5aba-408c-9f41-2283d83ed833: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0D3PWW2G5": {
   "asin": "B0D3PWW2G5",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:54+00:00",
+  "checked_at": "2026-12-18T09:09:26+00:00",
   "reasons": [
-   "b7004d36-5ded-4f4a-b07a-fd520eb2cf91: title does not name the product type (sofa throw blanket)",
-   "eb460078-fa57-4dd3-b3c0-d20ba73d68c2: title does not name the product type (sofa throw blanket)",
-   "f87b0189-07b9-481e-827b-fcad34d5e9f3: title does not name the product type (sofa throw blanket)",
-   "8c625bf4-4432-4ad9-9e9e-4c568664720b: license by-sa not allowed",
-   "b675ced4-2836-4559-9d46-09b536274e8e: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0BCDRBZF5": {
   "asin": "B0BCDRBZF5",
   "status": "none",
-  "checked_at": "2026-11-29T12:44:56+00:00",
+  "checked_at": "2026-12-18T09:09:28+00:00",
   "reasons": [
-   "bc0831e0-0765-49a8-8e1a-32845d84f83c: not relevant (title lacks core keyword)",
-   "00309379-d9b4-46e7-b008-6ed93ff943f3: not relevant (title lacks core keyword)",
-   "5bb0f938-e8f7-40bb-b3d2-78a9fbad6cc9: not relevant (title lacks core keyword)",
-   "4f3e5fb0-0fd0-45d9-8f69-d19d92d2c071: not relevant (title lacks core keyword)",
-   "b8696ed5-e6e2-42ca-a21a-2be815a69a02: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0BVRZLZV6": {
@@ -1790,50 +1766,34 @@
  "B0CYHG36QS": {
   "asin": "B0CYHG36QS",
   "status": "none",
-  "checked_at": "2026-11-29T12:45:02+00:00",
+  "checked_at": "2026-12-18T09:09:30+00:00",
   "reasons": [
-   "e013956b-b7d4-4c28-b24e-4cb038753ae6: license by-sa not allowed",
-   "c1b17ccc-4f72-48cf-8a52-a698e1aff07f: license by-sa not allowed",
-   "2a01ce2d-c213-44ab-947b-658547b7ac9e: license by-sa not allowed",
-   "7b1eaaf0-b244-4a2a-818e-bde603ef71b6: license by-sa not allowed",
-   "bd7115b2-f5ef-4724-bb6a-ac21bb6cf80e: license by-sa not allowed"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0GGRWS65G": {
   "asin": "B0GGRWS65G",
   "status": "none",
-  "checked_at": "2026-11-29T12:45:04+00:00",
+  "checked_at": "2026-12-18T09:09:32+00:00",
   "reasons": [
-   "949a168f-80db-426c-94f7-abde4cfb1dc5: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
-   "23c8ce01-061b-448b-8bb6-faf3f8fa0a61: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
-   "e48e912f-4a24-40d8-a722-98c6fb5f2de9: license by-sa not allowed",
-   "1e778036-4903-46dc-8fc7-7abfbcd24dca: license by-sa not allowed",
-   "2974aa34-ed21-4bd7-98c6-fa0a3c0da6ec: license by-sa not allowed"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0CWY34GHS": {
   "asin": "B0CWY34GHS",
   "status": "none",
-  "checked_at": "2026-11-29T12:45:05+00:00",
+  "checked_at": "2026-12-18T09:09:34+00:00",
   "reasons": [
-   "43649f7c-f1b1-4234-89e0-3cd09c69cbce: not relevant (title names a place/landmark ('temple'), not a product)",
-   "ec5e3ec3-8446-4894-87cb-37ab297a7d9e: not relevant (title names a place/landmark ('temple'), not a product)",
-   "82f36191-c027-4528-b26d-e760ae76f1d1: not relevant (title names a place/landmark ('temple'), not a product)",
-   "d3a14fa4-238f-4376-8835-e70fec1765b1: not relevant (title names a place/landmark ('temple'), not a product)",
-   "d4a6decb-373a-44c0-aef4-2e2f1fb73c7e: not relevant (title names a place/landmark ('temple'), not a product)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "_about": "Locally stored product images we may store (owner photos; CC0/PDM/CC BY representative photos from Openverse). No Amazon images. See scripts/image_library.py.",
  "B0FM3NXJP2": {
   "asin": "B0FM3NXJP2",
   "status": "none",
-  "checked_at": "2026-12-02T03:15:02+00:00",
+  "checked_at": "2026-12-18T09:09:36+00:00",
   "reasons": [
-   "5dc6bc63-afd7-4fc4-8303-0098a2ca2ea8: not relevant (title lacks core keyword)",
-   "5aa53805-d900-4f5c-b32b-a34b21932416: not relevant (title lacks core keyword)",
-   "9aceacd1-076f-412c-8831-bc7c75035b46: not relevant (title lacks core keyword)",
-   "0983c6fb-74ba-4b07-853b-ea7ce6a00318: not relevant (title lacks core keyword)",
-   "46eb2cc8-251a-4090-8815-c0a5c93efa88: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B07R6ZBQRW": {
@@ -1865,37 +1825,25 @@
  "B0DT1PCM7F": {
   "asin": "B0DT1PCM7F",
   "status": "none",
-  "checked_at": "2026-12-02T03:15:07+00:00",
+  "checked_at": "2026-12-18T09:09:38+00:00",
   "reasons": [
-   "8a3a998d-ca5e-4922-8247-7fa97782c509: license by-sa not allowed",
-   "b04161f3-d3e9-4b9c-8fd6-ecfc256647c0: not relevant (title lacks core keyword)",
-   "8a62d332-6700-4294-999a-1063ef90a67e: license by-sa not allowed",
-   "33458ab1-a7b7-466d-ae82-8683a7fe0aba: license by-sa not allowed",
-   "cd20987e-5b58-40dc-96c8-2f1d1c760575: not relevant (tags lack product keywords)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0F6BXM35X": {
   "asin": "B0F6BXM35X",
   "status": "none",
-  "checked_at": "2026-12-02T03:15:09+00:00",
+  "checked_at": "2026-12-18T09:09:39+00:00",
   "reasons": [
-   "8a3a998d-ca5e-4922-8247-7fa97782c509: license by-sa not allowed",
-   "b04161f3-d3e9-4b9c-8fd6-ecfc256647c0: not relevant (title lacks core keyword)",
-   "8a62d332-6700-4294-999a-1063ef90a67e: license by-sa not allowed",
-   "33458ab1-a7b7-466d-ae82-8683a7fe0aba: license by-sa not allowed",
-   "cd20987e-5b58-40dc-96c8-2f1d1c760575: not relevant (tags lack product keywords)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0DC6NHB6D": {
   "asin": "B0DC6NHB6D",
   "status": "none",
-  "checked_at": "2026-12-02T03:15:11+00:00",
+  "checked_at": "2026-12-18T09:09:41+00:00",
   "reasons": [
-   "43649f7c-f1b1-4234-89e0-3cd09c69cbce: not relevant (title names a place/landmark ('temple'), not a product)",
-   "ec5e3ec3-8446-4894-87cb-37ab297a7d9e: not relevant (title names a place/landmark ('temple'), not a product)",
-   "82f36191-c027-4528-b26d-e760ae76f1d1: not relevant (title names a place/landmark ('temple'), not a product)",
-   "d3a14fa4-238f-4376-8835-e70fec1765b1: not relevant (title names a place/landmark ('temple'), not a product)",
-   "d4a6decb-373a-44c0-aef4-2e2f1fb73c7e: not relevant (title names a place/landmark ('temple'), not a product)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0DC6QPBCF": {
@@ -1913,7 +1861,7 @@
  "B089QT2XKN": {
   "asin": "B089QT2XKN",
   "status": "none",
-  "checked_at": "2026-12-02T03:15:14+00:00",
+  "checked_at": "2026-12-18T09:09:42+00:00",
   "reasons": [
    "no product type for a similar-image search"
   ]

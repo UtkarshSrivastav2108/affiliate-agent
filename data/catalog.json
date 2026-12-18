@@ -4452,6 +4452,18 @@
     "at": "2026-12-18T02:08:25",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-18T14:37:24",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-18T14:37:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4460,7 +4472,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-18T02:08:25",
+  "status_at": "2026-12-18T14:37:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -4857,6 +4869,18 @@
     "at": "2026-12-18T02:08:25",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-18T14:37:24",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-18T14:37:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4865,7 +4889,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-18T02:08:25",
+  "status_at": "2026-12-18T14:37:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5630,6 +5654,18 @@
     "at": "2026-12-18T02:08:25",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-18T14:37:24",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-18T14:37:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5638,7 +5674,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-18T02:08:25",
+  "status_at": "2026-12-18T14:37:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6473,6 +6509,18 @@
     "at": "2026-12-18T02:08:25",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-18T14:37:24",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-18T14:37:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6481,7 +6529,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-18T02:08:25",
+  "status_at": "2026-12-18T14:37:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7276,6 +7324,18 @@
     "at": "2026-12-18T02:08:25",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-18T14:37:24",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-18T14:37:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7284,7 +7344,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-18T02:08:25",
+  "status_at": "2026-12-18T14:37:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -35282,7 +35342,33 @@
   "channels": {},
   "title": "DEEPTI DECOR 3 Feet Artificial X-Mas Tree with 36 Pcs Ornaments",
   "status_at": "2026-12-18T02:08:25",
-  "source": "verified-auto-2026-12-18-rejected.json"
+  "source": "verified-auto-2026-12-18-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09MS3T43L",
+   "name": "DEEPTI DECOR 3 Feet Artificial X-Mas Tree with 36 Pcs Ornaments",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HKWN5MKK": {
   "key": "B0HKWN5MKK",
@@ -35298,7 +35384,33 @@
   "channels": {},
   "title": "6PCS Christmas Decorations for Tree and Home Displays, Christmas Tree Hanging",
   "status_at": "2026-12-18T02:08:25",
-  "source": "verified-auto-2026-12-18-rejected.json"
+  "source": "verified-auto-2026-12-18-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HKWN5MKK",
+   "name": "6PCS Christmas Decorations for Tree and Home Displays, Christmas Tree Hanging",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HCNFXDYB": {
   "key": "B0HCNFXDYB",
@@ -35314,7 +35426,33 @@
   "channels": {},
   "title": "1 pcs 3D Glitter Star Christmas Tree Topper Decoration Hanging (8inch) Silver",
   "status_at": "2026-12-18T02:08:25",
-  "source": "verified-auto-2026-12-18-rejected.json"
+  "source": "verified-auto-2026-12-18-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HCNFXDYB",
+   "name": "1 pcs 3D Glitter Star Christmas Tree Topper Decoration Hanging (8inch) Silver",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HS53SRNQ": {
   "key": "B0HS53SRNQ",
@@ -35330,7 +35468,33 @@
   "channels": {},
   "title": "DesiDiya Merry Christmas Hanging Banner Sticker for Christmas Tree Decoration",
   "status_at": "2026-12-18T02:08:25",
-  "source": "verified-auto-2026-12-18-rejected.json"
+  "source": "verified-auto-2026-12-18-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HS53SRNQ",
+   "name": "DesiDiya Merry Christmas Hanging Banner Sticker for Christmas Tree Decoration",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CP3MLTXB": {
   "key": "B0CP3MLTXB",
@@ -35346,7 +35510,33 @@
   "channels": {},
   "title": "Midiron Christmas Gift Hamper-Christmas & New Year Combo Gift with Chocolate Box",
   "status_at": "2026-12-18T02:08:25",
-  "source": "verified-auto-2026-12-18-rejected.json"
+  "source": "verified-auto-2026-12-18-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CP3MLTXB",
+   "name": "Midiron Christmas Gift Hamper-Christmas & New Year Combo Gift with Chocolate Box",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CQ8Q1RM3": {
   "key": "B0CQ8Q1RM3",
@@ -35362,7 +35552,33 @@
   "channels": {},
   "title": "Christmas gift for kids/christmas gift box/Xmas gift hamper-Xmas tree+Chocolates",
   "status_at": "2026-12-18T02:08:25",
-  "source": "verified-auto-2026-12-18-rejected.json"
+  "source": "verified-auto-2026-12-18-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CQ8Q1RM3",
+   "name": "Christmas gift for kids/christmas gift box/Xmas gift hamper-Xmas tree+Chocolates",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CNLP4HHR": {
   "key": "B0CNLP4HHR",
@@ -35378,6 +35594,32 @@
   "channels": {},
   "title": "MC Chocolate Hamper with Velvet Santa Claus Dress Costume for Baby Boys Girls",
   "status_at": "2026-12-18T02:08:25",
-  "source": "verified-auto-2026-12-18-rejected.json"
+  "source": "verified-auto-2026-12-18-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CNLP4HHR",
+   "name": "MC Chocolate Hamper with Velvet Santa Claus Dress Costume for Baby Boys Girls",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }
