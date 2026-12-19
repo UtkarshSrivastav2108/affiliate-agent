@@ -1368,8 +1368,12 @@
   "50380188886": {
    "name": "Evening run",
    "minutes": 24
+  },
+  "50449298809": {
+   "name": "Coupon refresh",
+   "minutes": 3
   }
  },
- "used": 1508,
- "checked_at": "2026-12-19T11:02"
+ "used": 1511,
+ "checked_at": "2026-12-19T11:27"
 }
