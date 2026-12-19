@@ -1380,8 +1380,16 @@
   "50461743099": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "50467470468": {
+   "name": "Morning run",
+   "minutes": 5
+  },
+  "50466316894": {
+   "name": "SEO agent",
+   "minutes": 22
   }
  },
- "used": 1513,
- "checked_at": "2026-12-19T14:09"
+ "used": 1540,
+ "checked_at": "2026-12-19T14:58"
 }
