@@ -418,5 +418,19 @@
   "lang": "hi",
   "status": "writer error",
   "reason": "claude exit 1"
+ },
+ {
+  "date": "2026-12-19",
+  "cluster": "winter-gifts",
+  "lang": "en",
+  "status": "writer error",
+  "reason": "claude exit 1"
+ },
+ {
+  "date": "2026-12-19",
+  "cluster": "wedding-gifts",
+  "lang": "hi",
+  "status": "writer error",
+  "reason": "claude exit 1"
  }
 ]
