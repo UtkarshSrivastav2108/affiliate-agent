@@ -1388,8 +1388,12 @@
   "50466316894": {
    "name": "SEO agent",
    "minutes": 22
+  },
+  "50470806003": {
+   "name": "Telegram posts",
+   "minutes": 1
   }
  },
- "used": 1540,
- "checked_at": "2026-12-19T14:58"
+ "used": 1541,
+ "checked_at": "2026-12-19T18:29"
 }
