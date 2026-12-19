@@ -432,5 +432,19 @@
   "lang": "hi",
   "status": "writer error",
   "reason": "claude exit 1"
+ },
+ {
+  "date": "2026-12-20",
+  "cluster": "agarbatti",
+  "lang": "en",
+  "status": "writer error",
+  "reason": "claude exit 1"
+ },
+ {
+  "date": "2026-12-20",
+  "cluster": "gifts-for-men",
+  "lang": "hi",
+  "status": "writer error",
+  "reason": "claude exit 1"
  }
 ]
