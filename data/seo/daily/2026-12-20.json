@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-20",
+ "organic": {
+  "summary": {
+   "value": null,
+   "kind": "unavailable",
+   "source": "search-console",
+   "note": "API error: HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}"
+  }
+ },
+ "indexed_pages": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "url-inspection",
+  "note": "run with --inspect"
+ },
+ "outbound_clicks_today": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "umami",
+  "note": "missing UMAMI_API_KEY, ANALYTICS_UMAMI_WEBSITE_ID"
+ },
+ "outbound_clicks_mtd": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "umami",
+  "note": "missing UMAMI_API_KEY, ANALYTICS_UMAMI_WEBSITE_ID"
+ },
+ "commissions_mtd": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "earnings-log",
+  "note": "no rows for 2026-12"
+ },
+ "technical": {
+  "value": {
+   "ok": true,
+   "errors": [],
+   "warnings": [
+    "WARN  ig.html: heading order skips (first heading is h2)"
+   ]
+  },
+  "kind": "actual",
+  "source": "check_site.py"
+ },
+ "content": {
+  "value": {
+   "commits": [
+    "80445bae 2026-12-20 Coupon refresh (20 Dec 10:58 IST, cloud)",
+    "1797bd1c 2026-12-20 Evening run (20 Dec 01:20 IST, cloud)",
+    "fab76c61 2026-12-19 SEO agent (19 Dec 20:29 IST, cloud)"
+   ],
+   "files": [
+    "deals-site/feed.xml",
+    "deals-site/index.html",
+    "deals-site/pins/g/how-to-choose-tea-light-holder--v2-e1882f56.jpg",
+    "deals-site/search-index.json",
+    "deals-site/sitemap.xml"
+   ]
+  },
+  "kind": "actual",
+  "source": "git log",
+  "note": "committed changes only; local uncommitted edits are not live"
+ },
+ "revenue_per_outbound_click": {
+  "value": null,
+  "kind": "unavailable",
+  "source": "earnings-log + umami",
+  "note": "needs both commissions and outbound clicks"
+ }
+}

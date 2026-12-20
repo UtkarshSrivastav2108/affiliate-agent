@@ -446,5 +446,19 @@
   "lang": "hi",
   "status": "writer error",
   "reason": "claude exit 1"
+ },
+ {
+  "date": "2026-12-20",
+  "cluster": "tiffin-box",
+  "lang": "en",
+  "status": "writer error",
+  "reason": "claude exit 1"
+ },
+ {
+  "date": "2026-12-20",
+  "cluster": "shawl-women",
+  "lang": "hi",
+  "status": "writer error",
+  "reason": "claude exit 1"
  }
 ]

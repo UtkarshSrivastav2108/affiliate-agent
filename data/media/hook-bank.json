@@ -469,6 +469,18 @@
    "found": "2026-12-16"
   },
   {
+   "video_id": "rHF8XCcZzXg",
+   "title": "convertible Car",
+   "views": 5454,
+   "median": 1089,
+   "ratio": 5.0,
+   "channel": "Meri Wali Carr",
+   "published": "2026-12-16",
+   "hook": "convertible Car",
+   "pattern": "curiosity",
+   "found": "2026-12-20"
+  },
+  {
    "video_id": "TQuoBocgkRo",
    "title": "Wheel Cover Too Tight? Here's How to Fix It! PRIGAN",
    "views": 29199,
@@ -853,6 +865,30 @@
    "found": "2026-12-07"
   },
   {
+   "video_id": "0vrliX8OZAk",
+   "title": "Ramayana: ₹2000 Crore Earned STILL A FLOP! How Much It Needs in Box Office For Profit? #shorts",
+   "views": 2772328,
+   "median": 803150,
+   "ratio": 3.5,
+   "channel": "FactTechz",
+   "published": "2026-12-17",
+   "hook": "Ramayana: ₹2000 Crore Earned STILL A FLOP! How Much It Needs in Box Office For Profit? #shorts",
+   "pattern": "question",
+   "found": "2026-12-20"
+  },
+  {
+   "video_id": "mM91a4C96Jg",
+   "title": "Secret of #GTA6 in Flight...Technologia in action...#TechnicalGuruji #TGFamily #shorts 🔥 🔥 🔥",
+   "views": 343745,
+   "median": 99007,
+   "ratio": 3.5,
+   "channel": "Technical Guruji",
+   "published": "2026-12-15",
+   "hook": "Secret of #GTA6 in Flight...Technologia in action...#TechnicalGuruji #TGFamily #shorts 🔥 🔥 🔥",
+   "pattern": "secret",
+   "found": "2026-12-20"
+  },
+  {
    "video_id": "51HqGWTOVko",
    "title": "Fortuner Cars are LAUGHING After Delimitation Bill in India #shorts",
    "views": 4637017,
@@ -877,6 +913,30 @@
    "found": "2026-12-13"
   },
   {
+   "video_id": "-Dcs56qxLWc",
+   "title": "motorola Signature 27 Unboxing & First Look - A Complete Flagship!🔥🔥🔥",
+   "views": 340688,
+   "median": 99007,
+   "ratio": 3.4,
+   "channel": "Technical Guruji",
+   "published": "2026-12-09",
+   "hook": "motorola Signature 27 Unboxing & First Look - A Complete Flagship!🔥🔥🔥",
+   "pattern": "curiosity",
+   "found": "2026-12-20"
+  },
+  {
+   "video_id": "tfgKBGe72jM",
+   "title": "We Tested Two Flagships and Found a Clear Winner! 🏆 | Oppo VS Samsung",
+   "views": 17023,
+   "median": 4991,
+   "ratio": 3.4,
+   "channel": "SimpleGhar Hindi",
+   "published": "2026-12-19",
+   "hook": "We Tested Two Flagships and Found a Clear Winner! 🏆 | Oppo VS Samsung",
+   "pattern": "curiosity",
+   "found": "2026-12-20"
+  },
+  {
    "video_id": "7pPE7gsCsEk",
    "title": "10 Indian Temples that will blow your MIND! Part - 2",
    "views": 9807,
@@ -899,6 +959,18 @@
    "hook": "Indian Army Just UNLOCKED the FINAL BOSS of Buses! ATT Armoured Bus",
    "pattern": "curiosity",
    "found": "2026-12-13"
+  },
+  {
+   "video_id": "dMJivbRhHW0",
+   "title": "#1472 Ekantik Vartalaap & Darshan/Shri Hit Premanand Govind Sharan Ji",
+   "views": 341733,
+   "median": 104198,
+   "ratio": 3.3,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-18",
+   "hook": "#1472 Ekantik Vartalaap & Darshan/Shri Hit Premanand Govind Sharan Ji",
+   "pattern": "curiosity",
+   "found": "2026-12-20"
   },
   {
    "video_id": "wo8R2VQf99I",
@@ -1009,6 +1081,18 @@
    "found": "2026-12-19"
   },
   {
+   "video_id": "erBpv1_03kY",
+   "title": "The conflict Makoda & Shiva | मकोड़ा और शिवा का तांडव | Shiva TV Show Hindi 2026 | Action Animation",
+   "views": 25559,
+   "median": 8335,
+   "ratio": 3.1,
+   "channel": "Shiva TV Show Hindi",
+   "published": "2026-12-12",
+   "hook": "The conflict Makoda & Shiva | मकोड़ा और शिवा का तांडव | Shiva TV Show Hindi 2026 | Action Animation",
+   "pattern": "curiosity",
+   "found": "2026-12-20"
+  },
+  {
    "video_id": "4RjPrrufMU8",
    "title": "Afghanistan’s Million-Dollar Fig Business! 🇦🇫🌿 #Shorts #Afghanistan #AmazingFacts",
    "views": 111155,
@@ -1067,6 +1151,18 @@
    "hook": "I Tried Most Safe & Secure Android UI - Graphene OS",
    "pattern": "benefit",
    "found": "2026-12-17"
+  },
+  {
+   "video_id": "cGPMwKBob14",
+   "title": "बिल्ली का रास्ता काटना - अंधविश्वास या सच्चाई? #premanandjimaharaj #bhajanmarg",
+   "views": 314635,
+   "median": 104198,
+   "ratio": 3.0,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-18",
+   "hook": "बिल्ली का रास्ता काटना - अंधविश्वास या सच्चाई? #premanandjimaharaj #bhajanmarg",
+   "pattern": "question",
+   "found": "2026-12-20"
   }
  ],
  "patterns": {
@@ -1110,9 +1206,9 @@
  "lessons": [],
  "uses": {},
  "discovered_at": "2026-12-16",
- "researched_at": "2026-12-19",
+ "researched_at": "2026-12-20",
  "dropped": [
   "UCLCrOOvXHM0GvivUuIc9M5g"
  ],
- "learned_at": "2026-12-19"
+ "learned_at": "2026-12-20"
 }

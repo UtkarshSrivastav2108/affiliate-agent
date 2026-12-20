@@ -1,0 +1,7 @@
+{
+ "date": "2026-12-20",
+ "status": "error",
+ "detail": "isolation preflight failed; agent tools = []",
+ "queued": 0,
+ "at": "2026-12-20T14:31"
+}
