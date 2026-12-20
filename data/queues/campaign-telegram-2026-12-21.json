@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-21",
+ "channel": "telegram",
+ "status": "prepared (not sent)",
+ "picks": [
+  {
+   "campaign": "christmas-gifting-2026",
+   "product": "B0BFCZTYJH",
+   "title": "Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration",
+   "category": "Home Decor",
+   "score": 69.0
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B0DB2R2HXX",
+   "title": "Modern Floating Wall Shelves, Set of 3",
+   "category": "Home Decor",
+   "score": 65.6
+  },
+  {
+   "campaign": "evergreen-kitchen",
+   "product": "B0BPCQBCNP",
+   "title": "CELLO Diamond Kitchen Storage Containers, Set of 24 with Lids",
+   "category": "Home & Kitchen",
+   "score": 52.0
+  },
+  {
+   "campaign": "christmas-gifting-2026",
+   "product": "B08NYJKG4D",
+   "title": "Awestuffs 3D LED Moon Night Light with Stand",
+   "category": "Home Decor",
+   "score": 63.9
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B09RXY328G",
+   "title": "VM DECOR Wooden Floating Wall Shelves, Set of 4 (Teak)",
+   "category": "Home Decor",
+   "score": 58.9
+  },
+  {
+   "campaign": "evergreen-kitchen",
+   "product": "B0FTZB3N91",
+   "title": "CELLO Airlock Storage Canister Set of 6",
+   "category": "Home & Kitchen",
+   "score": 52.0
+  }
+ ]
+}

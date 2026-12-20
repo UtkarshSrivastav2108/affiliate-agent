@@ -460,5 +460,19 @@
   "lang": "hi",
   "status": "writer error",
   "reason": "claude exit 1"
+ },
+ {
+  "date": "2026-12-21",
+  "cluster": "valentine-gifts",
+  "lang": "en",
+  "status": "writer error",
+  "reason": "claude exit 1"
+ },
+ {
+  "date": "2026-12-21",
+  "cluster": "valentine-gifts",
+  "lang": "hi",
+  "status": "writer error",
+  "reason": "claude exit 1"
  }
 ]

@@ -1,7 +1,4 @@
 {
- "2026-12-13": [
-  "Blogger posts:failed"
- ],
  "2026-12-14": [
   "Blogger posts:failed"
  ],
@@ -18,6 +15,9 @@
   "Blogger posts:failed"
  ],
  "2026-12-20": [
+  "step:trending:failed"
+ ],
+ "2026-12-21": [
   "step:trending:failed"
  ]
 }
