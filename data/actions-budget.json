@@ -1424,8 +1424,12 @@
   "50585929043": {
    "name": "Coupon refresh",
    "minutes": 2
+  },
+  "50588406935": {
+   "name": "Blogger posts",
+   "minutes": 1
   }
  },
- "used": 1590,
- "checked_at": "2026-12-20T11:26"
+ "used": 1591,
+ "checked_at": "2026-12-20T13:29"
 }
