@@ -1488,8 +1488,12 @@
   "50775809105": {
    "name": "Morning run",
    "minutes": 11
+  },
+  "50785149718": {
+   "name": "Telegram posts",
+   "minutes": 1
   }
  },
- "used": 1684,
- "checked_at": "2026-12-21T16:26"
+ "used": 1685,
+ "checked_at": "2026-12-21T22:15"
 }
