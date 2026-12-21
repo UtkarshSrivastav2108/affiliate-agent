@@ -2576,7 +2576,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-22T04:43:21"
   },
   "title": "Sehaz Artworks Wall Clock for Hall / Living Room",
   "category": "Home Decor",
@@ -2619,7 +2620,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0DB2R2HXX": {
   "key": "B0DB2R2HXX",
@@ -4544,6 +4546,18 @@
     "at": "2026-12-21T15:32:41",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4552,7 +4566,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-21T15:32:41",
+  "status_at": "2026-12-22T04:43:21",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5033,6 +5047,18 @@
     "at": "2026-12-21T15:32:41",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5041,7 +5067,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-21T15:32:41",
+  "status_at": "2026-12-22T04:43:21",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5890,6 +5916,18 @@
     "at": "2026-12-21T15:32:41",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5898,7 +5936,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-21T15:32:41",
+  "status_at": "2026-12-22T04:43:21",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6817,6 +6855,18 @@
     "at": "2026-12-21T15:32:41",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6825,7 +6875,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-21T15:32:41",
+  "status_at": "2026-12-22T04:43:21",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7704,6 +7754,18 @@
     "at": "2026-12-21T15:32:41",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7712,7 +7774,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-21T15:32:41",
+  "status_at": "2026-12-22T04:43:21",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -35989,5 +36051,213 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B09MPN2FDB": {
+  "key": "B09MPN2FDB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Car Seat Cleaner, Handheld Vacuum Wet Dry Dual-use 120W 4000pa Cordless",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0FPMCKVT2": {
+  "key": "B0FPMCKVT2",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Lifelong PTC Room Heater for Home in Winter",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0FWRDYD3T": {
+  "key": "B0FWRDYD3T",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Rainbow Sun Heater",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0DK7CQQ5R": {
+  "key": "B0DK7CQQ5R",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Buy Artificial 6 Foot Tall Christmas Tree -G- Xmas Tree with Solid Iron Metal Legs",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0CNJ8GLM1": {
+  "key": "B0CNJ8GLM1",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Box World Merry Christmas Gift Hamper Boxes featuring Santa Claus Design (Pack of 5)",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0CNLNFX3T": {
+  "key": "B0CNLNFX3T",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "TWFC Chocolate Hamper with Santa Claus Dress Costume for Kids (Elite Series)",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0DPQGRCS6": {
+  "key": "B0DPQGRCS6",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "FlowerAura Christmas Secret Santa Gift Hamper of Christmas Tree, Santa Ring, Glitter Sock",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0HJQFRT51": {
+  "key": "B0HJQFRT51",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Wall Calendar 2027 New Year Calendar Size: 12\"X 18\"",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0CQMQWXKB": {
+  "key": "B0CQMQWXKB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "AccuPrints Wall Calendar 2027 Planner-Size (14 x 20) inch For Office Home",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0HGGK7R66": {
+  "key": "B0HGGK7R66",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "rating 3.0 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Year Calendar Big Size 20x28\" single sheet big year Calendar 2027",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0HSCR3M7P": {
+  "key": "B0HSCR3M7P",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Desk Organizer With Clock & Calendar 2027 | New Year Gift | Pen Holder",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0CKW79HSF": {
+  "key": "B0CKW79HSF",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CLOTHMATE-Stylish Warm Women Winter Woolen Muffler",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0D92MGLDK": {
+  "key": "B0D92MGLDK",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-22T04:43:21",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Hyphen Lip Balm Gift Kits",
+  "status_at": "2026-12-22T04:43:21",
+  "source": "verified-auto-2026-12-22-rejected.json"
  }
 }

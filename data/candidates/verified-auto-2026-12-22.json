@@ -1,0 +1,62 @@
+[
+ {
+  "asin": "B08HJQYF9W",
+  "title": "fizzytech Crystal Ball String Lights 3 Meter 15 LED, Plug-in Fairy Lights",
+  "category": "Home Decor",
+  "blurb": "Plug-in warm white crystal ball fairy lights for Christmas tree, bedroom and home decoration.",
+  "seen_at": "https://www.amazon.in/fizzytech-Decortaion-Christmas-Decorations-Lighting/dp/B08HJQYF9W",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and New Year lighting décor demand in late December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-21T15:41",
+  "source": "trending-agent",
+  "_stars": 3.6,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-22",
+  "verified_at": "2026-12-22T04:42",
+  "_evidence": "https://www.amazon.in/fizzytech-Decortaion-Christmas-Decorations-Lighting/dp/B08HJQYF9W"
+ },
+ {
+  "asin": "B08GZ3RCHC",
+  "title": "100LED Fairy Light Battery Operated LED Lights with Timer, Warm White, 10M",
+  "category": "Home Decor",
+  "blurb": "A 10 metre battery-operated warm white fairy light string with a timer for Christmas trees and room decor.",
+  "seen_at": "https://www.amazon.in/Battery-Operated-Setting-Lighting-Christmas/dp/B08GZ3RCHC",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas and New Year decorating peak",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-21T15:41",
+  "source": "trending-agent",
+  "_stars": 4.3,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-22",
+  "verified_at": "2026-12-22T04:42",
+  "_evidence": "https://www.amazon.in/Battery-Operated-Setting-Lighting-Christmas/dp/B08GZ3RCHC"
+ },
+ {
+  "asin": "B0HG5JGJ1T",
+  "title": "Gesto Star Curtain Fairy Lights for Decoration",
+  "category": "Home Decor",
+  "blurb": "A star-design curtain fairy light for home decoration.",
+  "seen_at": "https://www.amazon.in/Gesto-Curtain-Fairy-Lights-Decoration/dp/B0HG5JGJ1T",
+  "trend": {
+   "source": "season",
+   "detail": "Festive and New Year party decoration demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-21T15:41",
+  "source": "trending-agent",
+  "_stars": 4.5,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-22",
+  "verified_at": "2026-12-22T04:42",
+  "_evidence": "https://www.amazon.in/Gesto-Curtain-Fairy-Lights-Decoration/dp/B0HG5JGJ1T"
+ }
+]

@@ -488,5 +488,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "tea-light-holder-kaise-chune"
+ },
+ {
+  "date": "2026-12-22",
+  "cluster": "kitchen-containers",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-22",
+  "cluster": "radha-krishna-painting",
+  "lang": "hi",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

@@ -3641,114 +3641,114 @@
  },
  "B09MPN2FDB": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.newegg.com/p/0JA-00HF-000E3"
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Cleaner-Handheld-Dual-use-Cordless-Cleaning/dp/B09MPN2FDB"
  },
  "B0FPMCKVT2": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.newegg.com/p/0JH-01C1-001B2"
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Lifelong-Humidification-Electric-Efficient-Portable/dp/B0FPMCKVT2"
  },
  "B0FWRDYD3T": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://thermocool.co.in/products/sun-heater-isi-mark.oembed"
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Rainbow-Sun-Heater-Efficient-Electric/dp/B0FWRDYD3T"
  },
  "B0DK7CQQ5R": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.lowes.com/pd/Tatayosi-6ft-Artificial-Christmas-Tree/8640798"
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Artificial-Christmas-Decoration-Included-Boutique/dp/B0DK7CQQ5R"
  },
  "B08HJQYF9W": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.desertcart.pl/products/228871865"
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "3.6",
+  "evidence": "https://www.amazon.in/fizzytech-Decortaion-Christmas-Decorations-Lighting/dp/B08HJQYF9W"
  },
  "B08GZ3RCHC": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://www.amazon.in/Battery-Operated-Setting-Lighting-Christmas/dp/B08GZ3RCHC"
  },
  "B0HG5JGJ1T": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.5",
+  "evidence": "https://www.amazon.in/Gesto-Curtain-Fairy-Lights-Decoration/dp/B0HG5JGJ1T"
  },
  "B0CNJ8GLM1": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Christmas-Hamper-featuring-Design-Inches/dp/B0CNJ8GLM1"
  },
  "B0CNLNFX3T": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Chocolate-Hamper-Santa-Costume-Christmas/dp/B0CNLNFX3T"
  },
  "B0DPQGRCS6": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/FlowerAura-Christmas-Chocolates-Employee-Colleagues/dp/B0DPQGRCS6"
  },
  "B0HJQFRT51": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Wall-Calendar-2027-Year-Size/dp/B0HJQFRT51"
  },
  "B0CQMQWXKB": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/AccuPrints%C2%AE-Wall-Calendar-Planner-A5-Hanging/dp/B0CQMQWXKB"
  },
  "B0HGGK7R66": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "rating 3.0 below 3.5",
+  "evidence": "https://www.amazon.in/Calendar-20x28-single-calendar-planner/dp/B0HGGK7R66"
  },
  "B0HSCR3M7P": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Organizer-Calendar-Customized-Eco-Friendly-Black/dp/B0HSCR3M7P"
  },
  "B0CKW79HSF": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": null
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/CLOTHMATE-Stylish-Women-Winter-Woolen-Muffler/dp/B0CKW79HSF"
  },
  "B0D92MGLDK": {
   "attempts": 1,
-  "last": "2026-12-21",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "No amazon.in result for this ASIN appeared in either search. The closest hit was https://www.purplle.com/product/hyphen-juicy-lips-or-nothing-kit-lip-balm-combo, which is not an Amazon page."
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Hyphen-Hydrating-Anniversary-Birthday-Christmas/dp/B0D92MGLDK"
  }
 }
