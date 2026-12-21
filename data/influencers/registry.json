@@ -837,5 +837,527 @@
     "actor": "auto"
    }
   ]
+ },
+ "instagram:aesthete_artist": {
+  "key": "instagram:aesthete_artist",
+  "name": "Sunayana",
+  "handle": "@aesthete_artist",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/aesthete_artist",
+  "niches": [
+   "home decor",
+   "handcrafted lippan art"
+  ],
+  "language": null,
+  "region": "Thane",
+  "followers": {
+   "count": 54000,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "handcrafted Indian home decor, pre-order based (per directory)"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:bloombysneha": {
+  "key": "instagram:bloombysneha",
+  "name": "Sneha || Home Decor Ideas",
+  "handle": "@bloombysneha",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/bloombysneha",
+  "niches": [
+   "home decor",
+   "garden design"
+  ],
+  "language": null,
+  "region": "Bangalore",
+  "followers": {
+   "count": 89200,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "minimal decor and peaceful-living styling (per directory)"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:sowmyao7": {
+  "key": "instagram:sowmyao7",
+  "name": "Sowmya Ganesh",
+  "handle": "@sowmyao7",
+  "platform": "instagram",
+  "profile_url": "https://instagram.com/sowmyao7",
+  "niches": [
+   "home decor",
+   "styling tips"
+  ],
+  "language": null,
+  "region": "Bangalore",
+  "followers": {
+   "count": 89500,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "home decor ideas and cozy-space styling (per directory)"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:homehashtaglifebyjaya": {
+  "key": "instagram:homehashtaglifebyjaya",
+  "name": "Jaya | homehashtaglife",
+  "handle": "@homehashtaglifebyjaya",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/homehashtaglifebyjaya/",
+  "niches": [
+   "home and lifestyle"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 67700,
+   "source_url": "https://www.modash.io/find-influencers/india/interior-design",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": {
+   "type": "email",
+   "value": "homehashtaglife@gmail.co (as printed by directory; likely truncated, verify on profile)",
+   "source_url": "https://www.modash.io/find-influencers/india/interior-design"
+  },
+  "content_signals": [
+   "bio lists a business email (per directory)"
+  ],
+  "evidence_urls": [
+   "https://www.modash.io/find-influencers/india/interior-design"
+  ],
+  "score": 30,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:dreamhouse.visuals": {
+  "key": "instagram:dreamhouse.visuals",
+  "name": "Home Design",
+  "handle": "@dreamhouse.visuals",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/dreamhouse.visuals/",
+  "niches": [
+   "home design",
+   "room makeovers"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 92700,
+   "source_url": "https://www.modash.io/find-influencers/india/interior-design",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "bio says 'DM for Promotion & Collaboration'"
+  ],
+  "evidence_urls": [
+   "https://www.modash.io/find-influencers/india/interior-design"
+  ],
+  "score": 30,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:crafter_pradnya": {
+  "key": "instagram:crafter_pradnya",
+  "name": "Pradnya - DIY | Festive Decor",
+  "handle": "@crafter_pradnya",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/crafter_pradnya/",
+  "niches": [
+   "festive decor",
+   "diy"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 83500,
+   "source_url": "https://www.modash.io/find-influencers/india/diy/affiliates",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "festive DIY decor; listed in an affiliate/tracking-link directory"
+  ],
+  "evidence_urls": [
+   "https://www.modash.io/find-influencers/india/diy/affiliates"
+  ],
+  "score": 30,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:creative_alexa_": {
+  "key": "instagram:creative_alexa_",
+  "name": "Swati",
+  "handle": "@creative_alexa_",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/creative_alexa_/",
+  "niches": [
+   "diy",
+   "handmade decor"
+  ],
+  "language": null,
+  "region": "Uttarakhand (as written in bio)",
+  "followers": {
+   "count": 67300,
+   "source_url": "https://www.modash.io/find-influencers/india/diy/affiliates",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "bio says 'DM for collaboration, click the Email button'; listed in affiliate directory"
+  ],
+  "evidence_urls": [
+   "https://www.modash.io/find-influencers/india/diy/affiliates"
+  ],
+  "score": 35,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:designdecorbymayuri": {
+  "key": "instagram:designdecorbymayuri",
+  "name": "Mayuri Chaudhari",
+  "handle": "@designdecorbymayuri",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/designdecorbymayuri/",
+  "niches": [
+   "design and decor"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 52300,
+   "source_url": "https://www.modash.io/find-influencers/india/diy/affiliates",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "no bio on directory; niche inferred from handle, low confidence"
+  ],
+  "evidence_urls": [
+   "https://www.modash.io/find-influencers/india/diy/affiliates"
+  ],
+  "score": 30,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:priyankamiley": {
+  "key": "instagram:priyankamiley",
+  "name": "Priyanka Nabajyoti Gogoi",
+  "handle": "@priyankamiley",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/priyankamiley/",
+  "niches": [
+   "home decor",
+   "wooden furniture"
+  ],
+  "language": null,
+  "region": "Tinsukia (per bio)",
+  "followers": {
+   "count": 86500,
+   "source_url": "https://www.modash.io/find-influencers/india/furniture/affiliates",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "bio says 'DM for PAID COLLABORATION'; listed in affiliate directory"
+  ],
+  "evidence_urls": [
+   "https://www.modash.io/find-influencers/india/furniture/affiliates"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:my_apartment_life": {
+  "key": "instagram:my_apartment_life",
+  "name": "Garima Gautam",
+  "handle": "@my_apartment_life",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/my_apartment_life/",
+  "niches": [
+   "budget home diy",
+   "home organisation"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 35000,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "budget DIY and organisation ideas (per a search summary of the directory; count shown only as 'about 35K', not verified "
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 30,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:indiandecorideas": {
+  "key": "instagram:indiandecorideas",
+  "name": "Indian Decor Ideas",
+  "handle": "@indiandecorideas",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/indiandecorideas/",
+  "niches": [
+   "home decor"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 61900,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "figure came from a search summary; not confirmed on the page"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 60,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:decorhopcs_abode": {
+  "key": "instagram:decorhopcs_abode",
+  "name": "Neha Anindya Singh",
+  "handle": "@decorhopcs_abode",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/decorhopcs_abode/",
+  "niches": [
+   "home decor"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 69600,
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-21"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "figure came from a search summary; not confirmed on the page"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 60,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-21T15:37",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
  }
 }

@@ -539,9 +539,235 @@
      "note": "no public rules quoted yet"
     }
    ]
+  },
+  "c-savethedeals-in": {
+   "id": "c-savethedeals-in",
+   "name": "SaveTheDeals",
+   "url": "https://savethedeals.in/",
+   "platform": "forum",
+   "topic": "Community deal-sharing site for Amazon, Flipkart and similar deals. Contributors earn reward points.",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://savethedeals.in/anti-spam",
+   "rules_quote": "Misleading Redirects: \"Concealing destination URLs, using URL shorteners to mask malicious destinations\". Bulk or Repetitive Posting of \"external URLs across the website\". \"submitting deceptive affiliate tracking links without disclosure\". \"Sending unsolicited direct messages, spam comments, commercial promotional links, or unauthorized affiliate redirects.\" \"Each member is permitted only one SaveTheDeals account.\" Submissions must \"offer verifiable discounts on recognized merchant platforms\". The homepage FAQ says: \"For every deal you submit that gets approved by moderators, you earn 5 points (₹5).\"",
+   "link_policy": "allows_links",
+   "deal_submissions": "allowed",
+   "submission_method": "admin_approved",
+   "required_fields": [],
+   "format_notes": "The submit page is /submit-deal. The fetched page did not list its form fields. Deals get community validation and automated price checks, then moderator approval. Affiliate links need disclosure. The Affiliate Disclaimer is at /disclaimer, but I did not read it.",
+   "account_requirements": "One account per member, with valid contact details. A login is needed to earn rewards. The fetched pages did not say whether an account is required to submit.",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "needs_review",
+   "status_reason": "rules quoted but don't clearly allow deal submissions",
+   "discovered_at": "2026-12-21T15:39:07",
+   "updated_at": "2026-12-21T15:39:07",
+   "history": [
+    {
+     "at": "2026-12-21T15:39:07",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "rules quoted but don't clearly allow deal submissions"
+    }
+   ]
+  },
+  "c-everdeals-in": {
+   "id": "c-everdeals-in",
+   "name": "EverDeals India",
+   "url": "https://www.everdeals.in/",
+   "platform": "forum",
+   "topic": "Community-curated deals, discounts and coupons in India. Users submit deals through a Submit Deal page.",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://www.everdeals.in/legal/terms",
+   "rules_quote": "Section 9.2 requires submissions to \"Be truthful and accurate\" and to \"Not contain commercial promotion (unless authorized)\". Section 8.2 allows sharing deal links \"with proper attribution\". Section 9.3 prohibits \"Spam or repetitive posts.\" Section 5.4 prohibits \"Spreading misinformation or false deals.\" Section 4.6: \"Each user is permitted ONE account only.\" Section 5.5: \"Email verification: Required for all accounts.\" Section 4.1: \"Be at least 18 years of age\".",
+   "link_policy": "allows_links",
+   "deal_submissions": "allowed",
+   "submission_method": "deal_form",
+   "required_fields": [],
+   "format_notes": "The submit form is at /deals/submit. The fetched page did not list its required fields. The terms have no standalone deal-submission guidelines. Submission rules come from the general content standards in Section 9.",
+   "account_requirements": "Google sign-in is the exclusive login method (Section 4.3). Email verification is required. Users must be 18 or older. One account per user.",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "needs_review",
+   "status_reason": "rules quoted but don't clearly allow deal submissions",
+   "discovered_at": "2026-12-21T15:39:07",
+   "updated_at": "2026-12-21T15:39:07",
+   "history": [
+    {
+     "at": "2026-12-21T15:39:07",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "rules quoted but don't clearly allow deal submissions"
+    }
+   ]
+  },
+  "c-ihddeals-com": {
+   "id": "c-ihddeals-com",
+   "name": "IHD Deals Community",
+   "url": "https://ihddeals.com/",
+   "platform": "forum",
+   "topic": "Member-run Indian community for Amazon and Flipkart deals, coupons, bank offers and UPI offers. It has 13 topic communities.",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "allowed",
+   "submission_method": "thread",
+   "required_fields": [],
+   "format_notes": "I could not open ihddeals.com (the fetch returned 404). Details come from the Rotofy portfolio page https://rotofy.in/portfolio/ihd-deals-community. Members create a post with text, emojis and a \"Get Deal\" link.",
+   "account_requirements": "Google Sign-In, per the Rotofy page.",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-21T15:39:07",
+   "updated_at": "2026-12-21T15:39:07",
+   "history": [
+    {
+     "at": "2026-12-21T15:39:07",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-dealzap-co-in": {
+   "id": "c-dealzap-co-in",
+   "name": "DealZap",
+   "url": "https://dealzap.co.in/",
+   "platform": "other",
+   "topic": "Indian deals site with an Add Deal form that can auto-fill from a product link. The form is behind an admin login, so it does not look like open community submission.",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "affiliate_allowed",
+   "deal_submissions": "unknown",
+   "submission_method": "admin_approved",
+   "required_fields": [
+    "Deal Title",
+    "Sale Price (₹)",
+    "Affiliate Link"
+   ],
+   "format_notes": "The form's Affiliate Link field note reads: \"Your affiliate link — visitors are redirected here.\" Optional fields are description, original price, category, badge, store name, coupon code and image. No rules page is linked.",
+   "account_requirements": "Admin login with email and password. The page does not say how accounts are created.",
+   "official_api": "",
+   "relevance": 67,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus",
+    "matches our categories: Car Dashboard Idols"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-21T15:39:07",
+   "updated_at": "2026-12-21T15:39:07",
+   "history": [
+    {
+     "at": "2026-12-21T15:39:07",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-freekaamaal-com": {
+   "id": "c-freekaamaal-com",
+   "name": "FreeKaaMaal",
+   "url": "https://www.freekaamaal.com",
+   "platform": "other",
+   "topic": "Company-run Indian deals and cashback site. It has no user deal submission.",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "not_allowed",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "The site says: \"We post deals and coupons every day and pay cashback when you shop at partner stores through us.\" It also says: \"FreeKaaMaal® may earn a commission from links on this site, including as an Amazon Associate.\" I did not read its /faq or /terms-conditions pages.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-21T15:39:07",
+   "updated_at": "2026-12-21T15:39:07",
+   "history": [
+    {
+     "at": "2026-12-21T15:39:07",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-discord-com-servers-bharat-bargains-988127512926253087": {
+   "id": "c-discord-com-servers-bharat-bargains-988127512926253087",
+   "name": "Bharat Bargains (Discord)",
+   "url": "https://discord.com/servers/bharat-bargains-988127512926253087",
+   "platform": "discord",
+   "topic": "Discord Discovery listing. A search snippet suggested a mostly gaming and social server of about 2,100 members. I could not confirm that or any deal focus.",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "The listing page returned 404 when I fetched it. The server may not be deal-focused.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 35,
+   "relevance_reasons": [
+    "deals/shopping community"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-21T15:39:07",
+   "updated_at": "2026-12-21T15:39:07",
+   "history": [
+    {
+     "at": "2026-12-21T15:39:07",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
   }
  },
- "updated_at": "2026-12-15T00:08:10",
+ "updated_at": "2026-12-21T15:39:07",
  "telegram_refs": [
   "https://t.me/DealsBaba_Best_Loot_Deals_Offers",
   "https://t.me/GrabOnIndiaOfficial",

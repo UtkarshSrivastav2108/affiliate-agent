@@ -277,6 +277,18 @@
    "found": "2026-12-13"
   },
   {
+   "video_id": "Wzidfbw6cNc",
+   "title": "Srinivasa Govinda | Lord Venkateswara Swamy Bhakthi Songs | Govinda Govinda | Tirupati Song",
+   "views": 52848,
+   "median": 5899,
+   "ratio": 9.0,
+   "channel": "Shemaroo Bhakti",
+   "published": "2026-12-20",
+   "hook": "श्रीनिवास गोविंदा, भगवान वेंकटेश्वर स्वामी भक्ति गीत, तिरुपति गीत",
+   "pattern": "curiosity",
+   "found": "2026-12-21"
+  },
+  {
    "video_id": "54gtTdZ55Cw",
    "title": "Kite Flying Thief | पतंग उड़ाने वाला चोर | Shiva TV Show Hindi 2026 | Super Action Animation",
    "views": 91586,
@@ -575,6 +587,18 @@
    "hook": "गायत्री मंत्र | Shankar Mahadevan | Om Bhur Bhuva Swaha",
    "pattern": "curiosity",
    "found": "2026-12-12"
+  },
+  {
+   "video_id": "Gooqh9wI6Bo",
+   "title": "#1473 Ekantik Vartalaap & Darshan/Shri Hit Premanand Govind Sharan Ji",
+   "views": 385997,
+   "median": 85951,
+   "ratio": 4.5,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-19",
+   "hook": "एकांतिक वार्तालाप और दर्शन, श्री हित प्रेमानंद गोविंद शरण जी",
+   "pattern": "curiosity",
+   "found": "2026-12-21"
   },
   {
    "video_id": "rDFPeURBOqo",
@@ -1206,9 +1230,9 @@
  "lessons": [],
  "uses": {},
  "discovered_at": "2026-12-16",
- "researched_at": "2026-12-20",
+ "researched_at": "2026-12-21",
  "dropped": [
   "UCLCrOOvXHM0GvivUuIc9M5g"
  ],
- "learned_at": "2026-12-20"
+ "learned_at": "2026-12-21"
 }

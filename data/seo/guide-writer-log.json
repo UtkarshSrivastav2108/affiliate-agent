@@ -474,5 +474,19 @@
   "lang": "hi",
   "status": "writer error",
   "reason": "claude exit 1"
+ },
+ {
+  "date": "2026-12-21",
+  "cluster": "shiv-parivar-murti",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-21",
+  "cluster": "diya-tealight",
+  "lang": "hi",
+  "status": "published",
+  "slug": "tea-light-holder-kaise-chune"
  }
 ]

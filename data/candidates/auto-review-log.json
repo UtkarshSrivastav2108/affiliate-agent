@@ -3638,5 +3638,117 @@
   "outcome": "reject",
   "detail": "not confirmed by search twice",
   "evidence": null
+ },
+ "B09MPN2FDB": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.newegg.com/p/0JA-00HF-000E3"
+ },
+ "B0FPMCKVT2": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.newegg.com/p/0JH-01C1-001B2"
+ },
+ "B0FWRDYD3T": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://thermocool.co.in/products/sun-heater-isi-mark.oembed"
+ },
+ "B0DK7CQQ5R": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.lowes.com/pd/Tatayosi-6ft-Artificial-Christmas-Tree/8640798"
+ },
+ "B08HJQYF9W": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.desertcart.pl/products/228871865"
+ },
+ "B08GZ3RCHC": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HG5JGJ1T": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CNJ8GLM1": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CNLNFX3T": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0DPQGRCS6": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HJQFRT51": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CQMQWXKB": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HGGK7R66": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0HSCR3M7P": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0CKW79HSF": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": null
+ },
+ "B0D92MGLDK": {
+  "attempts": 1,
+  "last": "2026-12-21",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "No amazon.in result for this ASIN appeared in either search. The closest hit was https://www.purplle.com/product/hyphen-juicy-lips-or-nothing-kit-lip-balm-combo, which is not an Amazon page."
  }
 }
