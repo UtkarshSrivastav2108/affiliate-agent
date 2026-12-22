@@ -3,19 +3,18 @@
   "verified-2026-11-29-rejected.json",
   "verified-2026-11-29.json",
   "verified-auto-2026-12-01.json",
+  "verified-auto-2026-12-22.json",
   "verified-batch1-pending.json",
   "verified-batch1-rejected.json",
   "verified-batch1.json"
  ],
  "last_run": "2026-12-22",
  "last_results": {
-  "coupons": "3 live coupon(s); expired today 0; admitad: 158 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
-  "build": "ERROR: pre-deploy gate failed; deploy blocked:\nFAIL  tests: FAILED (errors=1, skipped=4); ERROR: test_run_without_network_writes_file_and_report (test_performance_learner.Learn.test_run_without_network_writes_file_and_report)\nPASS  site: OK\nPASS  feed: 87 items\nPASS  schema: no JSON-LD errors\nPASS  tags: a",
-  "deploy": "skipped (checks not OK)",
+  "trending": "OK: queued 50 new candidates (50 with a trend signal) for manual review",
   "report": "reports/daily/2026-12-22.md"
  },
  "feed": {
-  "checked_at": "2026-12-21T15:39:13",
+  "checked_at": "2026-12-22T15:24:04",
   "local": {
    "valid": true,
    "items": 87,
@@ -41,7 +40,7 @@
     "लोहड़ी और मकर संक्रांति पर पत्नी, बहन, कपल और बच्चों को क्या गिफ्ट दें"
    ],
    "feed_items_newer_than_latest_pin": 108,
-   "warning": "no new pin for 16 days although 108 feed items are newer; check Pinterest Settings > Import content (RSS feed still connected?)"
+   "warning": "no new pin for 17 days although 108 feed items are newer; check Pinterest Settings > Import content (RSS feed still connected?)"
   }
  },
  "last_deploy_hash": "810241e90058387bcf53dd2fcb2c337ba1f19aac7eb04715957c5d72cb2390da",

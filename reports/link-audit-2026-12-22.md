@@ -4,9 +4,9 @@ Errors: 0 · Warnings: 0
 
 | Source | Affiliate links checked |
 |---|---|
-| website | 2044 |
+| website | 2089 |
 | pinterest feed | 0 |
-| telegram (generated) | 232 |
+| telegram (generated) | 238 |
 | telegram queue | 96 |
 | content bundles | 20 |
 | regional calendar | 0 |

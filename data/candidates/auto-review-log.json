@@ -3750,5 +3750,215 @@
   "outcome": "reject",
   "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Hyphen-Hydrating-Anniversary-Birthday-Christmas/dp/B0D92MGLDK"
+ },
+ "B0DDHGX7TN": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/Ekhasa-Radha-Krishna-Gift-Housewarming/dp/B0DDHGX7TN"
+ },
+ "B09WKT8S6Q": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/eCraftIndia-Golden-Radha-Krishna-Statue/dp/B09WKT8S6Q"
+ },
+ "B016C9UD0O": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/ITOS365-Krishna-Statue-Sculpture-Religious/dp/B016C9UD0O"
+ },
+ "B0CR1FQ9LM": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/ARTPARASITE-Entrance-Multicolor-Sculpture-Anniversar/dp/B0CR1FQ9LM"
+ },
+ "B0FR287KYT": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/ELITEWAVE-Ganesha-Idol-Dashboard-Showpiece/dp/B0FR287KYT"
+ },
+ "B0FR3BZGQX": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/GANESHA-DASHBOARD-Dashboard-Lightweight-Plastic/dp/B0FR3BZGQX"
+ },
+ "B00B7GHQQW": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Orpat-OEH-1220-2000-Watt-Heater-White/dp/B00B7GHQQW"
+ },
+ "B09LV1CMGH": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "3.7",
+  "evidence": "https://www.amazon.in/Lifelong-LLFH921-Overheating-Protection-Certified/dp/B09LV1CMGH"
+ },
+ "B0BGQF49SZ": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Lifelong-LLFH922A-Infinia-Certified-Warranty/dp/B0BGQF49SZ"
+ },
+ "B0FWRW6FGF": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Better-Home-Fan-Blower-Horizontal-White/dp/B0FWRW6FGF"
+ },
+ "B08MV82R99": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Bajaj-Waterproof-Watts-Immersion-Heater/dp/B08MV82R99"
+ },
+ "B0123P3PWE": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Rico-Technology-Waterproof-Shockproof-Replacement/dp/B0123P3PWE"
+ },
+ "B01MQZ7J8K": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/Prestige-Electric-Kettle-PKOSS-1500watts/dp/B01MQZ7J8K"
+ },
+ "B096YCN3SD": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/Lifelong-LLEK15-Electric-Stainless-Warranty/dp/B096YCN3SD"
+ },
+ "B091V94FXQ": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/Milton-Electric-Stainless-Kettle-Litres/dp/B091V94FXQ"
+ },
+ "B0HS7VMZGF": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Artificial-Decoration-Ornaments-Christmas-Office/dp/B0HS7VMZGF"
+ },
+ "B0BTD6QYCW": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Tabletop-Christmas-Ornaments-Artificial-Decoration/dp/B0BTD6QYCW"
+ },
+ "B0CNTKLQ69": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Decor-Wick-Christmas-Artificial-Decoration/dp/B0CNTKLQ69"
+ },
+ "B0D8HN5Q74": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Christmas-Tabletop-Colorful-Pinecones-Berries/dp/B0D8HN5Q74"
+ },
+ "B0CP13XRN4": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "3.6",
+  "evidence": "https://www.amazon.in/Christmas-Decoration-Hanging-Ornaments-Accessories/dp/B0CP13XRN4"
+ },
+ "B08PY417Z6": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "3.5",
+  "evidence": "https://www.amazon.in/TIED-RIBBONS-Christmas-Decoration-Accessories/dp/B08PY417Z6"
+ },
+ "B0HLZ96K1V": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.8",
+  "evidence": "https://www.amazon.in/Rozi-Decoration-Christmas-Ornaments-Reindeer/dp/B0HLZ96K1V"
+ },
+ "B0G3WVVYMP": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "reject",
+  "detail": "rating 3.4 below 3.5",
+  "evidence": "https://www.amazon.in/TIED-RIBBONS-Christmas-Decoration-Accessories/dp/B0G3WVVYMP"
+ },
+ "B0CPBXSQHM": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Ascension-Christmas-Decoration-Ornaments-Accessories/dp/B0CPBXSQHM"
+ },
+ "B0HKX2SNTY": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Rozi-Decoration-Climbing-Christmas-Included/dp/B0HKX2SNTY"
+ },
+ "B0BLLB3D9N": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Christmas-Figurine-Figure-Decoration-Holiday/dp/B0BLLB3D9N"
+ },
+ "B0G1TLVFK6": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Christmas-Standing-Decoration-Display-Holiday/dp/B0G1TLVFK6"
+ },
+ "B0HTG6GHZB": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/SINCE-STORE-Christmas-Scented-Decoration/dp/B0HTG6GHZB"
+ },
+ "B0CJVMHGC6": {
+  "attempts": 0,
+  "last": "2026-12-22",
+  "outcome": "approve",
+  "detail": "4.5",
+  "evidence": "https://www.amazon.in/Scented-Candles-Decoration-Birthday-Fragrance/dp/B0CJVMHGC6"
+ },
+ "B0HFNG9HXP": {
+  "attempts": 1,
+  "last": "2026-12-22",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Gesto-Waterfall-Curtain-Lights-Decoration/dp/B0HFNG9HXP"
  }
 }

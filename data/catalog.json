@@ -2611,10 +2611,12 @@
     "evergreen-home-decor"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-22T04:43:21"
    },
    "clicks": null,
    "orders": null,
@@ -4558,6 +4560,18 @@
     "at": "2026-12-22T04:43:21",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-22T15:19:24",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-22T15:19:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4566,7 +4580,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-22T04:43:21",
+  "status_at": "2026-12-22T15:19:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5059,6 +5073,18 @@
     "at": "2026-12-22T04:43:21",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-22T15:19:24",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-22T15:19:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5067,7 +5093,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-22T04:43:21",
+  "status_at": "2026-12-22T15:19:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5928,6 +5954,18 @@
     "at": "2026-12-22T04:43:21",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-22T15:19:24",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-22T15:19:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5936,7 +5974,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-22T04:43:21",
+  "status_at": "2026-12-22T15:19:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6867,6 +6905,18 @@
     "at": "2026-12-22T04:43:21",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-22T15:19:24",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-22T15:19:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6875,7 +6925,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-22T04:43:21",
+  "status_at": "2026-12-22T15:19:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7766,6 +7816,18 @@
     "at": "2026-12-22T04:43:21",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-22T15:19:24",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-22T15:19:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7774,7 +7836,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-22T04:43:21",
+  "status_at": "2026-12-22T15:19:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -36066,7 +36128,33 @@
   "channels": {},
   "title": "Car Seat Cleaner, Handheld Vacuum Wet Dry Dual-use 120W 4000pa Cordless",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09MPN2FDB",
+   "name": "Car Seat Cleaner, Handheld Vacuum Wet Dry Dual-use 120W 4000pa Cordless",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FPMCKVT2": {
   "key": "B0FPMCKVT2",
@@ -36082,7 +36170,33 @@
   "channels": {},
   "title": "Lifelong PTC Room Heater for Home in Winter",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FPMCKVT2",
+   "name": "Lifelong PTC Room Heater for Home in Winter",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FWRDYD3T": {
   "key": "B0FWRDYD3T",
@@ -36098,7 +36212,33 @@
   "channels": {},
   "title": "Rainbow Sun Heater",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FWRDYD3T",
+   "name": "Rainbow Sun Heater",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DK7CQQ5R": {
   "key": "B0DK7CQQ5R",
@@ -36114,7 +36254,33 @@
   "channels": {},
   "title": "Buy Artificial 6 Foot Tall Christmas Tree -G- Xmas Tree with Solid Iron Metal Legs",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DK7CQQ5R",
+   "name": "Buy Artificial 6 Foot Tall Christmas Tree -G- Xmas Tree with Solid Iron Metal Legs",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CNJ8GLM1": {
   "key": "B0CNJ8GLM1",
@@ -36130,7 +36296,33 @@
   "channels": {},
   "title": "Box World Merry Christmas Gift Hamper Boxes featuring Santa Claus Design (Pack of 5)",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CNJ8GLM1",
+   "name": "Box World Merry Christmas Gift Hamper Boxes featuring Santa Claus Design (Pack of 5)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CNLNFX3T": {
   "key": "B0CNLNFX3T",
@@ -36146,7 +36338,33 @@
   "channels": {},
   "title": "TWFC Chocolate Hamper with Santa Claus Dress Costume for Kids (Elite Series)",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CNLNFX3T",
+   "name": "TWFC Chocolate Hamper with Santa Claus Dress Costume for Kids (Elite Series)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DPQGRCS6": {
   "key": "B0DPQGRCS6",
@@ -36162,7 +36380,33 @@
   "channels": {},
   "title": "FlowerAura Christmas Secret Santa Gift Hamper of Christmas Tree, Santa Ring, Glitter Sock",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DPQGRCS6",
+   "name": "FlowerAura Christmas Secret Santa Gift Hamper of Christmas Tree, Santa Ring, Glitter Sock",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HJQFRT51": {
   "key": "B0HJQFRT51",
@@ -36178,7 +36422,33 @@
   "channels": {},
   "title": "Wall Calendar 2027 New Year Calendar Size: 12\"X 18\"",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HJQFRT51",
+   "name": "Wall Calendar 2027 New Year Calendar Size: 12\"X 18\"",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CQMQWXKB": {
   "key": "B0CQMQWXKB",
@@ -36194,7 +36464,33 @@
   "channels": {},
   "title": "AccuPrints Wall Calendar 2027 Planner-Size (14 x 20) inch For Office Home",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CQMQWXKB",
+   "name": "AccuPrints Wall Calendar 2027 Planner-Size (14 x 20) inch For Office Home",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HGGK7R66": {
   "key": "B0HGGK7R66",
@@ -36210,7 +36506,33 @@
   "channels": {},
   "title": "Year Calendar Big Size 20x28\" single sheet big year Calendar 2027",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HGGK7R66",
+   "name": "Year Calendar Big Size 20x28\" single sheet big year Calendar 2027",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HSCR3M7P": {
   "key": "B0HSCR3M7P",
@@ -36226,7 +36548,33 @@
   "channels": {},
   "title": "Desk Organizer With Clock & Calendar 2027 | New Year Gift | Pen Holder",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HSCR3M7P",
+   "name": "Desk Organizer With Clock & Calendar 2027 | New Year Gift | Pen Holder",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CKW79HSF": {
   "key": "B0CKW79HSF",
@@ -36242,7 +36590,33 @@
   "channels": {},
   "title": "CLOTHMATE-Stylish Warm Women Winter Woolen Muffler",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CKW79HSF",
+   "name": "CLOTHMATE-Stylish Warm Women Winter Woolen Muffler",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0D92MGLDK": {
   "key": "B0D92MGLDK",
@@ -36258,6 +36632,32 @@
   "channels": {},
   "title": "Hyphen Lip Balm Gift Kits",
   "status_at": "2026-12-22T04:43:21",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0D92MGLDK",
+   "name": "Hyphen Lip Balm Gift Kits",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }

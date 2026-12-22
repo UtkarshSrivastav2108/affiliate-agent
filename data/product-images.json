@@ -1896,5 +1896,44 @@
   "image_fallback_type": "photo_unavailable_panel",
   "image_alt": "BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories",
   "verified_at": "2026-12-02T08:45"
+ },
+ "B08HJQYF9W": {
+  "asin": "B08HJQYF9W",
+  "image_url": "/img/p/B08HJQYF9W.svg",
+  "image_source": "goingsocial-tile",
+  "kind": "tile",
+  "fallbacks": [],
+  "verified": true,
+  "matched_by": "asin",
+  "image_status": "unavailable",
+  "image_fallback_type": "photo_unavailable_panel",
+  "image_alt": "fizzytech Crystal Ball String Lights 3 Meter 15 LED, Plug-in Fairy Lights",
+  "verified_at": "2026-12-22T15:21"
+ },
+ "B08GZ3RCHC": {
+  "asin": "B08GZ3RCHC",
+  "image_url": "/img/p/B08GZ3RCHC.svg",
+  "image_source": "goingsocial-tile",
+  "kind": "tile",
+  "fallbacks": [],
+  "verified": true,
+  "matched_by": "asin",
+  "image_status": "unavailable",
+  "image_fallback_type": "photo_unavailable_panel",
+  "image_alt": "100LED Fairy Light Battery Operated LED Lights with Timer, Warm White, 10M",
+  "verified_at": "2026-12-22T15:21"
+ },
+ "B0HG5JGJ1T": {
+  "asin": "B0HG5JGJ1T",
+  "image_url": "/img/p/B0HG5JGJ1T.svg",
+  "image_source": "goingsocial-tile",
+  "kind": "tile",
+  "fallbacks": [],
+  "verified": true,
+  "matched_by": "asin",
+  "image_status": "unavailable",
+  "image_fallback_type": "photo_unavailable_panel",
+  "image_alt": "Gesto Star Curtain Fairy Lights for Decoration",
+  "verified_at": "2026-12-22T15:21"
  }
 }

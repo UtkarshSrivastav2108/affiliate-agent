@@ -193,5 +193,20 @@
   "discovered_at": "2026-12-21T15:41",
   "source": "trending-agent",
   "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0G3WVVYMP",
+  "title": "TIED RIBBONS Pack of 48 Christmas Tree Balls Ornaments (Red & Gold, 3.8 cm)",
+  "category": "Home Decor",
+  "blurb": "Red and gold bauble ornaments for trees and festive décor.",
+  "seen_at": "https://www.amazon.in/TIED-RIBBONS-Christmas-Decoration-Accessories/dp/B0G3WVVYMP",
+  "trend": {
+   "source": "festival",
+   "detail": "Christmas baubles",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-22T15:26",
+  "source": "trending-agent",
+  "reason": "rating 3.4 below 3.5"
  }
 ]

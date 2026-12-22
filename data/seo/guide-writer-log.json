@@ -502,5 +502,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-22",
+  "cluster": "office-lunch-box",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-22",
+  "cluster": "anniversary-gifts",
+  "lang": "hi",
+  "status": "rejected",
+  "reason": "slug invalid or already used"
  }
 ]

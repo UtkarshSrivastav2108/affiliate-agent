@@ -1,21 +1,21 @@
 # Product images (2026-12-22)
 
-- Products: 116
+- Products: 119
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 77
+- Photo not available (compact panel, title + store button shown): 80
 - Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 116 (39 representative, 77 tile)
+- Products with a verified image: 119 (39 representative, 80 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 77 unavailable
+- By status: 39 representative, 80 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (77)
+## Products still needing an exact photo (80)
 
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
 - B01LWYDEQ7 Pigeon Mini Handy Chopper with 3 Blades
@@ -34,6 +34,8 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B084FFQK38 U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic
 - B087FXHB6J ZEBRONICS Companion 107 Wireless Keyboard & Mouse Combo
 - B089QT2XKN BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories
+- B08GZ3RCHC 100LED Fairy Light Battery Operated LED Lights with Timer, Warm White, 10M
+- B08HJQYF9W fizzytech Crystal Ball String Lights 3 Meter 15 LED, Plug-in Fairy Lights
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
 - B0913LWRKP Chhariya Golden Metal Elephant Showpiece, Set of 2
 - B0965L8WVH Sawcart Couple on Scooter Figurine Showpiece, 23 cm
@@ -94,4 +96,5 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable
 - B0H6G1TFF6 Art Street Collage Photo Frames, Set of 10
+- B0HG5JGJ1T Gesto Star Curtain Fairy Lights for Decoration
 
