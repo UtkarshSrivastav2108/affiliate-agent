@@ -516,5 +516,19 @@
   "lang": "hi",
   "status": "rejected",
   "reason": "slug invalid or already used"
+ },
+ {
+  "date": "2026-12-23",
+  "cluster": "valentine-gifts",
+  "lang": "en",
+  "status": "published",
+  "slug": "valentine-gift-ideas"
+ },
+ {
+  "date": "2026-12-23",
+  "cluster": "valentine-gifts",
+  "lang": "hi",
+  "status": "published",
+  "slug": "valentine-gift-kaise-chune-patni-pati-girlfriend-boyfriend"
  }
 ]

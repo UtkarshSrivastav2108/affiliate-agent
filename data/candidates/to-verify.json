@@ -1,187 +1,5 @@
 [
  {
-  "asin": "B0HS7VMZGF",
-  "title": "1 Feet Mini Artificial Xmas Tree with Decoration 17 Ornaments",
-  "category": "Home Decor",
-  "blurb": "A small artificial Christmas tree with ornaments for a home or office table.",
-  "seen_at": "https://www.amazon.in/Artificial-Decoration-Ornaments-Christmas-Office/dp/B0HS7VMZGF",
-  "trend": {
-   "source": "festival",
-   "detail": "Christmas on 25 December drives tree and décor demand",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CNTKLQ69",
-  "title": "The Decor Wick Set of 3 Christmas LED Table Tree Set with Wooden Base",
-  "category": "Home Decor",
-  "blurb": "A set of three LED table trees on wooden bases for Christmas styling.",
-  "seen_at": "https://www.amazon.in/Decor-Wick-Christmas-Artificial-Decoration/dp/B0CNTKLQ69",
-  "trend": {
-   "source": "festival",
-   "detail": "Christmas tabletop décor",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0D8HN5Q74",
-  "title": "3ft Small Christmas Tree with Lights, Mini Christmas Trees Tabletop Decor",
-  "category": "Home Decor",
-  "blurb": "A small lit Christmas tree for tabletop or corner decoration.",
-  "seen_at": "https://www.amazon.in/Christmas-Tabletop-Colorful-Pinecones-Berries/dp/B0D8HN5Q74",
-  "trend": {
-   "source": "festival",
-   "detail": "Christmas tree demand",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0BLLB3D9N",
-  "title": "18\" Santa Claus Christmas Figurine Holiday Decoration Xmas Gift",
-  "category": "Gifts & Decor",
-  "blurb": "An 18-inch Santa figurine for indoor holiday decoration or gifting.",
-  "seen_at": "https://www.amazon.in/Christmas-Figurine-Figure-Decoration-Holiday/dp/B0BLLB3D9N",
-  "trend": {
-   "source": "festival",
-   "detail": "Santa décor and gifting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0G1TLVFK6",
-  "title": "Christmas Santa Claus Standing Decoration, 3D Cutout Display with Gift Bag",
-  "category": "Home Decor",
-  "blurb": "A standing 3D Santa cutout for festive home display.",
-  "seen_at": "https://www.amazon.in/Christmas-Standing-Decoration-Display-Holiday/dp/B0G1TLVFK6",
-  "trend": {
-   "source": "festival",
-   "detail": "Santa décor for Christmas",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0HTG6GHZB",
-  "title": "SINCE 7 STORE Christmas Return Gifts, Set of 6 Soy Wax Scented Candles",
-  "category": "Gifts & Decor",
-  "blurb": "Scented soy wax candles in glass jars for Secret Santa and party gifting.",
-  "seen_at": "https://www.amazon.in/SINCE-STORE-Christmas-Scented-Decoration/dp/B0HTG6GHZB",
-  "trend": {
-   "source": "season",
-   "detail": "Christmas and New Year gifting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0HFNG9HXP",
-  "title": "Gesto Waterfall Curtain Fairy Lights for Decoration",
-  "category": "Home Decor",
-  "blurb": "Waterfall-style curtain lights for festive and wedding decoration.",
-  "seen_at": "https://www.amazon.in/Gesto-Waterfall-Curtain-Lights-Decoration/dp/B0HFNG9HXP",
-  "trend": {
-   "source": "season",
-   "detail": "Christmas, New Year and wedding lighting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0BX6XR539",
-  "title": "Gesto USB Curtain LED String Lights",
-  "category": "Home Decor",
-  "blurb": "USB curtain string lights for decorating windows and walls.",
-  "seen_at": "https://www.amazon.in/Gesto-Curtain-Lights-Outdoor-Decoration/dp/B0BX6XR539",
-  "trend": {
-   "source": "season",
-   "detail": "Christmas and New Year lighting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B07KMX8PLL",
-  "title": "fizzytech Star Fairy Curtain String Lights with 8 Lighting Modes, Warm White",
-  "category": "Home Decor",
-  "blurb": "Warm white star curtain lights with several lighting modes.",
-  "seen_at": "https://www.amazon.in/fizzytech-Flashing-Decoration-Birthday-Festival/dp/B07KMX8PLL",
-  "trend": {
-   "source": "festival",
-   "detail": "Christmas star lighting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0DFQL9FZL",
-  "title": "TechPride Leaf LED Curtain String Lights",
-  "category": "Home Decor",
-  "blurb": "Leaf-design curtain lights for bedroom and party decoration.",
-  "seen_at": "https://www.amazon.in/TechPride-Curtain-Hanging-Bedroom-Decorations/dp/B0DFQL9FZL",
-  "trend": {
-   "source": "season",
-   "detail": "New Year party and wedding lighting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0BGQF49SZ",
-  "title": "Lifelong Infinia Plus Room Heater, 2000-Watt Blower Heater, ISI Certified",
-  "category": "Home & Kitchen",
-  "blurb": "A blower heater with two heat settings and an adjustable thermostat.",
-  "seen_at": "https://www.amazon.in/Lifelong-LLFH922A-Infinia-Certified-Warranty/dp/B0BGQF49SZ",
-  "trend": {
-   "source": "season",
-   "detail": "Peak winter room heating",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0FWRW6FGF",
-  "title": "The Better Home Fumato 2000 W Room Heater (Fan-Blower)",
-  "category": "Home & Kitchen",
-  "blurb": "A fan-blower room heater for winter use.",
-  "seen_at": "https://www.amazon.in/Better-Home-Fan-Blower-Horizontal-White/dp/B0FWRW6FGF",
-  "trend": {
-   "source": "season",
-   "detail": "Peak winter room heating",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CHVY2DXJ",
-  "title": "Ross Electric Hot Water Bag & Heating Pad",
-  "category": "Personal Care",
-  "blurb": "An electric hot water bag for warmth on cold days.",
-  "seen_at": "https://www.amazon.in/Ross-Heating-Pad-Heat-Electric-Multicolour/dp/B0CHVY2DXJ",
-  "trend": {
-   "source": "season",
-   "detail": "Winter warmth products",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
   "asin": "B0DC21JBNF",
   "title": "Women's Kashmiri Woolen Shawl, Self Paisley Reversible Winter Shawl",
   "category": "Fashion",
@@ -238,53 +56,11 @@
   "source": "trending-agent"
  },
  {
-  "asin": "B007E9JC7W",
-  "title": "NIVEA Original Care Lip Balm",
-  "category": "Beauty",
-  "blurb": "A lip balm for everyday lip care.",
-  "seen_at": "https://www.amazon.in/Nivea-Lip-Balm-Original-Care/dp/B007E9JC7W",
-  "trend": {
-   "source": "season",
-   "detail": "Winter lip care",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0F5KGC7N7",
-  "title": "Soul Spark Wedding Gift Couple Showpiece",
-  "category": "Gifts & Decor",
-  "blurb": "A couple showpiece intended as a wedding gift.",
-  "seen_at": "https://www.amazon.in/Soul-Spark-Wedding-Couple-Showpiece/dp/B0F5KGC7N7",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding season gifting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
   "asin": "B0DMRYS6LJ",
   "title": "HindCraft Couple Miniature Showpiece",
   "category": "Gifts & Decor",
   "blurb": "A miniature couple showpiece for gifting.",
   "seen_at": "https://www.amazon.in/HindCraft-Couple-Miniature-Showpiece-Girlfriend/dp/B0DMRYS6LJ",
-  "trend": {
-   "source": "season",
-   "detail": "Wedding season gifting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0CR1FQ9LM",
-  "title": "ARTPARASITE Brass Radha Krishna Idol, Hindu Marriage Gift, 14 cm",
-  "category": "Devotional",
-  "blurb": "A brass Radha Krishna idol for entrance décor or marriage gifting.",
-  "seen_at": "https://www.amazon.in/ARTPARASITE-Entrance-Multicolor-Sculpture-Anniversar/dp/B0CR1FQ9LM",
   "trend": {
    "source": "season",
    "detail": "Wedding season gifting",
@@ -322,20 +98,6 @@
   "source": "trending-agent"
  },
  {
-  "asin": "B00XA8PATK",
-  "title": "Harry Potter Hogwarts Crest Keychain",
-  "category": "Keychains",
-  "blurb": "A keychain featuring the Hogwarts crest.",
-  "seen_at": "https://www.amazon.in/The-Noble-Collection-NN7681-Hogwarts/dp/B00XA8PATK",
-  "trend": {
-   "source": "google-trends",
-   "detail": "'harry potter hbo series' (200+) in Google Trends India",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
   "asin": "B0GR8S2LTM",
   "title": "GharChoice Harry Potter Hogwarts Crest Metal Keychain, 4 Houses Keyring",
   "category": "Keychains",
@@ -364,34 +126,6 @@
   "source": "trending-agent"
  },
  {
-  "asin": "B0DCG3XHVD",
-  "title": "Anupam Fash 2027 Diary B5, 365 Days Daily Planner with Dates",
-  "category": "Gifts & Decor",
-  "blurb": "A dated 2027 daily planner diary in B5 size.",
-  "seen_at": "https://www.amazon.in/Anupam-Diary-Dates-Planner-Monday/dp/B0DCG3XHVD",
-  "trend": {
-   "source": "season",
-   "detail": "New Year diaries",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0DCC4PM3X",
-  "title": "Anupam Fuzen 2027 Diary B5, 365 Days Daily Planner, PU Cover (Tan)",
-  "category": "Gifts & Decor",
-  "blurb": "A 2027 one-page-per-day diary with a textured PU cover.",
-  "seen_at": "https://www.amazon.in/Anupam-Planner-Monthly-Calendar-December/dp/B0DCC4PM3X",
-  "trend": {
-   "source": "season",
-   "detail": "New Year diaries",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
   "asin": "B0HCP1NF2F",
   "title": "Erminio Palamino 2027 B5 Diary, Daily Planner with 365 Pages",
   "category": "Gifts & Decor",
@@ -400,48 +134,6 @@
   "trend": {
    "source": "season",
    "detail": "New Year diaries and corporate gifting",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0G3KXV7WV",
-  "title": "Jhingalala Diary 2027 Floral Hard Bound Daily & Monthly Planner",
-  "category": "Gifts & Decor",
-  "blurb": "A floral hardbound 2027 planner for daily and monthly notes.",
-  "seen_at": "https://www.amazon.in/Jhingalala-Diary-2026-Bookmark-Personal/dp/B0G3KXV7WV?s=bazaar",
-  "trend": {
-   "source": "season",
-   "detail": "New Year planners",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0FR287KYT",
-  "title": "ELITEWAVE Ganesha Idol for Car Dashboard, Ganesh Murti Showpiece Gift",
-  "category": "Car Dashboard Idols",
-  "blurb": "A Ganesha idol for a car dashboard or home display.",
-  "seen_at": "https://www.amazon.in/ELITEWAVE-Ganesha-Idol-Dashboard-Showpiece/dp/B0FR287KYT",
-  "trend": {
-   "source": "season",
-   "detail": "Year-end gifting, including New Year blessings for vehicles",
-   "evidence_url": ""
-  },
-  "discovered_at": "2026-12-22T15:26",
-  "source": "trending-agent"
- },
- {
-  "asin": "B0FR3BZGQX",
-  "title": "Ganesha Idol for Car Dashboard, 10cm",
-  "category": "Car Dashboard Idols",
-  "blurb": "A compact Ganesha idol for the car dashboard.",
-  "seen_at": "https://www.amazon.in/GANESHA-DASHBOARD-Dashboard-Lightweight-Plastic/dp/B0FR3BZGQX",
-  "trend": {
-   "source": "season",
-   "detail": "Year-end gifting, including New Year blessings for vehicles",
    "evidence_url": ""
   },
   "discovered_at": "2026-12-22T15:26",

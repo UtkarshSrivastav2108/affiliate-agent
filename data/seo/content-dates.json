@@ -68,8 +68,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "cb71ab6805f585f7",
-  "date": "2026-12-22"
+  "hash": "68e8dc8a91be7704",
+  "date": "2026-12-23"
  },
  "sitemap:/picks.html": {
   "hash": "4e69fa0d67fa3fa9",
@@ -80,8 +80,8 @@
   "date": "2026-12-22"
  },
  "sitemap:/home-decor.html": {
-  "hash": "68e259df2124d782",
-  "date": "2026-12-22"
+  "hash": "76e96e7ba6b8be7b",
+  "date": "2026-12-23"
  },
  "sitemap:/home-kitchen.html": {
   "hash": "714b28d45f3c2f24",
@@ -124,8 +124,8 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "d2a4fa06a9a97736",
-  "date": "2026-12-21"
+  "hash": "674ecd6fab374fa1",
+  "date": "2026-12-23"
  },
  "sitemap:/about.html": {
   "hash": "decae9ee520aa564",
@@ -272,8 +272,8 @@
   "date": "2026-12-22"
  },
  "sitemap:/hindi-guides.html": {
-  "hash": "d61cf55aadddc58a",
-  "date": "2026-12-21"
+  "hash": "40e15295c86424a1",
+  "date": "2026-12-23"
  },
  "sitemap:/shiv-ji-ki-painting-aur-murti.html": {
   "hash": "fe73ced1482bcc85",
@@ -284,8 +284,8 @@
   "date": "2026-12-22"
  },
  "sitemap:/ghar-sajane-ka-saman.html": {
-  "hash": "277bda4e8d2e3f6c",
-  "date": "2026-12-22"
+  "hash": "6de341d9030259d8",
+  "date": "2026-12-23"
  },
  "sitemap:/p/b01hwcnxxo.html": {
   "hash": "f0e2609dc073b909",
@@ -412,8 +412,8 @@
   "date": "2026-12-22"
  },
  "sitemap:/p/b0bt25nyvr.html": {
-  "hash": "71f32eee97005f48",
-  "date": "2026-12-22"
+  "hash": "595bbb5ff4b3347f",
+  "date": "2026-12-23"
  },
  "sitemap:/p/b0bvr7pgq7.html": {
   "hash": "3dc6bfa869e1cc4d",
@@ -488,8 +488,8 @@
   "date": "2026-12-22"
  },
  "sitemap:/p/b0f7lln5kl.html": {
-  "hash": "f84c90c399415d74",
-  "date": "2026-12-22"
+  "hash": "5a337790b467760b",
+  "date": "2026-12-23"
  },
  "sitemap:/p/b0fdkklywv.html": {
   "hash": "33b35188b90483be",
@@ -616,8 +616,8 @@
   "date": "2026-12-22"
  },
  "sitemap:/p/b0c53vdcf7.html": {
-  "hash": "a2e41a50c02ce58f",
-  "date": "2026-12-22"
+  "hash": "ffb16622a1e55795",
+  "date": "2026-12-23"
  },
  "sitemap:/p/b0ch4q3m2d.html": {
   "hash": "7b9698401bd97309",
@@ -720,8 +720,8 @@
   "date": "2026-12-22"
  },
  "sitemap:/p/b09gvymjj2.html": {
-  "hash": "e483fa9c85a27266",
-  "date": "2026-12-22"
+  "hash": "8362603df9e4c268",
+  "date": "2026-12-23"
  },
  "sitemap:/stories/buddha-ki-murti-ghar-mein-kahan-rakhe.html": {
   "hash": "7426a5a957cebbd7",
@@ -1150,5 +1150,21 @@
  "sitemap:/p/b0hg5jgj1t.html": {
   "hash": "703d68a58e589ba4",
   "date": "2026-12-22"
+ },
+ "/guides/valentine-gift-ideas.html": {
+  "hash": "d40a45b2c3822871",
+  "date": "2026-12-23"
+ },
+ "/guides/valentine-gift-kaise-chune-patni-pati-girlfriend-boyfriend.html": {
+  "hash": "d76a8a1001f5c432",
+  "date": "2026-12-23"
+ },
+ "sitemap:/guides/valentine-gift-ideas.html": {
+  "hash": "8d73010989924e95",
+  "date": "2026-12-23"
+ },
+ "sitemap:/guides/valentine-gift-kaise-chune-patni-pati-girlfriend-boyfriend.html": {
+  "hash": "735a68bb7d89c197",
+  "date": "2026-12-23"
  }
 }

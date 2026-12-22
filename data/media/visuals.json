@@ -191,15 +191,15 @@
  },
  "B0CPYHZLV5": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T04:12:22"
+  "checked_at": "2026-12-23T03:06:26"
  },
  "B0G1YBM73M": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T04:12:23"
+  "checked_at": "2026-12-23T03:06:27"
  },
  "B084FFQK38": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T04:12:25"
+  "checked_at": "2026-12-23T03:06:28"
  },
  "B07XJYFM5V": {
   "source": "openverse",
@@ -240,63 +240,23 @@
  },
  "B0CYHG36QS": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T04:12:28"
+  "checked_at": "2026-12-23T03:06:29"
  },
  "B0FM3NXJP2": {
-  "source": "openverse",
-  "kind": "image",
-  "exact": false,
-  "sha256": "4b034ab4374fde45b61658f85f7fdab841949e51275768a420e66bc8326796c0",
-  "id": "b2518dce-e3d8-4c14-bc05-71f211ca4753",
-  "url": "https://live.staticflickr.com/2507/4189592510_2ed41014d0_b.jpg",
-  "title": "vintage school photo frame",
-  "creator": "Fayster",
-  "creator_url": "https://www.flickr.com/photos/40454265@N00",
-  "license": "by",
-  "license_version": "2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0/",
-  "foreign_landing_url": "https://www.flickr.com/photos/40454265@N00/4189592510",
-  "provider": "flickr",
-  "tags": [
-   "border",
-   "feelfreetouse",
-   "frame",
-   "nationalschoolstudios",
-   "photo",
-   "photoborder",
-   "thesearejustmyexcuseforgoingtothevintagestore",
-   "vintage",
-   "art",
-   "blank",
-   "card",
-   "decoration",
-   "design",
-   "desktop",
-   "empty",
-   "illustration",
-   "margin",
-   "old",
-   "paper",
-   "picture frame"
-  ],
-  "attribution": "Image: \"vintage school photo frame\" by Fayster, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/40454265@N00/4189592510",
-  "confident": true,
-  "relevance": "title has 'frame', tags have 'frame'",
-  "query": "photo frame",
-  "status": "READY",
-  "checked_at": "2026-12-02T12:18:35"
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-23T03:06:30"
  },
  "B07R6ZBQRW": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T04:12:30"
+  "checked_at": "2026-12-23T03:06:30"
  },
  "B0DC6NHB6D": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T04:12:31"
+  "checked_at": "2026-12-23T03:06:31"
  },
  "B09MMFCCX2": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T04:12:32"
+  "checked_at": "2026-12-23T03:06:31"
  },
  "B09WK9BG2J": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -857,5 +817,13 @@
  "B0HG5JGJ1T": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
   "checked_at": "2026-12-22T15:24:40"
+ },
+ "B0DT1PCM7F": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-23T03:06:31"
+ },
+ "B0F6BXM35X": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-23T03:06:31"
  }
 }

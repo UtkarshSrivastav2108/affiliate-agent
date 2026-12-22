@@ -3774,23 +3774,23 @@
  },
  "B0CR1FQ9LM": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/ARTPARASITE-Entrance-Multicolor-Sculpture-Anniversar/dp/B0CR1FQ9LM"
  },
  "B0FR287KYT": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/ELITEWAVE-Ganesha-Idol-Dashboard-Showpiece/dp/B0FR287KYT"
  },
  "B0FR3BZGQX": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.5",
   "evidence": "https://www.amazon.in/GANESHA-DASHBOARD-Dashboard-Lightweight-Plastic/dp/B0FR3BZGQX"
  },
  "B00B7GHQQW": {
@@ -3809,16 +3809,16 @@
  },
  "B0BGQF49SZ": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "3.8",
   "evidence": "https://www.amazon.in/Lifelong-LLFH922A-Infinia-Certified-Warranty/dp/B0BGQF49SZ"
  },
  "B0FWRW6FGF": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.0",
   "evidence": "https://www.amazon.in/Better-Home-Fan-Blower-Horizontal-White/dp/B0FWRW6FGF"
  },
  "B08MV82R99": {
@@ -3858,9 +3858,9 @@
  },
  "B0HS7VMZGF": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Artificial-Decoration-Ornaments-Christmas-Office/dp/B0HS7VMZGF"
  },
  "B0BTD6QYCW": {
@@ -3872,16 +3872,16 @@
  },
  "B0CNTKLQ69": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "3.5",
   "evidence": "https://www.amazon.in/Decor-Wick-Christmas-Artificial-Decoration/dp/B0CNTKLQ69"
  },
  "B0D8HN5Q74": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.0",
   "evidence": "https://www.amazon.in/Christmas-Tabletop-Colorful-Pinecones-Berries/dp/B0D8HN5Q74"
  },
  "B0CP13XRN4": {
@@ -3928,23 +3928,23 @@
  },
  "B0BLLB3D9N": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Christmas-Figurine-Figure-Decoration-Holiday/dp/B0BLLB3D9N"
  },
  "B0G1TLVFK6": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Christmas-Standing-Decoration-Display-Holiday/dp/B0G1TLVFK6"
  },
  "B0HTG6GHZB": {
   "attempts": 1,
-  "last": "2026-12-22",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/SINCE-STORE-Christmas-Scented-Decoration/dp/B0HTG6GHZB"
  },
  "B0CJVMHGC6": {
@@ -3956,9 +3956,135 @@
  },
  "B0HFNG9HXP": {
   "attempts": 1,
-  "last": "2026-12-22",
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Gesto-Waterfall-Curtain-Lights-Decoration/dp/B0HFNG9HXP"
+ },
+ "B0BX6XR539": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/Gesto-Curtain-Lights-Outdoor-Decoration/dp/B0BX6XR539"
+ },
+ "B07KMX8PLL": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/fizzytech-Flashing-Decoration-Birthday-Festival/dp/B07KMX8PLL"
+ },
+ "B0DFQL9FZL": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/TechPride-Curtain-Hanging-Bedroom-Decorations/dp/B0DFQL9FZL"
+ },
+ "B0F5KGC7N7": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/Soul-Spark-Wedding-Couple-Showpiece/dp/B0F5KGC7N7"
+ },
+ "B0DMRYS6LJ": {
+  "attempts": 1,
+  "last": "2026-12-23",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "https://www.amazon.in/Gesto-Waterfall-Curtain-Lights-Decoration/dp/B0HFNG9HXP"
+  "evidence": "https://www.amazon.in/HindCraft-Couple-Miniature-Showpiece-Girlfriend/dp/B0DMRYS6LJ"
+ },
+ "B0DCG3XHVD": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Anupam-Diary-Dates-Planner-Monday/dp/B0DCG3XHVD"
+ },
+ "B0DCC4PM3X": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/Anupam-Planner-Monthly-Calendar-December/dp/B0DCC4PM3X"
+ },
+ "B0HCP1NF2F": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Erminio-Palamino-Premium-Planner-Executive/dp/B0HCP1NF2F"
+ },
+ "B0G3KXV7WV": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://www.amazon.in/Jhingalala-Diary-2026-Bookmark-Personal/dp/B0G3KXV7WV"
+ },
+ "B0CHVY2DXJ": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Ross-Heating-Pad-Heat-Electric-Multicolour/dp/B0CHVY2DXJ"
+ },
+ "B0DC21JBNF": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Womens-Kashmiri-Woolen-Paisley-Reversible/dp/B0DC21JBNF"
+ },
+ "B0CNPWKPXF": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/EKAN-Warmth-Woollen-Winter-Season/dp/B0CNPWKPXF"
+ },
+ "B0DRCHJWX3": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Boldfit-Sweatshirt-Sweaters-Insulation-Greymelange/dp/B0DRCHJWX3"
+ },
+ "B0G2YF4T7B": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Innerwear-Lightweight-Stretchable-Comfortable-Thermals/dp/B0G2YF4T7B"
+ },
+ "B007E9JC7W": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://www.amazon.in/Nivea-Lip-Balm-Original-Care/dp/B007E9JC7W"
+ },
+ "B07SW5B7DM": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Shining-Diva-Fashion-Traditional-Jewellery/dp/B07SW5B7DM"
+ },
+ "B07R539364": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/YouBella-Jewellery-Plated-Necklace-Earrings/dp/B07R539364"
+ },
+ "B00XA8PATK": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/The-Noble-Collection-NN7681-Hogwarts/dp/B00XA8PATK"
  }
 }

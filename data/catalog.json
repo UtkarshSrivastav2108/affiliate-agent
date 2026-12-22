@@ -4572,6 +4572,18 @@
     "at": "2026-12-22T15:19:24",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4580,7 +4592,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-22T15:19:24",
+  "status_at": "2026-12-23T03:09:05",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5085,6 +5097,18 @@
     "at": "2026-12-22T15:19:24",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5093,7 +5117,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-22T15:19:24",
+  "status_at": "2026-12-23T03:09:05",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5966,6 +5990,18 @@
     "at": "2026-12-22T15:19:24",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5974,7 +6010,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-22T15:19:24",
+  "status_at": "2026-12-23T03:09:05",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6917,6 +6953,18 @@
     "at": "2026-12-22T15:19:24",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6925,7 +6973,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-22T15:19:24",
+  "status_at": "2026-12-23T03:09:05",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7828,6 +7876,18 @@
     "at": "2026-12-22T15:19:24",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7836,7 +7896,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-22T15:19:24",
+  "status_at": "2026-12-23T03:09:05",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -36659,5 +36719,401 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B08HJQYF9W": {
+  "key": "B08HJQYF9W",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T03:09:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T03:09:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T03:09:05"
+  },
+  "title": "fizzytech Crystal Ball String Lights 3 Meter 15 LED, Plug-in Fairy Lights",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 3.6,
+  "verified_at": "2026-12-22",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "build_site"
+ },
+ "B08GZ3RCHC": {
+  "key": "B08GZ3RCHC",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T03:09:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T03:09:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T03:09:05",
+   "telegram": "2026-12-23T03:09:05"
+  },
+  "title": "100LED Fairy Light Battery Operated LED Lights with Timer, Warm White, 10M",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2026-12-22",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0HG5JGJ1T": {
+  "key": "B0HG5JGJ1T",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T03:09:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T03:09:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T03:09:05",
+   "telegram": "2026-12-23T03:09:05"
+  },
+  "title": "Gesto Star Curtain Fairy Lights for Decoration",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.5,
+  "verified_at": "2026-12-22",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0DC21JBNF": {
+  "key": "B0DC21JBNF",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T03:09:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Women's Kashmiri Woolen Shawl, Self Paisley Reversible Winter Shawl",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "research-agent"
+ },
+ "B0CNPWKPXF": {
+  "key": "B0CNPWKPXF",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T03:09:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "EKAN Soft Hand Knit Woollen Shawl for Winter, Pack of 1 (Dark Green)",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "research-agent"
+ },
+ "B0DRCHJWX3": {
+  "key": "B0DRCHJWX3",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T03:09:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Boldfit Sweatshirt Men Winter Fleece Zipper Jacket",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "research-agent"
+ },
+ "B0G2YF4T7B": {
+  "key": "B0G2YF4T7B",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T03:09:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Men & Women Thermal Wear Combo Set",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "research-agent"
+ },
+ "B0DMRYS6LJ": {
+  "key": "B0DMRYS6LJ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T03:09:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "HindCraft Couple Miniature Showpiece",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "research-agent"
+ },
+ "B07SW5B7DM": {
+  "key": "B07SW5B7DM",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T03:09:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Shining Diva Fashion Kundan Bridal Necklace Set for Women (Green)",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "research-agent"
+ },
+ "B07R539364": {
+  "key": "B07R539364",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T03:09:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "YouBella Gold Plated Kundan Bridal Necklace Set with Earrings (Green)",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "research-agent"
+ },
+ "B0GR8S2LTM": {
+  "key": "B0GR8S2LTM",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T03:09:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "GharChoice Harry Potter Hogwarts Crest Metal Keychain, 4 Houses Keyring",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "research-agent"
+ },
+ "B0BTZ5C49V": {
+  "key": "B0BTZ5C49V",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T03:09:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Tiny Tim Harry Potter Hogwarts Crest Pocket Watch Keychain",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "research-agent"
+ },
+ "B0HCP1NF2F": {
+  "key": "B0HCP1NF2F",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T03:09:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Erminio Palamino 2027 B5 Diary, Daily Planner with 365 Pages",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "research-agent"
+ },
+ "B0G3WVVYMP": {
+  "key": "B0G3WVVYMP",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-22-rejected.json",
+    "note": "rating 3.4 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "TIED RIBBONS Pack of 48 Christmas Tree Balls Ornaments (Red & Gold, 3.8 cm)",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "verified-auto-2026-12-22-rejected.json"
+ },
+ "B0CR1FQ9LM": {
+  "key": "B0CR1FQ9LM",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "ARTPARASITE Brass Radha Krishna Idol, Hindu Marriage Gift, 14 cm",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0FR287KYT": {
+  "key": "B0FR287KYT",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "ELITEWAVE Ganesha Idol for Car Dashboard, Ganesh Murti Showpiece Gift",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0HS7VMZGF": {
+  "key": "B0HS7VMZGF",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "1 Feet Mini Artificial Xmas Tree with Decoration 17 Ornaments",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0BLLB3D9N": {
+  "key": "B0BLLB3D9N",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "18\" Santa Claus Christmas Figurine Holiday Decoration Xmas Gift",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0G1TLVFK6": {
+  "key": "B0G1TLVFK6",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Santa Claus Standing Decoration, 3D Cutout Display with Gift Bag",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0HTG6GHZB": {
+  "key": "B0HTG6GHZB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "SINCE 7 STORE Christmas Return Gifts, Set of 6 Soy Wax Scented Candles",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0HFNG9HXP": {
+  "key": "B0HFNG9HXP",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T03:09:05",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Gesto Waterfall Curtain Fairy Lights for Decoration",
+  "status_at": "2026-12-23T03:09:05",
+  "source": "verified-auto-2026-12-23-rejected.json"
  }
 }
