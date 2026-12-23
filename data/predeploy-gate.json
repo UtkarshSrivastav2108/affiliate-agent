@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-23T14:07",
+ "checked_at": "2026-12-23T14:56",
  "deploy_allowed": true,
  "checks": {
   "tests": {
    "pass": true,
-   "detail": "Ran 621 tests in 89.715s OK"
+   "detail": "Ran 624 tests in 193.509s OK"
   },
   "site": {
    "pass": true,
@@ -18,13 +18,17 @@
    "pass": true,
    "detail": "no JSON-LD errors"
   },
+  "sitemap": {
+   "pass": true,
+   "detail": "236 URLs (live: 235)"
+  },
   "tags": {
    "pass": true,
    "detail": "all Amazon product links tagged"
   },
   "links": {
    "pass": true,
-   "detail": "link audit: 2468 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-12-23.md"
+   "detail": "link audit: 2469 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-12-23.md"
   }
  }
 }
