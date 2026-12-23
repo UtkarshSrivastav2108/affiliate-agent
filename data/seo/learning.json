@@ -1,56 +1,49 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-23",
  "category_weight": {
-  "devotional.html": 0.655,
-  "car.html": 0.334,
-  "home-kitchen.html": 0.003,
-  "electronics.html": 0.003,
-  "fashion.html": 0.001,
-  "home-decor.html": 0.001
+  "devotional.html": 0.634,
+  "car.html": 0.359,
+  "home-kitchen.html": 0.002,
+  "home-decor.html": 0.002,
+  "electronics.html": 0.001,
+  "fashion.html": 0.0,
+  "grooming.html": 0.0
  },
  "product_boost": {
-  "B07XJYFM5V": 0.71,
-  "B0D7MM7SLT": 1.07,
-  "B0CP9VC4TY": 1.44,
-  "B0BGM5VH4S": 3.0,
-  "B0CFDWCYLQ": 1.58,
-  "B0D9KB25P5": 1.6,
-  "B0CHWD6M18": 0.04,
-  "B07PNJGH6Q": 0.02,
-  "B0FN6BPW8J": 0.01,
-  "B0CWLPD8VP": 0.01,
-  "B0CLHWY2WN": 0.01,
+  "B07XJYFM5V": 1.15,
+  "B0D7MM7SLT": 1.67,
+  "B07D2N8FDG": 0.01,
+  "B08BXGNK36": 0.01,
+  "B0FXH6VM1W": 0.03,
   "B0DH2BX11X": 0.01,
-  "B0HLSSVFM1": 0.01,
-  "B0FWKK76M1": 0.01,
-  "B0CR1851X8": 0.01,
-  "B0CHWFS59C": 0.82,
-  "B0F2SJKH5J": 0.63,
-  "B0FM3NXJP2": 0.0,
-  "B0DT1PCM7F": 0.0,
-  "B07R6ZBQRW": 0.0,
-  "B0FMRKSLJY": 0.06,
-  "B0CWY34GHS": 1.93,
-  "B0GGRWS65G": 1.74,
-  "B0DF5D9241": 0.87,
-  "B0B18R54LD": 0.87,
-  "B09MMFCCX2": 0.81,
-  "B0D1R4P5JH": 0.81,
-  "B09WK9BG2J": 0.81,
-  "B0G1YBM73M": 0.81,
-  "B0CPYHZLV5": 0.81,
-  "B0CHN76Y2H": 0.81,
-  "B0CYHG36QS": 0.62,
-  "B084FFQK38": 0.62
+  "B0CH4Q3M2D": 0.01,
+  "B0HG5JGJ1T": 0.01,
+  "B0CJTKBMK7": 0.01,
+  "B0756K5DYZ": 0.01,
+  "B0B18R54LD": 1.36,
+  "B084FFQK38": 0.98,
+  "B0BGM5VH4S": 1.27,
+  "B0CYHG36QS": 0.98,
+  "B08GZ3RCHC": 0.01,
+  "B0DB2R2HXX": 0.0,
+  "B0CVRXDBFN": 0.01,
+  "B0FSSTXTX9": 0.0,
+  "B09MMFCCX2": 1.26,
+  "B0CWY34GHS": 3.0,
+  "B0GGRWS65G": 2.71,
+  "B0D9KB25P5": 2.32,
+  "B0CFDWCYLQ": 2.32,
+  "B0DF5D9241": 1.35,
+  "B0CP9VC4TY": 1.35,
+  "B0D1R4P5JH": 1.26,
+  "B09WK9BG2J": 1.26,
+  "B0G1YBM73M": 1.26,
+  "B0CPYHZLV5": 1.26,
+  "B0CHWFS59C": 1.26,
+  "B0CHN76Y2H": 1.26,
+  "B0F2SJKH5J": 0.97
  },
  "winners": [
-  {
-   "product": "B0BGM5VH4S",
-   "title": "Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chan",
-   "youtube_views": 704,
-   "telegram_views": 0,
-   "site_clicks": 13
-  },
   {
    "product": "B0CWY34GHS",
    "title": "SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.",
@@ -68,30 +61,33 @@
   {
    "product": "B0D9KB25P5",
    "title": "Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev",
-   "youtube_views": 35,
+   "youtube_views": 0,
    "telegram_views": 0,
    "site_clicks": 24
   },
   {
    "product": "B0CFDWCYLQ",
    "title": "Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home &",
-   "youtube_views": 26,
-   "telegram_views": 1,
+   "youtube_views": 0,
+   "telegram_views": 0,
    "site_clicks": 24
+  },
+  {
+   "product": "B0D7MM7SLT",
+   "title": "ARUM HANDICRAFT Brass Trishul, Om & Swastik Wall Art",
+   "youtube_views": 66,
+   "telegram_views": 0,
+   "site_clicks": 14
   }
  ],
  "sources": {
-  "youtube_videos": 10,
-  "youtube_views_total": 1072,
+  "youtube_videos": 15,
+  "youtube_views_total": 11443,
   "telegram_posts": 20,
-  "telegram_views_total": 39,
-  "site_outbound_clicks_7d": 7,
-  "site_sessions_7d": 10,
-  "sessions_by_source_7d": {
-   "(direct)": 4,
-   "instagram": 4,
-   "goingsocial-deals.netlify.app": 2
-  },
+  "telegram_views_total": 35,
+  "site_outbound_clicks_7d": 0,
+  "site_sessions_7d": 0,
+  "sessions_by_source_7d": {},
   "pinterest_pins_listed": 24,
   "search_console": {
    "file": "gsc-2026-11-29.json",
@@ -99,5 +95,7 @@
    "clicks": 0
   }
  },
- "notes": []
+ "notes": [
+  "ga4: unavailable (HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n})"
+ ]
 }
