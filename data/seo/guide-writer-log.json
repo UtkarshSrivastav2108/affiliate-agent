@@ -530,5 +530,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "valentine-gift-kaise-chune-patni-pati-girlfriend-boyfriend"
+ },
+ {
+  "date": "2026-12-23",
+  "cluster": "room-heater",
+  "lang": "en",
+  "status": "published",
+  "slug": "room-heater-for-winter-guide"
+ },
+ {
+  "date": "2026-12-23",
+  "cluster": "smartwatch-calling",
+  "lang": "hi",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

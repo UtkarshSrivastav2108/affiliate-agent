@@ -68,7 +68,7 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "1013b49bb3f1bff1",
+  "hash": "1b29316971bc5e30",
   "date": "2026-12-23"
  },
  "sitemap:/picks.html": {
@@ -84,7 +84,7 @@
   "date": "2026-12-23"
  },
  "sitemap:/home-kitchen.html": {
-  "hash": "5414596eca27dde0",
+  "hash": "5bd5b8f78dfc6078",
   "date": "2026-12-23"
  },
  "sitemap:/electronics.html": {
@@ -124,7 +124,7 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "674ecd6fab374fa1",
+  "hash": "45b60dd4444e30d6",
   "date": "2026-12-23"
  },
  "sitemap:/about.html": {
@@ -484,7 +484,7 @@
   "date": "2026-12-23"
  },
  "sitemap:/p/b0dpvcggxj.html": {
-  "hash": "e6ffc9b5883a597a",
+  "hash": "6cc33c5db1d76cd1",
   "date": "2026-12-23"
  },
  "sitemap:/p/b0f7lln5kl.html": {
@@ -668,7 +668,7 @@
   "date": "2026-12-23"
  },
  "sitemap:/p/b0fn6bpw8j.html": {
-  "hash": "d8e91c6236ea21ac",
+  "hash": "0b8ae91ee2c5878f",
   "date": "2026-12-23"
  },
  "sitemap:/p/b0g1ybm73m.html": {
@@ -1168,7 +1168,7 @@
   "date": "2026-12-23"
  },
  "sitemap:/all-pages.html": {
-  "hash": "d0698e97e810c16e",
+  "hash": "724669250fe8021d",
   "date": "2026-12-23"
  },
  "sitemap:/p/b007e9jc7w.html": {
@@ -1184,7 +1184,7 @@
   "date": "2026-12-23"
  },
  "sitemap:/p/b0bgqf49sz.html": {
-  "hash": "34f0a924cfddc29b",
+  "hash": "518efc98cf799d12",
   "date": "2026-12-23"
  },
  "sitemap:/p/b0bx6xr539.html": {
@@ -1224,11 +1224,19 @@
   "date": "2026-12-23"
  },
  "sitemap:/p/b0fwrw6fgf.html": {
-  "hash": "1446d9a8ded08f24",
+  "hash": "5f7ced2169d4a3b5",
   "date": "2026-12-23"
  },
  "sitemap:/p/b0g3kxv7wv.html": {
   "hash": "f94239163d7b5d4a",
+  "date": "2026-12-23"
+ },
+ "/guides/room-heater-for-winter-guide.html": {
+  "hash": "d57b7167507d3eab",
+  "date": "2026-12-23"
+ },
+ "sitemap:/guides/room-heater-for-winter-guide.html": {
+  "hash": "f3ce001dbeb56a5e",
   "date": "2026-12-23"
  }
 }

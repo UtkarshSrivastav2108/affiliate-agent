@@ -4600,6 +4600,18 @@
     "at": "2026-12-23T15:01:18",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4608,7 +4620,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-23T15:01:18",
+  "status_at": "2026-12-23T22:07:15",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5137,6 +5149,18 @@
     "at": "2026-12-23T15:01:18",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5145,7 +5169,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-23T15:01:18",
+  "status_at": "2026-12-23T22:07:15",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6042,6 +6066,18 @@
     "at": "2026-12-23T15:01:18",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6050,7 +6086,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-23T15:01:18",
+  "status_at": "2026-12-23T22:07:15",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7017,6 +7053,18 @@
     "at": "2026-12-23T15:01:18",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7025,7 +7073,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-23T15:01:18",
+  "status_at": "2026-12-23T22:07:15",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7952,6 +8000,18 @@
     "at": "2026-12-23T15:01:18",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7960,7 +8020,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-23T15:01:18",
+  "status_at": "2026-12-23T22:07:15",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -37162,21 +37222,27 @@
  },
  "B0DMRYS6LJ": {
   "key": "B0DMRYS6LJ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-23T03:09:05",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "HindCraft Couple Miniature Showpiece",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DMRYS6LJ",
    "name": "HindCraft Couple Miniature Showpiece",
@@ -37382,21 +37448,27 @@
  },
  "B0HCP1NF2F": {
   "key": "B0HCP1NF2F",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-23T03:09:05",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Erminio Palamino 2027 B5 Diary, Daily Planner with 365 Pages",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json",
   "offer": {
    "offer_id": "amzn:B0HCP1NF2F",
    "name": "Erminio Palamino 2027 B5 Diary, Daily Planner with 365 Pages",
@@ -37759,5 +37831,951 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B0FR3BZGQX": {
+  "key": "B0FR3BZGQX",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "Ganesha Idol for Car Dashboard, 10cm",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "stars": 4.5,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B0BGQF49SZ": {
+  "key": "B0BGQF49SZ",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "Lifelong Infinia Plus Room Heater, 2000-Watt Blower Heater, ISI Certified",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.8,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B0FWRW6FGF": {
+  "key": "B0FWRW6FGF",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "The Better Home Fumato 2000 W Room Heater (Fan-Blower)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B0CNTKLQ69": {
+  "key": "B0CNTKLQ69",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "The Decor Wick Set of 3 Christmas LED Table Tree Set with Wooden Base",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 3.5,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B0D8HN5Q74": {
+  "key": "B0D8HN5Q74",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "3ft Small Christmas Tree with Lights, Mini Christmas Trees Tabletop Decor",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B0BX6XR539": {
+  "key": "B0BX6XR539",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "Gesto USB Curtain LED String Lights",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 3.9,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B07KMX8PLL": {
+  "key": "B07KMX8PLL",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15",
+   "telegram": "2026-12-23T22:07:15"
+  },
+  "title": "fizzytech Star Fairy Curtain String Lights with 8 Lighting Modes, Warm White",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0DFQL9FZL": {
+  "key": "B0DFQL9FZL",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "TechPride Leaf LED Curtain String Lights",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B0F5KGC7N7": {
+  "key": "B0F5KGC7N7",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "Soul Spark Wedding Gift Couple Showpiece",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B0DCG3XHVD": {
+  "key": "B0DCG3XHVD",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "Anupam Fash 2027 Diary B5, 365 Days Daily Planner with Dates",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B0DCC4PM3X": {
+  "key": "B0DCC4PM3X",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "Anupam Fuzen 2027 Diary B5, 365 Days Daily Planner, PU Cover (Tan)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B0G3KXV7WV": {
+  "key": "B0G3KXV7WV",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "Jhingalala Diary 2027 Floral Hard Bound Daily & Monthly Planner",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B0CHVY2DXJ": {
+  "key": "B0CHVY2DXJ",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "Ross Electric Hot Water Bag & Heating Pad",
+  "category": "Personal Care",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B007E9JC7W": {
+  "key": "B007E9JC7W",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15"
+  },
+  "title": "NIVEA Original Care Lip Balm",
+  "category": "Beauty",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site"
+ },
+ "B00XA8PATK": {
+  "key": "B00XA8PATK",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-23T22:07:15",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-23T22:07:15",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-23T22:07:15",
+   "telegram": "2026-12-23T22:07:15"
+  },
+  "title": "Harry Potter Hogwarts Crest Keychain",
+  "category": "Keychains",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-23",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0DL38PNX8": {
+  "key": "B0DL38PNX8",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "BESTHOT 1500W Electric Water Heating Rod",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0BKL4GS6D": {
+  "key": "B0BKL4GS6D",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Woolen Winter Cap for Men & Women with Gloves & Neck Muffler",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0BLK1F584": {
+  "key": "B0BLK1F584",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Boldfit Woolen Winter Cap for Women & Men with Hand Gloves",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B07V3PW2CM": {
+  "key": "B07V3PW2CM",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "NIVEA Body Lotion SPF 15, 400ml And NIVEA Men Lip Balm SPF 15, 4.8g",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0HT8PTBCV": {
+  "key": "B0HT8PTBCV",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Velvet Santa Claus Costume For Kids Adults With Jacket, Pant, Pouch, Cap",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0CNRW1ZB2": {
+  "key": "B0CNRW1ZB2",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "ME & YOU Santa Claus Caps for Kids/Teens/Adults",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0BK4ZHTZX": {
+  "key": "B0BK4ZHTZX",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Dress to Impress Santa Claus Costume for Kids Set of 6 (1-2 Years)",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0HGHDWT3P": {
+  "key": "B0HGHDWT3P",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Black Desk Planner 2027 Calendar (B5) Stand Up Table Calendar",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0DM1MJT3F": {
+  "key": "B0DM1MJT3F",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Purestory 2027 Desk Calendar 8.5 x 6.5 inches with Planner",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0FZKLDB7C": {
+  "key": "B0FZKLDB7C",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Purestory 2027 Desk Calendar 6 x 9 inches with Planner - Atomic Habits",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0F63GRTG6": {
+  "key": "B0F63GRTG6",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Royal Velvet Potli Bags for Women",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0CJF4XLMG": {
+  "key": "B0CJF4XLMG",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "20 Potli Bag for 1 Pack Wedding (Multicolor Combo) Potli Set",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0CDCMMPVM": {
+  "key": "B0CDCMMPVM",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-23T22:07:15",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "NUTRI MIRACLE Eco Friendly Christmas Gift Hamper",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "research-agent"
+ },
+ "B0FXFF7BGV": {
+  "key": "B0FXFF7BGV",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "rating 3.0 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "20Pcs Christmas Decorations Items, Resin Santa Snowman Charms",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B08P8TL4N9": {
+  "key": "B08P8TL4N9",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "rating 2.8 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Party Propz Christmas Decorations Kit - 33 Pcs, for Home",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B07H6WD14M": {
+  "key": "B07H6WD14M",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Ekan Metal Radha Krishna Idol Showpiece for Wedding Gift",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B08HR72TBK": {
+  "key": "B08HR72TBK",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "INTERNATIONAL GIFT Silver Plated Radha Krishna Idol with Velvet Box",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B07JP4Y9VB": {
+  "key": "B07JP4Y9VB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Akhand Diya - Incense Holder Brass Oil Lamp Combo by Collectible India",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B00EZMNGI2": {
+  "key": "B00EZMNGI2",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Borosil Small Size Akhand Diya Decorative Brass Glass Oil Lamp",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B07XW614PV": {
+  "key": "B07XW614PV",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Borosil Medium Size Mangal Diya Decorative Brass Glass Oil Lamp",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0HTFV5Y3M": {
+  "key": "B0HTFV5Y3M",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CraftVatika 6 Feet Artificial Christmas Tree with 88 Hanging Ornaments",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0DP95V43V": {
+  "key": "B0DP95V43V",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Amazon Brand - Umi 18 Pcs Mini Santa Claus for Christmas Tree Decoration",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0FZV33DSS": {
+  "key": "B0FZV33DSS",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "VIVITO LED Christmas Curtain String Lights",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B09NC1KLPB": {
+  "key": "B09NC1KLPB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "rating 1.0 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Merry Christmas Decoration KIT - Banner, Metallic Balloons, Santa, Tree",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B09NP537NS": {
+  "key": "B09NP537NS",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Theme Decoration, Merry Christmas Bunting, Metallic Balloons (75)",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0HPGL6BWL": {
+  "key": "B0HPGL6BWL",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Christmas Scented Candles Gift Set, Red and Green, 2 Pack in Jar",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0FZ3H16BT": {
+  "key": "B0FZ3H16BT",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "WISH CANDELS Christmas Gift Box Scented Candle",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0HNMD9RFH": {
+  "key": "B0HNMD9RFH",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "VIAANA Christmas Scented Candles Gift Set, 4PCS 2.5oz Soy Wax Tin Candles",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0HKTMT226": {
+  "key": "B0HKTMT226",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "2027 Diary with Dates, Daily Planner Full Page Per Day, Executive Diary",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B09H6QC72J": {
+  "key": "B09H6QC72J",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "rating 3.0 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "NUTRI MIRACLE New Year & Christmas Office Gift Basket",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
+ },
+ "B0CNRXL7SW": {
+  "key": "B0CNRXL7SW",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-23T22:07:15",
+    "source": "verified-auto-2026-12-23-rejected.json",
+    "note": "rating 3.3 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Food Essential Chocolate Gift Hamper Basket for Christmas/New Year",
+  "status_at": "2026-12-23T22:07:15",
+  "source": "verified-auto-2026-12-23-rejected.json"
  }
 }

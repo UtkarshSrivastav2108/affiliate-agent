@@ -3795,7 +3795,7 @@
  },
  "B00B7GHQQW": {
   "attempts": 0,
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "outcome": "approve",
   "detail": "4.1",
   "evidence": "https://www.amazon.in/Orpat-OEH-1220-2000-Watt-Heater-White/dp/B00B7GHQQW"
@@ -3992,8 +3992,8 @@
  "B0DMRYS6LJ": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/HindCraft-Couple-Miniature-Showpiece-Girlfriend/dp/B0DMRYS6LJ"
  },
  "B0DCG3XHVD": {
@@ -4013,8 +4013,8 @@
  "B0HCP1NF2F": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Erminio-Palamino-Premium-Planner-Executive/dp/B0HCP1NF2F"
  },
  "B0G3KXV7WV": {
@@ -4090,15 +4090,15 @@
  "B07H6WD14M": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Ekan-Krishna-Showpiece-Sculpture-Wedding/dp/B07H6WD14M"
  },
  "B08QNGKVJN": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "3.7",
   "evidence": "https://www.amazon.in/eCraftIndia-Krishna-Decorative-Showpiece-AGRK507/dp/B08QNGKVJN"
  },
  "B09JP4GB77": {
@@ -4111,15 +4111,15 @@
  "B08HR72TBK": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/INTERNATIONAL-Spiritual-Significance-Devotion-Bringing/dp/B08HR72TBK"
  },
  "B0BHJFKR2K": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.2",
   "evidence": "https://www.amazon.in/Amazon-Brand-Handicraft-Krishna-Showpiece/dp/B0BHJFKR2K"
  },
  "B075SY67TB": {
@@ -4132,43 +4132,43 @@
  "B071W7D6ZN": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.1",
   "evidence": "https://www.amazon.in/Collectible-India-Decorative-Crystal-Lantern/dp/B071W7D6ZN"
  },
  "B07JP4Y9VB": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Collectible-India-Incense-Holder-Catcher/dp/B07JP4Y9VB"
  },
  "B00EZMNGI2": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Borosil-Akhand-Diya-Small-Brass/dp/B00EZMNGI2"
  },
  "B07XW614PV": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Borosil-Brass-Mangal-Diya-Medium/dp/B07XW614PV"
  },
  "B0HTFV5Y3M": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/CraftVatika-Artificial-Christmas-Ornaments-Decoration/dp/B0HTFV5Y3M"
  },
  "B0DP95V43V": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Amazon-Brand-Santa-Christmas-Decoration/dp/B0DP95V43V"
  },
  "B0G4SDJN7G": {
@@ -4209,8 +4209,8 @@
  "B0FZV33DSS": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/VIVITO-Christmas-Curtain-String-Lights/dp/B0FZV33DSS"
  },
  "B0BLHHSY97": {
@@ -4223,15 +4223,15 @@
  "B09NC1KLPB": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "rating 1.0 below 3.5",
   "evidence": "https://www.amazon.in/Party-Decor-Mall-Christmas-Decoration/dp/B09NC1KLPB"
  },
  "B09NP537NS": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Christmas-Decoration-Bunting-Metallic-Balloons/dp/B09NP537NS"
  },
  "B08P8TL4N9": {
@@ -4258,29 +4258,99 @@
  "B0HPGL6BWL": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Christmas-jar-Embossed-Ambience-Relaxation/dp/B0HPGL6BWL"
  },
  "B0FZ3H16BT": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Christmas-Gift-Box-Decorative-Occasions/dp/B0FZ3H16BT?s=bazaar"
  },
  "B0HNMD9RFH": {
   "attempts": 1,
   "last": "2026-12-23",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Christmas-Aromatherapy-Portable-Birthday-Thanksgiving/dp/B0HNMD9RFH"
  },
  "B0HKTMT226": {
   "attempts": 1,
   "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Diary-Planner-Monthly-Calendar-Executive/dp/B0HKTMT226"
+ },
+ "B0HGHDWT3P": {
+  "attempts": 1,
+  "last": "2026-12-23",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "https://www.amazon.in/Diary-Planner-Monthly-Calendar-Executive/dp/B0HKTMT226"
+  "evidence": "https://www.amazon.in/Planner-Calendar-steptember-December-Scheduler/dp/B0HGHDWT3P"
+ },
+ "B0DM1MJT3F": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Purestory-Calendar-Study-Aesthetic-Quotes/dp/B0DM1MJT3F"
+ },
+ "B0FZKLDB7C": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Purestory-Calendar-Standing-Calendars-Organizer/dp/B0FZKLDB7C"
+ },
+ "B0CDCMMPVM": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/NUTRI-MIRACLE-Corporate-Dryfruits-Chocolates/dp/B0CDCMMPVM"
+ },
+ "B09H6QC72J": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "rating 3.0 below 3.5",
+  "evidence": "https://www.amazon.in/NUTRI-MIRACLE-Chocolates-Bandhan-Siblings/dp/B09H6QC72J"
+ },
+ "B0CNRXL7SW": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "rating 3.3 below 3.5",
+  "evidence": "https://www.amazon.in/Essential-Chocolate-Corporate-Christmas-Occasions/dp/B0CNRXL7SW"
+ },
+ "B00O24PUO6": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Orpat-OEH-1260-2000-Watt-Heater-Grey/dp/B00O24PUO6"
+ },
+ "B0BNVFSP6W": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/Orient-Electric-New-Areva-Replacement/dp/B0BNVFSP6W"
+ },
+ "B0HN1SN4H5": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Orient-Electric-Protection-Horizontal-replacement/dp/B0HN1SN4H5"
+ },
+ "B00KA7VUD4": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Bajaj-1000-Watt-Immersion-Heater/dp/B00KA7VUD4?s=bazaar"
  }
 }

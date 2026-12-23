@@ -1,13 +1,13 @@
 # SEO daily summary — 2026-12-23
 
-Runs: 1 (1 ok, 0 failed); missing runs: 1, 2
+Runs: 4 (4 ok, 0 failed); missing runs: 1
 
 1. **Target 95+ maintained?** Yes
 2. **Best pages:** about.html (100.0), affiliate-disclosure.html (100.0), bank-offer-calculator.html (100.0), car-dashboard-murti.html (100.0), car.html (100.0)
-3. **Worst pages:** p/b07d2n8fdg.html (100.0), p/b07d17r2pp.html (100.0), p/b078yvh3vf.html (100.0), p/b0756k5dyz.html (100.0), p/b01lwydeq7.html (100.0)
+3. **Worst pages:** p/b0fmrksljy.html (100.0), p/b0fmrd4z3c.html (100.0), p/b0fm3nxjp2.html (100.0), p/b0fdkklywv.html (100.0), p/b0f7lln5kl.html (100.0)
 4. **Changes that worked (kept, no regression on re-audit):** none
 5. **Changes that did not work (reverted):** none
-6. **Recurring problems:** canonical ×55, meta-description ×55, broken-link ×8, sitemap ×4, check_site ×1
+6. **Recurring problems:** canonical ×58, meta-description ×58, broken-link ×8, sitemap ×4, check_site ×1
 7. **Regressions caused by changes:** none detected
 8. **What the agent learned today:** no score declines to analyse
 9. **Tomorrow's priority:** keep 95+; audit the next product sample
