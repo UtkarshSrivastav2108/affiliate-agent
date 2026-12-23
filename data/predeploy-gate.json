@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-23T11:53",
- "deploy_allowed": false,
+ "checked_at": "2026-12-23T14:07",
+ "deploy_allowed": true,
  "checks": {
   "tests": {
-   "pass": false,
-   "detail": "FAILED (failures=1, errors=1, skipped=4); ERROR: test_run_without_network_writes_file_and_report (test_performance_learner.Learn.test_run_without_network_writes_file_and_report); FAIL: test_commission_word_is_rejected_and_stored_drafts_are_clean (test_guide_pins.CommunityWording.test_commission_word_is_rejected_and_stored_drafts_are_clean)"
+   "pass": true,
+   "detail": "Ran 621 tests in 89.715s OK"
   },
   "site": {
    "pass": true,

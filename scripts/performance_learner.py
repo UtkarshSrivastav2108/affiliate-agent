@@ -116,7 +116,7 @@ def pinterest_pins(opener=None):
 
 
 def gsc_totals():
-    files = sorted((gs.DATA / "seo").glob("gsc-*.json"))
+    files = sorted((gs.DATA / "seo").glob("gsc-20*.json"))  # dated reports only, not gsc-changes.json (a list)
     if not files:
         return None
     d = gs.load_json(files[-1], {})

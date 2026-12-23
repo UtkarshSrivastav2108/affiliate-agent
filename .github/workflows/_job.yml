@@ -98,6 +98,14 @@ jobs:
           need() { python3 scripts/actions_budget.py --need "$1"; }
           if [ "${GS_SKIP:-0}" = 1 ]; then echo "this slot already ran (late GitHub cron); nothing to do"; exit 0; fi
           ${{ inputs.run }}
+      - name: Note a blocked deploy
+        if: always()
+        run: |
+          # the gate rewrites this file on every run, so an unchanged file means the gate did not run here
+          if [ -f data/predeploy-gate.json ] && ! git diff --quiet -- data/predeploy-gate.json; then
+            python3 -c "import json; d=json.load(open('data/predeploy-gate.json')); print('' if d['deploy_allowed'] else '\n'.join(k+': '+str(v['detail']) for k,v in d['checks'].items() if not v['pass']), end='')" > "$RUNNER_TEMP/deploy-blocked"
+            [ -s "$RUNNER_TEMP/deploy-blocked" ] || rm -f "$RUNNER_TEMP/deploy-blocked"
+          fi
       - name: Save state back to the repo
         if: always()
         run: |
@@ -113,3 +121,9 @@ jobs:
             sleep $((i * 10))
           done
           echo "push failed after retries"; exit 1
+      # A blocked deploy used to end green, so nobody noticed the site was not publishing (3-23 Dec 2026).
+      # Runs after the state is saved; only looks at a gate result written during this run.
+      - name: Fail the run if publishing was blocked
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/deploy-blocked" ]; then cat "$RUNNER_TEMP/deploy-blocked"; echo "::error::Pre-deploy gate blocked publishing"; exit 1; fi

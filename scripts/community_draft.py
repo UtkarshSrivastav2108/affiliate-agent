@@ -155,6 +155,8 @@ def apply_draft(it, text, mentions_product, items, actor="auto"):
     ok, why, checked = cc.validate_draft(it, cc.link_allowed(it), previous_drafts(items, it["id"]))
     if ok:
         it["draft"] = checked
+    elif why.startswith("mentions commission"):  # never kept in the public repo (the pre-deploy test checks items.json)
+        it["draft"] = ""
     return ok, why
 
 
