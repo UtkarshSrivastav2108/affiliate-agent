@@ -911,7 +911,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-23T15:01:18"
   },
   "title": "Ambrane 10000mAh Slim Power Bank, 22.5W, with Type-C Cable (Stylo 10)",
   "category": "Electronics",
@@ -942,16 +943,19 @@
     "amazon-republic-day-2027"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-23T15:01:18"
    },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B07TBFY4VF": {
   "key": "B07TBFY4VF",
@@ -4584,6 +4588,18 @@
     "at": "2026-12-23T03:09:05",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T15:01:18",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T15:01:18",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4592,7 +4608,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-23T03:09:05",
+  "status_at": "2026-12-23T15:01:18",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5109,6 +5125,18 @@
     "at": "2026-12-23T03:09:05",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T15:01:18",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T15:01:18",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5117,7 +5145,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-23T03:09:05",
+  "status_at": "2026-12-23T15:01:18",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6002,6 +6030,18 @@
     "at": "2026-12-23T03:09:05",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T15:01:18",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T15:01:18",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6010,7 +6050,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-23T03:09:05",
+  "status_at": "2026-12-23T15:01:18",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6965,6 +7005,18 @@
     "at": "2026-12-23T03:09:05",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T15:01:18",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T15:01:18",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6973,7 +7025,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-23T03:09:05",
+  "status_at": "2026-12-23T15:01:18",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7888,6 +7940,18 @@
     "at": "2026-12-23T03:09:05",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-23T15:01:18",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-23T15:01:18",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7896,7 +7960,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-23T03:09:05",
+  "status_at": "2026-12-23T15:01:18",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -36746,7 +36810,43 @@
   "stars": 3.6,
   "verified_at": "2026-12-22",
   "status_at": "2026-12-23T03:09:05",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B08HJQYF9W",
+   "name": "fizzytech Crystal Ball String Lights 3 Meter 15 LED, Plug-in Fairy Lights",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B08HJQYF9W?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B08HJQYF9W",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.6,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-22",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-23T03:09:05"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08GZ3RCHC": {
   "key": "B08GZ3RCHC",
@@ -36776,7 +36876,45 @@
   "verified_at": "2026-12-22",
   "status_at": "2026-12-23T03:09:05",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B08GZ3RCHC",
+   "name": "100LED Fairy Light Battery Operated LED Lights with Timer, Warm White, 10M",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B08GZ3RCHC?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B08GZ3RCHC",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.3,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-22",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-23T03:09:05",
+    "telegram": "2026-12-23T03:09:05"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HG5JGJ1T": {
   "key": "B0HG5JGJ1T",
@@ -36806,7 +36944,45 @@
   "verified_at": "2026-12-22",
   "status_at": "2026-12-23T03:09:05",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0HG5JGJ1T",
+   "name": "Gesto Star Curtain Fairy Lights for Decoration",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0HG5JGJ1T?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0HG5JGJ1T",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.5,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-22",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-23T03:09:05",
+    "telegram": "2026-12-23T03:09:05"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DC21JBNF": {
   "key": "B0DC21JBNF",
@@ -36824,7 +37000,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DC21JBNF",
+   "name": "Women's Kashmiri Woolen Shawl, Self Paisley Reversible Winter Shawl",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CNPWKPXF": {
   "key": "B0CNPWKPXF",
@@ -36842,7 +37044,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CNPWKPXF",
+   "name": "EKAN Soft Hand Knit Woollen Shawl for Winter, Pack of 1 (Dark Green)",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DRCHJWX3": {
   "key": "B0DRCHJWX3",
@@ -36860,7 +37088,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DRCHJWX3",
+   "name": "Boldfit Sweatshirt Men Winter Fleece Zipper Jacket",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G2YF4T7B": {
   "key": "B0G2YF4T7B",
@@ -36878,7 +37132,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0G2YF4T7B",
+   "name": "Men & Women Thermal Wear Combo Set",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DMRYS6LJ": {
   "key": "B0DMRYS6LJ",
@@ -36896,7 +37176,33 @@
   "category": "Gifts & Decor",
   "store": "amazon",
   "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DMRYS6LJ",
+   "name": "HindCraft Couple Miniature Showpiece",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07SW5B7DM": {
   "key": "B07SW5B7DM",
@@ -36914,7 +37220,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B07SW5B7DM",
+   "name": "Shining Diva Fashion Kundan Bridal Necklace Set for Women (Green)",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07R539364": {
   "key": "B07R539364",
@@ -36932,7 +37264,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B07R539364",
+   "name": "YouBella Gold Plated Kundan Bridal Necklace Set with Earrings (Green)",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GR8S2LTM": {
   "key": "B0GR8S2LTM",
@@ -36950,7 +37308,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GR8S2LTM",
+   "name": "GharChoice Harry Potter Hogwarts Crest Metal Keychain, 4 Houses Keyring",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BTZ5C49V": {
   "key": "B0BTZ5C49V",
@@ -36968,7 +37352,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0BTZ5C49V",
+   "name": "Tiny Tim Harry Potter Hogwarts Crest Pocket Watch Keychain",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HCP1NF2F": {
   "key": "B0HCP1NF2F",
@@ -36986,7 +37396,33 @@
   "category": "Gifts & Decor",
   "store": "amazon",
   "status_at": "2026-12-23T03:09:05",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0HCP1NF2F",
+   "name": "Erminio Palamino 2027 B5 Diary, Daily Planner with 365 Pages",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G3WVVYMP": {
   "key": "B0G3WVVYMP",
@@ -37002,7 +37438,33 @@
   "channels": {},
   "title": "TIED RIBBONS Pack of 48 Christmas Tree Balls Ornaments (Red & Gold, 3.8 cm)",
   "status_at": "2026-12-23T03:09:05",
-  "source": "verified-auto-2026-12-22-rejected.json"
+  "source": "verified-auto-2026-12-22-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0G3WVVYMP",
+   "name": "TIED RIBBONS Pack of 48 Christmas Tree Balls Ornaments (Red & Gold, 3.8 cm)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CR1FQ9LM": {
   "key": "B0CR1FQ9LM",
@@ -37018,7 +37480,33 @@
   "channels": {},
   "title": "ARTPARASITE Brass Radha Krishna Idol, Hindu Marriage Gift, 14 cm",
   "status_at": "2026-12-23T03:09:05",
-  "source": "verified-auto-2026-12-23-rejected.json"
+  "source": "verified-auto-2026-12-23-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CR1FQ9LM",
+   "name": "ARTPARASITE Brass Radha Krishna Idol, Hindu Marriage Gift, 14 cm",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FR287KYT": {
   "key": "B0FR287KYT",
@@ -37034,7 +37522,33 @@
   "channels": {},
   "title": "ELITEWAVE Ganesha Idol for Car Dashboard, Ganesh Murti Showpiece Gift",
   "status_at": "2026-12-23T03:09:05",
-  "source": "verified-auto-2026-12-23-rejected.json"
+  "source": "verified-auto-2026-12-23-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FR287KYT",
+   "name": "ELITEWAVE Ganesha Idol for Car Dashboard, Ganesh Murti Showpiece Gift",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HS7VMZGF": {
   "key": "B0HS7VMZGF",
@@ -37050,7 +37564,33 @@
   "channels": {},
   "title": "1 Feet Mini Artificial Xmas Tree with Decoration 17 Ornaments",
   "status_at": "2026-12-23T03:09:05",
-  "source": "verified-auto-2026-12-23-rejected.json"
+  "source": "verified-auto-2026-12-23-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HS7VMZGF",
+   "name": "1 Feet Mini Artificial Xmas Tree with Decoration 17 Ornaments",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BLLB3D9N": {
   "key": "B0BLLB3D9N",
@@ -37066,7 +37606,33 @@
   "channels": {},
   "title": "18\" Santa Claus Christmas Figurine Holiday Decoration Xmas Gift",
   "status_at": "2026-12-23T03:09:05",
-  "source": "verified-auto-2026-12-23-rejected.json"
+  "source": "verified-auto-2026-12-23-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BLLB3D9N",
+   "name": "18\" Santa Claus Christmas Figurine Holiday Decoration Xmas Gift",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G1TLVFK6": {
   "key": "B0G1TLVFK6",
@@ -37082,7 +37648,33 @@
   "channels": {},
   "title": "Christmas Santa Claus Standing Decoration, 3D Cutout Display with Gift Bag",
   "status_at": "2026-12-23T03:09:05",
-  "source": "verified-auto-2026-12-23-rejected.json"
+  "source": "verified-auto-2026-12-23-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0G1TLVFK6",
+   "name": "Christmas Santa Claus Standing Decoration, 3D Cutout Display with Gift Bag",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HTG6GHZB": {
   "key": "B0HTG6GHZB",
@@ -37098,7 +37690,33 @@
   "channels": {},
   "title": "SINCE 7 STORE Christmas Return Gifts, Set of 6 Soy Wax Scented Candles",
   "status_at": "2026-12-23T03:09:05",
-  "source": "verified-auto-2026-12-23-rejected.json"
+  "source": "verified-auto-2026-12-23-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HTG6GHZB",
+   "name": "SINCE 7 STORE Christmas Return Gifts, Set of 6 Soy Wax Scented Candles",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HFNG9HXP": {
   "key": "B0HFNG9HXP",
@@ -37114,6 +37732,32 @@
   "channels": {},
   "title": "Gesto Waterfall Curtain Fairy Lights for Decoration",
   "status_at": "2026-12-23T03:09:05",
-  "source": "verified-auto-2026-12-23-rejected.json"
+  "source": "verified-auto-2026-12-23-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HFNG9HXP",
+   "name": "Gesto Waterfall Curtain Fairy Lights for Decoration",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }

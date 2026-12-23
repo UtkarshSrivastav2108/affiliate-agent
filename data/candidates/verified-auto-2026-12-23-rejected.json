@@ -103,5 +103,35 @@
   "discovered_at": "2026-12-22T15:26",
   "source": "trending-agent",
   "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0FXFF7BGV",
+  "title": "20Pcs Christmas Decorations Items, Resin Santa Snowman Charms",
+  "category": "Home Decor",
+  "blurb": "Santa and snowman resin charms for Christmas craft and decor.",
+  "seen_at": "https://www.amazon.in/Christmas-Decorations-Accessories-Ornaments-Decoration/dp/B0FXFF7BGV",
+  "trend": {
+   "source": "festival",
+   "detail": "Christmas decor",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-23T15:15",
+  "source": "trending-agent",
+  "reason": "rating 3.0 below 3.5"
+ },
+ {
+  "asin": "B08P8TL4N9",
+  "title": "Party Propz Christmas Decorations Kit - 33 Pcs, for Home",
+  "category": "Home Decor",
+  "blurb": "A 33-piece Christmas decoration kit for the home.",
+  "seen_at": "https://www.amazon.in/Party-Propz-Christmas-Decoration-Celebration/dp/B08P8TL4N9",
+  "trend": {
+   "source": "festival",
+   "detail": "Christmas party decoration",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-23T15:15",
+  "source": "trending-agent",
+  "reason": "rating 2.8 below 3.5"
  }
 ]

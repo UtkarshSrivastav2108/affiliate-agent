@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-23",
+ "size": 15,
+ "mix": {
+  "trending": 11,
+  "deal": 0,
+  "evergreen": 4
+ },
+ "note": "",
+ "items": [
+  {
+   "key": "B00XA8PATK",
+   "title": "Harry Potter Hogwarts Crest Keychain",
+   "category": "Keychains",
+   "store": "amazon",
+   "trend_score": 52,
+   "deal_score": 0,
+   "base_score": 62.9,
+   "focus": false,
+   "final": 52.2,
+   "kind": "trending",
+   "trend": {
+    "source": "google-trends",
+    "detail": "'harry potter hbo series' (200+) in Google Trends India",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B07KMX8PLL",
+   "title": "fizzytech Star Fairy Curtain String Lights with 8 Lighting Modes, Warm White",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 54.4,
+   "focus": false,
+   "final": 44.0,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Christmas star lighting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0FR3BZGQX",
+   "title": "Ganesha Idol for Car Dashboard, 10cm",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 61.4,
+   "focus": false,
+   "final": 43.5,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Year-end gifting, including New Year blessings for vehicles",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0F5KGC7N7",
+   "title": "Soul Spark Wedding Gift Couple Showpiece",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 60.4,
+   "focus": false,
+   "final": 43.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding season gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B007E9JC7W",
+   "title": "NIVEA Original Care Lip Balm",
+   "category": "Beauty",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 60.5,
+   "focus": false,
+   "final": 43.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Winter lip care",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DCC4PM3X",
+   "title": "Anupam Fuzen 2027 Diary B5, 365 Days Daily Planner, PU Cover (Tan)",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 54.4,
+   "focus": false,
+   "final": 40.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year diaries",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0G3KXV7WV",
+   "title": "Jhingalala Diary 2027 Floral Hard Bound Daily & Monthly Planner",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 53.4,
+   "focus": false,
+   "final": 39.5,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year planners",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DCG3XHVD",
+   "title": "Anupam Fash 2027 Diary B5, 365 Days Daily Planner with Dates",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 50.4,
+   "focus": false,
+   "final": 38.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year diaries",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0FWRW6FGF",
+   "title": "The Better Home Fumato 2000 W Room Heater (Fan-Blower)",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 45.5,
+   "focus": false,
+   "final": 35.5,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Peak winter room heating",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CHVY2DXJ",
+   "title": "Ross Electric Hot Water Bag & Heating Pad",
+   "category": "Personal Care",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 45.2,
+   "focus": false,
+   "final": 35.4,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Winter warmth products",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0BGQF49SZ",
+   "title": "Lifelong Infinia Plus Room Heater, 2000-Watt Blower Heater, ISI Certified",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 43.5,
+   "focus": false,
+   "final": 34.5,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Peak winter room heating",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DGTWJCBR",
+   "title": "Cortina White Ceramic Flower Vase",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 68.0,
+   "focus": false,
+   "final": 34.0,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0913LWRKP",
+   "title": "Chhariya Golden Metal Elephant Showpiece, Set of 2",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 67.5,
+   "focus": false,
+   "final": 33.8,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0DNJXG174",
+   "title": "fizzytech 120 LED Waterfall Curtain Lights, Warm White",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 67.5,
+   "focus": false,
+   "final": 33.8,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0CWY34GHS",
+   "title": "SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.2 x 45 cm)",
+   "category": "Shiva Paintings",
+   "store": "wishlink",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 54.4,
+   "focus": false,
+   "final": 27.2,
+   "kind": "evergreen",
+   "trend": null
+  }
+ ]
+}

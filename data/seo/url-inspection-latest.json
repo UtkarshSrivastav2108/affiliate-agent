@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-23",
  "status": "ok",
  "checked": 60,
  "results": {
@@ -70,7 +70,7 @@
   "https://goingsocial-deals.netlify.app/fashion.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-11-29T10:14:19Z",
+   "lastCrawlTime": "2026-12-18T01:01:02Z",
    "googleCanonical": "https://goingsocial-deals.netlify.app/fashion.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
@@ -101,7 +101,7 @@
   },
   "https://goingsocial-deals.netlify.app/christmas-gifts.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -125,7 +125,7 @@
   },
   "https://goingsocial-deals.netlify.app/coupons/acer.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -133,7 +133,7 @@
   },
   "https://goingsocial-deals.netlify.app/coupons/electronics.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -174,7 +174,7 @@
   "https://goingsocial-deals.netlify.app/terms.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-11-29T18:14:36Z",
+   "lastCrawlTime": "2026-12-16T21:02:24Z",
    "googleCanonical": "https://goingsocial-deals.netlify.app/terms.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
@@ -211,6 +211,14 @@
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
+  "https://goingsocial-deals.netlify.app/guides/anniversary-gift-ideas-india.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/buddha-ki-murti-ghar-mein-kahan-rakhe.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -219,6 +227,14 @@
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   },
+  "https://goingsocial-deals.netlify.app/guides/buddha-statue-for-home-vastu.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/buddha-statue-for-home.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -226,6 +242,14 @@
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/buddha-statue-for-home.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/buddha-statue-kaise-chune.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
   "https://goingsocial-deals.netlify.app/guides/budget-earbuds-smartwatches-power-banks.html": {
    "verdict": "PASS",
@@ -250,6 +274,14 @@
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/car-dashboard-par-bhagwan-ki-murti.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/car-me-hanuman-ji-ki-murti-kaisi-chune.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
   "https://goingsocial-deals.netlify.app/guides/christmas-decoration-items-india.html": {
    "verdict": "PASS",
@@ -291,9 +323,17 @@
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   },
+  "https://goingsocial-deals.netlify.app/guides/electric-kettle-kaise-chune.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/ganesh-ji-ki-murti-ghar-mein-kaise-rakhe.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -301,7 +341,7 @@
   },
   "https://goingsocial-deals.netlify.app/guides/ganesh-murti-for-home-where-to-keep.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -315,6 +355,22 @@
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
+  "https://goingsocial-deals.netlify.app/guides/gift-for-father-and-car-lovers-india.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/griha-pravesh-gift-ideas-kya-de.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/hair-dryer-buying-guide.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -323,9 +379,25 @@
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   },
+  "https://goingsocial-deals.netlify.app/guides/hair-dryer-kaise-chune.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/hanuman-idol-for-car-and-home-guide.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/housewarming-gift-ideas.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -338,6 +410,22 @@
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/how-to-choose-mixer-grinder.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/how-to-choose-tea-light-holder.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/how-to-wear-rudraksha-mala.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
   "https://goingsocial-deals.netlify.app/guides/kitchen-essentials-for-new-homes.html": {
    "verdict": "PASS",
@@ -381,7 +469,7 @@
   },
   "https://goingsocial-deals.netlify.app/guides/mandir-kis-disha-mein-rakhein-ghar-mein.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -389,107 +477,19 @@
   },
   "https://goingsocial-deals.netlify.app/guides/mandir-kis-disha-mein-rakhna-chahie.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/mixer-grinder-kaise-chune.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-01T04:49:45Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/mixer-grinder-kaise-chune.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/moon-lamp-buying-guide.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-03T07:25:07Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/moon-lamp-buying-guide.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/naye-saal-ka-gift-kaise-chune.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-01T13:38:28Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/naye-saal-ka-gift-kaise-chune.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/new-year-gift-ideas-for-everyone.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-02T02:54:56Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/new-year-gift-ideas-for-everyone.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/shiv-ji-ki-murti-ghar-mein-kaise-rakhen.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/shiv-ji-ki-murti-ghar-mein-rakhna.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/shiv-ji-ki-painting-ghar-mein-kahan-lagaye.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-01T11:57:36Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/shiv-ji-ki-painting-ghar-mein-kahan-lagaye.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/shiv-ji-ki-photo-ghar-me-kahan-lagaye.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/shiv-ji-photo-at-home-where-to-place.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/shiva-painting-vastu-guide.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-01T10:35:26Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/shiva-painting-vastu-guide.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/shiva-paintings-for-home.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-11-30T06:01:58Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/shiva-paintings-for-home.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
   }
  },
  "errors": {},
  "sitemaps": [
   {
    "path": "https://goingsocial-deals.netlify.app/sitemap.xml",
-   "lastSubmitted": "2026-11-30T12:13:52.574Z",
-   "lastDownloaded": "2026-12-04T08:50:17.911Z",
+   "lastSubmitted": "2026-12-23T08:50:12.998Z",
+   "lastDownloaded": "2026-12-23T08:50:13.772Z",
    "isPending": false,
    "errors": "0",
    "warnings": "0"

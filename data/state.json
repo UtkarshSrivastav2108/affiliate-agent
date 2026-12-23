@@ -4,19 +4,18 @@
   "verified-2026-11-29.json",
   "verified-auto-2026-12-01.json",
   "verified-auto-2026-12-22.json",
+  "verified-auto-2026-12-23.json",
   "verified-batch1-pending.json",
   "verified-batch1-rejected.json",
   "verified-batch1.json"
  ],
  "last_run": "2026-12-23",
  "last_results": {
-  "coupons": "3 live coupon(s); expired today 0; admitad: 158 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
-  "build": "ERROR: pre-deploy gate failed; deploy blocked:\nFAIL  tests: FAILED (failures=1, errors=1, skipped=4); ERROR: test_run_without_network_writes_file_and_report (test_performance_learner.Learn.test_run_without_network_writes_file_and_report); FAIL: test_commission_word_is_rejected_and_stored_drafts_are_clean (",
-  "deploy": "skipped (checks not OK)",
+  "trending": "OK: queued 50 new candidates (50 with a trend signal) for manual review",
   "report": "reports/daily/2026-12-23.md"
  },
  "feed": {
-  "checked_at": "2026-12-22T15:24:04",
+  "checked_at": "2026-12-23T15:13:04",
   "local": {
    "valid": true,
    "items": 87,
@@ -27,7 +26,7 @@
    "status": 200,
    "content_type": "application/xml",
    "valid": true,
-   "items": 108,
+   "items": 87,
    "sample_images_ok": "3/3",
    "problems": []
   },
@@ -41,10 +40,10 @@
     "Simple Lohri and Makar Sankranti gift ideas for wife, husband, sister,",
     "लोहड़ी और मकर संक्रांति पर पत्नी, बहन, कपल और बच्चों को क्या गिफ्ट दें"
    ],
-   "feed_items_newer_than_latest_pin": 108,
-   "warning": "no new pin for 17 days although 108 feed items are newer; check Pinterest Settings > Import content (RSS feed still connected?)"
+   "feed_items_newer_than_latest_pin": 43,
+   "warning": "no new pin for 18 days although 43 feed items are newer; check Pinterest Settings > Import content (RSS feed still connected?)"
   }
  },
- "last_deploy_hash": "810241e90058387bcf53dd2fcb2c337ba1f19aac7eb04715957c5d72cb2390da",
- "last_deploy": "2026-12-03"
+ "last_deploy_hash": "5ef541ab4522590fded89ed90ec39fbe964e8e7d91fbf8840f01f6a78190f356",
+ "last_deploy": "2026-12-23"
 }

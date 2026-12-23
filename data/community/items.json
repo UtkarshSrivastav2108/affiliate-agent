@@ -3786,5 +3786,796 @@
    }
   ],
   "posted_at": ""
+ },
+ "q-64931de353": {
+  "id": "q-64931de353",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-are-the-best-room-heaters-in-India",
+  "url": "https://www.quora.com/Which-are-the-best-room-heaters-in-India",
+  "community": "",
+  "title": "Which are the best room heaters in India?",
+  "excerpt": "Asks which room heaters are the best to buy in India.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B0BGQF49SZ",
+   "B0FWRW6FGF",
+   "B0FN6BPW8J"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0BGQF49SZ: heater, room"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "There isn't one best heater for every home. The right type depends on your room size, how cold it gets and how long you run it. A fan or blower heater warms a small room quickly and suits short use, but it makes some noise and can leave the air feeling dry. A halogen or quartz rod heater is silent and warms you directly, though not the whole room. A ceramic or convection heater gives more even warmth. An oil-filled radiator is slow to heat but comfortable for bedrooms and long hours, and it is bulkier.\n\nAs a rough guide, 1000 to 1500 W is enough for a small room, while a medium room usually needs about 2000 W. Look for an ISI mark, overheat cut-off, a tip-over switch and an adjustable thermostat. Plug a 2000 W heater directly into a properly rated wall socket (usually 16 A if the plug calls for it), not an extension board. Keep it well away from curtains and bedding, never dry clothes on it, and leave a little ventilation.\n\nIf it helps, one option: Lifelong Infinia Plus Room Heater, 2000-Watt Blower Heater, ISI Certified. A blower heater with two heat settings and an adjustable thermostat. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0bgqf49sz.html?utm_source=quora&utm_medium=answer&utm_campaign=q-64931de353\n\nIf it helps, one option: The Better Home Fumato 2000 W Room Heater (Fan-Blower). A fan-blower room heater for winter use. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0fwrw6fgf.html?utm_source=quora&utm_medium=answer&utm_campaign=q-64931de353\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-9b54b2a2fd": {
+  "id": "q-9b54b2a2fd",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-is-the-best-room-heater-to-use-in-Bangalore-in-the-range-of-3-000-rupees",
+  "url": "https://www.quora.com/Which-is-the-best-room-heater-to-use-in-Bangalore-in-the-range-of-3-000-rupees",
+  "community": "",
+  "title": "Which is the best room heater to use in Bangalore in the range of 3,000 rupees?",
+  "excerpt": "A buyer in Bangalore wants a room heater at around Rs. 3,000.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B0FN6BPW8J",
+   "B0FWRW6FGF",
+   "B0BGQF49SZ"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0BGQF49SZ: heater, room"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "Bangalore winters are fairly mild, mostly chilly nights and early mornings, so you don't need a large or very powerful heater. For a bedroom, something around 1000 to 1500 W, or a 2000 W model with a lower setting, is usually plenty. An oil-filled radiator is comfortable but is generally more than this climate calls for, and it may be hard to fit into your budget.\n\nFor quick warmth while getting ready in the morning, a fan heater works well. For quieter use in the evening or while working at a desk, a convection or ceramic heater is often more pleasant. Halogen or rod heaters are silent too, but the glow can be bothersome at night and the surface gets very hot.\n\nWhichever you choose, check for overheat protection, a thermostat, at least two heat settings and an ISI mark. Tip-over cut-off is worth having if there are children or pets at home. Run it for a short while to take the chill off instead of all night, keep a window slightly open, and place it on a hard, flat surface away from curtains and bedding.\n\nIf it helps, one option: AmazonBasics Compact Portable Room Heater Electric Convection. A compact portable convection room heater from AmazonBasics with multiple heat settings for small rooms. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0fn6bpw8j.html?utm_source=quora&utm_medium=answer&utm_campaign=q-9b54b2a2fd\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-8bd9a6a50c": {
+  "id": "q-8bd9a6a50c",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-room-heater-is-the-best-fan-heater-or-tube-light-heater",
+  "url": "https://www.quora.com/Which-room-heater-is-the-best-fan-heater-or-tube-light-heater",
+  "community": "",
+  "title": "Which room heater is the best, fan heater or tube light heater?",
+  "excerpt": "Asks for a comparison between a fan heater and a rod-style heater for warming a room.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B0DPVCGGXJ",
+   "B07KMX8PLL",
+   "B0FWRW6FGF"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0FWRW6FGF: fan, heater, room"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "I'm taking \"tube light heater\" to mean the rod type with glowing quartz or halogen tubes. Neither is better in every case, because they heat differently.\n\nA fan heater blows hot air, so it warms a small closed room fairly evenly and quickly. The downsides are fan noise, dry air and some dust being blown around.\n\nA rod heater works by radiant heat. It warms whatever is in front of it almost immediately and is silent, which is good for sitting at a desk or on a sofa. It doesn't warm the whole room well, the front gets very hot, and the bright glow can disturb sleep.\n\nSo choose a fan heater if you want the room warm, and a rod heater if you only want yourself warm. At the same wattage they use about the same electricity while running, so compare wattage, thermostat and how long you'll keep it on. With small children or pets, be especially careful with exposed-rod designs. In either case, look for an overheat cut-off and tip-over protection, and keep it away from cloth and water. For long overnight use in a bedroom, an oil-filled radiator is worth considering instead of both.\n\nIf it helps, one option: Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black. A fan-assisted room heater from Bajaj with two heat settings and an automatic thermal safety cut-out. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0dpvcggxj.html?utm_source=quora&utm_medium=answer&utm_campaign=q-8bd9a6a50c\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-8ff96402e2": {
+  "id": "q-8ff96402e2",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-are-the-best-home-decor-ideas-for-a-small-living-room-on-a-tight-budget",
+  "url": "https://www.quora.com/What-are-the-best-home-decor-ideas-for-a-small-living-room-on-a-tight-budget",
+  "community": "",
+  "title": "What are the best home decor ideas for a small living room on a tight budget?",
+  "excerpt": "Wants affordable decor ideas for a small living room.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B0DGTWJCBR",
+   "B0D8HN5Q74",
+   "B07KMX8PLL"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0DGTWJCBR: decor, home, idea, living, room"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, ideas, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "Start by removing things before adding any. A small room looks bigger and better when surfaces are clear and the floor is visible, so move out extra furniture and group small items together instead of scattering them.\n\nThen spend on the changes that show the most. Hang curtains close to the ceiling and a bit wider than the window, in a light shade close to the wall colour, to make the room look taller and wider. Put a mirror opposite or beside the window to bounce light around. Swap a single harsh tube light for two or three warm light sources, such as a floor or table lamp in a dark corner. New cushion covers in two or three coordinated colours can refresh an old sofa without replacing it.\n\nFor walls, one large picture or a neat set of frames looks calmer than many small pieces. Add something living, like a money plant or snake plant. A simple vase with fresh or dried stems on a side table or shelf gives the room a focal point.\n\nCommon mistakes are a rug that is too small, bulky dark furniture and decorating every corner. Leave some empty space.\n\nIf it helps, one option: Cortina White Ceramic Flower Vase. A white ceramic flower vase for the dining table or shelf. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b0dgtwjcbr.html?utm_source=quora&utm_medium=answer&utm_campaign=q-8ff96402e2\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-dcaa95c2cd": {
+  "id": "q-dcaa95c2cd",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-is-the-best-lip-balm-in-India",
+  "url": "https://www.quora.com/Which-is-the-best-lip-balm-in-India",
+  "community": "",
+  "title": "Which is the best lip balm in India?",
+  "excerpt": "Asks which lip balm available in India is the best to buy.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B007E9JC7W",
+   "B0CR1851X8",
+   "B0HBR7B2WZ"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B007E9JC7W: balm, lip"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "The best one depends on what your lips need. For everyday dryness, a simple balm with occlusive and softening ingredients such as petrolatum, beeswax, shea butter, ceramides or plant oils does the job. If you spend time outdoors, use a lip balm with SPF 30 or higher in the daytime, since lips tan and burn too.\n\nIf your lips are sensitive or already cracked, avoid strong fragrance, flavouring, menthol, camphor and peppermint. The tingling can feel soothing but may irritate and keep the cycle of dryness going. Tinted balms are fine for colour, but stop using one if it stings or causes peeling.\n\nHow you use it matters as much as which one you buy. Apply after drinking or eating and again before bed, with a thicker layer at night. Try not to lick your lips or pull at flaky skin, and avoid harsh scrubs while they're sore. If they stay cracked, swollen or sore at the corners for more than two or three weeks despite regular care, see a dermatologist, as it could be an allergy, infection or deficiency.\n\nIf it helps, one option: NIVEA Original Care Lip Balm. A lip balm for everyday lip care. It is a fit if you are building a simple beauty routine.\nhttps://goingsocial-deals.netlify.app/p/b007e9jc7w.html?utm_source=quora&utm_medium=answer&utm_campaign=q-dcaa95c2cd\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-ac75490f49": {
+  "id": "q-ac75490f49",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Whats-the-best-lip-gloss-or-lip-balm-to-wear-in-winter-to-stop-chapped-lips",
+  "url": "https://www.quora.com/Whats-the-best-lip-gloss-or-lip-balm-to-wear-in-winter-to-stop-chapped-lips",
+  "community": "",
+  "title": "What's the best lip gloss or lip balm to wear in winter to stop chapped lips?",
+  "excerpt": "Wants a lip balm or gloss to stop lips chapping in winter.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B007E9JC7W",
+   "B0HBR7B2WZ",
+   "B0CLHWY2WN"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B007E9JC7W: balm, lip"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "For chapped lips, pick a balm over a gloss. Most glosses are mainly for shine, wear off quickly, and some contain flavours or plumping ingredients that sting and make dryness worse. A balm with petrolatum, beeswax, lanolin (if you aren't sensitive to it), shea butter or ceramides seals in moisture much better.\n\nAvoid menthol, camphor, peppermint, cinnamon and heavy fragrance while your lips are cracked. That tingle is often irritation, not healing.\n\nApply before going out in the cold or wind, after meals, and in a thick layer before sleeping. In the daytime, use one with SPF 30 or higher, or layer a sunscreen lip product on top. If you like gloss, put balm on first, let it settle for a few minutes, then add a thin coat of a bland gloss.\n\nAlso stop licking your lips, since saliva evaporates and leaves them drier, and don't peel off flakes. Drinking enough water and using a humidifier in a heated room can help. If there is no improvement after two or three weeks, or you see swelling, crusting or sores, get it checked by a dermatologist.\n\nIf it helps, one option: NIVEA Original Care Lip Balm. A lip balm for everyday lip care. It is a fit if you are building a simple beauty routine.\nhttps://goingsocial-deals.netlify.app/p/b007e9jc7w.html?utm_source=quora&utm_medium=answer&utm_campaign=q-ac75490f49\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-23T15:06:52",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-81ca67d019": {
+  "id": "q-81ca67d019",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Where-can-I-buy-Harry-Potter-merchandise-in-India",
+  "url": "https://www.quora.com/Where-can-I-buy-Harry-Potter-merchandise-in-India",
+  "community": "",
+  "title": "Where can I buy Harry Potter merchandise in India?",
+  "excerpt": "Looking for places in India to buy Harry Potter merchandise.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B00XA8PATK",
+   "B0CR1851X8"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B00XA8PATK: harry, potter"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, buy, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-8fb197e60c": {
+  "id": "q-8fb197e60c",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-is-the-best-planner-for-the-year-2024",
+  "url": "https://www.quora.com/Which-is-the-best-planner-for-the-year-2024",
+  "community": "",
+  "title": "Which is the best planner for the year 2024?",
+  "excerpt": "Asks for a yearly planner recommendation. It is about 2024, so it is likely stale for a 2027 diary.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B0DCG3XHVD",
+   "B0DCC4PM3X",
+   "B0G3KXV7WV"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0DCG3XHVD: diary, planner"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-fdaa50bb4a": {
+  "id": "q-fdaa50bb4a",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Whats-a-good-wedding-gift-for-an-Indian-couple",
+  "url": "https://www.quora.com/Whats-a-good-wedding-gift-for-an-Indian-couple",
+  "community": "",
+  "title": "What's a good wedding gift for an Indian couple?",
+  "excerpt": "Looking for wedding gift ideas suited to an Indian couple.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B0F5KGC7N7",
+   "B0CR1851X8",
+   "B0DCC4PM3X"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0F5KGC7N7: couple, gift, idea, wedding"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-a0dd5bfa00": {
+  "id": "q-a0dd5bfa00",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-is-effective-a-hot-water-bag-or-an-electric-hot-water-bag",
+  "url": "https://www.quora.com/Which-is-effective-a-hot-water-bag-or-an-electric-hot-water-bag",
+  "community": "",
+  "title": "Which is effective, a hot water bag or an electric hot-water bag?",
+  "excerpt": "Compares a traditional hot water bag with an electric one before choosing.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CHVY2DXJ",
+   "B07WMS7TWB",
+   "B0G1BS4QF4"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CHVY2DXJ: bag, electric, hot, water"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-1368660fe8": {
+  "id": "q-1368660fe8",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "How-can-I-decorate-my-living-room-with-a-tight-budget-1",
+  "url": "https://www.quora.com/How-can-I-decorate-my-living-room-with-a-tight-budget-1",
+  "community": "",
+  "title": "How to decorate my living room with a tight budget",
+  "excerpt": "Asks how to decorate a living room without spending much.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B0913LWRKP",
+   "B07KMX8PLL",
+   "B0DGTWJCBR"
+  ],
+  "score": 58.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0913LWRKP: living, room"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 0,
+    "max": 15,
+    "why": "buyer-intent cues: none"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-4d4deae12f": {
+  "id": "q-4d4deae12f",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Do-I-need-to-keep-a-Shiva-picture-in-a-specific-direction-like-with-idols",
+  "url": "https://www.quora.com/Do-I-need-to-keep-a-Shiva-picture-in-a-specific-direction-like-with-idols",
+  "community": "",
+  "title": "Do I need to keep a Shiva picture in a specific direction like with idols?",
+  "excerpt": "Asks whether a picture of Shiva has to face a particular direction when placed at home.",
+  "discovered_at": "2026-12-23T15:06:26",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CWY34GHS",
+   "B0D9KB25P5",
+   "B0CFDWCYLQ"
+  ],
+  "score": 43.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 20.0,
+    "max": 40,
+    "why": "shared terms with B0CWY34GHS: shiva"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 5,
+    "max": 15,
+    "why": "buyer-intent cues: ?"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
  }
 }

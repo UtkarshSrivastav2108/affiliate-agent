@@ -1,22 +1,24 @@
 # Product images (2026-12-23)
 
-- Products: 119
+- Products: 134
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 80
+- Photo not available (compact panel, title + store button shown): 95
 - Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 119 (39 representative, 80 tile)
+- Products with a verified image: 134 (39 representative, 95 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 80 unavailable
+- By status: 39 representative, 95 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (80)
+## Products still needing an exact photo (95)
 
+- B007E9JC7W NIVEA Original Care Lip Balm
+- B00XA8PATK Harry Potter Hogwarts Crest Keychain
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
 - B01LWYDEQ7 Pigeon Mini Handy Chopper with 3 Blades
 - B0756K5DYZ Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar
@@ -24,6 +26,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B07D17R2PP Philips BT3221 Beard Trimmer, 20 Settings, 90 Min Run Time
 - B07D2N8FDG Prestige Star Mixer Grinder, 750W, 3 Jars
 - B07FWWMJ6N ATMAH "Oh Not You Again" Coir Doormat
+- B07KMX8PLL fizzytech Star Fairy Curtain String Lights with 8 Lighting Modes, Warm White
 - B07LF3PQYF Global Grabbers Meditating Sitting Buddha Idol Statue Showpiece
 - B07PNJGH6Q Tamatina Religious Art Canvas Painting - Shiva Mahadev - Lord Shiva - Large Wall
 - B07XJYFM5V Gold Plated Apple Shaped Ganesha Car Dashboard Idol
@@ -52,16 +55,20 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0B97N5V97 One94Store Fairy Curtain String Lights
 - B0BCDRBZF5 HOMESTEAD Seagrass Storage Baskets, 2-Pack
 - B0BFCZTYJH Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration
+- B0BGQF49SZ Lifelong Infinia Plus Room Heater, 2000-Watt Blower Heater, ISI Certified
 - B0BPCQBCNP CELLO Diamond Kitchen Storage Containers, Set of 24 with Lids
 - B0BVR7PGQ7 Noise ColorFit Ultra 3 Bluetooth Calling Smart Watch, 1.96" AMOLED
+- B0BX6XR539 Gesto USB Curtain LED String Lights
 - B0C46R8KMK Art Street Green Ceramic Flower Vase with Groove
 - B0C53VDCF7 SATYAM KRAFT Romantic Couple Figurine
 - B0C5MT21KB Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated
 - B0CFDWCYLQ Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home & Office Sh
 - B0CH4Q3M2D ULTRA SHINE Metal Wall Art, Mountain with Deer
 - B0CHN76Y2H Sikhash Modern Art Canvas Paintings, Lord Shiva, Mahadev, Unframed, 27 X 15 inch
+- B0CHVY2DXJ Ross Electric Hot Water Bag & Heating Pad
 - B0CHWD6M18 SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272
 - B0CHWFS59C SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273
+- B0CNTKLQ69 The Decor Wick Set of 3 Christmas LED Table Tree Set with Wooden Base
 - B0CPYHZLV5 Ritwika's Abstract Lord Shiva Canvas, Brown
 - B0CQRQK8L8 Noise ColorFit Pulse 3 Bluetooth Calling Smart Watch, 1.96" Display
 - B0CR1851X8 Incredible Gifts India Personalized Wedding Photo Frame Acrylic
@@ -73,25 +80,33 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0D1R4P5JH M Men Style Lord Shiv Mahadev Bronze Keychain
 - B0D25C6QP2 Amazon Basics Artificial Plants with Pot, Pack of 8
 - B0D3PWW2G5 Urban Space Handmade Cotton Sofa Throw with Tassels
+- B0D8HN5Q74 3ft Small Christmas Tree with Lights, Mini Christmas Trees Tabletop Decor
 - B0D9KB25P5 Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev Murti, 12
 - B0DB2R2HXX Modern Floating Wall Shelves, Set of 3
 - B0DC6NHB6D LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (36 x 48 Inc
+- B0DCC4PM3X Anupam Fuzen 2027 Diary B5, 365 Days Daily Planner, PU Cover (Tan)
+- B0DCG3XHVD Anupam Fash 2027 Diary B5, 365 Days Daily Planner with Dates
 - B0DDY6MJGR 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait
+- B0DFQL9FZL TechPride Leaf LED Curtain String Lights
 - B0DGTWJCBR Cortina White Ceramic Flower Vase
 - B0DNJXG174 fizzytech 120 LED Waterfall Curtain Lights, Warm White
 - B0DPVCGGXJ Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black
 - B0DT1PCM7F SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base
 - B0F2SJKH5J Hanuman Ji & Ganesha Idol for Car Dashboard Blessing Showpiece
+- B0F5KGC7N7 Soul Spark Wedding Gift Couple Showpiece
 - B0F6BXM35X SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3
 - B0F7LLN5KL Multi-Photo Collage Gallery Wall Set, 11 Frames
 - B0FDKKLYWV Prestige Astra 750W Mixer Grinder with 5 Jars
 - B0FM3NXJP2 Lord Shiva Photo Framed Meditation
 - B0FN6BPW8J AmazonBasics Compact Portable Room Heater Electric Convection
 - B0FPD5XHSJ FLYNGO 300 LED Fairy Curtain Lights, Warm White
+- B0FR3BZGQX Ganesha Idol for Car Dashboard, 10cm
 - B0FSSTXTX9 Hastcraft Gold Metal African Elephant Showpiece
 - B0FTZB3N91 CELLO Airlock Storage Canister Set of 6
 - B0FWKK76M1 Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting
+- B0FWRW6FGF The Better Home Fumato 2000 W Room Heater (Fan-Blower)
 - B0G1YBM73M Livin'luxe Nataraja Round Embossed Wall Art
+- B0G3KXV7WV Jhingalala Diary 2027 Floral Hard Bound Daily & Monthly Planner
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
 - B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable

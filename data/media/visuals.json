@@ -4,10 +4,11 @@
   "source": "owner",
   "exact": true,
   "files": [
+   "clip.mp4",
    "photo-aac44527.jpg"
   ],
   "status": "READY",
-  "checked_at": "2026-12-23T11:53:07"
+  "checked_at": "2026-12-23T15:04:55"
  },
  "B07PNJGH6Q": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -42,41 +43,8 @@
   "checked_at": "2026-12-21T01:38:39"
  },
  "B0C5MT21KB": {
-  "source": "openverse",
-  "kind": "image",
-  "exact": false,
-  "sha256": "d5796e57ff4e1cbeb727b6dd2906de2ed204999da969776507a90ed92980d4a0",
-  "id": "ae7f70d1-7496-45d2-8214-5b5d34e0a390",
-  "url": "https://live.staticflickr.com/2610/3979402163_90254aa8b6_b.jpg",
-  "title": "Ganesha idol made by hand using wheet flour",
-  "creator": "outscribe",
-  "creator_url": "https://www.flickr.com/photos/96737640@N00",
-  "license": "by",
-  "license_version": "2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0/",
-  "foreign_landing_url": "https://www.flickr.com/photos/96737640@N00/3979402163",
-  "provider": "flickr",
-  "tags": [
-   "ganesha",
-   "god",
-   "handmade",
-   "idol",
-   "niranjanpatil",
-   "outscribe",
-   "u0c97u0ca3u0cc7u0cb6",
-   "cooking",
-   "food",
-   "hand",
-   "indoors",
-   "one",
-   "people"
-  ],
-  "attribution": "Image: \"Ganesha idol made by hand using wheet flour\" by outscribe, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/96737640@N00/3979402163",
-  "confident": true,
-  "relevance": "title has 'ganesha', tags have 'ganesha', form 'idol'",
-  "query": "ganesha idol",
-  "status": "READY",
-  "checked_at": "2026-11-30T21:56:01"
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-23T15:13:40"
  },
  "B0BGM5VH4S": {
   "source": "openverse",
@@ -259,42 +227,15 @@
  },
  "B09WK9BG2J": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T13:28:48"
+  "checked_at": "2026-12-23T15:13:40"
  },
  "B0D1R4P5JH": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T13:28:48"
+  "checked_at": "2026-12-23T15:13:40"
  },
  "B0FWKK76M1": {
-  "source": "openverse",
-  "kind": "image",
-  "exact": false,
-  "sha256": "176e3141f77ce27cf72a3e00f52cb6f030d0cdf5bb907863ead343f5e2e76eae",
-  "id": "3ef015d8-259f-4604-a6ca-32b7e46e0bbd",
-  "url": "https://live.staticflickr.com/2331/1626564449_dfe5439c25_b.jpg",
-  "title": "Tealight holders",
-  "creator": "Tiger Girl",
-  "creator_url": "https://www.flickr.com/photos/47869328@N00",
-  "license": "by",
-  "license_version": "2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0/",
-  "foreign_landing_url": "https://www.flickr.com/photos/47869328@N00/1626564449",
-  "provider": "flickr",
-  "tags": [
-   "blue",
-   "colors",
-   "green",
-   "impressionsexpressions",
-   "red",
-   "tealight",
-   "yellow"
-  ],
-  "attribution": "Image: \"Tealight holders\" by Tiger Girl, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/47869328@N00/1626564449",
-  "confident": true,
-  "relevance": "title has 'tealight', tags have 'tealight'",
-  "query": "tealight holder",
-  "status": "READY",
-  "checked_at": "2026-12-02T12:34:10"
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-23T15:13:40"
  },
  "B0CWLPD8VP": {
   "source": "openverse",
@@ -429,15 +370,15 @@
  },
  "B07LF3PQYF": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T13:28:53"
+  "checked_at": "2026-12-23T15:13:40"
  },
  "B09LVJ8C8T": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T13:28:53"
+  "checked_at": "2026-12-23T15:13:40"
  },
  "B078YVH3VF": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-16T13:28:53"
+  "checked_at": "2026-12-23T15:13:40"
  },
  "B0F195HLY2": {
   "source": "openverse",
@@ -824,5 +765,13 @@
  "B0F6BXM35X": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
   "checked_at": "2026-12-23T03:06:31"
+ },
+ "B0FR3BZGQX": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-23T15:13:40"
+ },
+ "B00XA8PATK": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-23T15:13:40"
  }
 }

@@ -3900,7 +3900,7 @@
  },
  "B0HLZ96K1V": {
   "attempts": 0,
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "outcome": "approve",
   "detail": "4.8",
   "evidence": "https://www.amazon.in/Rozi-Decoration-Christmas-Ornaments-Reindeer/dp/B0HLZ96K1V"
@@ -3949,7 +3949,7 @@
  },
  "B0CJVMHGC6": {
   "attempts": 0,
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "outcome": "approve",
   "detail": "4.5",
   "evidence": "https://www.amazon.in/Scented-Candles-Decoration-Birthday-Fragrance/dp/B0CJVMHGC6"
@@ -4086,5 +4086,201 @@
   "outcome": "approve",
   "detail": "4.0",
   "evidence": "https://www.amazon.in/The-Noble-Collection-NN7681-Hogwarts/dp/B00XA8PATK"
+ },
+ "B07H6WD14M": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Ekan-Krishna-Showpiece-Sculpture-Wedding/dp/B07H6WD14M"
+ },
+ "B08QNGKVJN": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/eCraftIndia-Krishna-Decorative-Showpiece-AGRK507/dp/B08QNGKVJN"
+ },
+ "B09JP4GB77": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.2",
+  "evidence": "https://www.amazon.in/Nexplora-Industries-Pvt-Ltd-Showpiece/dp/B09JP4GB77"
+ },
+ "B08HR72TBK": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/INTERNATIONAL-Spiritual-Significance-Devotion-Bringing/dp/B08HR72TBK"
+ },
+ "B0BHJFKR2K": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Amazon-Brand-Handicraft-Krishna-Showpiece/dp/B0BHJFKR2K"
+ },
+ "B075SY67TB": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/Collectible-India-Brass-Akhand-Diya/dp/B075SY67TB"
+ },
+ "B071W7D6ZN": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Collectible-India-Decorative-Crystal-Lantern/dp/B071W7D6ZN"
+ },
+ "B07JP4Y9VB": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Collectible-India-Incense-Holder-Catcher/dp/B07JP4Y9VB"
+ },
+ "B00EZMNGI2": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Borosil-Akhand-Diya-Small-Brass/dp/B00EZMNGI2"
+ },
+ "B07XW614PV": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Borosil-Brass-Mangal-Diya-Medium/dp/B07XW614PV"
+ },
+ "B0HTFV5Y3M": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/CraftVatika-Artificial-Christmas-Ornaments-Decoration/dp/B0HTFV5Y3M"
+ },
+ "B0DP95V43V": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Amazon-Brand-Santa-Christmas-Decoration/dp/B0DP95V43V"
+ },
+ "B0G4SDJN7G": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "3.6",
+  "evidence": "https://www.amazon.in/SONAL-SOFT-TOYS-Decorations-Santa_Snowman/dp/B0G4SDJN7G"
+ },
+ "B0FXFF7BGV": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "rating 3.0 below 3.5",
+  "evidence": "https://www.amazon.in/Christmas-Decorations-Accessories-Ornaments-Decoration/dp/B0FXFF7BGV"
+ },
+ "B09J3H1HHB": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "3.7",
+  "evidence": "https://www.amazon.in/9-8Ftx9-8Ft-Lighting-Multicolor-Christmas-Decoration/dp/B09J3H1HHB"
+ },
+ "B0CNXKJDD2": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/XERGY-Plastic-Christmas-Curtain-Decoration/dp/B0CNXKJDD2"
+ },
+ "B0BG5Z6FFQ": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/One94Store-Curtain-String-Light-Decoration/dp/B0BG5Z6FFQ"
+ },
+ "B0FZV33DSS": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/VIVITO-Christmas-Curtain-String-Lights/dp/B0FZV33DSS"
+ },
+ "B0BLHHSY97": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/CURATED-CART-Christmas-Bell-Decoration/dp/B0BLHHSY97"
+ },
+ "B09NC1KLPB": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Party-Decor-Mall-Christmas-Decoration/dp/B09NC1KLPB"
+ },
+ "B09NP537NS": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Christmas-Decoration-Bunting-Metallic-Balloons/dp/B09NP537NS"
+ },
+ "B08P8TL4N9": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "reject",
+  "detail": "rating 2.8 below 3.5",
+  "evidence": "https://www.amazon.in/Party-Propz-Christmas-Decoration-Celebration/dp/B08P8TL4N9"
+ },
+ "B09L8C3DD8": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "4.5",
+  "evidence": "https://www.amazon.in/Party-Propz-Christmas-Decoration-Balloon/dp/B09L8C3DD8"
+ },
+ "B09L8GWHWB": {
+  "attempts": 0,
+  "last": "2026-12-23",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/Party-Propz-Christmas-Decoration-Celebration/dp/B09L8GWHWB"
+ },
+ "B0HPGL6BWL": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Christmas-jar-Embossed-Ambience-Relaxation/dp/B0HPGL6BWL"
+ },
+ "B0FZ3H16BT": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Christmas-Gift-Box-Decorative-Occasions/dp/B0FZ3H16BT?s=bazaar"
+ },
+ "B0HNMD9RFH": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Christmas-Aromatherapy-Portable-Birthday-Thanksgiving/dp/B0HNMD9RFH"
+ },
+ "B0HKTMT226": {
+  "attempts": 1,
+  "last": "2026-12-23",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Diary-Planner-Monthly-Calendar-Executive/dp/B0HKTMT226"
  }
 }
