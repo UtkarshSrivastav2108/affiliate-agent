@@ -35,7 +35,8 @@ secrets() {
     echo "(the cloud keeps its current DOTENV secret; restore the full .env first, or FORCE_SECRETS=1 if intended)"
     exit 1
   fi
-  gh secret set DOTENV --repo "$REPO" < .env && echo "DOTENV secret updated from .env"
+  # The Mac's .env keeps AUTO_DEPLOY=0 (its old copy must not overwrite the live site); the cloud must publish.
+  sed 's/^AUTO_DEPLOY=.*/AUTO_DEPLOY=1/' .env | gh secret set DOTENV --repo "$REPO" && echo "DOTENV secret updated from .env"
   if ! gh secret list --repo "$REPO" | grep -q CLAUDE_CODE_OAUTH_TOKEN; then
     echo "note: CLAUDE_CODE_OAUTH_TOKEN not set -> the AI discovery agents (trending, community, Telegram growth,"
     echo "      influencers) skip in the cloud; everything else runs. Fix once: claude setup-token, then"
