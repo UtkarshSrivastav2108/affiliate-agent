@@ -1,11 +1,11 @@
 {
  "date": "2026-12-23",
  "category_weight": {
-  "devotional.html": 0.634,
-  "car.html": 0.359,
-  "home-kitchen.html": 0.002,
+  "devotional.html": 0.626,
+  "car.html": 0.369,
   "home-decor.html": 0.002,
-  "electronics.html": 0.001,
+  "home-kitchen.html": 0.001,
+  "electronics.html": 0.0,
   "fashion.html": 0.0,
   "grooming.html": 0.0
  },

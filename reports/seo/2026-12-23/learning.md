@@ -10,11 +10,11 @@ Read by: guide_writer (topic order), pin_plan (category pin order), video_pipeli
 - Search Console: {'file': 'gsc-2026-11-29.json', 'impressions': 0, 'clicks': 0}
 
 ## Category weights (0-1)
-- devotional.html: 0.634
-- car.html: 0.359
-- home-kitchen.html: 0.002
+- devotional.html: 0.626
+- car.html: 0.369
 - home-decor.html: 0.002
-- electronics.html: 0.001
+- home-kitchen.html: 0.001
+- electronics.html: 0.0
 - fashion.html: 0.0
 - grooming.html: 0.0
 
