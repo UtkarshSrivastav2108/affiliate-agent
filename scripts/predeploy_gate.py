@@ -6,6 +6,7 @@ Checks (each reported pass/fail with a reason):
   site        scripts/check_site.py                   (links, affiliate tags, disclosure, images, ...)
   feed        deals-site/feed.xml parses and has items (Pinterest RSS)
   schema      .claude/skills/seo-schema-validator/scripts/validate_schema.py (read-only; only if present)
+  sitemap     sitemap.xml has not lost more than 15% of the URLs that are live now (an old copy once replaced 235 with 21)
   tags        every amazon.in product link in deals-site/*.html carries one of our Associates tags
 Exit 0 = all passed (deploy allowed); exit 1 = blocked. Writes data/predeploy-gate.json.
 
@@ -15,9 +16,11 @@ Designed to be called by daily_run step_build before step_deploy.
 import argparse
 import datetime as dt
 import json
+import os
 import re
 import subprocess
 import sys
+import urllib.request
 import xml.dom.minidom
 from pathlib import Path
 
@@ -26,6 +29,7 @@ SITE = ROOT / "deals-site"
 PY = sys.executable
 SCHEMA = ROOT / ".claude" / "skills" / "seo-schema-validator" / "scripts" / "validate_schema.py"
 TEST_TIMEOUT = 900
+LIVE_SITEMAP = "https://goingsocial-deals.netlify.app/sitemap.xml"
 
 
 def _run(cmd, timeout, run=subprocess.run):
@@ -97,6 +101,26 @@ def check_links(run=subprocess.run):
     return code == 0, (tail or "link audit OK") if code == 0 else ("link audit errors: " + out.strip()[-300:])
 
 
+def _live_sitemap():
+    with urllib.request.urlopen(LIVE_SITEMAP, timeout=20) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def check_sitemap(site=SITE, live=_live_sitemap):
+    """Block a deploy that would drop many indexed pages. ALLOW_SITEMAP_SHRINK=1 for a deliberate clean-up."""
+    f = Path(site) / "sitemap.xml"
+    if not f.exists():
+        return False, "deals-site/sitemap.xml missing"
+    new = f.read_text(encoding="utf-8").count("<loc>")
+    try:
+        old = live().count("<loc>")
+    except Exception as e:  # offline: the other checks still decide
+        return new > 0, f"{new} URLs (live site not reachable: {type(e).__name__})"
+    if new < old * 0.85 and os.environ.get("ALLOW_SITEMAP_SHRINK") != "1":
+        return False, f"sitemap would shrink from {old} to {new} URLs"
+    return new > 0, f"{new} URLs (live: {old})"
+
+
 def _tags():
     env = {}
     p = ROOT / ".env"
@@ -114,6 +138,8 @@ def gate(skip_tests=False, run=subprocess.run, site=SITE, tags=None, schema_scri
     checks["site"] = check_site(run)
     checks["feed"] = check_feed(site)
     checks["schema"] = check_schema(run, schema_script)
+    if Path(site) == SITE:
+        checks["sitemap"] = check_sitemap(site)
     checks["tags"] = check_tags(site, tags)
     checks["links"] = check_links(run)
     ok = all(v[0] for v in checks.values())

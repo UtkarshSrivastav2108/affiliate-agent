@@ -1098,6 +1098,29 @@ def hindi_hub(nav, site=None):
     return path
 
 
+def all_pages_hub(pages, nav, site=None):
+    """/all-pages.html: plain links to every indexable page. The footer of every page links here, so a crawler reaches
+    any page (stories and product notes had as few as one inbound link) in two clicks. Returns the page's file name."""
+    site = site or SITE
+    groups = [("Shop and information", []), ("Buying guides", []), ("Coupons", []), ("Products", []), ("Visual stories", [])]
+    slot = {"guides": 1, "coupons": 2, "p": 3, "stories": 4}
+    for p in dict.fromkeys(pages):
+        f = site / (p or "index.html")
+        if p == "all-pages.html" or not sitemap_ok(f):
+            continue
+        t = f.read_text(encoding="utf-8")
+        m = re.search(r"<h1\b[^>]*>(.*?)</h1>", t, re.S) or re.search(r"<title>(.*?)</title>", t, re.S)
+        name = "Home" if not p else " ".join(html.unescape(re.sub(r"<[^>]+>", " ", m.group(1))).split()) if m else p
+        groups[slot.get(p.split("/")[0], 0) if "/" in p else 0][1].append((p, name or p))
+    inner = "".join(f'<h2>{e(h)}</h2><ul>' + "".join(f'<li><a href="/{e(p)}">{e(n)}</a></li>' for p, n in items) + "</ul>"
+                    for h, items in groups if items)
+    (site / "all-pages.html").write_text(prose_page(
+        "/all-pages.html", f"All pages | {L.NAME}",
+        "A complete list of the shop pages, buying guides, coupons, product notes and visual stories on Going Social Deals.",
+        "All pages", "Site map", inner, nav), encoding="utf-8")
+    return "all-pages.html"
+
+
 def catalog_guide(g, products, tag, nav, site=None):
     """Write guides/<slug>.html for one scripts/guide_data.py entry. Returns the page path, or None (too few products)."""
     site = site or SITE
@@ -1806,6 +1829,7 @@ def main():
     pages += sorted(indexed_products)  # product pages with a product note
     if (SITE / "hindi-guides.html").exists():
         pages.append("hindi-guides.html")
+    pages.append(all_pages_hub(pages, NAV))
 
     (SITE / "search-index.json").write_text(json.dumps(search_index(products, tag), ensure_ascii=False, separators=(",", ":")) + "\n")
     print(f"search-index.json: {len(products)} products")
