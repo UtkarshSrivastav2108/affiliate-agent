@@ -558,5 +558,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-24",
+  "cluster": "wall-shelves",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-24",
+  "cluster": "office-lunch-box",
+  "lang": "hi",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

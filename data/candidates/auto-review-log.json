@@ -3823,7 +3823,7 @@
  },
  "B08MV82R99": {
   "attempts": 0,
-  "last": "2026-12-22",
+  "last": "2026-12-24",
   "outcome": "approve",
   "detail": "4.1",
   "evidence": "https://www.amazon.in/Bajaj-Waterproof-Watts-Immersion-Heater/dp/B08MV82R99"
@@ -3866,8 +3866,8 @@
  "B0BTD6QYCW": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.0",
   "evidence": "https://www.amazon.in/Tabletop-Christmas-Ornaments-Artificial-Decoration/dp/B0BTD6QYCW"
  },
  "B0CNTKLQ69": {
@@ -4363,22 +4363,22 @@
  "B01LF73CBA": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/INTERNATIONAL-Spiritual-Significance-Devotion-Bringing/dp/B01LF73CBA"
  },
  "B08F3JJ9HP": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.0",
   "evidence": "https://www.amazon.in/Mannarcraft-Nilavilakku-Kerala-Brass-Height/dp/B08F3JJ9HP"
  },
  "B09SDJRMJY": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Handicrafts-Kerala-Nilavilakku-Karthigai-Deepam/dp/B09SDJRMJY"
  },
  "B0D35XL1N2": {
@@ -4412,16 +4412,16 @@
  "B0CST1FX5B": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "3.9",
   "evidence": "https://www.amazon.in/Aromahpure-Car-Perfume-Hanging-Pod/dp/B0CST1FX5B"
  },
  "B09NXQ61MW": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.amazon.in/X4CART-Fairy-Curtain-String-Lights/dp/B09NXQ61MW"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://amazon.in/X4cart-One94Store-Projector-Colorful-Romantic/dp/B09NXQ61MW"
  },
  "B0HMDL7G1Y": {
   "attempts": 0,
@@ -4433,22 +4433,22 @@
  "B0DNQXJQB8": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/TIED-RIBBONS-Christmas-Decorations-Ornaments/dp/B0DNQXJQB8"
  },
  "B0DNN7VQGB": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/FI-Christmas-Adults-Decoration-Festive/dp/B0DNN7VQGB"
  },
  "B0DPQJRCF7": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/FlowerAura-Christmas-Scented-Employee-Colleague/dp/B0DPQJRCF7"
  },
  "B0G2XNCZ4Y": {
@@ -4461,22 +4461,22 @@
  "B0DCC2XQY8": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Anupam-Planner-Monthly-Calendar-December/dp/B0DCC2XQY8"
  },
  "B0HF455ZFV": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Calendar-paper13-Office-School-Planner/dp/B0HF455ZFV"
  },
  "B0FWKGM8XQ": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Zefroz-Showpiece-Anniversary-Weddings-Decoration/dp/B0FWKGM8XQ"
  },
  "B08YYSL2BH": {
@@ -4496,8 +4496,8 @@
  "B00H47GVGY": {
   "attempts": 1,
   "last": "2026-12-24",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Usha-Quartz-800-Watt-Overheating-Protection/dp/B00H47GVGY"
  },
  "B08P37S4Q4": {
@@ -4506,5 +4506,117 @@
   "outcome": "approve",
   "detail": "4.1",
   "evidence": "https://www.amazon.in/Orient-Electric-Consumption-Tip-over-Protection/dp/B08P37S4Q4"
+ },
+ "B09M3F6M4L": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "reject",
+  "detail": "rating 3.1 below 3.5",
+  "evidence": "https://www.amazon.in/BTH137-Electric-Bedroom-Portable-Heating/dp/B09M3F6M4L"
+ },
+ "B00ABMASXG": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Bajaj-1500-Watt-Immersion-Heater-Plug/dp/B00ABMASXG"
+ },
+ "B0FM3K8GKK": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/Crompton-AIMR-SP15A-Superfast-Protection-Anti-corrosive/dp/B0FM3K8GKK"
+ },
+ "B01MSAR9DS": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/Pigeon-12466-1-5-Litre-Electric-Multicolor/dp/B01MSAR9DS"
+ },
+ "B09ZV8JZ9P": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/Havells-Double-Kettle-Stainless-warranty/dp/B09ZV8JZ9P"
+ },
+ "B07JQV83CC": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Shining-Diva-Fashion-Traditional-Jewellery/dp/B07JQV83CC"
+ },
+ "B07R5V2W1L": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/Shining-Diva-Fashion-Traditional-Jewellery/dp/B07R5V2W1L"
+ },
+ "B07P74K52R": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/Sukkhi-Wedding-Engagement-Jewellery-N73509/dp/B07P74K52R"
+ },
+ "B01AWNWD54": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "reject",
+  "detail": "rating 3.3 below 3.5",
+  "evidence": "https://www.amazon.in/Sukkhi-Wedding-Collection-Jewellery-2581NKDP450/dp/B01AWNWD54"
+ },
+ "B09GNT9WX7": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/12SEASONS-Jewellery-Designer-Jwellery-Marriage/dp/B09GNT9WX7"
+ },
+ "B0D7ZZ3HY1": {
+  "attempts": 1,
+  "last": "2026-12-24",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/R-S-TEXTILES-WOOLEN-WINTER-DESIGNER/dp/B0D7ZZ3HY1"
+ },
+ "B0DN1RBPXG": {
+  "attempts": 1,
+  "last": "2026-12-24",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Boldfit-Winter-Neck-Warmer-Gloves/dp/B0DN1RBPXG"
+ },
+ "B0CKFJSKWT": {
+  "attempts": 1,
+  "last": "2026-12-24",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/WEANIES-Winter-Beanie-Warmer-Woolen/dp/B0CKFJSKWT"
+ },
+ "B08P8JH4MS": {
+  "attempts": 1,
+  "last": "2026-12-24",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/CLUB-SPUNKY-Woolen-Muffler-Warmer/dp/B08P8JH4MS"
+ },
+ "B0C6FKVC8W": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Lux-Inferno-Mens-Thermal-Set/dp/B0C6FKVC8W"
+ },
+ "B09J8RBPPZ": {
+  "attempts": 0,
+  "last": "2026-12-24",
+  "outcome": "approve",
+  "detail": "4.5",
+  "evidence": "https://www.amazon.in/Vaseline-Lip-Care-Glossy-Finish/dp/B09J8RBPPZ"
  }
 }

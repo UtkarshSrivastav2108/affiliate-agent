@@ -43,5 +43,185 @@
   "discovered_at": "2026-12-23T15:15",
   "source": "trending-agent",
   "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B01LF73CBA",
+  "title": "INTERNATIONAL GIFT Silver Plated Radha Krishna Idol with Velvet Box",
+  "category": "Devotional",
+  "blurb": "A silver plated Radha Krishna idol that comes in a velvet box.",
+  "seen_at": "https://www.amazon.in/Silver-Plated-Krishna-Beautiful-Packing/dp/B01LF73CBA",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding season gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B09SDJRMJY",
+  "title": "Handicrafts Brass Kerala Nilavilakku (13 inch)",
+  "category": "Devotional",
+  "blurb": "A 13 inch brass Kerala lamp.",
+  "seen_at": "https://www.amazon.in/Handicrafts-Kerala-Nilavilakku-Karthigai-Deepam/dp/B09SDJRMJY",
+  "trend": {
+   "source": "google-trends",
+   "detail": "'thiruvathira 2026' trending in India; the lamp is a related Kerala devotional item (inferred link)",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B09NXQ61MW",
+  "title": "X4CART 300 LED Warm White Fairy Curtain String Lights with Remote",
+  "category": "Home Decor",
+  "blurb": "Warm white curtain string lights with a remote control.",
+  "seen_at": "https://amazon.in/X4cart-One94Store-Projector-Colorful-Romantic/dp/B09NXQ61MW",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas, New Year and wedding season decoration",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0DNQXJQB8",
+  "title": "TIED RIBBONS Set of 2 Santa Claus Sparkle Caps",
+  "category": "Gifts & Decor",
+  "blurb": "A set of two sparkly Santa caps for holiday parties.",
+  "seen_at": "https://www.amazon.in/TIED-RIBBONS-Christmas-Decorations-Ornaments/dp/B0DNQXJQB8",
+  "trend": {
+   "source": "festival",
+   "detail": "Christmas parties",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0DNN7VQGB",
+  "title": "FI - FLICK IN 12 Pcs Christmas Santa Claus Hat Cap for Kids & Adults",
+  "category": "Gifts & Decor",
+  "blurb": "A pack of 12 Santa caps for children and adults.",
+  "seen_at": "https://www.amazon.in/FI-Christmas-Adults-Decoration-Festive/dp/B0DNN7VQGB",
+  "trend": {
+   "source": "festival",
+   "detail": "Christmas parties",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0DPQJRCF7",
+  "title": "FlowerAura Christmas Secret Santa Gift Hamper of Scented Candle & Cookies",
+  "category": "Gifts & Decor",
+  "blurb": "A Secret Santa hamper with a candle, decor items, caps and cookies.",
+  "seen_at": "https://www.amazon.in/FlowerAura-Christmas-Scented-Employee-Colleague/dp/B0DPQJRCF7",
+  "trend": {
+   "source": "festival",
+   "detail": "Christmas and New Year gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0DCC2XQY8",
+  "title": "Anupam Fuzen 2027 Diary A5, 365 Days Daily Planner",
+  "category": "Gifts & Decor",
+  "blurb": "A 2027 A5 diary with daily planner pages.",
+  "seen_at": "https://www.amazon.in/Anupam-Planner-Monthly-Calendar-December/dp/B0DCC2XQY8",
+  "trend": {
+   "source": "season",
+   "detail": "New Year 2027 diaries are bought in late December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0HF455ZFV",
+  "title": "Table Desk New Year Calendar 2027 Size 4X6",
+  "category": "Gifts & Decor",
+  "blurb": "A small 2027 desk calendar for home or office.",
+  "seen_at": "https://www.amazon.in/Calendar-paper13-Office-School-Planner/dp/B0HF455ZFV",
+  "trend": {
+   "source": "season",
+   "detail": "New Year 2027 calendars are bought in late December",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0FWKGM8XQ",
+  "title": "Zefroz Couple Showpiece for Home & Living Room Decor",
+  "category": "Gifts & Decor",
+  "blurb": "A couple figurine for home decor and gifting.",
+  "seen_at": "https://www.amazon.in/Zefroz-Showpiece-Anniversary-Weddings-Decoration/dp/B0FWKGM8XQ",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding season gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B00H47GVGY",
+  "title": "USHA Quartz Room Heater with Overheating Protection (3002, Ivory, 800 Watts)",
+  "category": "Home & Kitchen",
+  "blurb": "An 800-watt Usha quartz heater with overheating protection.",
+  "seen_at": "https://www.amazon.in/Usha-Quartz-800-Watt-Overheating-Protection/dp/B00H47GVGY",
+  "trend": {
+   "source": "season",
+   "detail": "Peak December winter demand for room heaters",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B09M3F6M4L",
+  "title": "Baltra Room Heater for Bedroom, Hall",
+  "category": "Home & Kitchen",
+  "blurb": "A Baltra room heater meant for bedrooms and halls.",
+  "seen_at": "https://www.amazon.in/BTH137-Electric-Bedroom-Portable-Heating/dp/B09M3F6M4L",
+  "trend": {
+   "source": "season",
+   "detail": "Peak December winter demand for room heaters",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "rating 3.1 below 3.5"
+ },
+ {
+  "asin": "B01AWNWD54",
+  "title": "Sukkhi Graceful Gold Plated Kundan Necklace Set For Women",
+  "category": "Fashion",
+  "blurb": "A gold plated Kundan necklace set for women.",
+  "seen_at": "https://www.amazon.in/Sukkhi-Wedding-Collection-Jewellery-2581NKDP450/dp/B01AWNWD54",
+  "trend": {
+   "source": "season",
+   "detail": "Wedding season jewellery demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "rating 3.3 below 3.5"
  }
 ]

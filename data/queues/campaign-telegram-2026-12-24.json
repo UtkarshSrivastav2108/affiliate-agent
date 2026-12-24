@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-24",
+ "channel": "telegram",
+ "status": "prepared (not sent)",
+ "picks": [
+  {
+   "campaign": "christmas-gifting-2026",
+   "product": "B0BFCZTYJH",
+   "title": "Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration",
+   "category": "Home Decor",
+   "score": 69.0
+  },
+  {
+   "campaign": "evergreen-devotional",
+   "product": "B0FR3BZGQX",
+   "title": "Ganesha Idol for Car Dashboard, 10cm",
+   "category": "Car Dashboard Idols",
+   "score": 67.4
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B0F5KGC7N7",
+   "title": "Soul Spark Wedding Gift Couple Showpiece",
+   "category": "Gifts & Decor",
+   "score": 65.9
+  },
+  {
+   "campaign": "evergreen-kitchen",
+   "product": "B0BPCQBCNP",
+   "title": "CELLO Diamond Kitchen Storage Containers, Set of 24 with Lids",
+   "category": "Home & Kitchen",
+   "score": 52.0
+  },
+  {
+   "campaign": "christmas-gifting-2026",
+   "product": "B0DB2R2HXX",
+   "title": "Modern Floating Wall Shelves, Set of 3",
+   "category": "Home Decor",
+   "score": 67.1
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B08NYJKG4D",
+   "title": "Awestuffs 3D LED Moon Night Light with Stand",
+   "category": "Home Decor",
+   "score": 62.4
+  }
+ ]
+}
