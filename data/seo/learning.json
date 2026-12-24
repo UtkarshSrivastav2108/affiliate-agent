@@ -1,21 +1,17 @@
 {
  "date": "2026-12-24",
  "category_weight": {
-  "devotional.html": 0.623,
-  "car.html": 0.374,
+  "devotional.html": 0.622,
+  "car.html": 0.375,
   "home-decor.html": 0.001,
-  "grooming.html": 0.0,
-  "home-kitchen.html": 0.0,
   "fashion.html": 0.0,
-  "electronics.html": 0.0
+  "grooming.html": 0.0,
+  "electronics.html": 0.0,
+  "home-kitchen.html": 0.0
  },
  "product_boost": {
-  "B0B18R54LD": 1.36,
-  "B084FFQK38": 0.98,
-  "B0BGM5VH4S": 1.27,
-  "B0CYHG36QS": 0.98,
-  "B08GZ3RCHC": 0.01,
-  "B0DB2R2HXX": 0.0,
+  "B07XJYFM5V": 1.15,
+  "B0D7MM7SLT": 1.68,
   "B0CVRXDBFN": 0.01,
   "B0FSSTXTX9": 0.0,
   "B09MMFCCX2": 1.26,
@@ -23,23 +19,31 @@
   "B0D1R4P5JH": 1.26,
   "B00XA8PATK": 0.0,
   "B0CP9VC4TY": 1.36,
-  "B0D7MM7SLT": 1.36,
   "B07KMX8PLL": 0.0,
   "B0H3769V5P": 0.0,
   "B0CHWFS59C": 1.26,
   "B09RXY328G": 0.0,
   "B07TBFY4VF": 0.0,
+  "B0D8HN5Q74": 0.0,
+  "B0834Q1VK4": 0.0,
+  "B083KGR7BC": 0.0,
+  "B0CNTKLQ69": 0.0,
+  "B01HWCNXXO": 0.0,
+  "B0FPD5XHSJ": 0.0,
   "B0CWY34GHS": 3.0,
   "B0GGRWS65G": 2.71,
   "B0D9KB25P5": 2.32,
   "B0CFDWCYLQ": 2.32,
   "B0DF5D9241": 1.35,
+  "B0B18R54LD": 1.35,
   "B09WK9BG2J": 1.26,
+  "B0BGM5VH4S": 1.26,
   "B0G1YBM73M": 1.26,
   "B0CPYHZLV5": 1.26,
   "B0CHN76Y2H": 1.26,
-  "B07XJYFM5V": 0.97,
-  "B0F2SJKH5J": 0.97
+  "B0F2SJKH5J": 0.97,
+  "B0CYHG36QS": 0.97,
+  "B084FFQK38": 0.97
  },
  "winners": [
   {
@@ -71,18 +75,18 @@
    "site_clicks": 24
   },
   {
-   "product": "B0B18R54LD",
-   "title": "Panchmukhi Rudraksha Mala, 108 Beads",
-   "youtube_views": 0,
-   "telegram_views": 2,
+   "product": "B0D7MM7SLT",
+   "title": "ARUM HANDICRAFT Brass Trishul, Om & Swastik Wall Art",
+   "youtube_views": 66,
+   "telegram_views": 1,
    "site_clicks": 14
   }
  ],
  "sources": {
-  "youtube_videos": 0,
-  "youtube_views_total": 0,
+  "youtube_videos": 15,
+  "youtube_views_total": 11444,
   "telegram_posts": 20,
-  "telegram_views_total": 25,
+  "telegram_views_total": 20,
   "site_outbound_clicks_7d": 0,
   "site_sessions_7d": 0,
   "sessions_by_source_7d": {},
@@ -94,7 +98,6 @@
   }
  },
  "notes": [
-  "youtube: unavailable (HTTP Error 503: Service Unavailable)",
   "ga4: unavailable (HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n})"
  ]
 }
