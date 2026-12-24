@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-23T15:05",
+ "checked_at": "2026-12-24T06:13",
  "deploy_allowed": true,
  "checks": {
   "tests": {
    "pass": true,
-   "detail": "Ran 624 tests in 66.698s OK (skipped=2)"
+   "detail": "Ran 624 tests in 38.585s OK (skipped=4)"
   },
   "site": {
    "pass": true,
@@ -20,7 +20,7 @@
   },
   "sitemap": {
    "pass": true,
-   "detail": "251 URLs (live: 236)"
+   "detail": "252 URLs (live: 251)"
   },
   "tags": {
    "pass": true,
@@ -28,7 +28,7 @@
   },
   "links": {
    "pass": true,
-   "detail": "link audit: 2732 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-12-23.md"
+   "detail": "link audit: 2737 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-12-24.md"
   }
  }
 }
