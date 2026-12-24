@@ -565,6 +565,18 @@
    "found": "2026-12-05"
   },
   {
+   "video_id": "-rBjeEbGiMk",
+   "title": "रैदास जी की भक्ति का अद्भुत चमत्कार #premanandjimaharaj #bhajanmarg",
+   "views": 397404,
+   "median": 83887,
+   "ratio": 4.7,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-23",
+   "hook": "रैदास जी की भक्ति का अद्भुत चमत्कार",
+   "pattern": "curiosity",
+   "found": "2026-12-24"
+  },
+  {
    "video_id": "QYavJrijp6A",
    "title": "श्री यमुना जी के पावन तट पर पूज्य महाराज जी के मनमोहक दर्शन! #saveMaharajJi #amWithPremanandMaharaj",
    "views": 1241062,
@@ -599,6 +611,18 @@
    "hook": "एकांतिक वार्तालाप और दर्शन, श्री हित प्रेमानंद गोविंद शरण जी",
    "pattern": "curiosity",
    "found": "2026-12-21"
+  },
+  {
+   "video_id": "5yxVgjjtJlA",
+   "title": "#1476 Ekantik Vartalaap & Darshan/Shri Hit Premanand Govind Sharan Ji",
+   "views": 366536,
+   "median": 83887,
+   "ratio": 4.4,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-22",
+   "hook": "Ekantik Vartalaap & Darshan",
+   "pattern": "curiosity",
+   "found": "2026-12-24"
   },
   {
    "video_id": "rDFPeURBOqo",
@@ -1165,6 +1189,18 @@
    "found": "2026-12-22"
   },
   {
+   "video_id": "r1ljr-o10xg",
+   "title": "शिष्य बनाकर काम ही करवाते रहते हैं, तो गुरु किसको बनाएँ? Bhajan Marg",
+   "views": 258392,
+   "median": 83887,
+   "ratio": 3.1,
+   "channel": "Bhajan Marg",
+   "published": "2026-12-22",
+   "hook": "शिष्य बनाकर काम ही करवाते रहते हैं, तो गुरु किसको बनाएँ?",
+   "pattern": "question",
+   "found": "2026-12-24"
+  },
+  {
    "video_id": "4RjPrrufMU8",
    "title": "Afghanistan’s Million-Dollar Fig Business! 🇦🇫🌿 #Shorts #Afghanistan #AmazingFacts",
    "views": 111155,
@@ -1278,7 +1314,7 @@
  "lessons": [],
  "uses": {},
  "discovered_at": "2026-12-16",
- "researched_at": "2026-12-23",
+ "researched_at": "2026-12-24",
  "dropped": [
   "UCLCrOOvXHM0GvivUuIc9M5g"
  ],

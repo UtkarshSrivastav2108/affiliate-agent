@@ -1,0 +1,47 @@
+[
+ {
+  "asin": "B0HMDL7G1Y",
+  "title": "One94Store Ball Curtain Fairy Lights, 80 LED Warm White String Lights",
+  "category": "Home Decor",
+  "blurb": "Warm white ball-style curtain lights for festive decoration.",
+  "seen_at": "https://www.amazon.in/One94Store-Curtain-Hanging-Decorative-Christmas/dp/B0HMDL7G1Y",
+  "trend": {
+   "source": "season",
+   "detail": "Christmas, New Year and wedding season decoration",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-24T08:55",
+  "source": "trending-agent",
+  "reason": "rating 3.4 below 3.5"
+ },
+ {
+  "asin": "B0HGHDWT3P",
+  "title": "Black Desk Planner 2027 Calendar (B5) Stand Up Table Calendar",
+  "category": "Gifts & Decor",
+  "blurb": "A black stand-up desk calendar and planner for 2027.",
+  "seen_at": "https://www.amazon.in/Planner-Calendar-steptember-December-Scheduler/dp/B0HGHDWT3P",
+  "trend": {
+   "source": "season",
+   "detail": "New Year 2027 calendar buying",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-23T15:15",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0CDCMMPVM",
+  "title": "NUTRI MIRACLE Eco Friendly Christmas Gift Hamper",
+  "category": "Gifts & Decor",
+  "blurb": "A Christmas gift hamper from NUTRI MIRACLE.",
+  "seen_at": "https://www.amazon.in/NUTRI-MIRACLE-Corporate-Dryfruits-Chocolates/dp/B0CDCMMPVM",
+  "trend": {
+   "source": "festival",
+   "detail": "Christmas gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-23T15:15",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ }
+]

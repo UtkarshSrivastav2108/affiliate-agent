@@ -4266,9 +4266,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "You have a few routes, and the best one depends on what you're after. For everyday things like keychains, mugs, tees, stationery and bags, the large online marketplaces and Indian pop-culture merchandise stores carry plenty. For wands, house robes and collector pieces, look for sellers who clearly say the item is officially licensed. In person, try toy and gift stores in bigger malls, bookshops with a merchandise shelf, comic conventions and temporary themed pop-ups.\n\nCopies are common, so check a few things before paying. Look for licensing information on the packaging or listing, read buyer reviews that include real photos, and compare the crest and lettering closely, since blurry printing and odd colours are giveaways. Check the material too: metal keychains and badges should have crisp enamel or engraving, mugs should say whether they are microwave safe, and clothing needs a proper size chart, because sizing varies a lot between sellers.\n\nIf it's a gift and you don't know the person's house, pick something with the Hogwarts crest, which works for any fan.\n\nIf it helps, one option: Harry Potter Hogwarts Crest Keychain. A keychain featuring the Hogwarts crest. It is a fit if you want a small gift or keychain.\nhttps://goingsocial-deals.netlify.app/p/b00xa8patk.html?utm_source=quora&utm_medium=answer&utm_campaign=q-81ca67d019\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -4279,6 +4279,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -4325,9 +4339,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "Since 2024 is over, you'll probably want a planner for 2027 now. There isn't one best planner; the right one depends on how you plan your day.\n\nIf you have many tasks, appointments or study targets, choose a dated page-a-day diary. If you mostly track meetings and deadlines, a weekly layout is lighter and lets you see the whole week at once. If you tend to skip days or want to start mid-year, an undated planner avoids wasted pages.\n\nThen check the practical details. A5 is easy to carry, while B5 gives noticeably more writing space but is bulkier in a bag. Look for paper that doesn't let your pen bleed through, a binding that lies reasonably flat, a ribbon marker and a cover that can handle daily handling. Monthly overview pages are very useful for birthdays, bill dates and exams.\n\nThe common mistake is buying an elaborate planner with habit trackers and goal sheets you never fill in. Try your preferred layout on plain paper for a week first, and you'll know how much space you really need.\n\nIf it helps, one option: Anupam Fash 2027 Diary B5, 365 Days Daily Planner with Dates. A dated 2027 daily planner diary in B5 size. It is a fit if you are looking for a home gift.\nhttps://goingsocial-deals.netlify.app/p/b0dcg3xhvd.html?utm_source=quora&utm_medium=answer&utm_campaign=q-8fb197e60c\n\nIf it helps, one option: Anupam Fuzen 2027 Diary B5, 365 Days Daily Planner, PU Cover (Tan). A 2027 one-page-per-day diary with a textured PU cover. It is a fit if you are looking for a home gift.\nhttps://goingsocial-deals.netlify.app/p/b0dcc4pm3x.html?utm_source=quora&utm_medium=answer&utm_campaign=q-8fb197e60c\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -4338,6 +4352,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -4570,6 +4598,837 @@
   "history": [
    {
     "at": "2026-12-23T15:06:26",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-c64955bd9a": {
+  "id": "q-c64955bd9a",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-is-the-best-Electric-Kettle-to-buy-in-India",
+  "url": "https://www.quora.com/Which-is-the-best-Electric-Kettle-to-buy-in-India",
+  "community": "",
+  "title": "Which is the best Electric Kettle to buy in India?",
+  "excerpt": "Asks which electric kettle is the best one to buy in India.",
+  "discovered_at": "2026-12-24T08:45:32",
+  "source": "web-agent",
+  "product_asins": [
+   "B07WMS7TWB",
+   "B0CJTKBMK7",
+   "B0G1BS4QF4"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CJTKBMK7: electric, kettle"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, buy, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "For most Indian homes, a 1.5 litre kettle with a stainless steel interior is the sensible choice. It's enough for several cups of tea or coffee, or water for instant food, without being bulky. A smaller one suits a single person or travel.\n\nThe features that matter are automatic shut-off, boil-dry protection, a lid that opens wide enough to clean inside, a cool-touch handle and a 360 degree base so you can set it down from any angle. Around 1200 to 1500W boils quickly, but use a proper wall socket and not a flimsy extension board. Also check the warranty and whether there is a service centre near you.\n\nAvoid boiling milk, tea or soup in a regular kettle. It sticks to the heating plate, can overflow and is hard to clean. If you want to cook in it, get a multipurpose kettle meant for that. With hard water, a white layer will build up over time; boil water with a little vinegar or lemon juice, let it sit, then rinse well. Never immerse the kettle or its base in water.\n\nIf it helps, one option: Pigeon Amaze Plus Electric Kettle 1.5 L, 1300W, Stainless Steel. A 1.5-litre stainless steel electric kettle with auto shut-off. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b07wms7twb.html?utm_source=quora&utm_medium=answer&utm_campaign=q-c64955bd9a\n\nIf it helps, one option: amazon basics Electric Multipurpose Kettle Stainless Steel Auto Shut-off. A stainless-steel multipurpose electric kettle from Amazon Basics with automatic shut-off for safe use. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0cjtkbmk7.html?utm_source=quora&utm_medium=answer&utm_campaign=q-c64955bd9a\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-efe622eb85": {
+  "id": "q-efe622eb85",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-best-electric-kettle-to-buy-below-2000-rupees",
+  "url": "https://www.quora.com/What-is-best-electric-kettle-to-buy-below-2000-rupees",
+  "community": "",
+  "title": "What is best electric kettle to buy below 2000 rupees?",
+  "excerpt": "Wants an electric kettle recommendation within a budget of 2000 rupees.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B07WMS7TWB",
+   "B0G1BS4QF4",
+   "B0CJTKBMK7"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CJTKBMK7: electric, kettle"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, buy, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "A budget below 2000 rupees is generally workable for a basic electric kettle, so you can focus on build and safety instead of extra features. Prices change often, so check the current one before ordering.\n\nLook for a 1.5 litre capacity if two to four people will use it, a stainless steel interior, automatic shut-off, boil-dry protection and a concealed heating element, which is much easier to clean than an exposed coil. A wattage of roughly 1200 to 1500W is good for quick boiling. A wide lid opening and a handle that stays cool make daily use easier.\n\nDon't pay extra for digital temperature settings unless you actually need them, for example for green tea. Also read the description carefully: \"stainless steel\" sometimes refers only to the outer body or only to the inside. Check the warranty period and service availability in your city.\n\nUse it mainly for water. Milk and noodles tend to stick and burn in an ordinary kettle, so choose a multipurpose model if you plan to cook.\n\nIf it helps, one option: Pigeon Amaze Plus Electric Kettle 1.5 L, 1300W, Stainless Steel. A 1.5-litre stainless steel electric kettle with auto shut-off. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b07wms7twb.html?utm_source=quora&utm_medium=answer&utm_campaign=q-efe622eb85\n\nIf it helps, one option: Pigeon Tesla Electric Kettle 1.5 L, 1300W (Matt Blue). A 1.5-litre stainless steel electric kettle with auto shut-off. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0g1bs4qf4.html?utm_source=quora&utm_medium=answer&utm_campaign=q-efe622eb85\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-32e4ca0e19": {
+  "id": "q-32e4ca0e19",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-electric-kettle-should-I-buy-that-I-can-use-to-boil-water-and-cook-noodles",
+  "url": "https://www.quora.com/What-electric-kettle-should-I-buy-that-I-can-use-to-boil-water-and-cook-noodles",
+  "community": "",
+  "title": "What electric kettle should I buy that I can use to boil water and cook noodles?",
+  "excerpt": "Looking for a multipurpose electric kettle that can both boil water and cook noodles.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CJTKBMK7",
+   "B0G1BS4QF4",
+   "B07WMS7TWB"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CJTKBMK7: electric, kettle, multipurpose"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, buy, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "For noodles, don't buy an ordinary water-boiling kettle. Look for a multipurpose kettle, sometimes called a cooking kettle. It has a wide mouth, a pot-like shape and a lid you can remove or open fully, so you can add noodles, stir, serve and scrub the inside. A narrow spouted kettle makes all of that awkward, and starch and masala stick to its base.\n\nCheck that the manufacturer actually says it is suitable for cooking. Heat control is useful, ideally a boil setting and a lower simmer setting, because noodles can froth and spill over at full power. A stainless steel inner body is easier to clean and holds up better than plastic. For one or two people, a capacity of about 1 to 1.5 litres is usually enough, but don't fill it to the top when cooking.\n\nWhile using it, stay nearby, stir once or twice so nothing sticks, and add the masala towards the end. Clean it soon after with a soft sponge, avoid steel scrubbers, and keep the electrical base and connector dry. If you boil drinking water in the same kettle, wash it thoroughly first or the water may smell of masala.\n\nIf it helps, one option: amazon basics Electric Multipurpose Kettle Stainless Steel Auto Shut-off. A stainless-steel multipurpose electric kettle from Amazon Basics with automatic shut-off for safe use. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0cjtkbmk7.html?utm_source=quora&utm_medium=answer&utm_campaign=q-32e4ca0e19\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-45273f6a31": {
+  "id": "q-45273f6a31",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-mixer-grinder-is-best-for-home-use",
+  "url": "https://www.quora.com/Which-mixer-grinder-is-best-for-home-use",
+  "community": "",
+  "title": "Which mixer grinder is best for home use?",
+  "excerpt": "Asks which mixer grinder is best for everyday home use.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B07D2N8FDG",
+   "B0FDKKLYWV",
+   "B0756K5DYZ"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0756K5DYZ: grinder, home, mixer"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "The best one depends on what you grind. For a typical Indian household making chutneys, masalas, purees and idli or dosa batter, a 750W mixer grinder is a good all-round choice. Around 500W can manage light use for one or two people, but it may struggle with thick batter or hard spices.\n\nThree jars cover most needs: a large one for wet grinding, a medium one for dry masala and a small one for chutney. Get extra jars or a juicer attachment only if you'll really use them, since they take up space. Look for stainless steel jars with firm lids and sturdy handles, overload protection with a reset switch, a stable base with good grip and several speeds with a pulse option. Check the warranty on the motor and the rest of the unit separately, and whether service and spare jars are easy to get where you live. All mixers are fairly loud, so don't judge by wattage alone.\n\nTo make it last, don't overfill the jars, grind in short runs with pauses, let hot ingredients cool first and rinse the jars right after use. Keep water away from the motor base.\n\nIf it helps, one option: Prestige Star Mixer Grinder, 750W, 3 Jars. A 750W mixer grinder supplied with three jars. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b07d2n8fdg.html?utm_source=quora&utm_medium=answer&utm_campaign=q-45273f6a31\n\nIf it helps, one option: Prestige Astra 750W Mixer Grinder with 5 Jars. A 750W mixer grinder that comes with five jars including a juicer jar. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0fdkklywv.html?utm_source=quora&utm_medium=answer&utm_campaign=q-45273f6a31\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-24T08:46:08",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-31223faf51": {
+  "id": "q-31223faf51",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-the-best-juicer-mixer-and-grinder-for-an-Indian-kitchen",
+  "url": "https://www.quora.com/What-is-the-best-juicer-mixer-and-grinder-for-an-Indian-kitchen",
+  "community": "",
+  "title": "What is the best juicer, mixer, and grinder for an Indian kitchen?",
+  "excerpt": "Wants advice on a juicer mixer grinder suited to Indian cooking.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B0756K5DYZ",
+   "B0FDKKLYWV",
+   "B07D2N8FDG"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0756K5DYZ: grinder, juicer, kitchen, mixer"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-2e56e1203c": {
+  "id": "q-2e56e1203c",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-is-the-best-mixer-grinder-under-6k-INR",
+  "url": "https://www.quora.com/Which-is-the-best-mixer-grinder-under-6k-INR",
+  "community": "",
+  "title": "Which is the best mixer grinder under 6k INR?",
+  "excerpt": "Looking for the best mixer grinder within a budget of Rs 6,000.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B0756K5DYZ",
+   "B0FDKKLYWV",
+   "B07D2N8FDG"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0756K5DYZ: grinder, mixer"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-727e1cdfb3": {
+  "id": "q-727e1cdfb3",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-the-best-available-mixer-grinder-for-domestic-purpose-to-date-in-India",
+  "url": "https://www.quora.com/What-is-the-best-available-mixer-grinder-for-domestic-purpose-to-date-in-India",
+  "community": "",
+  "title": "What is the best available mixer grinder for domestic purpose to date in India?",
+  "excerpt": "Asks for the best mixer grinder currently available in India for household use.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B0756K5DYZ",
+   "B0FDKKLYWV",
+   "B07D2N8FDG"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0756K5DYZ: grinder, mixer"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-09cf774c43": {
+  "id": "q-09cf774c43",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Where-should-I-hang-a-Radha-Krishna-painting",
+  "url": "https://www.quora.com/Where-should-I-hang-a-Radha-Krishna-painting",
+  "community": "",
+  "title": "Where should I hang a Radha Krishna painting?",
+  "excerpt": "Wants to know where in the home to hang a Radha Krishna painting.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B0DF5D9241",
+   "B07R6ZBQRW",
+   "B0CPYHZLV5"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0DF5D9241: krishna, painting, radha"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-64e5c2f2ed": {
+  "id": "q-64e5c2f2ed",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-the-right-direction-to-hang-painting-of-Krishna-Radha",
+  "url": "https://www.quora.com/What-is-the-right-direction-to-hang-painting-of-Krishna-Radha",
+  "community": "",
+  "title": "What is the right direction to hang painting of Krishna Radha?",
+  "excerpt": "Asks which direction a Radha Krishna painting should be hung in.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B0DF5D9241",
+   "B07R6ZBQRW",
+   "B0CPYHZLV5"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0DF5D9241: krishna, painting, radha"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": "discovered",
+    "to": "discovered",
+    "actor": "auto",
+    "note": "sensitive topic (religious-practice): answer-only, no products or links"
+   }
+  ],
+  "posted_at": "",
+  "answer_only": true
+ },
+ "q-41e9c823ee": {
+  "id": "q-41e9c823ee",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Is-metal-wall-art-worth-it-for-home-decor",
+  "url": "https://www.quora.com/Is-metal-wall-art-worth-it-for-home-decor",
+  "community": "",
+  "title": "Is metal wall art worth it for home decor?",
+  "excerpt": "Asks whether metal wall art is worth buying for home décor.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CH4Q3M2D",
+   "B0G8KJRDMM",
+   "B0CTFD4MGD"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CH4Q3M2D: art, decor, home, metal, wall"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, worth"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-e086e4e016": {
+  "id": "q-e086e4e016",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-are-the-stunning-wall-clocks-to-suit-the-modern-house",
+  "url": "https://www.quora.com/What-are-the-stunning-wall-clocks-to-suit-the-modern-house",
+  "community": "",
+  "title": "What are the stunning wall clocks to suit the modern house?",
+  "excerpt": "Looking for attractive wall clock options that suit a modern house.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CWLPD8VP",
+   "B0CHN76Y2H",
+   "B0F195HLY2"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CWLPD8VP: clock, wall"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-619fb01114": {
+  "id": "q-619fb01114",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-are-some-different-trending-tabletop-Christmas-trees",
+  "url": "https://www.quora.com/What-are-some-different-trending-tabletop-Christmas-trees",
+  "community": "",
+  "title": "What are some different trending tabletop Christmas trees?",
+  "excerpt": "Wants ideas for trending tabletop Christmas trees.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B0D8HN5Q74",
+   "B0CNTKLQ69",
+   "B0CWLPD8VP"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0D8HN5Q74: christma, idea, tabletop, tree"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-5448e42f48": {
+  "id": "q-5448e42f48",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Is-it-good-to-have-Radha-Krishan-ji-photo-with-full-moon-for-drawing-room",
+  "url": "https://www.quora.com/Is-it-good-to-have-Radha-Krishan-ji-photo-with-full-moon-for-drawing-room",
+  "community": "",
+  "title": "Is it good to have Radha Krishan ji photo with full moon for drawing room?",
+  "excerpt": "Considering a Radha Krishna picture with a full moon for the drawing room and asks whether it is a good choice.",
+  "discovered_at": "2026-12-24T08:45:33",
+  "source": "web-agent",
+  "product_asins": [
+   "B0DF5D9241",
+   "B07R6ZBQRW",
+   "B08NYJKG4D"
+  ],
+  "score": 63.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0DF5D9241: krishna, radha, room"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 5,
+    "max": 15,
+    "why": "buyer-intent cues: ?"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-24T08:45:33",
     "from": null,
     "to": "discovered",
     "actor": "auto",

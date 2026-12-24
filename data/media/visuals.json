@@ -4,10 +4,11 @@
   "source": "owner",
   "exact": true,
   "files": [
+   "clip.mp4",
    "photo-aac44527.jpg"
   ],
   "status": "READY",
-  "checked_at": "2026-12-24T06:13:04"
+  "checked_at": "2026-12-24T08:44:17"
  },
  "B07PNJGH6Q": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -380,182 +381,32 @@
   "checked_at": "2026-12-23T15:13:40"
  },
  "B0F195HLY2": {
-  "source": "openverse",
-  "kind": "image",
-  "exact": false,
-  "sha256": "e10acd65f1c7b2b841ab8f0ebaaa4caeb9add25fb419a376513ba3459809265b",
-  "id": "570e7b85-fbd6-4804-b5db-5feaceb572c3",
-  "url": "https://live.staticflickr.com/7401/10200608863_75322842eb_b.jpg",
-  "title": "wall-clock-vintage.jpg",
-  "creator": "r.nial.bradshaw",
-  "creator_url": "https://www.flickr.com/photos/33227787@N05",
-  "license": "by",
-  "license_version": "2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0/",
-  "foreign_landing_url": "https://www.flickr.com/photos/33227787@N05/10200608863",
-  "provider": "flickr",
-  "tags": [
-   "2013",
-   "365project4",
-   "40mm",
-   "40mmafsmicronikkor128g",
-   "420",
-   "ambientlight",
-   "attributionlicense",
-   "clock",
-   "creativecommons",
-   "d7000",
-   "highiso",
-   "image",
-   "lightroom4",
-   "nikon",
-   "nikond7000",
-   "photo",
-   "rnialbradshaw",
-   "royaltyfree",
-   "stockphoto",
-   "stockphotography"
-  ],
-  "attribution": "Image: \"wall-clock-vintage.jpg\" by r.nial.bradshaw, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/33227787@N05/10200608863",
-  "confident": true,
-  "relevance": "title has 'clock', tags have 'clock'",
-  "query": "wall clock",
-  "status": "READY",
-  "checked_at": "2026-12-02T12:39:16"
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-24T08:53:19"
  },
  "B0FXH6VM1W": {
-  "source": "openverse",
-  "kind": "image",
-  "exact": false,
-  "sha256": "e10acd65f1c7b2b841ab8f0ebaaa4caeb9add25fb419a376513ba3459809265b",
-  "id": "570e7b85-fbd6-4804-b5db-5feaceb572c3",
-  "url": "https://live.staticflickr.com/7401/10200608863_75322842eb_b.jpg",
-  "title": "wall-clock-vintage.jpg",
-  "creator": "r.nial.bradshaw",
-  "creator_url": "https://www.flickr.com/photos/33227787@N05",
-  "license": "by",
-  "license_version": "2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0/",
-  "foreign_landing_url": "https://www.flickr.com/photos/33227787@N05/10200608863",
-  "provider": "flickr",
-  "tags": [
-   "2013",
-   "365project4",
-   "40mm",
-   "40mmafsmicronikkor128g",
-   "420",
-   "ambientlight",
-   "attributionlicense",
-   "clock",
-   "creativecommons",
-   "d7000",
-   "highiso",
-   "image",
-   "lightroom4",
-   "nikon",
-   "nikond7000",
-   "photo",
-   "rnialbradshaw",
-   "royaltyfree",
-   "stockphoto",
-   "stockphotography"
-  ],
-  "attribution": "Image: \"wall-clock-vintage.jpg\" by r.nial.bradshaw, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/33227787@N05/10200608863",
-  "confident": true,
-  "relevance": "title has 'clock', tags have 'clock'",
-  "query": "wall clock",
-  "status": "READY",
-  "checked_at": "2026-12-02T12:39:40"
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-24T08:53:18"
  },
  "B0DB2R2HXX": {
-  "source": "openverse",
-  "kind": "image",
-  "exact": false,
-  "sha256": "a0391767ff85397914f58fd202a418ee5cc62c5818ec52f5404262942e5e6af5",
-  "id": "fa8388b2-c064-43e9-b4c6-7d49ab03aa19",
-  "url": "https://live.staticflickr.com/541/18691253511_87e437f540_b.jpg",
-  "title": "coffee table books and picture frames on wall shelves with potted hydrangea",
-  "creator": "PersonalCreations.com",
-  "creator_url": "https://www.flickr.com/photos/127294011@N07",
-  "license": "by",
-  "license_version": "2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0/",
-  "foreign_landing_url": "https://www.flickr.com/photos/127294011@N07/18691253511",
-  "provider": "flickr",
-  "tags": [
-   "frame",
-   "gift",
-   "photo",
-   "photograph",
-   "redenvelope",
-   "contemporary",
-   "empty",
-   "exhibition",
-   "family",
-   "home",
-   "indoors",
-   "modern",
-   "room",
-   "vase",
-   "wall"
-  ],
-  "attribution": "Image: \"coffee table books and picture frames on wall shelves with potted hydrangea\" by PersonalCreations.com, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/127294011@N07/18691253511",
-  "confident": true,
-  "relevance": "title has 'shelves', tags have 'wall'",
-  "query": "wall shelves",
-  "status": "READY",
-  "checked_at": "2026-12-02T12:40:08"
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-24T08:53:20"
  },
  "B09RXY328G": {
-  "source": "openverse",
-  "kind": "image",
-  "exact": false,
-  "sha256": "a0391767ff85397914f58fd202a418ee5cc62c5818ec52f5404262942e5e6af5",
-  "id": "fa8388b2-c064-43e9-b4c6-7d49ab03aa19",
-  "url": "https://live.staticflickr.com/541/18691253511_87e437f540_b.jpg",
-  "title": "coffee table books and picture frames on wall shelves with potted hydrangea",
-  "creator": "PersonalCreations.com",
-  "creator_url": "https://www.flickr.com/photos/127294011@N07",
-  "license": "by",
-  "license_version": "2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0/",
-  "foreign_landing_url": "https://www.flickr.com/photos/127294011@N07/18691253511",
-  "provider": "flickr",
-  "tags": [
-   "frame",
-   "gift",
-   "photo",
-   "photograph",
-   "redenvelope",
-   "contemporary",
-   "empty",
-   "exhibition",
-   "family",
-   "home",
-   "indoors",
-   "modern",
-   "room",
-   "vase",
-   "wall"
-  ],
-  "attribution": "Image: \"coffee table books and picture frames on wall shelves with potted hydrangea\" by PersonalCreations.com, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/127294011@N07/18691253511",
-  "confident": true,
-  "relevance": "title has 'shelves', tags have 'wall'",
-  "query": "wall shelves",
-  "status": "READY",
-  "checked_at": "2026-12-02T12:40:34"
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-24T08:53:20"
  },
  "B0CH4Q3M2D": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-17T04:45:51"
+  "checked_at": "2026-12-24T08:53:19"
  },
  "B0G8KJRDMM": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-17T04:45:51"
+  "checked_at": "2026-12-24T08:53:21"
  },
  "B0CTFD4MGD": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-17T04:45:51"
+  "checked_at": "2026-12-24T08:53:22"
  },
  "B0913LWRKP": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -780,5 +631,17 @@
  "B0FWRW6FGF": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
   "checked_at": "2026-12-23T22:05:07"
+ },
+ "B08NYJKG4D": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-24T08:53:20"
+ },
+ "B0BFCZTYJH": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-24T08:53:21"
+ },
+ "B0HCVPF14L": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-24T08:53:21"
  }
 }
