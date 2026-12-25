@@ -2009,5 +2009,125 @@
   "reasons": [
    "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
+ },
+ "B08QNGKVJN": {
+  "asin": "B08QNGKVJN",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:41+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B0C6FG6TCM": {
+  "asin": "B0C6FG6TCM",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:42+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B0D35XL1N2": {
+  "asin": "B0D35XL1N2",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:44+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B0GV9DND8V": {
+  "asin": "B0GV9DND8V",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:46+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B08X3T1R7H": {
+  "asin": "B08X3T1R7H",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:48+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B0BCVW3TKJ": {
+  "asin": "B0BCVW3TKJ",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:49+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B0G2XNCZ4Y": {
+  "asin": "B0G2XNCZ4Y",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:51+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0CJVMHGC6": {
+  "asin": "B0CJVMHGC6",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:53+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B08YYSL2BH": {
+  "asin": "B08YYSL2BH",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:54+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0DM1MJT3F": {
+  "asin": "B0DM1MJT3F",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:56+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0FZKLDB7C": {
+  "asin": "B0FZKLDB7C",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:57+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B00B7GHQQW": {
+  "asin": "B00B7GHQQW",
+  "status": "none",
+  "checked_at": "2026-12-25T03:13:59+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B0CH3C3VFS": {
+  "asin": "B0CH3C3VFS",
+  "status": "none",
+  "checked_at": "2026-12-25T03:14:01+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B08P37S4Q4": {
+  "asin": "B08P37S4Q4",
+  "status": "none",
+  "checked_at": "2026-12-25T03:14:02+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B08F3JJ9HP": {
+  "asin": "B08F3JJ9HP",
+  "status": "none",
+  "checked_at": "2026-12-25T03:14:04+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
  }
 }

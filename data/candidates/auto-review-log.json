@@ -3802,7 +3802,7 @@
  },
  "B09LV1CMGH": {
   "attempts": 0,
-  "last": "2026-12-22",
+  "last": "2026-12-25",
   "outcome": "approve",
   "detail": "3.7",
   "evidence": "https://www.amazon.in/Lifelong-LLFH921-Overheating-Protection-Certified/dp/B09LV1CMGH"
@@ -3886,7 +3886,7 @@
  },
  "B0CP13XRN4": {
   "attempts": 0,
-  "last": "2026-12-22",
+  "last": "2026-12-25",
   "outcome": "approve",
   "detail": "3.6",
   "evidence": "https://www.amazon.in/Christmas-Decoration-Hanging-Ornaments-Accessories/dp/B0CP13XRN4"
@@ -3900,7 +3900,7 @@
  },
  "B0HLZ96K1V": {
   "attempts": 0,
-  "last": "2026-12-23",
+  "last": "2026-12-25",
   "outcome": "approve",
   "detail": "4.8",
   "evidence": "https://www.amazon.in/Rozi-Decoration-Christmas-Ornaments-Reindeer/dp/B0HLZ96K1V"
@@ -4618,5 +4618,194 @@
   "outcome": "approve",
   "detail": "4.5",
   "evidence": "https://www.amazon.in/Vaseline-Lip-Care-Glossy-Finish/dp/B09J8RBPPZ"
+ },
+ "B0CNXFK6MN": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/Party-Propz-Multicolor-Hanging-Balls/dp/B0CNXFK6MN"
+ },
+ "B0HRTGVK23": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/Office-Decor-Christmas-Multicolor-Decorations-Decoration/dp/B0HRTGVK23"
+ },
+ "B0DP4SGC1H": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "reject",
+  "detail": "rating 2.2 below 3.5",
+  "evidence": "https://www.amazon.in/Christmas-Tree-Decorations-Set-Figurines/dp/B0DP4SGC1H"
+ },
+ "B0FKT3NB5W": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/One94Store-Curtain-Decorative-String-Lights/dp/B0FKT3NB5W"
+ },
+ "B0CJXCQX7T": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Andme-Scented-Candles-Decor-Gifting/dp/B0CJXCQX7T"
+ },
+ "B0BY2XCXYC": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/BEHOMA-Tabletop-Showpiece-Gifting-Included/dp/B0BY2XCXYC"
+ },
+ "B0DHV4MZBH": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Swan-Candles-Showpiece-Valentines-Anniversary/dp/B0DHV4MZBH"
+ },
+ "B078FVQJKP": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Home-Decor-Couple-Showpiece-Anniversary/dp/B078FVQJKP"
+ },
+ "B0BTMJ14MS": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/CraftVatika-Showpiece-Girlfriend-Anniversary-Valentine/dp/B0BTMJ14MS"
+ },
+ "B09M789BBH": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Polyresin-Showpiece-Anniversary-Engagement-Inchs-Color/dp/B09M789BBH"
+ },
+ "B0GV88KY51": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Romantic-Couple-Idol-Showpiece-Gift/dp/B0GV88KY51"
+ },
+ "B0HV7LQLX9": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/dp/B0HV7LQLX9"
+ },
+ "B0HSCLYFPS": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Planner-Office-Premium-Hardcover-Textured/dp/B0HSCLYFPS"
+ },
+ "B0G3KZX8RY": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Jhingalala-Diary-2026-Pattern-Bookmark/dp/B0G3KZX8RY"
+ },
+ "B0FT4R96VY": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/ALDIVO-Planner-Office-Student-Corporate/dp/B0FT4R96VY"
+ },
+ "B0HCNSP7VX": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Diary-Planner-Two-Tone-Wooden-Magnetic/dp/B0HCNSP7VX"
+ },
+ "B0DNW5W2D8": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "4.2",
+  "evidence": "https://www.amazon.in/Diarymart-Designer-Hardbound-Planner-21-8x14-2/dp/B0DNW5W2D8"
+ },
+ "B0FP9KBKDF": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/myPAPERCLIP-Planner-Calendar-Monthly-Overview/dp/B0FP9KBKDF"
+ },
+ "B0DC48Y77Y": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Anupam-Planner-Monthly-Calendar-Aesthetic/dp/B0DC48Y77Y"
+ },
+ "B0HL73WLTG": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/CRAFTOPIX-Calendar-Spacious-reference-tabletop/dp/B0HL73WLTG"
+ },
+ "B0HML2GDNS": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Calendar-January-December-Section-Holidays/dp/B0HML2GDNS"
+ },
+ "B0HTXWTJ9S": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Stylven-Haus-Calendar-Monthly-Holidays/dp/B0HTXWTJ9S"
+ },
+ "B0DP2S1Y2N": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Kaameri-Bazaar-January-Calendar-Motivational/dp/B0DP2S1Y2N"
+ },
+ "B0HSLTZBGT": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Calendar-Minimalist-Organizer-White-Matalic-Productivity/dp/B0HSLTZBGT"
+ },
+ "B0FV2ZDBJ6": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/Mimikry-Calendar-Aesthetic-Standing-Desktop/dp/B0FV2ZDBJ6"
+ },
+ "B0DK1SC38C": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/ESCAPER-Motivational-Calendar-Desktop-Inspirational/dp/B0DK1SC38C?s=bazaar"
+ },
+ "B0BCVRD1D8": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/OSMOSIS-Santa-Claus-Costume-Christmas/dp/B0BCVRD1D8"
  }
 }

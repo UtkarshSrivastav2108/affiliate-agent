@@ -4636,6 +4636,18 @@
     "at": "2026-12-24T22:07:25",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-25T08:41:39",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-25T08:41:39",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4644,7 +4656,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-24T22:07:25",
+  "status_at": "2026-12-25T08:41:39",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5209,6 +5221,18 @@
     "at": "2026-12-24T22:07:25",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-25T08:41:39",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-25T08:41:39",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5217,7 +5241,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-24T22:07:25",
+  "status_at": "2026-12-25T08:41:39",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6150,6 +6174,18 @@
     "at": "2026-12-24T22:07:25",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-25T08:41:39",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-25T08:41:39",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6158,7 +6194,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-24T22:07:25",
+  "status_at": "2026-12-25T08:41:39",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7161,6 +7197,18 @@
     "at": "2026-12-24T22:07:25",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-25T08:41:39",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-25T08:41:39",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7169,7 +7217,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-24T22:07:25",
+  "status_at": "2026-12-25T08:41:39",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -8132,6 +8180,18 @@
     "at": "2026-12-24T22:07:25",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-25T08:41:39",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-25T08:41:39",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -8140,7 +8200,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-24T22:07:25",
+  "status_at": "2026-12-25T08:41:39",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -38197,10 +38257,12 @@
     "evergreen-home-decor"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-12-23T22:07:15"
+    "site": "2026-12-23T22:07:15",
+    "telegram": "2026-12-24T22:07:25"
    },
    "clicks": null,
    "orders": null,
@@ -38263,10 +38325,12 @@
     "evergreen-home-decor"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-12-23T22:07:15"
+    "site": "2026-12-23T22:07:15",
+    "telegram": "2026-12-24T22:07:25"
    },
    "clicks": null,
    "orders": null,
@@ -40259,7 +40323,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-24T22:07:25",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0D7ZZ3HY1",
+   "name": "R.S. TEXTILES Woolen Winter Designer Shawl for Women, Black",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DN1RBPXG": {
   "key": "B0DN1RBPXG",
@@ -40277,7 +40367,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-24T22:07:25",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DN1RBPXG",
+   "name": "Boldfit Winter Cap with Neck Warmer & Gloves Set for Men and Women",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CKFJSKWT": {
   "key": "B0CKFJSKWT",
@@ -40295,7 +40411,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-24T22:07:25",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CKFJSKWT",
+   "name": "WEANIES Winter Knit Beanie Cap, Neck Warmer and Gloves Set (3 Piece) Black",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08P8JH4MS": {
   "key": "B08P8JH4MS",
@@ -40313,7 +40455,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-24T22:07:25",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B08P8JH4MS",
+   "name": "CLUB SPUNKY Woollen Beanie Cap with Neck Warmer and Touch Screen Gloves",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B007E9JJH0": {
   "key": "B007E9JJH0",
@@ -40331,7 +40499,33 @@
   "category": "Personal Care",
   "store": "amazon",
   "status_at": "2026-12-24T22:07:25",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B007E9JJH0",
+   "name": "Aroma Magic Moisturising Multi-use Winter Cold Cream",
+   "category": "Personal Care",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GJM8BYL6": {
   "key": "B0GJM8BYL6",
@@ -40349,7 +40543,33 @@
   "category": "Personal Care",
   "store": "amazon",
   "status_at": "2026-12-24T22:07:25",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GJM8BYL6",
+   "name": "PurityVerve Shea Butter & Vitamin E Body Lotion with Cold Cream",
+   "category": "Personal Care",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HMDL7G1Y": {
   "key": "B0HMDL7G1Y",
@@ -40365,7 +40585,33 @@
   "channels": {},
   "title": "One94Store Ball Curtain Fairy Lights, 80 LED Warm White String Lights",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HMDL7G1Y",
+   "name": "One94Store Ball Curtain Fairy Lights, 80 LED Warm White String Lights",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B01LF73CBA": {
   "key": "B01LF73CBA",
@@ -40381,7 +40627,33 @@
   "channels": {},
   "title": "INTERNATIONAL GIFT Silver Plated Radha Krishna Idol with Velvet Box",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B01LF73CBA",
+   "name": "INTERNATIONAL GIFT Silver Plated Radha Krishna Idol with Velvet Box",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09SDJRMJY": {
   "key": "B09SDJRMJY",
@@ -40397,7 +40669,33 @@
   "channels": {},
   "title": "Handicrafts Brass Kerala Nilavilakku (13 inch)",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09SDJRMJY",
+   "name": "Handicrafts Brass Kerala Nilavilakku (13 inch)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09NXQ61MW": {
   "key": "B09NXQ61MW",
@@ -40413,7 +40711,33 @@
   "channels": {},
   "title": "X4CART 300 LED Warm White Fairy Curtain String Lights with Remote",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09NXQ61MW",
+   "name": "X4CART 300 LED Warm White Fairy Curtain String Lights with Remote",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DNQXJQB8": {
   "key": "B0DNQXJQB8",
@@ -40429,7 +40753,33 @@
   "channels": {},
   "title": "TIED RIBBONS Set of 2 Santa Claus Sparkle Caps",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DNQXJQB8",
+   "name": "TIED RIBBONS Set of 2 Santa Claus Sparkle Caps",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DNN7VQGB": {
   "key": "B0DNN7VQGB",
@@ -40445,7 +40795,33 @@
   "channels": {},
   "title": "FI - FLICK IN 12 Pcs Christmas Santa Claus Hat Cap for Kids & Adults",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DNN7VQGB",
+   "name": "FI - FLICK IN 12 Pcs Christmas Santa Claus Hat Cap for Kids & Adults",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DPQJRCF7": {
   "key": "B0DPQJRCF7",
@@ -40461,7 +40837,33 @@
   "channels": {},
   "title": "FlowerAura Christmas Secret Santa Gift Hamper of Scented Candle & Cookies",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DPQJRCF7",
+   "name": "FlowerAura Christmas Secret Santa Gift Hamper of Scented Candle & Cookies",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DCC2XQY8": {
   "key": "B0DCC2XQY8",
@@ -40477,7 +40879,33 @@
   "channels": {},
   "title": "Anupam Fuzen 2027 Diary A5, 365 Days Daily Planner",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DCC2XQY8",
+   "name": "Anupam Fuzen 2027 Diary A5, 365 Days Daily Planner",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HF455ZFV": {
   "key": "B0HF455ZFV",
@@ -40493,7 +40921,33 @@
   "channels": {},
   "title": "Table Desk New Year Calendar 2027 Size 4X6",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HF455ZFV",
+   "name": "Table Desk New Year Calendar 2027 Size 4X6",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FWKGM8XQ": {
   "key": "B0FWKGM8XQ",
@@ -40509,7 +40963,33 @@
   "channels": {},
   "title": "Zefroz Couple Showpiece for Home & Living Room Decor",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FWKGM8XQ",
+   "name": "Zefroz Couple Showpiece for Home & Living Room Decor",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B00H47GVGY": {
   "key": "B00H47GVGY",
@@ -40525,7 +41005,33 @@
   "channels": {},
   "title": "USHA Quartz Room Heater with Overheating Protection (3002, Ivory, 800 Watts)",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B00H47GVGY",
+   "name": "USHA Quartz Room Heater with Overheating Protection (3002, Ivory, 800 Watts)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09M3F6M4L": {
   "key": "B09M3F6M4L",
@@ -40541,7 +41047,33 @@
   "channels": {},
   "title": "Baltra Room Heater for Bedroom, Hall",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09M3F6M4L",
+   "name": "Baltra Room Heater for Bedroom, Hall",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B01AWNWD54": {
   "key": "B01AWNWD54",
@@ -40557,6 +41089,32 @@
   "channels": {},
   "title": "Sukkhi Graceful Gold Plated Kundan Necklace Set For Women",
   "status_at": "2026-12-24T22:07:25",
-  "source": "verified-auto-2026-12-24-rejected.json"
+  "source": "verified-auto-2026-12-24-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B01AWNWD54",
+   "name": "Sukkhi Graceful Gold Plated Kundan Necklace Set For Women",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }

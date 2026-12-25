@@ -1,34 +1,40 @@
 # Product images (2026-12-25)
 
-- Products: 134
+- Products: 162
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 95
+- Photo not available (compact panel, title + store button shown): 123
 - Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 134 (39 representative, 95 tile)
+- Products with a verified image: 162 (39 representative, 123 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 95 unavailable
+- By status: 39 representative, 123 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (95)
+## Products still needing an exact photo (123)
 
 - B007E9JC7W NIVEA Original Care Lip Balm
+- B00ABMASXG Bajaj Immersion 1500 Watts Water Heater Rod
+- B00B7GHQQW Orpat OEH-1220 2000-Watt Fan Heater (White)
 - B00XA8PATK Harry Potter Hogwarts Crest Keychain
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
 - B01LWYDEQ7 Pigeon Mini Handy Chopper with 3 Blades
+- B01MSAR9DS Pigeon by Stovekraft 1.5 Litre Stainless Steel Hot Electric Kettle
 - B0756K5DYZ Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar
 - B078YVH3VF ESPLANADE Brass Sleeping Buddha Reclining Statue Showpiece
 - B07D17R2PP Philips BT3221 Beard Trimmer, 20 Settings, 90 Min Run Time
 - B07D2N8FDG Prestige Star Mixer Grinder, 750W, 3 Jars
 - B07FWWMJ6N ATMAH "Oh Not You Again" Coir Doormat
+- B07JQV83CC Shining Diva Fashion Kundan Necklace Jewellery Set for Women and Girls
 - B07KMX8PLL fizzytech Star Fairy Curtain String Lights with 8 Lighting Modes, Warm White
 - B07LF3PQYF Global Grabbers Meditating Sitting Buddha Idol Statue Showpiece
+- B07P74K52R Sukkhi Lavish Pearl Gold Plated Wedding Jewellery Kundan Choker Necklace Set
 - B07PNJGH6Q Tamatina Religious Art Canvas Painting - Shiva Mahadev - Lord Shiva - Large Wall
+- B07R5V2W1L Shining Diva Fashion Kundan Bridal Choker Necklace Set for Women (Green)
 - B07XJYFM5V Gold Plated Apple Shaped Ganesha Car Dashboard Idol
 - B07ZQBTZJ6 Onlymat "Don't Ring Bell" Coir Doormat
 - B081WY4GBS Onlymat "Scrub The Floor" Coir Doormat
@@ -37,41 +43,57 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B084FFQK38 U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic
 - B087FXHB6J ZEBRONICS Companion 107 Wireless Keyboard & Mouse Combo
 - B089QT2XKN BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories
+- B08F3JJ9HP Mannarcraft Nilavilakku - Kerala Brass Oil Lamp (Set of 2, 9 Inch Height)
 - B08GZ3RCHC 100LED Fairy Light Battery Operated LED Lights with Timer, Warm White, 10M
 - B08HJQYF9W fizzytech Crystal Ball String Lights 3 Meter 15 LED, Plug-in Fairy Lights
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
+- B08MV82R99 Bajaj Immersion Rod Heater
+- B08P37S4Q4 Orient Electric Quartz Room Heater
+- B08QNGKVJN eCraftIndia Golden Metal Radha Krishna Idol with Diya Showpiece
+- B08X3T1R7H Laps of Luxury Shiva Parivar Car Dashboard Hanging Idol
+- B08YYSL2BH CraftVatika Romantic Couple Gift Showpiece Glass Dome with Lighting
 - B0913LWRKP Chhariya Golden Metal Elephant Showpiece, Set of 2
 - B0965L8WVH Sawcart Couple on Scooter Figurine Showpiece, 23 cm
 - B09961Q2KF Home Self Design Cotton Table Runner, 4 Seater
+- B09GNT9WX7 12seasons Flower Jewellery Set for Women & Girls (Mehandi/Haldi/Bridal)
 - B09GVYMJJ2 Xiaomi Mi Beard Trimmer 2, Type-C Charging, LED Display
+- B09J8RBPPZ Vaseline Lip Tins Rosy Lips
 - B09LVJ8C8T ESPLANADE Resin Meditating Buddha Showpiece Figurine
 - B09MMFCCX2 Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain
 - B09NRBHC8C REFULGIX 3D Moon Lamp 15 cm with Wooden Stand
 - B09RB7BR2C AbhiKalpya Wall Photo Frame Collage, Set of 16
 - B09RXY328G VM DECOR Wooden Floating Wall Shelves, Set of 4 (Teak)
 - B09WK9BG2J M Men Style Shiva Trishul Rudraksha Damru Keychain
+- B09ZV8JZ9P Havells Electric Kettle Altro 1250 Watts 1.5 liters, Double Layered
 - B0B18R54LD Panchmukhi Rudraksha Mala, 108 Beads
 - B0B2LVSH9R Craftribal Decorative Ceramic Flower Vase, Set of 2
 - B0B97N5V97 One94Store Fairy Curtain String Lights
 - B0BCDRBZF5 HOMESTEAD Seagrass Storage Baskets, 2-Pack
+- B0BCVW3TKJ kunya Moving Hand Solar Powered Ganesha Statue for Car Dashboard
 - B0BFCZTYJH Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration
 - B0BGQF49SZ Lifelong Infinia Plus Room Heater, 2000-Watt Blower Heater, ISI Certified
 - B0BPCQBCNP CELLO Diamond Kitchen Storage Containers, Set of 24 with Lids
+- B0BTD6QYCW 24 Inch Tabletop Mini Christmas Tree Set with Led Lights and Ball Ornaments
 - B0BVR7PGQ7 Noise ColorFit Ultra 3 Bluetooth Calling Smart Watch, 1.96" AMOLED
 - B0BX6XR539 Gesto USB Curtain LED String Lights
 - B0C46R8KMK Art Street Green Ceramic Flower Vase with Groove
 - B0C53VDCF7 SATYAM KRAFT Romantic Couple Figurine
 - B0C5MT21KB Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated
+- B0C6FG6TCM CraftVatika Metal Radha Krishna Idol Showpiece Diya with Gift Box
+- B0C6FKVC8W Lux Inferno Men's Thermal Set
 - B0CFDWCYLQ Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home & Office Sh
+- B0CH3C3VFS Usha 2 Rod Quartz Heater
 - B0CH4Q3M2D ULTRA SHINE Metal Wall Art, Mountain with Deer
 - B0CHN76Y2H Sikhash Modern Art Canvas Paintings, Lord Shiva, Mahadev, Unframed, 27 X 15 inch
 - B0CHVY2DXJ Ross Electric Hot Water Bag & Heating Pad
 - B0CHWD6M18 SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272
 - B0CHWFS59C SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273
+- B0CJVMHGC6 Andme Scented Candles for Home Decor (Pack of 5)
 - B0CNTKLQ69 The Decor Wick Set of 3 Christmas LED Table Tree Set with Wooden Base
 - B0CPYHZLV5 Ritwika's Abstract Lord Shiva Canvas, Brown
 - B0CQRQK8L8 Noise ColorFit Pulse 3 Bluetooth Calling Smart Watch, 1.96" Display
 - B0CR1851X8 Incredible Gifts India Personalized Wedding Photo Frame Acrylic
+- B0CST1FX5B Aromahpure Car Perfume Hanging Pod Combo, Lavender, Rose, Sandalwood (Pack 3)
 - B0CTFD4MGD Brass Design Studio Large Metal Flower Wall Art
 - B0CTQ9CZ1N Ambrane 10000mAh Power Bank, 22.5W Fast Charging, USB Type-C
 - B0CVRXDBFN Ambrane 10000mAh Slim Power Bank, 22.5W, with Type-C Cable (Stylo 10)
@@ -79,6 +101,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CYHG36QS House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in
 - B0D1R4P5JH M Men Style Lord Shiv Mahadev Bronze Keychain
 - B0D25C6QP2 Amazon Basics Artificial Plants with Pot, Pack of 8
+- B0D35XL1N2 trendDecor Craft Mahadev Shiv Ji Wall Decor LED Light Wall Hanging
 - B0D3PWW2G5 Urban Space Handmade Cotton Sofa Throw with Tassels
 - B0D8HN5Q74 3ft Small Christmas Tree with Lights, Mini Christmas Trees Tabletop Decor
 - B0D9KB25P5 Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev Murti, 12
@@ -89,6 +112,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0DDY6MJGR 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait
 - B0DFQL9FZL TechPride Leaf LED Curtain String Lights
 - B0DGTWJCBR Cortina White Ceramic Flower Vase
+- B0DM1MJT3F Purestory 2027 Desk Calendar 8.5 x 6.5 inches with Planner
 - B0DNJXG174 fizzytech 120 LED Waterfall Curtain Lights, Warm White
 - B0DPVCGGXJ Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black
 - B0DT1PCM7F SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base
@@ -97,6 +121,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0F6BXM35X SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3
 - B0F7LLN5KL Multi-Photo Collage Gallery Wall Set, 11 Frames
 - B0FDKKLYWV Prestige Astra 750W Mixer Grinder with 5 Jars
+- B0FM3K8GKK Crompton 1500W Superfast heating Immersion Rod
 - B0FM3NXJP2 Lord Shiva Photo Framed Meditation
 - B0FN6BPW8J AmazonBasics Compact Portable Room Heater Electric Convection
 - B0FPD5XHSJ FLYNGO 300 LED Fairy Curtain Lights, Warm White
@@ -105,10 +130,13 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0FTZB3N91 CELLO Airlock Storage Canister Set of 6
 - B0FWKK76M1 Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting
 - B0FWRW6FGF The Better Home Fumato 2000 W Room Heater (Fan-Blower)
+- B0FZKLDB7C Purestory 2027 Desk Calendar 6 x 9 inches with Planner - Atomic Habits
 - B0G1YBM73M Livin'luxe Nataraja Round Embossed Wall Art
+- B0G2XNCZ4Y Phool Polar Express Christmas Gift Box
 - B0G3KXV7WV Jhingalala Diary 2027 Floral Hard Bound Daily & Monthly Planner
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
 - B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
+- B0GV9DND8V The Hanging Story Shiv Family Wall Painting
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable
 - B0H6G1TFF6 Art Street Collage Photo Frames, Set of 10
 - B0HG5JGJ1T Gesto Star Curtain Fairy Lights for Decoration

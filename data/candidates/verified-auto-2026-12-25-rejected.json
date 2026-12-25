@@ -1,0 +1,17 @@
+[
+ {
+  "asin": "B0DP4SGC1H",
+  "title": "Christmas Tree Decorations Set - Balls, Santa, Snowman, Reindeer, Bells, 12 Pcs",
+  "category": "Home Decor",
+  "blurb": "A 12-piece mix of balls, festive figures and bells for a Christmas tree.",
+  "seen_at": "https://www.amazon.in/Christmas-Tree-Decorations-Set-Figurines/dp/B0DP4SGC1H",
+  "trend": {
+   "source": "festival",
+   "detail": "Christmas tree decoration demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-25T08:56",
+  "source": "trending-agent",
+  "reason": "rating 2.2 below 3.5"
+ }
+]
