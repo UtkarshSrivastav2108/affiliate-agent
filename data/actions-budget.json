@@ -1940,8 +1940,12 @@
   "51779347201": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "51785356224": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2129,
- "checked_at": "2026-12-25T18:01"
+ "used": 2130,
+ "checked_at": "2026-12-25T18:41"
 }
