@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-25",
+ "channel": "telegram",
+ "status": "prepared (not sent)",
+ "picks": [
+  {
+   "campaign": "christmas-gifting-2026",
+   "product": "B0BFCZTYJH",
+   "title": "Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration",
+   "category": "Home Decor",
+   "score": 69.0
+  },
+  {
+   "campaign": "evergreen-devotional",
+   "product": "B0FR3BZGQX",
+   "title": "Ganesha Idol for Car Dashboard, 10cm",
+   "category": "Car Dashboard Idols",
+   "score": 67.4
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B0F5KGC7N7",
+   "title": "Soul Spark Wedding Gift Couple Showpiece",
+   "category": "Gifts & Decor",
+   "score": 65.9
+  },
+  {
+   "campaign": "evergreen-kitchen",
+   "product": "B09ZV8JZ9P",
+   "title": "Havells Electric Kettle Altro 1250 Watts 1.5 liters, Double Layered",
+   "category": "Home & Kitchen",
+   "score": 54.0
+  },
+  {
+   "campaign": "evergreen-car",
+   "product": "B0BCVW3TKJ",
+   "title": "kunya Moving Hand Solar Powered Ganesha Statue for Car Dashboard",
+   "category": "Car Dashboard Idols",
+   "score": 63.9
+  },
+  {
+   "campaign": "christmas-gifting-2026",
+   "product": "B0DB2R2HXX",
+   "title": "Modern Floating Wall Shelves, Set of 3",
+   "category": "Home Decor",
+   "score": 67.1
+  }
+ ]
+}

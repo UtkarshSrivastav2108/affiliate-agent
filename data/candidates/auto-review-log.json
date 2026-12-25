@@ -4341,7 +4341,7 @@
  },
  "B0HN1SN4H5": {
   "attempts": 0,
-  "last": "2026-12-23",
+  "last": "2026-12-25",
   "outcome": "approve",
   "detail": "4.0",
   "evidence": "https://www.amazon.in/Orient-Electric-Protection-Horizontal-replacement/dp/B0HN1SN4H5"
@@ -4650,64 +4650,64 @@
  "B0CJXCQX7T": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Andme-Scented-Candles-Decor-Gifting/dp/B0CJXCQX7T"
  },
  "B0BY2XCXYC": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/BEHOMA-Tabletop-Showpiece-Gifting-Included/dp/B0BY2XCXYC"
  },
  "B0DHV4MZBH": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Swan-Candles-Showpiece-Valentines-Anniversary/dp/B0DHV4MZBH"
  },
  "B078FVQJKP": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Home-Decor-Couple-Showpiece-Anniversary/dp/B078FVQJKP"
  },
  "B0BTMJ14MS": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/CraftVatika-Showpiece-Girlfriend-Anniversary-Valentine/dp/B0BTMJ14MS"
  },
  "B09M789BBH": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "3.8",
   "evidence": "https://www.amazon.in/Polyresin-Showpiece-Anniversary-Engagement-Inchs-Color/dp/B09M789BBH"
  },
  "B0GV88KY51": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.3",
   "evidence": "https://www.amazon.in/Romantic-Couple-Idol-Showpiece-Gift/dp/B0GV88KY51"
  },
  "B0HV7LQLX9": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/dp/B0HV7LQLX9"
  },
  "B0HSCLYFPS": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Planner-Office-Premium-Hardcover-Textured/dp/B0HSCLYFPS"
  },
  "B0G3KZX8RY": {
@@ -4727,8 +4727,8 @@
  "B0HCNSP7VX": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Diary-Planner-Two-Tone-Wooden-Magnetic/dp/B0HCNSP7VX"
  },
  "B0DNW5W2D8": {
@@ -4748,43 +4748,43 @@
  "B0DC48Y77Y": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Anupam-Planner-Monthly-Calendar-Aesthetic/dp/B0DC48Y77Y"
  },
  "B0HL73WLTG": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/CRAFTOPIX-Calendar-Spacious-reference-tabletop/dp/B0HL73WLTG"
  },
  "B0HML2GDNS": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Calendar-January-December-Section-Holidays/dp/B0HML2GDNS"
  },
  "B0HTXWTJ9S": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Stylven-Haus-Calendar-Monthly-Holidays/dp/B0HTXWTJ9S"
  },
  "B0DP2S1Y2N": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.2",
   "evidence": "https://www.amazon.in/Kaameri-Bazaar-January-Calendar-Motivational/dp/B0DP2S1Y2N"
  },
  "B0HSLTZBGT": {
   "attempts": 1,
   "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Calendar-Minimalist-Organizer-White-Matalic-Productivity/dp/B0HSLTZBGT"
  },
  "B0FV2ZDBJ6": {
@@ -4807,5 +4807,96 @@
   "outcome": "approve",
   "detail": "5.0",
   "evidence": "https://www.amazon.in/OSMOSIS-Santa-Claus-Costume-Christmas/dp/B0BCVRD1D8"
+ },
+ "B07L9Y3WVC": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/WARMEX-HOME-APPLIANCES-Super-Atom/dp/B07L9Y3WVC"
+ },
+ "B0G8H7RLWS": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Heat-Silent-Heater-2000-Watt-White/dp/B0G8H7RLWS"
+ },
+ "B0C9LYDNCD": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/COMFYHOME-Overheat-Tip-Over-Protection-Approved/dp/B0C9LYDNCD"
+ },
+ "B0H9LK148H": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Orient-Electric-Immersion-Shock-Proof-Waterproof/dp/B0H9LK148H"
+ },
+ "B0FQHCZ25W": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/Longway-Immersion-Certified-Replacement-Warranty/dp/B0FQHCZ25W"
+ },
+ "B01M674FJ8": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Everest-Classic-Immersion-Rod-Black/dp/B01M674FJ8"
+ },
+ "B0DL38PNX8": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/BESTHOT-Shockproof-Immersion-Electric-Instant/dp/B0DL38PNX8"
+ },
+ "B0BFT4PZ1B": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/2VRN-Winter-Beanie-Cap-Warmer/dp/B0BFT4PZ1B?ref_=fplfs&psc=1&smid=A3DUEOBGAUUIDG"
+ },
+ "B08HZBFQC5": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/HUNTSMANS-ERA-Winter-Beanie-Warmer/dp/B08HZBFQC5"
+ },
+ "B0CM8LW18Z": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/ARK-Woolen-Winter-Wedding-Dinner/dp/B0CM8LW18Z"
+ },
+ "B09J283VCP": {
+  "attempts": 0,
+  "last": "2026-12-25",
+  "outcome": "reject",
+  "detail": "rating 3.2 below 3.5",
+  "evidence": "https://www.amazon.in/Stole-Winter-Stoles-Wedding-Women/dp/B09J283VCP"
+ },
+ "B01LZJHXRJ": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Lucky-Jewellery-Kundan-Bridal-Necklace/dp/B01LZJHXRJ"
+ },
+ "B0GZ4HMQQV": {
+  "attempts": 1,
+  "last": "2026-12-25",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Diva-Delight-Jewellery-Traditional-Multicolor/dp/B0GZ4HMQQV"
  }
 }

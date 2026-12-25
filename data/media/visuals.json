@@ -683,5 +683,17 @@
  "B08L7HY8CZ": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
   "checked_at": "2026-12-25T08:54:31"
+ },
+ "B00B7GHQQW": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-25T22:03:27"
+ },
+ "B0CH3C3VFS": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-25T22:03:27"
+ },
+ "B08P37S4Q4": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-25T22:03:27"
  }
 }
