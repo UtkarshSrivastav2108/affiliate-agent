@@ -1864,8 +1864,12 @@
   "51717417175": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "51718675592": {
+   "name": "Telegram posts",
+   "minutes": 1
   }
  },
- "used": 2086,
- "checked_at": "2026-12-25T09:11"
+ "used": 2087,
+ "checked_at": "2026-12-25T10:01"
 }
