@@ -1912,8 +1912,20 @@
   "51759420844": {
    "name": "SEO agent",
    "minutes": 24
+  },
+  "51765832841": {
+   "name": "Morning run",
+   "minutes": 2
+  },
+  "51763568094": {
+   "name": "SEO agent",
+   "minutes": 1
+  },
+  "51763319007": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2121,
- "checked_at": "2026-12-25T15:00"
+ "used": 2125,
+ "checked_at": "2026-12-25T16:01"
 }
