@@ -12,18 +12,18 @@ Read by: guide_writer (topic order), pin_plan (category pin order), video_pipeli
 ## Category weights (0-1)
 - devotional.html: 0.621
 - car.html: 0.376
+- home-kitchen.html: 0.001
 - home-decor.html: 0.001
-- grooming.html: 0.0
 - electronics.html: 0.0
+- grooming.html: 0.0
 - fashion.html: 0.0
-- home-kitchen.html: 0.0
 
 ## Best performers
 - SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76. (B0CWY34GHS): YouTube 0, Telegram 0, site clicks 31
 - Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch),  (B0GGRWS65G): YouTube 0, Telegram 0, site clicks 28
 - Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev (B0D9KB25P5): YouTube 0, Telegram 0, site clicks 24
 - Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home & (B0CFDWCYLQ): YouTube 0, Telegram 0, site clicks 24
-- ARUM HANDICRAFT Brass Trishul, Om & Swastik Wall Art (B0D7MM7SLT): YouTube 66, Telegram 1, site clicks 14
+- ARUM HANDICRAFT Brass Trishul, Om & Swastik Wall Art (B0D7MM7SLT): YouTube 66, Telegram 0, site clicks 14
 
 ## Shorts by views
 - 1406 views: 🔱 Mahadev — The One Who Feels Every Tear 🥺💙 | Har Har Mahadev #shorts (2026-12-08)
