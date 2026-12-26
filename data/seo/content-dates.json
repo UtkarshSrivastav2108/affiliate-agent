@@ -68,7 +68,7 @@
   "date": "2026-11-30"
  },
  "sitemap:/": {
-  "hash": "b47fbcd3f15c6182",
+  "hash": "c02d3262b3edf98f",
   "date": "2026-12-26"
  },
  "sitemap:/picks.html": {
@@ -80,7 +80,7 @@
   "date": "2026-12-26"
  },
  "sitemap:/home-decor.html": {
-  "hash": "26368b2af94e998e",
+  "hash": "74e061f4b455fd3e",
   "date": "2026-12-26"
  },
  "sitemap:/home-kitchen.html": {
@@ -124,7 +124,7 @@
   "date": "2026-11-30"
  },
  "sitemap:/guides.html": {
-  "hash": "49acf7c1a65a316c",
+  "hash": "dc3356d575006ad1",
   "date": "2026-12-26"
  },
  "sitemap:/about.html": {
@@ -348,7 +348,7 @@
   "date": "2026-12-26"
  },
  "sitemap:/p/b08pdh9pwz.html": {
-  "hash": "2da2e723461501ca",
+  "hash": "01d82cf649c9961a",
   "date": "2026-12-26"
  },
  "sitemap:/p/b08y6ykxm2.html": {
@@ -476,7 +476,7 @@
   "date": "2026-12-26"
  },
  "sitemap:/p/b0dgtwjcbr.html": {
-  "hash": "1dcdd4a3adc0827d",
+  "hash": "c2e46a3ca06194ca",
   "date": "2026-12-26"
  },
  "sitemap:/p/b0dh2bx11x.html": {
@@ -496,7 +496,7 @@
   "date": "2026-12-26"
  },
  "sitemap:/p/b0fmrd4z3c.html": {
-  "hash": "4b065fbfe456d9f3",
+  "hash": "e6c8970e6e3f6474",
   "date": "2026-12-26"
  },
  "sitemap:/p/b0fpd5xhsj.html": {
@@ -612,7 +612,7 @@
   "date": "2026-12-26"
  },
  "sitemap:/p/b0c46r8kmk.html": {
-  "hash": "b9d78dedef6ad814",
+  "hash": "60690f0dce458f0d",
   "date": "2026-12-26"
  },
  "sitemap:/p/b0c53vdcf7.html": {
@@ -1168,7 +1168,7 @@
   "date": "2026-12-26"
  },
  "sitemap:/all-pages.html": {
-  "hash": "17abacf1429a18cb",
+  "hash": "7b50090866d03268",
   "date": "2026-12-26"
  },
  "sitemap:/p/b007e9jc7w.html": {
@@ -1401,6 +1401,14 @@
  },
  "sitemap:/p/b0hrtgvk23.html": {
   "hash": "1a17f687761a08b1",
+  "date": "2026-12-26"
+ },
+ "/guides/how-to-choose-flower-vase.html": {
+  "hash": "bde37c71ccfa9bd7",
+  "date": "2026-12-26"
+ },
+ "sitemap:/guides/how-to-choose-flower-vase.html": {
+  "hash": "45fa7c23fa4c6a83",
   "date": "2026-12-26"
  }
 }

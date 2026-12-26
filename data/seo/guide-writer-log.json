@@ -614,5 +614,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-26",
+  "cluster": "flower-vase",
+  "lang": "en",
+  "status": "published",
+  "slug": "how-to-choose-flower-vase"
+ },
+ {
+  "date": "2026-12-26",
+  "cluster": "kitchen-containers",
+  "lang": "hi",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

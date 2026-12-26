@@ -4817,16 +4817,16 @@
  },
  "B0G8H7RLWS": {
   "attempts": 1,
-  "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-26",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Heat-Silent-Heater-2000-Watt-White/dp/B0G8H7RLWS"
  },
  "B0C9LYDNCD": {
   "attempts": 1,
-  "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-26",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/COMFYHOME-Overheat-Tip-Over-Protection-Approved/dp/B0C9LYDNCD"
  },
  "B0H9LK148H": {
@@ -4845,16 +4845,16 @@
  },
  "B01M674FJ8": {
   "attempts": 1,
-  "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-26",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Everest-Classic-Immersion-Rod-Black/dp/B01M674FJ8"
  },
  "B0DL38PNX8": {
   "attempts": 1,
-  "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-26",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/BESTHOT-Shockproof-Immersion-Electric-Instant/dp/B0DL38PNX8"
  },
  "B0BFT4PZ1B": {
@@ -4902,15 +4902,15 @@
  "B0C6FGHP3T": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/CraftVatika-Anniversary-Marriage-Housewarming-Birthday/dp/B0C6FGHP3T"
  },
  "B09DT612G7": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/International-Krishna-Beautiful-Showpiece-Festival/dp/B09DT612G7"
  },
  "B08HR96F84": {
@@ -4944,8 +4944,8 @@
  "B0B8J7MW41": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/DIVINITI-Khanda-Dashboard-classic-Acrylic/dp/B0B8J7MW41"
  },
  "B09V35JR4L": {
@@ -4972,36 +4972,36 @@
  "B0CVXSK3BT": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Whixant-Magnetic-Windscreen-Windshield-Protector/dp/B0CVXSK3BT"
  },
  "B0CGJ3XFWC": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Winter-Windshield-Enhanced-Weather-Accessories/dp/B0CGJ3XFWC"
  },
  "B0BHHQ9ZDC": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Portable-Electric-Settings-Operation-Oscillation/dp/B0BHHQ9ZDC"
  },
  "B0FND92771": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.0",
   "evidence": "https://www.amazon.in/Sujata-Heater-Bedroom-Warranty-Selection/dp/B0FND92771"
  },
  "B085GP6SJK": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.7",
   "evidence": "https://www.amazon.in/Orpat-OEH-1220-2000-Watt-Heater-OEH-1260/dp/B085GP6SJK"
  },
  "B092VG17GH": {
@@ -5035,8 +5035,8 @@
  "B0HLFTY3T4": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "5.0",
   "evidence": "https://www.amazon.in/HomeBasic-Immersion-Certified-Shockproof-Warranty/dp/B0HLFTY3T4"
  },
  "B0BQN515DF": {
@@ -5049,22 +5049,22 @@
  "B0G3WKL185": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "5.0",
   "evidence": "https://www.amazon.in/Jagruk-Journal-2026-Planner-Organizer/dp/B0G3WKL185"
  },
  "B0FRNKQYMP": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Avni-Prints-Important-conversion-Aesthetic/dp/B0FRNKQYMP"
  },
  "B0HMJT5YL5": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Showpiece-Hand-painted-figurine-textured-off-white/dp/B0HMJT5YL5"
  },
  "B0CM3VLNF8": {
@@ -5077,22 +5077,22 @@
  "B0DW517VCC": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Customized-Valentine-Birthday-Anniversary-Occassions/dp/B0DW517VCC"
  },
  "B0CF2D7SNJ": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Puremazing-Candle-Premium-Gift-Set/dp/B0CF2D7SNJ"
  },
  "B0CYTDQ3YF": {
   "attempts": 1,
   "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/One94Store-Crystal-Ball-Night-Lamp/dp/B0CYTDQ3YF"
  },
  "B0D2P9V3H9": {
@@ -5101,5 +5101,82 @@
   "outcome": "approve",
   "detail": "4.0",
   "evidence": "https://www.amazon.in/Desidiya-Universe-Crystal-Woodern-Decorations/dp/B0D2P9V3H9"
+ },
+ "B09NSHQC2H": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Lifelong-LLM612-Insulation-Technology-Electric/dp/B09NSHQC2H"
+ },
+ "B0CMV64P7H": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/Hasruna-Enterprise-Muffler-Winters-Travelling/dp/B0CMV64P7H"
+ },
+ "B0CN3LBKMJ": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "reject",
+  "detail": "rating 1.0 below 3.5",
+  "evidence": "https://www.amazon.in/Woolen-Designer-Embroidery-Shawls-Winter/dp/B0CN3LBKMJ"
+ },
+ "B07KTR55X3": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Kriti-women-viscose-woolen-winter/dp/B07KTR55X3"
+ },
+ "B016ZA76QO": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://amazon.in/ST-DVENC%C3%89-Moisturiser-Winter-300ml/dp/B016ZA76QO"
+ },
+ "B0FZBWWYYV": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Meglow-Shiner-Nourishing-Protection-Skincare/dp/B0FZBWWYYV"
+ },
+ "B0CN3CQQD3": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Nimson-Complete-Essential-Winter-Travel/dp/B0CN3CQQD3"
+ },
+ "B07LGSLR5Q": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "3.7",
+  "evidence": "https://www.amazon.in/YouBella-Jewellery-Plated-Necklace-Earrings/dp/B07LGSLR5Q"
+ },
+ "B0FJRN72WH": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/QUEEN-ART-Traditional-Handcrafted-Functions/dp/B0FJRN72WH"
+ },
+ "B0GN2HJP1T": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Jewelry-Necklace-Earrings-Traditional-Statement/dp/B0GN2HJP1T"
+ },
+ "B0H7PM42DY": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Plated-Necklace-Earrings-Antique-Jewellery/dp/B0H7PM42DY"
  }
 }
