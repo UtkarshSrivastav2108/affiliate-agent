@@ -4,10 +4,11 @@
   "source": "owner",
   "exact": true,
   "files": [
+   "clip.mp4",
    "photo-aac44527.jpg"
   ],
   "status": "READY",
-  "checked_at": "2026-12-26T06:12:40"
+  "checked_at": "2026-12-26T08:45:57"
  },
  "B07PNJGH6Q": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -425,11 +426,11 @@
  },
  "B0H3769V5P": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-19T02:11:07"
+  "checked_at": "2026-12-26T08:55:19"
  },
  "B09961Q2KF": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-19T02:11:07"
+  "checked_at": "2026-12-26T08:55:19"
  },
  "B0D3PWW2G5": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -694,5 +695,37 @@
  "B08P37S4Q4": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
   "checked_at": "2026-12-25T22:03:27"
+ },
+ "B0C46R8KMK": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-26T08:55:17"
+ },
+ "B0B2LVSH9R": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-26T08:55:18"
+ },
+ "B0DGTWJCBR": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-26T08:55:18"
+ },
+ "B07QX71HS8": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-26T08:55:18"
+ },
+ "B07QLF1C82": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-26T08:55:19"
+ },
+ "B08Y6YKXM2": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-26T08:55:19"
+ },
+ "B09175YYK1": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-26T08:55:19"
+ },
+ "B07FWWMJ6N": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-26T08:55:20"
  }
 }

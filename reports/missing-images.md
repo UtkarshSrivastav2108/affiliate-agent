@@ -1,21 +1,21 @@
 # Product images (2026-12-26)
 
-- Products: 162
+- Products: 183
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 123
+- Photo not available (compact panel, title + store button shown): 144
 - Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 162 (39 representative, 123 tile)
+- Products with a verified image: 183 (39 representative, 144 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 123 unavailable
+- By status: 39 representative, 144 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (123)
+## Products still needing an exact photo (144)
 
 - B007E9JC7W NIVEA Original Care Lip Balm
 - B00ABMASXG Bajaj Immersion 1500 Watts Water Heater Rod
@@ -46,6 +46,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B08F3JJ9HP Mannarcraft Nilavilakku - Kerala Brass Oil Lamp (Set of 2, 9 Inch Height)
 - B08GZ3RCHC 100LED Fairy Light Battery Operated LED Lights with Timer, Warm White, 10M
 - B08HJQYF9W fizzytech Crystal Ball String Lights 3 Meter 15 LED, Plug-in Fairy Lights
+- B08HZBFQC5 HUNTSMANS ERA Winter Beanie Cap, Neck Warmer and Gloves Set (3 Piece) Black
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
 - B08MV82R99 Bajaj Immersion Rod Heater
 - B08P37S4Q4 Orient Electric Quartz Room Heater
@@ -58,7 +59,9 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09GNT9WX7 12seasons Flower Jewellery Set for Women & Girls (Mehandi/Haldi/Bridal)
 - B09GVYMJJ2 Xiaomi Mi Beard Trimmer 2, Type-C Charging, LED Display
 - B09J8RBPPZ Vaseline Lip Tins Rosy Lips
+- B09LV1CMGH Lifelong 2000 Watt Room Heater for Home with 3 Air Settings (LLFH921, White)
 - B09LVJ8C8T ESPLANADE Resin Meditating Buddha Showpiece Figurine
+- B09M789BBH nantan Handicrafts Love Couple Showpiece for Anniversary and Wedding Gifts
 - B09MMFCCX2 Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain
 - B09NRBHC8C REFULGIX 3D Moon Lamp 15 cm with Wooden Stand
 - B09RB7BR2C AbhiKalpya Wall Photo Frame Collage, Set of 16
@@ -69,6 +72,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0B2LVSH9R Craftribal Decorative Ceramic Flower Vase, Set of 2
 - B0B97N5V97 One94Store Fairy Curtain String Lights
 - B0BCDRBZF5 HOMESTEAD Seagrass Storage Baskets, 2-Pack
+- B0BCVRD1D8 OSMOSIS Santa Claus Dress Costume for Baby Boys Girls Kids (7-10 Years)
 - B0BCVW3TKJ kunya Moving Hand Solar Powered Ganesha Statue for Car Dashboard
 - B0BFCZTYJH Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration
 - B0BGQF49SZ Lifelong Infinia Plus Room Heater, 2000-Watt Blower Heater, ISI Certified
@@ -89,7 +93,10 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CHWD6M18 SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272
 - B0CHWFS59C SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273
 - B0CJVMHGC6 Andme Scented Candles for Home Decor (Pack of 5)
+- B0CM8LW18Z ARK Faux Fur Woolen Stole for Women, Winter Warm Wedding Shawl, White
 - B0CNTKLQ69 The Decor Wick Set of 3 Christmas LED Table Tree Set with Wooden Base
+- B0CNXFK6MN Party Propz Christmas Decoration Items For Home - 24 Pcs, Ornament Balls
+- B0CP13XRN4 NNS Christmas Tree Decoration Hanging Ornaments Combo Set (Pack of 25)
 - B0CPYHZLV5 Ritwika's Abstract Lord Shiva Canvas, Brown
 - B0CQRQK8L8 Noise ColorFit Pulse 3 Bluetooth Calling Smart Watch, 1.96" Display
 - B0CR1851X8 Incredible Gifts India Personalized Wedding Photo Frame Acrylic
@@ -112,8 +119,11 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0DDY6MJGR 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait
 - B0DFQL9FZL TechPride Leaf LED Curtain String Lights
 - B0DGTWJCBR Cortina White Ceramic Flower Vase
+- B0DK1SC38C ESCAPER Motivational Desk Calendar 2027 (A5 Size), Inspirational Quotes
 - B0DM1MJT3F Purestory 2027 Desk Calendar 8.5 x 6.5 inches with Planner
 - B0DNJXG174 fizzytech 120 LED Waterfall Curtain Lights, Warm White
+- B0DNW5W2D8 Diarymart Hard Bound New Year Planner Diary 2027, One Day a Page, A5
+- B0DP2S1Y2N Kaameri Bazaar Table Calendar 2027 for Office & Desk
 - B0DPVCGGXJ Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black
 - B0DT1PCM7F SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base
 - B0F2SJKH5J Hanuman Ji & Ganesha Idol for Car Dashboard Blessing Showpiece
@@ -121,23 +131,34 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0F6BXM35X SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3
 - B0F7LLN5KL Multi-Photo Collage Gallery Wall Set, 11 Frames
 - B0FDKKLYWV Prestige Astra 750W Mixer Grinder with 5 Jars
+- B0FKT3NB5W One94Store Deep Diya Curtain Decorative LED String Lights
 - B0FM3K8GKK Crompton 1500W Superfast heating Immersion Rod
 - B0FM3NXJP2 Lord Shiva Photo Framed Meditation
 - B0FN6BPW8J AmazonBasics Compact Portable Room Heater Electric Convection
+- B0FP9KBKDF myPAPERCLIP 2027 Weekly Planner
 - B0FPD5XHSJ FLYNGO 300 LED Fairy Curtain Lights, Warm White
+- B0FQHCZ25W Longway LWIR01 1500W Immersion Water Heater Rod
 - B0FR3BZGQX Ganesha Idol for Car Dashboard, 10cm
 - B0FSSTXTX9 Hastcraft Gold Metal African Elephant Showpiece
+- B0FT4R96VY ALDIVO Paper Cover Hard Bound New Year Diary 2027
 - B0FTZB3N91 CELLO Airlock Storage Canister Set of 6
+- B0FV2ZDBJ6 Mimikry 2027 Desk Calendar
 - B0FWKK76M1 Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting
 - B0FWRW6FGF The Better Home Fumato 2000 W Room Heater (Fan-Blower)
 - B0FZKLDB7C Purestory 2027 Desk Calendar 6 x 9 inches with Planner - Atomic Habits
 - B0G1YBM73M Livin'luxe Nataraja Round Embossed Wall Art
 - B0G2XNCZ4Y Phool Polar Express Christmas Gift Box
 - B0G3KXV7WV Jhingalala Diary 2027 Floral Hard Bound Daily & Monthly Planner
+- B0G3KZX8RY Jhingalala Diary 2027 Printed Hard Bound Daily & Monthly Planner
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
 - B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
+- B0GV88KY51 Romantic Couple Idol Showpiece for Gift
 - B0GV9DND8V The Hanging Story Shiv Family Wall Painting
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable
 - B0H6G1TFF6 Art Street Collage Photo Frames, Set of 10
+- B0H9LK148H Orient Electric Heat Prime 1500W Immersion Water Heater Rod
 - B0HG5JGJ1T Gesto Star Curtain Fairy Lights for Decoration
+- B0HLZ96K1V Rozi Decoration Christmas Tree Hanging Ornaments Set, 12 Pcs, Red
+- B0HN1SN4H5 Orient Electric Areva Pod Portable Room Heater
+- B0HRTGVK23 Office-Decor Christmas Tree Ornaments Set, 10 Pcs Multicolor Xmas Decorations
 

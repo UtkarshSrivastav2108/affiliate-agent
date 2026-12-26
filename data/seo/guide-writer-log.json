@@ -600,5 +600,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-26",
+  "cluster": "trishul-om-wall-art",
+  "lang": "en",
+  "status": "published",
+  "slug": "trishul-for-home-buying-guide"
+ },
+ {
+  "date": "2026-12-26",
+  "cluster": "tiffin-box",
+  "lang": "hi",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-26",
+ "size": 15,
+ "mix": {
+  "trending": 12,
+  "deal": 0,
+  "evergreen": 3
+ },
+ "note": "",
+ "items": [
+  {
+   "key": "B0BCVRD1D8",
+   "title": "OSMOSIS Santa Claus Dress Costume for Baby Boys Girls Kids (7-10 Years)",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 63.9,
+   "focus": false,
+   "final": 48.8,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Christmas and year-end school and society parties",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0HRTGVK23",
+   "title": "Office-Decor Christmas Tree Ornaments Set, 10 Pcs Multicolor Xmas Decorations",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 63.4,
+   "focus": false,
+   "final": 48.5,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Christmas week office and home decoration",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DT1PCM7F",
+   "title": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 66.4,
+   "focus": true,
+   "final": 48.2,
+   "kind": "evergreen",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding-season gifting of puja items",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0HLZ96K1V",
+   "title": "Rozi Decoration Christmas Tree Hanging Ornaments Set, 12 Pcs, Red",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 61.4,
+   "focus": false,
+   "final": 47.5,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Christmas Day, with the festive party window running into New Year",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0FV2ZDBJ6",
+   "title": "Mimikry 2027 Desk Calendar",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 60.4,
+   "focus": false,
+   "final": 43.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year calendar buying and small gifts",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CNXFK6MN",
+   "title": "Party Propz Christmas Decoration Items For Home - 24 Pcs, Ornament Balls",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 51.4,
+   "focus": false,
+   "final": 42.5,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Christmas and New Year party decoration",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B08HZBFQC5",
+   "title": "HUNTSMANS ERA Winter Beanie Cap, Neck Warmer and Gloves Set (3 Piece) Black",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 54.9,
+   "focus": false,
+   "final": 40.2,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Peak winter wear demand",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0FT4R96VY",
+   "title": "ALDIVO Paper Cover Hard Bound New Year Diary 2027",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 54.4,
+   "focus": false,
+   "final": 40.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year diary buying",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0FP9KBKDF",
+   "title": "myPAPERCLIP 2027 Weekly Planner",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 54.4,
+   "focus": false,
+   "final": 40.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year planning purchases",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DK1SC38C",
+   "title": "ESCAPER Motivational Desk Calendar 2027 (A5 Size), Inspirational Quotes",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 54.4,
+   "focus": false,
+   "final": 40.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CM8LW18Z",
+   "title": "ARK Faux Fur Woolen Stole for Women, Winter Warm Wedding Shawl, White",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 52.9,
+   "focus": false,
+   "final": 39.2,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Winter wedding season",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B08QNGKVJN",
+   "title": "eCraftIndia Golden Metal Radha Krishna Idol with Diya Showpiece",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 24,
+   "deal_score": 0,
+   "base_score": 53.4,
+   "focus": false,
+   "final": 36.3,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding season gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B07R5V2W1L",
+   "title": "Shining Diva Fashion Kundan Bridal Choker Necklace Set for Women (Green)",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 24,
+   "deal_score": 0,
+   "base_score": 52.9,
+   "focus": false,
+   "final": 36.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding season jewellery demand",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B09MMFCCX2",
+   "title": "Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain",
+   "category": "Keychains",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 71.4,
+   "focus": false,
+   "final": 35.7,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B08PDH9PWZ",
+   "title": "ARTSY Artificial Rose Bunch, Cream, 2 Piece, 35 cm",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 70.4,
+   "focus": false,
+   "final": 35.2,
+   "kind": "evergreen",
+   "trend": null
+  }
+ ]
+}

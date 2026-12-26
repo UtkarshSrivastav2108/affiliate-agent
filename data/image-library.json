@@ -2129,5 +2129,125 @@
   "reasons": [
    "no product type for a similar-image search"
   ]
+ },
+ "B0CST1FX5B": {
+  "asin": "B0CST1FX5B",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:06+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0BTD6QYCW": {
+  "asin": "B0BTD6QYCW",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:08+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B00ABMASXG": {
+  "asin": "B00ABMASXG",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:09+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B08MV82R99": {
+  "asin": "B08MV82R99",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:11+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B0FM3K8GKK": {
+  "asin": "B0FM3K8GKK",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:13+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B01MSAR9DS": {
+  "asin": "B01MSAR9DS",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:14+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B09ZV8JZ9P": {
+  "asin": "B09ZV8JZ9P",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:16+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B07JQV83CC": {
+  "asin": "B07JQV83CC",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:18+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B07R5V2W1L": {
+  "asin": "B07R5V2W1L",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:19+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B07P74K52R": {
+  "asin": "B07P74K52R",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:21+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B09GNT9WX7": {
+  "asin": "B09GNT9WX7",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:22+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0C6FKVC8W": {
+  "asin": "B0C6FKVC8W",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:24+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B09J8RBPPZ": {
+  "asin": "B09J8RBPPZ",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:25+00:00",
+  "reasons": [
+   "openverse search failed: HTTP Error 429: Too Many Requests"
+  ]
+ },
+ "B0HLZ96K1V": {
+  "asin": "B0HLZ96K1V",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:27+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0CNXFK6MN": {
+  "asin": "B0CNXFK6MN",
+  "status": "none",
+  "checked_at": "2026-12-26T03:14:28+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
  }
 }

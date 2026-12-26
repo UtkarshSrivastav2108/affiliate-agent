@@ -3664,8 +3664,8 @@
   "discovered_at": "2026-12-22T15:23:24",
   "source": "web-agent",
   "product_asins": [
-   "B0F6BXM35X",
    "B0DT1PCM7F",
+   "B0F6BXM35X",
    "B07XJYFM5V"
   ],
   "score": 68.0,
@@ -3694,9 +3694,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "For shopping in person, try the old market areas around Chickpet, Balepet and Avenue Road, where you can find shops selling brass and puja items and compare several in one visit. Government handicraft emporiums are also worth a look. They may not be the cheapest, but they give you a good idea of what proper workmanship looks like.\n\nTo get good value:\n\n1. Brass is often priced by weight, so ask for the rate and watch the piece being weighed. Finely carved or antique-finish work usually carries an extra making charge.\n2. Check whether it is solid or hollow, and whether it is really brass. A magnet should not stick to brass, although this won't rule out every other metal.\n3. Look closely at the face, eyes and fingers. Blurred features, pinholes, rough joints and uneven bases are signs of poor casting.\n4. Make sure it sits flat without rocking.\n5. Decide the size before you go. Small idols of a few inches suit most home puja shelves and cost much less than large ones.\n\nFor care, wipe with a soft dry cloth after puja. Tamarind or lemon with salt removes tarnish from plain brass, but don't use it on painted, lacquered or antique finishes.\n\nIf it helps, one option: SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base. A small premium brass Ganesh Laxmi idol with a base for a small temple or puja ghar. It is a fit if you are setting up a home pooja space.\nhttps://goingsocial-deals.netlify.app/p/b0dt1pcm7f.html?utm_source=quora&utm_medium=answer&utm_campaign=q-003815d3cf\n\nIf it helps, one option: SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3. A set of three premium brass idols of Laxmi, Ganesh and Saraswati for puja room and gifting. It is a fit if you are setting up a home pooja space.\nhttps://goingsocial-deals.netlify.app/p/b0f6bxm35x.html?utm_source=quora&utm_medium=answer&utm_campaign=q-003815d3cf\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -3707,6 +3707,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -4425,8 +4439,8 @@
   "source": "web-agent",
   "product_asins": [
    "B0F5KGC7N7",
-   "B0CR1851X8",
-   "B0DCC4PM3X"
+   "B0DCC4PM3X",
+   "B0CR1851X8"
   ],
   "score": 68.0,
   "score_explanation": {
@@ -4454,9 +4468,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "The best gift depends on how well you know the couple and how they will be living after the wedding.\n\nIf they are setting up a new home, useful things are usually appreciated: good cookware, a dinner set, quality bed linen or a small appliance. Check first, because newlyweds often receive duplicates, and a couple moving to another city or abroad won't want anything bulky or fragile.\n\nIf they are moving in with family or already have a settled home, consider something personal or decorative, such as a framed photo of the two of them, a tasteful showpiece, a brass or silver puja item (if you know they are religious), or an experience like a dinner out or a short trip.\n\nIf you don't know them well, cash or a gift card is perfectly normal at Indian weddings. Many people give an amount ending in one, such as with an extra one-rupee coin, as a mark of good luck.\n\nA few things to avoid: clothes unless you know their size and taste, very large decor that dictates how their room should look, and black or sharp items, which some families consider inauspicious. Add a handwritten note; people tend to remember it.\n\nIf it helps, one option: Soul Spark Wedding Gift Couple Showpiece. A couple showpiece intended as a wedding gift. It is a fit if you are looking for a home gift.\nhttps://goingsocial-deals.netlify.app/p/b0f5kgc7n7.html?utm_source=quora&utm_medium=answer&utm_campaign=q-fdaa50bb4a\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -4467,6 +4481,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -4484,8 +4512,8 @@
   "source": "web-agent",
   "product_asins": [
    "B0CHVY2DXJ",
-   "B07WMS7TWB",
-   "B0G1BS4QF4"
+   "B0G1BS4QF4",
+   "B07WMS7TWB"
   ],
   "score": 68.0,
   "score_explanation": {
@@ -4513,9 +4541,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "Both deliver heat, and heat is what gives the relief, so neither is inherently more effective for ordinary aches, cramps or cold feet. The difference is convenience and safety.\n\nA traditional rubber bag is simple, needs electricity only to heat the water, and can be used anywhere. It cools gradually, which is gentle but means refilling for long sessions. Use hot but not boiling water, fill it to about two thirds, squeeze out the air, close the cap tightly and check for cracks regularly.\n\nAn electric bag heats up without any pouring, so there is no scalding risk while filling. The trade-off is that it contains electrical parts and liquid, so quality matters. Look for automatic cut-off and a recognised safety mark. Charge it flat on a hard surface, never use or hug it while it is plugged in, don't charge it unattended or in bed, and stop using it if it swells, leaks or has a damaged cord.\n\nWith either type, wrap it in a cloth cover, don't sleep on it, and limit contact to about 15 to 20 minutes at a stretch. Be especially careful with children, older people, and anyone with diabetes or reduced sensation, who can burn without noticing.\n\nIf it helps, one option: Ross Electric Hot Water Bag & Heating Pad. An electric hot water bag for warmth on cold days. It is a fit if you want a home grooming tool.\nhttps://goingsocial-deals.netlify.app/p/b0chvy2dxj.html?utm_source=quora&utm_medium=answer&utm_campaign=q-a0dd5bfa00\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -4526,6 +4554,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -5055,9 +5097,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "At this budget, choose for how you actually cook rather than for the longest feature list. For a typical Indian kitchen with idli or dosa batter, chutneys and dry masalas, a motor of around 750W is a sensible choice. 500W is fine for light use, but it can struggle with thick batter or hard spices.\n\nThings worth checking before you buy:\n\n1. Jars: three good stainless steel jars (large wet, medium dry, small chutney) cover most needs. Extra jars only help if you will use them, and a juicer jar is not a full replacement for a dedicated juicer.\n2. Overload protection: it cuts power before the motor burns out.\n3. Lids and couplers: lids should lock or seal firmly, and the couplers should sit without wobbling. These are common sources of leaks and wear.\n4. Service: confirm there is a service centre in your city, and read the motor warranty separately from the product warranty.\n5. Noise and stability: a heavier base with good suction feet moves around less.\n\nTo make it last, don't fill jars beyond about two thirds for wet grinding, grind in short bursts, let hot ingredients cool first, and give the motor a rest between heavy batches.\n\nIf it helps, one option: Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar. A 750W mixer grinder with three steel jars plus a juicer jar. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0756k5dyz.html?utm_source=quora&utm_medium=answer&utm_campaign=q-2e56e1203c\n\nIf it helps, one option: Prestige Astra 750W Mixer Grinder with 5 Jars. A 750W mixer grinder that comes with five jars including a juicer jar. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0fdkklywv.html?utm_source=quora&utm_medium=answer&utm_campaign=q-2e56e1203c\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -5068,6 +5110,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -5144,8 +5200,8 @@
   "source": "web-agent",
   "product_asins": [
    "B0DF5D9241",
-   "B07R6ZBQRW",
-   "B0CPYHZLV5"
+   "B0CPYHZLV5",
+   "B07R6ZBQRW"
   ],
   "score": 68.0,
   "score_explanation": {
@@ -5173,9 +5229,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "If you follow Vastu, the usual suggestion is the north-east, or a north or east wall. A Radha Krishna painting is often hung in the living room as a symbol of love and harmony. Many people also place it in the bedroom on a wall the couple can see, though some families prefer to keep deity images only in the living or puja area. These are matters of belief and family custom, so follow what feels right in your home.\n\nOn the practical side:\n\n1. Hang it with the centre roughly at eye level, or a little higher for a devotional image.\n2. Above a sofa or console, leave a hand's width or two of gap, and pick a painting about half to three quarters as wide as the furniture.\n3. Avoid bathroom walls, walls shared with a toilet if that matters to you, spots near shoe racks, and places where feet point directly at it.\n4. Keep it away from direct sunlight, damp walls and kitchen smoke, which fade or stain artwork.\n5. Use a proper wall hook or anchor suited to the weight, especially over a bed or seating.\n\nA plain, light wall with soft lighting will show it off better than a crowded gallery of frames.\n\nIf it helps, one option: Nozvera Radha Krishna Painting, Round Golden Frame. A round golden-framed Radha Krishna wall painting. It is a fit if you are decorating a pooja corner or a living-room wall.\nhttps://goingsocial-deals.netlify.app/p/b0df5d9241.html?utm_source=quora&utm_medium=answer&utm_campaign=q-09cf774c43\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -5186,6 +5242,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -6101,6 +6171,610 @@
   "history": [
    {
     "at": "2026-12-25T08:46:55",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-f89c96aa40": {
+  "id": "q-f89c96aa40",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-gloves-should-I-buy-for-a-winter-trek",
+  "url": "https://www.quora.com/Which-gloves-should-I-buy-for-a-winter-trek",
+  "community": "",
+  "title": "Which gloves should I buy for a winter trek?",
+  "excerpt": "Asks which gloves to buy for a winter trek.",
+  "discovered_at": "2026-12-26T08:47:16",
+  "source": "web-agent",
+  "product_asins": [
+   "B08HZBFQC5",
+   "B0CM8LW18Z",
+   "B0CLHWY2WN"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B08HZBFQC5: glove, winter"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, buy, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "It depends on how cold and wet the trek will be, but for most winter treks a layered system works much better than one very thick glove.\n\n1. Liner gloves: thin fleece, synthetic or wool. You wear these while walking, and they let you handle zips, your phone and food without exposing bare skin.\n2. Insulated waterproof gloves: for snow, wind, early starts and evenings at camp. Look for a waterproof membrane, a long cuff that goes over or under your jacket sleeve, and a grippy palm for holding trekking poles.\n3. Mittens (optional): worth carrying for very cold summit pushes or if your fingers go numb easily, since fingers stay warmer together.\n\nAvoid cotton and ordinary knitted woollen gloves as your only pair. They soak up snow and let wind straight through. Water resistant is also not the same as waterproof.\n\nGet the fit right: you should be able to wear the liner inside the outer glove and still bend your fingers freely. Tight gloves restrict blood flow and make your hands colder.\n\nAlways pack a spare dry pair in a waterproof pouch. If you are trekking with an organiser, check their gear list for the expected night temperature before buying.",
+  "mentions_product": false,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-26T08:47:16",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-26T08:47:54",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-408eab43d8": {
+  "id": "q-408eab43d8",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-should-I-wear-to-a-winter-wedding-night-with-a-saree",
+  "url": "https://www.quora.com/What-should-I-wear-to-a-winter-wedding-night-with-a-saree",
+  "community": "",
+  "title": "What should I wear to a winter wedding night with a saree?",
+  "excerpt": "Wants advice on what to wear with a saree for a night-time winter wedding.",
+  "discovered_at": "2026-12-26T08:47:16",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CM8LW18Z",
+   "B0CLHWY2WN",
+   "B08HZBFQC5"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CM8LW18Z: wedding, winter"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-26T08:47:16",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-0e1d081547": {
+  "id": "q-0e1d081547",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Where-do-I-get-good-bridal-imitation-jewellery-sets-in-Bangalore",
+  "url": "https://www.quora.com/Where-do-I-get-good-bridal-imitation-jewellery-sets-in-Bangalore",
+  "community": "",
+  "title": "Where do I get good bridal imitation jewellery sets in Bangalore?",
+  "excerpt": "Wants to find good bridal imitation jewellery sets in Bangalore.",
+  "discovered_at": "2026-12-26T08:47:16",
+  "source": "web-agent",
+  "product_asins": [
+   "B07R5V2W1L",
+   "B09GNT9WX7",
+   "B07JQV83CC"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B07R5V2W1L: bridal, set"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-26T08:47:16",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-492066ea8a": {
+  "id": "q-492066ea8a",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "How-do-ladies-keep-themselves-warm-wearing-a-lehenga-saree-on-a-wedding-party-in-this-cold-winter",
+  "url": "https://www.quora.com/How-do-ladies-keep-themselves-warm-wearing-a-lehenga-saree-on-a-wedding-party-in-this-cold-winter",
+  "community": "",
+  "title": "How do ladies keep themselves warm wearing a lehenga/saree on a wedding party in this cold winter?",
+  "excerpt": "Asks how women stay warm at winter wedding functions while wearing a lehenga or saree.",
+  "discovered_at": "2026-12-26T08:47:16",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CM8LW18Z",
+   "B0CLHWY2WN",
+   "B0CNXFK6MN"
+  ],
+  "score": 63.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CM8LW18Z: warm, wedding, winter, women"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 5,
+    "max": 15,
+    "why": "buyer-intent cues: ?"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-26T08:47:16",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-af27a9ec1a": {
+  "id": "q-af27a9ec1a",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Why-cant-I-find-a-desk-calendar-with-thicker-paper",
+  "url": "https://www.quora.com/Why-cant-I-find-a-desk-calendar-with-thicker-paper",
+  "community": "",
+  "title": "Why can't I find a desk calendar with thicker paper?",
+  "excerpt": "Is having trouble finding a desk calendar made with thicker paper.",
+  "discovered_at": "2026-12-26T08:47:16",
+  "source": "web-agent",
+  "product_asins": [
+   "B0FV2ZDBJ6",
+   "B0DK1SC38C",
+   "B0DM1MJT3F"
+  ],
+  "score": 63.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0FV2ZDBJ6: calendar, desk"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 5,
+    "max": 15,
+    "why": "buyer-intent cues: ?"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-26T08:47:16",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-ae219eb918": {
+  "id": "q-ae219eb918",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "How-can-I-purchase-a-traditional-gold-plated-Kundan-necklace-online",
+  "url": "https://www.quora.com/How-can-I-purchase-a-traditional-gold-plated-Kundan-necklace-online",
+  "community": "",
+  "title": "How to purchase a traditional gold-plated Kundan necklace online",
+  "excerpt": "Asks how to buy a traditional gold-plated Kundan necklace online.",
+  "discovered_at": "2026-12-26T08:47:16",
+  "source": "web-agent",
+  "product_asins": [
+   "B07R5V2W1L",
+   "B07P74K52R",
+   "B07XJYFM5V"
+  ],
+  "score": 58.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B07R5V2W1L: kundan, necklace"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 0,
+    "max": 15,
+    "why": "buyer-intent cues: none"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-26T08:47:16",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-f6ef5404bd": {
+  "id": "q-f6ef5404bd",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "How-do-I-choose-the-right-artificial-flower-pot-to-complement-the-existing-decor-in-my-living-room",
+  "url": "https://www.quora.com/How-do-I-choose-the-right-artificial-flower-pot-to-complement-the-existing-decor-in-my-living-room",
+  "community": "",
+  "title": "How to choose the right artificial flower pot to complement the existing decor in my living room",
+  "excerpt": "Wants help choosing artificial flowers and a pot that suit their living room decor.",
+  "discovered_at": "2026-12-26T08:47:16",
+  "source": "web-agent",
+  "product_asins": [
+   "B08PDH9PWZ",
+   "B0D25C6QP2",
+   "B0BT25NYVR"
+  ],
+  "score": 58.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B08PDH9PWZ: artificial, decor, living, room"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 0,
+    "max": 15,
+    "why": "buyer-intent cues: none"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-26T08:47:16",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-83bab5fe83": {
+  "id": "q-83bab5fe83",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Whats-the-best-planner-you-have-brought",
+  "url": "https://www.quora.com/Whats-the-best-planner-you-have-brought",
+  "community": "",
+  "title": "What's the best planner you have brought?",
+  "excerpt": "Asks people which planner they've bought and found best.",
+  "discovered_at": "2026-12-26T08:47:16",
+  "source": "web-agent",
+  "product_asins": [
+   "B0FP9KBKDF",
+   "B07FWWMJ6N",
+   "B0DCG3XHVD"
+  ],
+  "score": 53.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 20.0,
+    "max": 40,
+    "why": "shared terms with B0FP9KBKDF: planner"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-26T08:47:16",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-9033114771": {
+  "id": "q-9033114771",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Where-should-I-go-to-buy-high-quality-artificial-flowers",
+  "url": "https://www.quora.com/Where-should-I-go-to-buy-high-quality-artificial-flowers",
+  "community": "",
+  "title": "Where should I go to buy high quality artificial flowers?",
+  "excerpt": "Looking for where to buy high-quality artificial flowers.",
+  "discovered_at": "2026-12-26T08:47:16",
+  "source": "web-agent",
+  "product_asins": [
+   "B08PDH9PWZ",
+   "B0BT25NYVR",
+   "B0FMRD4Z3C"
+  ],
+  "score": 53.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 20.0,
+    "max": 40,
+    "why": "shared terms with B08PDH9PWZ: artificial"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, buy, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-26T08:47:16",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-4128ec4be8": {
+  "id": "q-4128ec4be8",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-gift-should-be-good-for-a-Krishna-devotee",
+  "url": "https://www.quora.com/What-gift-should-be-good-for-a-Krishna-devotee",
+  "community": "",
+  "title": "What gift should be good for a Krishna devotee?",
+  "excerpt": "Wants gift ideas for someone devoted to Krishna.",
+  "discovered_at": "2026-12-26T08:47:16",
+  "source": "web-agent",
+  "product_asins": [
+   "B08QNGKVJN",
+   "B0FV2ZDBJ6",
+   "B0FT4R96VY"
+  ],
+  "score": 48.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 20.0,
+    "max": 40,
+    "why": "shared terms with B08QNGKVJN: krishna"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-26T08:47:16",
     "from": null,
     "to": "discovered",
     "actor": "auto",

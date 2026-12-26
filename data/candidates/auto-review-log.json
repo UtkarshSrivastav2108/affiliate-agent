@@ -4810,9 +4810,9 @@
  },
  "B07L9Y3WVC": {
   "attempts": 1,
-  "last": "2026-12-25",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-26",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/WARMEX-HOME-APPLIANCES-Super-Atom/dp/B07L9Y3WVC"
  },
  "B0G8H7RLWS": {
@@ -4898,5 +4898,208 @@
   "outcome": "retry",
   "detail": "not confirmed in search results",
   "evidence": "https://www.amazon.in/Diva-Delight-Jewellery-Traditional-Multicolor/dp/B0GZ4HMQQV"
+ },
+ "B0C6FGHP3T": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/CraftVatika-Anniversary-Marriage-Housewarming-Birthday/dp/B0C6FGHP3T"
+ },
+ "B09DT612G7": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/International-Krishna-Beautiful-Showpiece-Festival/dp/B09DT612G7"
+ },
+ "B08HR96F84": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/International-Krishna-Oxidized-Packing-Showpiece/dp/B08HR96F84"
+ },
+ "B07BMVVJFT": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/Collectible-India-Decorative-Ganesha-Sculpture/dp/B07BMVVJFT"
+ },
+ "B095YYFCMJ": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.9",
+  "evidence": "https://www.amazon.in/eSplanade-Saraswati-Religious-Sculpture-Workplace/dp/B095YYFCMJ"
+ },
+ "B08M66SWVD": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "reject",
+  "detail": "rating 3.0 below 3.5",
+  "evidence": "https://www.amazon.in/StatueStudio-Decorative-Traditional-Ganesha-Design/dp/B08M66SWVD"
+ },
+ "B0B8J7MW41": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/DIVINITI-Khanda-Dashboard-classic-Acrylic/dp/B0B8J7MW41"
+ },
+ "B09V35JR4L": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/Sikh-Essentials-Plated-Gifting-Dashboard/dp/B09V35JR4L"
+ },
+ "B07G5CH6K4": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Saubhagya-Global-Khanda-Sahib-6-5cm/dp/B07G5CH6K4"
+ },
+ "B0BWTMK826": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/KRAAFTIQUE-Handmade-Polystone-Dashboard-Showpiece/dp/B0BWTMK826"
+ },
+ "B0CVXSK3BT": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Whixant-Magnetic-Windscreen-Windshield-Protector/dp/B0CVXSK3BT"
+ },
+ "B0CGJ3XFWC": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Winter-Windshield-Enhanced-Weather-Accessories/dp/B0CGJ3XFWC"
+ },
+ "B0BHHQ9ZDC": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Portable-Electric-Settings-Operation-Oscillation/dp/B0BHHQ9ZDC"
+ },
+ "B0FND92771": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Sujata-Heater-Bedroom-Warranty-Selection/dp/B0FND92771"
+ },
+ "B085GP6SJK": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Orpat-OEH-1220-2000-Watt-Heater-OEH-1260/dp/B085GP6SJK"
+ },
+ "B092VG17GH": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.2",
+  "evidence": "https://www.amazon.in/Bell-electric-blankets-Electric-Settings/dp/B092VG17GH"
+ },
+ "B074RHMP5R": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Expressions-Polyester-Single-Electric-Blanket/dp/B074RHMP5R"
+ },
+ "B0FR97D4WV": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.5",
+  "evidence": "https://www.amazon.in/Utopia-Bedding-Electric-Blanket-Single/dp/B0FR97D4WV"
+ },
+ "B0FS1WV36L": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/Lifelong-Electric-Blanket-Single-Heating/dp/B0FS1WV36L"
+ },
+ "B0HLFTY3T4": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/HomeBasic-Immersion-Certified-Shockproof-Warranty/dp/B0HLFTY3T4"
+ },
+ "B0BQN515DF": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://www.amazon.in/KALP-Planner-Hardbound-Stickers-Bookmark/dp/B0BQN515DF"
+ },
+ "B0G3WKL185": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Jagruk-Journal-2026-Planner-Organizer/dp/B0G3WKL185"
+ },
+ "B0FRNKQYMP": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Avni-Prints-Important-conversion-Aesthetic/dp/B0FRNKQYMP"
+ },
+ "B0HMJT5YL5": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Showpiece-Hand-painted-figurine-textured-off-white/dp/B0HMJT5YL5"
+ },
+ "B0CM3VLNF8": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.6",
+  "evidence": "https://www.amazon.in/BEHOMA-Votives-Tabletop-Showpiece-Gifting/dp/B0CM3VLNF8"
+ },
+ "B0DW517VCC": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Customized-Valentine-Birthday-Anniversary-Occassions/dp/B0DW517VCC"
+ },
+ "B0CF2D7SNJ": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Puremazing-Candle-Premium-Gift-Set/dp/B0CF2D7SNJ"
+ },
+ "B0CYTDQ3YF": {
+  "attempts": 1,
+  "last": "2026-12-26",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/One94Store-Crystal-Ball-Night-Lamp/dp/B0CYTDQ3YF"
+ },
+ "B0D2P9V3H9": {
+  "attempts": 0,
+  "last": "2026-12-26",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Desidiya-Universe-Crystal-Woodern-Decorations/dp/B0D2P9V3H9"
  }
 }
