@@ -2008,8 +2008,12 @@
   "51872252441": {
    "name": "Coupon refresh",
    "minutes": 3
+  },
+  "51875602958": {
+   "name": "Blogger posts",
+   "minutes": 1
   }
  },
- "used": 2174,
- "checked_at": "2026-12-26T06:41"
+ "used": 2175,
+ "checked_at": "2026-12-26T08:00"
 }
