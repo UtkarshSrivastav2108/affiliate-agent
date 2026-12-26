@@ -2108,8 +2108,12 @@
   "51952415054": {
    "name": "Blogger posts",
    "minutes": 1
+  },
+  "51954660393": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2259,
- "checked_at": "2026-12-26T19:00"
+ "used": 2260,
+ "checked_at": "2026-12-26T20:00"
 }
