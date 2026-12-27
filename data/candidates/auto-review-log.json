@@ -4349,8 +4349,8 @@
  "B00KA7VUD4": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Bajaj-1000-Watt-Immersion-Heater/dp/B00KA7VUD4?s=bazaar"
  },
  "B0C6FG6TCM": {
@@ -5104,9 +5104,9 @@
  },
  "B09NSHQC2H": {
   "attempts": 1,
-  "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-27",
+  "outcome": "approve",
+  "detail": "3.8",
   "evidence": "https://www.amazon.in/Lifelong-LLM612-Insulation-Technology-Electric/dp/B09NSHQC2H"
  },
  "B0CMV64P7H": {
@@ -5125,9 +5125,9 @@
  },
  "B07KTR55X3": {
   "attempts": 1,
-  "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-27",
+  "outcome": "approve",
+  "detail": "3.8",
   "evidence": "https://www.amazon.in/Kriti-women-viscose-woolen-winter/dp/B07KTR55X3"
  },
  "B016ZA76QO": {
@@ -5139,9 +5139,9 @@
  },
  "B0FZBWWYYV": {
   "attempts": 1,
-  "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-27",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Meglow-Shiner-Nourishing-Protection-Skincare/dp/B0FZBWWYYV"
  },
  "B0CN3CQQD3": {
@@ -5167,9 +5167,9 @@
  },
  "B0GN2HJP1T": {
   "attempts": 1,
-  "last": "2026-12-26",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-27",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Jewelry-Necklace-Earrings-Traditional-Statement/dp/B0GN2HJP1T"
  },
  "B0H7PM42DY": {
@@ -5182,64 +5182,64 @@
  "B0CLDTVLLK": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Colours-Decors-Beautiful-Madhubani-Painting/dp/B0CLDTVLLK"
  },
  "B0BMVVF8NV": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Seven-Colours-Beautiful-Madhubani-Painting/dp/B0BMVVF8NV"
  },
  "B0B8DS31D6": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Seven-Colours-Krishna-Painting-Decoration/dp/B0B8DS31D6"
  },
  "B0D4K7XF91": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Krishna-Bedroom-Decoration-Acrylic-Multicolor/dp/B0D4K7XF91"
  },
  "B0D8KZFMNR": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/SOLUTION-Krishna-Painting-Bedroom-Office/dp/B0D8KZFMNR"
  },
  "B07PNJHRMF": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Tamatina-Religious-Art-Canvas-Painting/dp/B07PNJHRMF"
  },
  "B0DRVZ7CYW": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Viventiq-Painting-Without-Decoration-Mahadev/dp/B0DRVZ7CYW"
  },
  "B093QLVV36": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Rizmonk-Canvas-Painting-Paintings-Religious/dp/B093QLVV36"
  },
  "B0CHN7FZZ6": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Sikhash-Paintings-Religious-Abstract-paintings/dp/B0CHN7FZZ6?s=bazaar"
  },
  "1526624575": {
@@ -5280,22 +5280,22 @@
  "B07VNFP3C2": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "3.9",
   "evidence": "https://www.amazon.in/Prestige-Stainless-Steel-Kettle-1500-Watts/dp/B07VNFP3C2"
  },
  "B00MIYM0VS": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.2",
   "evidence": "https://www.amazon.in/Milton-Thermosteel-Flask-milliliters-Silver/dp/B00MIYM0VS"
  },
  "B00NIWHQVI": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.2",
   "evidence": "https://www.amazon.in/Milton-Thermosteel-Flask-milliliters-Silver/dp/B00NIWHQVI"
  },
  "B01IQYO12O": {
@@ -5315,8 +5315,8 @@
  "B08PZ72J5G": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "3.6",
   "evidence": "https://www.amazon.in/NUTRI-MIRACLE-Chocolate-Corporate-Employees/dp/B08PZ72J5G"
  },
  "B0DCC3ZJ2V": {
@@ -5336,8 +5336,8 @@
  "B0D9S1V9QY": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.1",
   "evidence": "https://www.amazon.in/Hot-Water-Bag-LUMONY-Multicolour/dp/B0D9S1V9QY"
  },
  "B09YN35WB8": {
@@ -5350,8 +5350,8 @@
  "B0FW51WHJD": {
   "attempts": 1,
   "last": "2026-12-27",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Lux-Inferno-Thermal-Innerwear-Charcoal/dp/B0FW51WHJD"
  },
  "B01FSTMWHQ": {
@@ -5371,8 +5371,71 @@
  "B0H1R13M2N": {
   "attempts": 1,
   "last": "2026-12-27",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Emerald-Heritage-Jewellery-9-Piece-Complete/dp/B0H1R13M2N"
+ },
+ "B08L9KZ98L": {
+  "attempts": 1,
+  "last": "2026-12-27",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "https://www.amazon.in/Emerald-Heritage-Jewellery-9-Piece-Complete/dp/B0H1R13M2N"
+  "evidence": "https://www.amazon.in/Hornbull-Bill-Mens-Leather-Wallet/dp/B08L9KZ98L"
+ },
+ "B0BYXYZHJD": {
+  "attempts": 1,
+  "last": "2026-12-27",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Wallet-Store-Personalised-Reversible-PN03-KC14-BT01-WL15-BRN/dp/B0BYXYZHJD"
+ },
+ "B0GWMMW1RD": {
+  "attempts": 1,
+  "last": "2026-12-27",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Keychain-Copper-Pendant-Trishul-Religious/dp/B0GWMMW1RD"
+ },
+ "B0H7WPGGPZ": {
+  "attempts": 1,
+  "last": "2026-12-27",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Shiva-Trishul-Keychain-Copper-Finish/dp/B0H7WPGGPZ"
+ },
+ "B0D58Y44GT": {
+  "attempts": 0,
+  "last": "2026-12-27",
+  "outcome": "reject",
+  "detail": "rating 2.0 below 3.5",
+  "evidence": "https://www.amazon.in/Sushirama-Keys-Lord-Shiva-Stainless/dp/B0D58Y44GT?s=bazaar"
+ },
+ "B0F53ZGDCX": {
+  "attempts": 1,
+  "last": "2026-12-27",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/ZENTIMO-STORE-Keychain-Stainless-Devotional/dp/B0F53ZGDCX"
+ },
+ "B0FTRQQFMR": {
+  "attempts": 1,
+  "last": "2026-12-27",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Men-Style-Keychain-Religious-Spiritual/dp/B0FTRQQFMR"
+ },
+ "B09MPJ8LDL": {
+  "attempts": 1,
+  "last": "2026-12-27",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/My-Shop-Oxodised-Keyring-Keychain-Religious/dp/B09MPJ8LDL?s=bazaar"
+ },
+ "B0FZJ5954W": {
+  "attempts": 1,
+  "last": "2026-12-27",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Elegant-Necklace-Earrings-Traditional-Jewelry/dp/B0FZJ5954W"
  }
 }

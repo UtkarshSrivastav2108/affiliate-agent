@@ -258,5 +258,145 @@
   "_verified_by": "search-check agent (WebSearch only), 2026-12-27",
   "verified_at": "2026-12-27T09:00",
   "_evidence": "https://www.amazon.in/DIYA-JEWELLERY-Beautiful-Traditional-Jewellery/dp/B09KCKRF7G"
+ },
+ {
+  "asin": "B07VNFP3C2",
+  "title": "Prestige 1.5 Litre Kettle 1500-watts, Red",
+  "category": "Home & Kitchen",
+  "blurb": "A red 1.5 litre electric kettle rated at 1500 watts.",
+  "seen_at": "https://www.amazon.in/Prestige-Stainless-Steel-Kettle-1500-Watts/dp/B07VNFP3C2",
+  "trend": {
+   "source": "season",
+   "detail": "Winter demand for hot water and hot drinks",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-27T08:58",
+  "source": "trending-agent",
+  "_stars": 3.9,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-27",
+  "verified_at": "2026-12-27T22:05",
+  "_evidence": "https://www.amazon.in/Prestige-Stainless-Steel-Kettle-1500-Watts/dp/B07VNFP3C2"
+ },
+ {
+  "asin": "B00MIYM0VS",
+  "title": "Milton Flip Lid 1000 Thermosteel Water Bottle",
+  "category": "Home & Kitchen",
+  "blurb": "A 1000 size Thermosteel bottle with a flip lid.",
+  "seen_at": "https://www.amazon.in/Milton-Thermosteel-Flask-milliliters-Silver/dp/B00MIYM0VS",
+  "trend": {
+   "source": "season",
+   "detail": "Winter demand for flasks that hold hot drinks",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-27T08:58",
+  "source": "trending-agent",
+  "_stars": 4.2,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-27",
+  "verified_at": "2026-12-27T22:05",
+  "_evidence": "https://www.amazon.in/Milton-Thermosteel-Flask-milliliters-Silver/dp/B00MIYM0VS"
+ },
+ {
+  "asin": "B00NIWHQVI",
+  "title": "Milton Flip Lid 500 Thermosteel Water Bottle",
+  "category": "Home & Kitchen",
+  "blurb": "A 500 size Thermosteel bottle with a flip lid.",
+  "seen_at": "https://www.amazon.in/Milton-Thermosteel-Flask-milliliters-Silver/dp/B00NIWHQVI",
+  "trend": {
+   "source": "season",
+   "detail": "Winter demand for flasks that hold hot drinks",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-27T08:58",
+  "source": "trending-agent",
+  "_stars": 4.2,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-27",
+  "verified_at": "2026-12-27T22:05",
+  "_evidence": "https://www.amazon.in/Milton-Thermosteel-Flask-milliliters-Silver/dp/B00NIWHQVI"
+ },
+ {
+  "asin": "B08PZ72J5G",
+  "title": "NUTRI MIRACLE Nut and Chocolate Gift Hamper for Corporate Events and Employees",
+  "category": "Gifts & Decor",
+  "blurb": "A gift hamper of nuts and chocolates for corporate gifting.",
+  "seen_at": "https://www.amazon.in/NUTRI-MIRACLE-Chocolate-Corporate-Employees/dp/B08PZ72J5G",
+  "trend": {
+   "source": "season",
+   "detail": "New Year corporate and family gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-27T08:58",
+  "source": "trending-agent",
+  "_stars": 3.6,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-27",
+  "verified_at": "2026-12-27T22:05",
+  "_evidence": "https://www.amazon.in/NUTRI-MIRACLE-Chocolate-Corporate-Employees/dp/B08PZ72J5G"
+ },
+ {
+  "asin": "B0D9S1V9QY",
+  "title": "LUMONY Electric Hot Water Bag Heat Pad with Charging Cord (Multicolour)",
+  "category": "Personal Care",
+  "blurb": "A rechargeable electric heating bag with a charging cord.",
+  "seen_at": "https://www.amazon.in/Hot-Water-Bag-LUMONY-Multicolour/dp/B0D9S1V9QY",
+  "trend": {
+   "source": "season",
+   "detail": "Winter demand for personal warmers",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-27T08:58",
+  "source": "trending-agent",
+  "_stars": 4.1,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-27",
+  "verified_at": "2026-12-27T22:05",
+  "_evidence": "https://www.amazon.in/Hot-Water-Bag-LUMONY-Multicolour/dp/B0D9S1V9QY"
+ },
+ {
+  "asin": "B09NSHQC2H",
+  "title": "Lifelong Electric Hot Water Bag",
+  "category": "Personal Care",
+  "blurb": "An electrically heated warm bag for cosy winter use.",
+  "seen_at": "https://www.amazon.in/Lifelong-LLM612-Insulation-Technology-Electric/dp/B09NSHQC2H",
+  "trend": {
+   "source": "season",
+   "detail": "Winter demand for personal warmers",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-26T08:57",
+  "source": "trending-agent",
+  "_stars": 3.8,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-27",
+  "verified_at": "2026-12-27T22:07",
+  "_evidence": "https://www.amazon.in/Lifelong-LLM612-Insulation-Technology-Electric/dp/B09NSHQC2H"
+ },
+ {
+  "asin": "B07KTR55X3",
+  "title": "Kriti Women's Viscose Woollen Self Print Soft Winter Shawl Stole (Light Camel)",
+  "category": "Fashion",
+  "blurb": "A self-print winter shawl stole for women.",
+  "seen_at": "https://www.amazon.in/Kriti-women-viscose-woolen-winter/dp/B07KTR55X3",
+  "trend": {
+   "source": "season",
+   "detail": "Peak winter-wear season",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-26T08:57",
+  "source": "trending-agent",
+  "_stars": 3.8,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-27",
+  "verified_at": "2026-12-27T22:07",
+  "_evidence": "https://www.amazon.in/Kriti-women-viscose-woolen-winter/dp/B07KTR55X3"
  }
 ]

@@ -4696,6 +4696,18 @@
     "at": "2026-12-27T08:42:24",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4704,7 +4716,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-27T08:42:24",
+  "status_at": "2026-12-27T22:07:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5329,6 +5341,18 @@
     "at": "2026-12-27T08:42:24",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5337,7 +5361,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-27T08:42:24",
+  "status_at": "2026-12-27T22:07:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6330,6 +6354,18 @@
     "at": "2026-12-27T08:42:24",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6338,7 +6374,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-27T08:42:24",
+  "status_at": "2026-12-27T22:07:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7401,6 +7437,18 @@
     "at": "2026-12-27T08:42:24",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7409,7 +7457,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-27T08:42:24",
+  "status_at": "2026-12-27T22:07:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -8432,6 +8480,18 @@
     "at": "2026-12-27T08:42:24",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -8440,7 +8500,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-27T08:42:24",
+  "status_at": "2026-12-27T22:07:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -45637,21 +45697,27 @@
  },
  "B0FZBWWYYV": {
   "key": "B0FZBWWYYV",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-26T22:06:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Meglow Cold Cream (125g) + Lip Shiner SPF 15 Lip Balm Combo",
   "category": "Beauty",
   "store": "amazon",
-  "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FZBWWYYV",
    "name": "Meglow Cold Cream (125g) + Lip Shiner SPF 15 Lip Balm Combo",
@@ -45681,21 +45747,27 @@
  },
  "B0GN2HJP1T": {
   "key": "B0GN2HJP1T",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-26T22:06:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "sk 105 Indian Bridal Kundan Choker Set with Earrings & Maang Tikka",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GN2HJP1T",
    "name": "sk 105 Indian Bridal Kundan Choker Set with Earrings & Maang Tikka",
@@ -46532,5 +46604,991 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B08HR96F84": {
+  "key": "B08HR96F84",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "INTERNATIONAL GIFT Silver Plated Radha Krishna Tree Idol with Velvet Box",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B07BMVVJFT": {
+  "key": "B07BMVVJFT",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02",
+   "telegram": "2026-12-27T22:07:02"
+  },
+  "title": "Collectible India Laxmi Ganesh Idol Set with Hanging Bells Wooden Temple Base",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B095YYFCMJ": {
+  "key": "B095YYFCMJ",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "ESPLANADE Brass - Laxmi Ganesh Saraswati Idols",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.9,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B09V35JR4L": {
+  "key": "B09V35JR4L",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02",
+   "telegram": "2026-12-27T22:07:02"
+  },
+  "title": "The Sikh Essential Gold Plated Khanda Sahib Ji Symbol, Car Dashboard",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B07G5CH6K4": {
+  "key": "B07G5CH6K4",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02",
+   "telegram": "2026-12-27T22:07:02"
+  },
+  "title": "Saubhagya Global Gold Plated Khanda Sahib Symbol for Car Dashboard",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0BWTMK826": {
+  "key": "B0BWTMK826",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02",
+   "telegram": "2026-12-27T22:07:02"
+  },
+  "title": "Baby Ganesha Idol for Car Dashboard & Home Decor",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B092VG17GH": {
+  "key": "B092VG17GH",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Bell electric blankets - Certified Premium Electric Blanket (Single Bed)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.2,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B074RHMP5R": {
+  "key": "B074RHMP5R",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Expressions Polar Electric Bed Warmer - Electric Under Blanket, Single Bed",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0FR97D4WV": {
+  "key": "B0FR97D4WV",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Utopia Bedding Electric Blanket for Single Bed",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.5,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0FS1WV36L": {
+  "key": "B0FS1WV36L",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Lifelong Electric Under Blanket for Single Bed (180 x 92 cm)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.8,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0BQN515DF": {
+  "key": "B0BQN515DF",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "KALP The Talking Diary - 2027 Dated Planner",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0CM3VLNF8": {
+  "key": "B0CM3VLNF8",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "BEHOMA Metal Owls Votive Holder Mother and Child Set",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0D2P9V3H9": {
+  "key": "B0D2P9V3H9",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Desidiya Universe Crystal Ball Night Light with Wooden Base",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0FND92771": {
+  "key": "B0FND92771",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Sujata Room Heater for Bedroom, 2-Rod Quartz Heat, 400W & 800W",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B085GP6SJK": {
+  "key": "B085GP6SJK",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Orpat OEH-1220 Fan Heater White and OEH-1260 Fan Heater Grey Combo",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.7,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0HLFTY3T4": {
+  "key": "B0HLFTY3T4",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "HomeBasic 1500W Immersion Rod Water Heater for Bucket, Shockproof Handle",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0G3WKL185": {
+  "key": "B0G3WKL185",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Jagruk Journal 2027",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0CMV64P7H": {
+  "key": "B0CMV64P7H",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Hasruna Enterprise Woolen Winter Cap with Neck Muffler and Hand Gloves Set",
+  "category": "Fashion",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B016ZA76QO": {
+  "key": "B016ZA76QO",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "ST. D'VENCE Alpine Winter Edition Body Lotion for Dry Skin Women & Men",
+  "category": "Beauty",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0CN3CQQD3": {
+  "key": "B0CN3CQQD3",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Nimson Complete Essential Winter Care Combo Pack of 8 With Travel Pouch",
+  "category": "Beauty",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B07LGSLR5Q": {
+  "key": "B07LGSLR5Q",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "YouBella Gold Plated Kundan Bridal Necklace Set with Earrings (Green)",
+  "category": "Fashion",
+  "store": "amazon",
+  "stars": 3.7,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0FJRN72WH": {
+  "key": "B0FJRN72WH",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "QUEEN ART Traditional Kundan Necklace Set for Women",
+  "category": "Fashion",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B0H7PM42DY": {
+  "key": "B0H7PM42DY",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-27T22:07:02",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-27T22:07:02",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-27T22:07:02"
+  },
+  "title": "Gold Plated Kundan Choker Necklace Set with Earrings, Antique Bridal Jewellery",
+  "category": "Fashion",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-27",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "build_site"
+ },
+ "B08L9KZ98L": {
+  "key": "B08L9KZ98L",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-27T22:07:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "HORNBULL Gift Set for Men",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "research-agent"
+ },
+ "B0BYXYZHJD": {
+  "key": "B0BYXYZHJD",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-27T22:07:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "The Wallet Store Personalised Leather Gift Set for Men",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "research-agent"
+ },
+ "B0GWMMW1RD": {
+  "key": "B0GWMMW1RD",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-27T22:07:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Lord Shiva Keychain, Copper Finish Metal Pendant with Trishul",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "research-agent"
+ },
+ "B0H7WPGGPZ": {
+  "key": "B0H7WPGGPZ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-27T22:07:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Shiva Trishul Damru Metal Keychain, Copper Finish, 5 cm",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "research-agent"
+ },
+ "B0F53ZGDCX": {
+  "key": "B0F53ZGDCX",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-27T22:07:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "ZENTIMO STORE Krishna Metal Keychain",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "research-agent"
+ },
+ "B0FTRQQFMR": {
+  "key": "B0FTRQQFMR",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-27T22:07:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "M Men Style Lord Shiva Metal Keychain with Trishul",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "research-agent"
+ },
+ "B09MPJ8LDL": {
+  "key": "B09MPJ8LDL",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-27T22:07:02",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "My.Shop Oxodised Keyring God Shiva Keychain Religious Gift",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "research-agent"
+ },
+ "B0CLDTVLLK": {
+  "key": "B0CLDTVLLK",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "7 Colours Decors Canvas Madhubani Radha Krishna Painting With Frame",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B0BMVVF8NV": {
+  "key": "B0BMVVF8NV",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "The Seven Colours Madhubani Radha Krishna Painting With Frame (60x30 In)",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B0B8DS31D6": {
+  "key": "B0B8DS31D6",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "The Seven Colours Radha Krishna Painting with Frame for Living Room",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B0D4K7XF91": {
+  "key": "B0D4K7XF91",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Frame House Radha Krishna Framed Painting 14X14 Inches with Acrylic Glass",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B0D8KZFMNR": {
+  "key": "B0D8KZFMNR",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "IT SOLUTION Radha Krishna Wall Painting with Frame (10 * 14)",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B07PNJHRMF": {
+  "key": "B07PNJHRMF",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Tamatina Religious Art Canvas Painting - Lord Shiva Mahadev",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B0DRVZ7CYW": {
+  "key": "B0DRVZ7CYW",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Viventiq Lord Shiva Painting Without Frame",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B093QLVV36": {
+  "key": "B093QLVV36",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Rizmonk Shiva Mahadev Canvas Painting Unframed (36X36 Inches)",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B0CHN7FZZ6": {
+  "key": "B0CHN7FZZ6",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Sikhash Lord Shiva Mahadev Canvas Painting, Unframed, 14 X 8 inches",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B00KA7VUD4": {
+  "key": "B00KA7VUD4",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Bajaj 1000 W Immersion Water Heater Rod",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B0FW51WHJD": {
+  "key": "B0FW51WHJD",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Lux Inferno Men's Thermal Set",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B0H1R13M2N": {
+  "key": "B0H1R13M2N",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Royal Emerald Heritage Bridal Kundan Jewellery Set, Green and Gold, 9-Piece",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
+ },
+ "B0D58Y44GT": {
+  "key": "B0D58Y44GT",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-27T22:07:02",
+    "source": "verified-auto-2026-12-27-rejected.json",
+    "note": "rating 2.0 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Sushirama Keys Lord Shiva Keychain With Initials, Stainless Steel",
+  "status_at": "2026-12-27T22:07:02",
+  "source": "verified-auto-2026-12-27-rejected.json"
  }
 }
