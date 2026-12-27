@@ -2248,8 +2248,16 @@
   "52088170400": {
    "name": "SEO agent",
    "minutes": 3
+  },
+  "52095509977": {
+   "name": "Telegram posts",
+   "minutes": 1
+  },
+  "52095203731": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2389,
- "checked_at": "2026-12-27T16:01"
+ "used": 2391,
+ "checked_at": "2026-12-27T17:00"
 }
