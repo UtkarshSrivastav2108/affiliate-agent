@@ -2260,8 +2260,12 @@
   "52101920855": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "52103045374": {
+   "name": "Telegram posts",
+   "minutes": 1
   }
  },
- "used": 2392,
- "checked_at": "2026-12-27T17:10"
+ "used": 2393,
+ "checked_at": "2026-12-27T18:00"
 }
