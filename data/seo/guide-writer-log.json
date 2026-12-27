@@ -628,5 +628,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-27",
+  "cluster": "kitchen-storage",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-27",
+  "cluster": "room-heater",
+  "lang": "hi",
+  "status": "published",
+  "slug": "room-heater-kaun-sa-achha-hai"
  }
 ]

@@ -7,19 +7,18 @@
   "verified-auto-2026-12-23.json",
   "verified-auto-2026-12-24.json",
   "verified-auto-2026-12-25.json",
+  "verified-auto-2026-12-26.json",
   "verified-batch1-pending.json",
   "verified-batch1-rejected.json",
   "verified-batch1.json"
  ],
  "last_run": "2026-12-27",
  "last_results": {
-  "coupons": "3 live coupon(s); expired today 0; admitad: 36 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
-  "build": "build + checks + pre-deploy gate OK",
-  "deploy": "deployed",
+  "trending": "OK: queued 38 new candidates (38 with a trend signal) for manual review",
   "report": "reports/daily/2026-12-27.md"
  },
  "feed": {
-  "checked_at": "2026-12-26T08:54:24",
+  "checked_at": "2026-12-27T08:55:13",
   "local": {
    "valid": true,
    "items": 87,
@@ -47,6 +46,6 @@
    "feed_items_newer_than_latest_pin": 0
   }
  },
- "last_deploy_hash": "4e9d99f7d6ecbff2b29813b8d88919cc413982911fac1bdf370088e89989779e",
+ "last_deploy_hash": "08a13f98981e60a0acf8520aa5295158d0d51ff51d8ed2054e2c05656b70462f",
  "last_deploy": "2026-12-27"
 }

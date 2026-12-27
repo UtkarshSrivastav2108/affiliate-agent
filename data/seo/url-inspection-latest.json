@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "status": "ok",
  "checked": 60,
  "results": {
@@ -125,7 +125,7 @@
   },
   "https://goingsocial-deals.netlify.app/coupons/electronics.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -173,7 +173,7 @@
   },
   "https://goingsocial-deals.netlify.app/privacy.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -221,7 +221,7 @@
   },
   "https://goingsocial-deals.netlify.app/guides/buddha-statue-for-home-vastu.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -395,6 +395,14 @@
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED"
   },
+  "https://goingsocial-deals.netlify.app/guides/how-to-choose-flower-vase.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/how-to-choose-mixer-grinder.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -474,14 +482,6 @@
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/mandir-kis-disha-mein-rakhna-chahie.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/mixer-grinder-kaise-chune.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-01T04:49:45Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/mixer-grinder-kaise-chune.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
   }
  },
  "errors": {},
@@ -489,7 +489,7 @@
   {
    "path": "https://goingsocial-deals.netlify.app/sitemap.xml",
    "lastSubmitted": "2026-12-23T08:50:12.998Z",
-   "lastDownloaded": "2026-12-23T08:50:13.772Z",
+   "lastDownloaded": "2026-12-26T05:00:38.675Z",
    "isPending": false,
    "errors": "0",
    "warnings": "0"

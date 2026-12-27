@@ -1,37 +1,42 @@
 # Product images (2026-12-27)
 
-- Products: 183
+- Products: 206
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 144
+- Photo not available (compact panel, title + store button shown): 167
 - Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 183 (39 representative, 144 tile)
+- Products with a verified image: 206 (39 representative, 167 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 144 unavailable
+- By status: 39 representative, 167 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (144)
+## Products still needing an exact photo (167)
 
 - B007E9JC7W NIVEA Original Care Lip Balm
 - B00ABMASXG Bajaj Immersion 1500 Watts Water Heater Rod
 - B00B7GHQQW Orpat OEH-1220 2000-Watt Fan Heater (White)
 - B00XA8PATK Harry Potter Hogwarts Crest Keychain
+- B016ZA76QO ST. D'VENCE Alpine Winter Edition Body Lotion for Dry Skin Women & Men
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
 - B01LWYDEQ7 Pigeon Mini Handy Chopper with 3 Blades
 - B01MSAR9DS Pigeon by Stovekraft 1.5 Litre Stainless Steel Hot Electric Kettle
+- B074RHMP5R Expressions Polar Electric Bed Warmer - Electric Under Blanket, Single Bed
 - B0756K5DYZ Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar
 - B078YVH3VF ESPLANADE Brass Sleeping Buddha Reclining Statue Showpiece
+- B07BMVVJFT Collectible India Laxmi Ganesh Idol Set with Hanging Bells Wooden Temple Base
 - B07D17R2PP Philips BT3221 Beard Trimmer, 20 Settings, 90 Min Run Time
 - B07D2N8FDG Prestige Star Mixer Grinder, 750W, 3 Jars
 - B07FWWMJ6N ATMAH "Oh Not You Again" Coir Doormat
+- B07G5CH6K4 Saubhagya Global Gold Plated Khanda Sahib Symbol for Car Dashboard
 - B07JQV83CC Shining Diva Fashion Kundan Necklace Jewellery Set for Women and Girls
 - B07KMX8PLL fizzytech Star Fairy Curtain String Lights with 8 Lighting Modes, Warm White
 - B07LF3PQYF Global Grabbers Meditating Sitting Buddha Idol Statue Showpiece
+- B07LGSLR5Q YouBella Gold Plated Kundan Bridal Necklace Set with Earrings (Green)
 - B07P74K52R Sukkhi Lavish Pearl Gold Plated Wedding Jewellery Kundan Choker Necklace Set
 - B07PNJGH6Q Tamatina Religious Art Canvas Painting - Shiva Mahadev - Lord Shiva - Large Wall
 - B07R5V2W1L Shining Diva Fashion Kundan Bridal Choker Necklace Set for Women (Green)
@@ -41,11 +46,13 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0834Q1VK4 MILTON Delicious Lunch Box, 3 Steel Containers + Tumbler
 - B083KGR7BC MILTON Steel On 5 Tier Insulated Tiffin, 1.80 L
 - B084FFQK38 U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic
+- B085GP6SJK Orpat OEH-1220 Fan Heater White and OEH-1260 Fan Heater Grey Combo
 - B087FXHB6J ZEBRONICS Companion 107 Wireless Keyboard & Mouse Combo
 - B089QT2XKN BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories
 - B08F3JJ9HP Mannarcraft Nilavilakku - Kerala Brass Oil Lamp (Set of 2, 9 Inch Height)
 - B08GZ3RCHC 100LED Fairy Light Battery Operated LED Lights with Timer, Warm White, 10M
 - B08HJQYF9W fizzytech Crystal Ball String Lights 3 Meter 15 LED, Plug-in Fairy Lights
+- B08HR96F84 INTERNATIONAL GIFT Silver Plated Radha Krishna Tree Idol with Velvet Box
 - B08HZBFQC5 HUNTSMANS ERA Winter Beanie Cap, Neck Warmer and Gloves Set (3 Piece) Black
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
 - B08MV82R99 Bajaj Immersion Rod Heater
@@ -54,6 +61,8 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B08X3T1R7H Laps of Luxury Shiva Parivar Car Dashboard Hanging Idol
 - B08YYSL2BH CraftVatika Romantic Couple Gift Showpiece Glass Dome with Lighting
 - B0913LWRKP Chhariya Golden Metal Elephant Showpiece, Set of 2
+- B092VG17GH Bell electric blankets - Certified Premium Electric Blanket (Single Bed)
+- B095YYFCMJ ESPLANADE Brass - Laxmi Ganesh Saraswati Idols
 - B0965L8WVH Sawcart Couple on Scooter Figurine Showpiece, 23 cm
 - B09961Q2KF Home Self Design Cotton Table Runner, 4 Seater
 - B09GNT9WX7 12seasons Flower Jewellery Set for Women & Girls (Mehandi/Haldi/Bridal)
@@ -66,6 +75,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09NRBHC8C REFULGIX 3D Moon Lamp 15 cm with Wooden Stand
 - B09RB7BR2C AbhiKalpya Wall Photo Frame Collage, Set of 16
 - B09RXY328G VM DECOR Wooden Floating Wall Shelves, Set of 4 (Teak)
+- B09V35JR4L The Sikh Essential Gold Plated Khanda Sahib Ji Symbol, Car Dashboard
 - B09WK9BG2J M Men Style Shiva Trishul Rudraksha Damru Keychain
 - B09ZV8JZ9P Havells Electric Kettle Altro 1250 Watts 1.5 liters, Double Layered
 - B0B18R54LD Panchmukhi Rudraksha Mala, 108 Beads
@@ -77,8 +87,10 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0BFCZTYJH Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration
 - B0BGQF49SZ Lifelong Infinia Plus Room Heater, 2000-Watt Blower Heater, ISI Certified
 - B0BPCQBCNP CELLO Diamond Kitchen Storage Containers, Set of 24 with Lids
+- B0BQN515DF KALP The Talking Diary - 2027 Dated Planner
 - B0BTD6QYCW 24 Inch Tabletop Mini Christmas Tree Set with Led Lights and Ball Ornaments
 - B0BVR7PGQ7 Noise ColorFit Ultra 3 Bluetooth Calling Smart Watch, 1.96" AMOLED
+- B0BWTMK826 Baby Ganesha Idol for Car Dashboard & Home Decor
 - B0BX6XR539 Gesto USB Curtain LED String Lights
 - B0C46R8KMK Art Street Green Ceramic Flower Vase with Groove
 - B0C53VDCF7 SATYAM KRAFT Romantic Couple Figurine
@@ -93,7 +105,10 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CHWD6M18 SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272
 - B0CHWFS59C SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273
 - B0CJVMHGC6 Andme Scented Candles for Home Decor (Pack of 5)
+- B0CM3VLNF8 BEHOMA Metal Owls Votive Holder Mother and Child Set
 - B0CM8LW18Z ARK Faux Fur Woolen Stole for Women, Winter Warm Wedding Shawl, White
+- B0CMV64P7H Hasruna Enterprise Woolen Winter Cap with Neck Muffler and Hand Gloves Set
+- B0CN3CQQD3 Nimson Complete Essential Winter Care Combo Pack of 8 With Travel Pouch
 - B0CNTKLQ69 The Decor Wick Set of 3 Christmas LED Table Tree Set with Wooden Base
 - B0CNXFK6MN Party Propz Christmas Decoration Items For Home - 24 Pcs, Ornament Balls
 - B0CP13XRN4 NNS Christmas Tree Decoration Hanging Ornaments Combo Set (Pack of 25)
@@ -108,6 +123,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CYHG36QS House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in
 - B0D1R4P5JH M Men Style Lord Shiv Mahadev Bronze Keychain
 - B0D25C6QP2 Amazon Basics Artificial Plants with Pot, Pack of 8
+- B0D2P9V3H9 Desidiya Universe Crystal Ball Night Light with Wooden Base
 - B0D35XL1N2 trendDecor Craft Mahadev Shiv Ji Wall Decor LED Light Wall Hanging
 - B0D3PWW2G5 Urban Space Handmade Cotton Sofa Throw with Tassels
 - B0D8HN5Q74 3ft Small Christmas Tree with Lights, Mini Christmas Trees Tabletop Decor
@@ -131,14 +147,18 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0F6BXM35X SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3
 - B0F7LLN5KL Multi-Photo Collage Gallery Wall Set, 11 Frames
 - B0FDKKLYWV Prestige Astra 750W Mixer Grinder with 5 Jars
+- B0FJRN72WH QUEEN ART Traditional Kundan Necklace Set for Women
 - B0FKT3NB5W One94Store Deep Diya Curtain Decorative LED String Lights
 - B0FM3K8GKK Crompton 1500W Superfast heating Immersion Rod
 - B0FM3NXJP2 Lord Shiva Photo Framed Meditation
 - B0FN6BPW8J AmazonBasics Compact Portable Room Heater Electric Convection
+- B0FND92771 Sujata Room Heater for Bedroom, 2-Rod Quartz Heat, 400W & 800W
 - B0FP9KBKDF myPAPERCLIP 2027 Weekly Planner
 - B0FPD5XHSJ FLYNGO 300 LED Fairy Curtain Lights, Warm White
 - B0FQHCZ25W Longway LWIR01 1500W Immersion Water Heater Rod
 - B0FR3BZGQX Ganesha Idol for Car Dashboard, 10cm
+- B0FR97D4WV Utopia Bedding Electric Blanket for Single Bed
+- B0FS1WV36L Lifelong Electric Under Blanket for Single Bed (180 x 92 cm)
 - B0FSSTXTX9 Hastcraft Gold Metal African Elephant Showpiece
 - B0FT4R96VY ALDIVO Paper Cover Hard Bound New Year Diary 2027
 - B0FTZB3N91 CELLO Airlock Storage Canister Set of 6
@@ -150,14 +170,17 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0G2XNCZ4Y Phool Polar Express Christmas Gift Box
 - B0G3KXV7WV Jhingalala Diary 2027 Floral Hard Bound Daily & Monthly Planner
 - B0G3KZX8RY Jhingalala Diary 2027 Printed Hard Bound Daily & Monthly Planner
+- B0G3WKL185 Jagruk Journal 2027
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
 - B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
 - B0GV88KY51 Romantic Couple Idol Showpiece for Gift
 - B0GV9DND8V The Hanging Story Shiv Family Wall Painting
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable
 - B0H6G1TFF6 Art Street Collage Photo Frames, Set of 10
+- B0H7PM42DY Gold Plated Kundan Choker Necklace Set with Earrings, Antique Bridal Jewellery
 - B0H9LK148H Orient Electric Heat Prime 1500W Immersion Water Heater Rod
 - B0HG5JGJ1T Gesto Star Curtain Fairy Lights for Decoration
+- B0HLFTY3T4 HomeBasic 1500W Immersion Rod Water Heater for Bucket, Shockproof Handle
 - B0HLZ96K1V Rozi Decoration Christmas Tree Hanging Ornaments Set, 12 Pcs, Red
 - B0HN1SN4H5 Orient Electric Areva Pod Portable Room Heater
 - B0HRTGVK23 Office-Decor Christmas Tree Ornaments Set, 10 Pcs Multicolor Xmas Decorations

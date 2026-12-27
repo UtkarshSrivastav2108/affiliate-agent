@@ -4684,6 +4684,18 @@
     "at": "2026-12-26T22:06:19",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T08:42:24",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-27T08:42:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4692,7 +4704,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-26T22:06:19",
+  "status_at": "2026-12-27T08:42:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5305,6 +5317,18 @@
     "at": "2026-12-26T22:06:19",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T08:42:24",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-27T08:42:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5313,7 +5337,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-26T22:06:19",
+  "status_at": "2026-12-27T08:42:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6294,6 +6318,18 @@
     "at": "2026-12-26T22:06:19",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T08:42:24",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-27T08:42:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6302,7 +6338,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-26T22:06:19",
+  "status_at": "2026-12-27T08:42:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7353,6 +7389,18 @@
     "at": "2026-12-26T22:06:19",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T08:42:24",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-27T08:42:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7361,7 +7409,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-26T22:06:19",
+  "status_at": "2026-12-27T08:42:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -8372,6 +8420,18 @@
     "at": "2026-12-26T22:06:19",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-27T08:42:24",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-27T08:42:24",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -8380,7 +8440,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-26T22:06:19",
+  "status_at": "2026-12-27T08:42:24",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -44191,7 +44251,45 @@
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0HLZ96K1V",
+   "name": "Rozi Decoration Christmas Tree Hanging Ornaments Set, 12 Pcs, Red",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0HLZ96K1V?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0HLZ96K1V",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.8,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19",
+    "telegram": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CNXFK6MN": {
   "key": "B0CNXFK6MN",
@@ -44219,7 +44317,43 @@
   "stars": 3.8,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0CNXFK6MN",
+   "name": "Party Propz Christmas Decoration Items For Home - 24 Pcs, Ornament Balls",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0CNXFK6MN?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CNXFK6MN",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.8,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HRTGVK23": {
   "key": "B0HRTGVK23",
@@ -44249,7 +44383,45 @@
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0HRTGVK23",
+   "name": "Office-Decor Christmas Tree Ornaments Set, 10 Pcs Multicolor Xmas Decorations",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0HRTGVK23?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0HRTGVK23",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19",
+    "telegram": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CP13XRN4": {
   "key": "B0CP13XRN4",
@@ -44277,7 +44449,43 @@
   "stars": 3.6,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0CP13XRN4",
+   "name": "NNS Christmas Tree Decoration Hanging Ornaments Combo Set (Pack of 25)",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0CP13XRN4?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CP13XRN4",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.6,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FKT3NB5W": {
   "key": "B0FKT3NB5W",
@@ -44305,7 +44513,43 @@
   "stars": 3.9,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0FKT3NB5W",
+   "name": "One94Store Deep Diya Curtain Decorative LED String Lights",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0FKT3NB5W?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FKT3NB5W",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.9,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G3KZX8RY": {
   "key": "B0G3KZX8RY",
@@ -44333,7 +44577,41 @@
   "stars": 4.1,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0G3KZX8RY",
+   "name": "Jhingalala Diary 2027 Printed Hard Bound Daily & Monthly Planner",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0G3KZX8RY?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0G3KZX8RY",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.1,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FT4R96VY": {
   "key": "B0FT4R96VY",
@@ -44361,7 +44639,41 @@
   "stars": 4.4,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0FT4R96VY",
+   "name": "ALDIVO Paper Cover Hard Bound New Year Diary 2027",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0FT4R96VY?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FT4R96VY",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.4,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DNW5W2D8": {
   "key": "B0DNW5W2D8",
@@ -44389,7 +44701,41 @@
   "stars": 4.2,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0DNW5W2D8",
+   "name": "Diarymart Hard Bound New Year Planner Diary 2027, One Day a Page, A5",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0DNW5W2D8?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DNW5W2D8",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.2,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FP9KBKDF": {
   "key": "B0FP9KBKDF",
@@ -44417,7 +44763,41 @@
   "stars": 4.4,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0FP9KBKDF",
+   "name": "myPAPERCLIP 2027 Weekly Planner",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0FP9KBKDF?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FP9KBKDF",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.4,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FV2ZDBJ6": {
   "key": "B0FV2ZDBJ6",
@@ -44447,7 +44827,43 @@
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0FV2ZDBJ6",
+   "name": "Mimikry 2027 Desk Calendar",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0FV2ZDBJ6?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FV2ZDBJ6",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19",
+    "telegram": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DK1SC38C": {
   "key": "B0DK1SC38C",
@@ -44475,7 +44891,41 @@
   "stars": 4.4,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0DK1SC38C",
+   "name": "ESCAPER Motivational Desk Calendar 2027 (A5 Size), Inspirational Quotes",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0DK1SC38C?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DK1SC38C",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.4,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BCVRD1D8": {
   "key": "B0BCVRD1D8",
@@ -44505,7 +44955,39 @@
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0BCVRD1D8",
+   "name": "OSMOSIS Santa Claus Dress Costume for Baby Boys Girls Kids (7-10 Years)",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0BCVRD1D8?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0BCVRD1D8",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19",
+    "telegram": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09LV1CMGH": {
   "key": "B09LV1CMGH",
@@ -44533,7 +45015,43 @@
   "stars": 3.7,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B09LV1CMGH",
+   "name": "Lifelong 2000 Watt Room Heater for Home with 3 Air Settings (LLFH921, White)",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B09LV1CMGH?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B09LV1CMGH",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.7,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09M789BBH": {
   "key": "B09M789BBH",
@@ -44561,7 +45079,41 @@
   "stars": 3.8,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B09M789BBH",
+   "name": "nantan Handicrafts Love Couple Showpiece for Anniversary and Wedding Gifts",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B09M789BBH?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B09M789BBH",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.8,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GV88KY51": {
   "key": "B0GV88KY51",
@@ -44589,7 +45141,41 @@
   "stars": 4.3,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0GV88KY51",
+   "name": "Romantic Couple Idol Showpiece for Gift",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0GV88KY51?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0GV88KY51",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.3,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HN1SN4H5": {
   "key": "B0HN1SN4H5",
@@ -44617,7 +45203,43 @@
   "stars": 4.0,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0HN1SN4H5",
+   "name": "Orient Electric Areva Pod Portable Room Heater",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0HN1SN4H5?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0HN1SN4H5",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0H9LK148H": {
   "key": "B0H9LK148H",
@@ -44645,7 +45267,43 @@
   "stars": 4.1,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0H9LK148H",
+   "name": "Orient Electric Heat Prime 1500W Immersion Water Heater Rod",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0H9LK148H?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0H9LK148H",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.1,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FQHCZ25W": {
   "key": "B0FQHCZ25W",
@@ -44673,7 +45331,43 @@
   "stars": 3.8,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0FQHCZ25W",
+   "name": "Longway LWIR01 1500W Immersion Water Heater Rod",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0FQHCZ25W?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FQHCZ25W",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.8,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DP2S1Y2N": {
   "key": "B0DP2S1Y2N",
@@ -44701,7 +45395,41 @@
   "stars": 4.2,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0DP2S1Y2N",
+   "name": "Kaameri Bazaar Table Calendar 2027 for Office & Desk",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0DP2S1Y2N?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DP2S1Y2N",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.2,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08HZBFQC5": {
   "key": "B08HZBFQC5",
@@ -44729,7 +45457,37 @@
   "stars": 4.1,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B08HZBFQC5",
+   "name": "HUNTSMANS ERA Winter Beanie Cap, Neck Warmer and Gloves Set (3 Piece) Black",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B08HZBFQC5?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B08HZBFQC5",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.1,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CM8LW18Z": {
   "key": "B0CM8LW18Z",
@@ -44757,7 +45515,37 @@
   "stars": 3.9,
   "verified_at": "2026-12-26",
   "status_at": "2026-12-26T22:06:19",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0CM8LW18Z",
+   "name": "ARK Faux Fur Woolen Stole for Women, Winter Warm Wedding Shawl, White",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0CM8LW18Z?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CM8LW18Z",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.9,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-26",
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-26T22:06:19"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09NSHQC2H": {
   "key": "B09NSHQC2H",
@@ -44775,7 +45563,33 @@
   "category": "Personal Care",
   "store": "amazon",
   "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B09NSHQC2H",
+   "name": "Lifelong Electric Hot Water Bag",
+   "category": "Personal Care",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07KTR55X3": {
   "key": "B07KTR55X3",
@@ -44793,7 +45607,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B07KTR55X3",
+   "name": "Kriti Women's Viscose Woollen Self Print Soft Winter Shawl Stole (Light Camel)",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FZBWWYYV": {
   "key": "B0FZBWWYYV",
@@ -44811,7 +45651,33 @@
   "category": "Beauty",
   "store": "amazon",
   "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FZBWWYYV",
+   "name": "Meglow Cold Cream (125g) + Lip Shiner SPF 15 Lip Balm Combo",
+   "category": "Beauty",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GN2HJP1T": {
   "key": "B0GN2HJP1T",
@@ -44829,7 +45695,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GN2HJP1T",
+   "name": "sk 105 Indian Bridal Kundan Choker Set with Earrings & Maang Tikka",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FZJ5954W": {
   "key": "B0FZJ5954W",
@@ -44847,7 +45739,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FZJ5954W",
+   "name": "Elegant Kundan Pearl Bridal Jewelry Set",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08VJHMNY2": {
   "key": "B08VJHMNY2",
@@ -44865,7 +45783,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B08VJHMNY2",
+   "name": "MarkQues Black Leather Wallet & Reversible Belt Combo Gift Set for Men",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08NDD226S": {
   "key": "B08NDD226S",
@@ -44883,7 +45827,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B08NDD226S",
+   "name": "WildHorn Gift Hamper for Men - RFID Protected Leather Wallet & Belt Combo",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08PW4KDGR": {
   "key": "B08PW4KDGR",
@@ -44901,7 +45871,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B08PW4KDGR",
+   "name": "Best Wallet and Belt Men's Combo Gift Set",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B085ZTF6TX": {
   "key": "B085ZTF6TX",
@@ -44919,7 +45915,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B085ZTF6TX",
+   "name": "TheYaYaCafe Motivational Gift Car Hanging Accessory with Wooden Keychain",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DZ6QCFSR": {
   "key": "B0DZ6QCFSR",
@@ -44937,7 +45959,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DZ6QCFSR",
+   "name": "SIGN EVER Cute Keychain with Key Holder for Couples",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08M66SWVD": {
   "key": "B08M66SWVD",
@@ -44953,7 +46001,33 @@
   "channels": {},
   "title": "StatueStudio 2 Pcs Brass Decorative Diya with Ganesha Laxmi Design",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B08M66SWVD",
+   "name": "StatueStudio 2 Pcs Brass Decorative Diya with Ganesha Laxmi Design",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0C6FGHP3T": {
   "key": "B0C6FGHP3T",
@@ -44969,7 +46043,33 @@
   "channels": {},
   "title": "CraftVatika Metal Radha Krishna Gift for Anniversary Marriage, Velvet Box",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0C6FGHP3T",
+   "name": "CraftVatika Metal Radha Krishna Gift for Anniversary Marriage, Velvet Box",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09DT612G7": {
   "key": "B09DT612G7",
@@ -44985,7 +46085,33 @@
   "channels": {},
   "title": "INTERNATIONAL GIFT Copper Metal Radha Krishna Idol with Gift Box",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09DT612G7",
+   "name": "INTERNATIONAL GIFT Copper Metal Radha Krishna Idol with Gift Box",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0B8J7MW41": {
   "key": "B0B8J7MW41",
@@ -45001,7 +46127,33 @@
   "channels": {},
   "title": "DIVINITI Khanda Sahib Idol Photo Frame for Car Dashboard, Table Decor",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0B8J7MW41",
+   "name": "DIVINITI Khanda Sahib Idol Photo Frame for Car Dashboard, Table Decor",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CVXSK3BT": {
   "key": "B0CVXSK3BT",
@@ -45017,7 +46169,33 @@
   "channels": {},
   "title": "Whixant Magnetic Car Windscreen Cover, Frost Anti Fog, with Mirror Covers",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CVXSK3BT",
+   "name": "Whixant Magnetic Car Windscreen Cover, Frost Anti Fog, with Mirror Covers",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CGJ3XFWC": {
   "key": "B0CGJ3XFWC",
@@ -45033,7 +46211,33 @@
   "channels": {},
   "title": "Winter Windshield Cover for Ice and Snow",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CGJ3XFWC",
+   "name": "Winter Windshield Cover for Ice and Snow",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BHHQ9ZDC": {
   "key": "B0BHHQ9ZDC",
@@ -45049,7 +46253,33 @@
   "channels": {},
   "title": "WARMEX HOME APPLIANCES Portable Electric Room Fan Heater for Winter",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BHHQ9ZDC",
+   "name": "WARMEX HOME APPLIANCES Portable Electric Room Fan Heater for Winter",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FRNKQYMP": {
   "key": "B0FRNKQYMP",
@@ -45065,7 +46295,33 @@
   "channels": {},
   "title": "Avni Prints 2027 Diary with Dates, Daily Planner Full Page Per Day",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FRNKQYMP",
+   "name": "Avni Prints 2027 Diary with Dates, Daily Planner Full Page Per Day",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HMJT5YL5": {
   "key": "B0HMJT5YL5",
@@ -45081,7 +46337,33 @@
   "channels": {},
   "title": "Ceramic Happy Rabbit Couple Showpiece for Home Decor & Wedding Gifts",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HMJT5YL5",
+   "name": "Ceramic Happy Rabbit Couple Showpiece for Home Decor & Wedding Gifts",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DW517VCC": {
   "key": "B0DW517VCC",
@@ -45097,7 +46379,33 @@
   "channels": {},
   "title": "Customized Premium Wallet Belt Perfume Combo For Men Gift Set",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DW517VCC",
+   "name": "Customized Premium Wallet Belt Perfume Combo For Men Gift Set",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CF2D7SNJ": {
   "key": "B0CF2D7SNJ",
@@ -45113,7 +46421,33 @@
   "channels": {},
   "title": "Puremazing Soy Wax Candle Premium Gift Set - 4 Scented Candle Jars",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CF2D7SNJ",
+   "name": "Puremazing Soy Wax Candle Premium Gift Set - 4 Scented Candle Jars",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CYTDQ3YF": {
   "key": "B0CYTDQ3YF",
@@ -45129,7 +46463,33 @@
   "channels": {},
   "title": "One94Store 3D Galaxy Crystal Ball Night Lamp with Wooden Base",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CYTDQ3YF",
+   "name": "One94Store 3D Galaxy Crystal Ball Night Lamp with Wooden Base",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CN3LBKMJ": {
   "key": "B0CN3LBKMJ",
@@ -45145,6 +46505,32 @@
   "channels": {},
   "title": "Women Stole Woolen Designer Embroidery Shawls For Winter (Grey & Pink)",
   "status_at": "2026-12-26T22:06:19",
-  "source": "verified-auto-2026-12-26-rejected.json"
+  "source": "verified-auto-2026-12-26-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CN3LBKMJ",
+   "name": "Women Stole Woolen Designer Embroidery Shawls For Winter (Grey & Pink)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }
