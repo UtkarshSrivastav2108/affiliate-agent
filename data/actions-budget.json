@@ -2388,8 +2388,12 @@
   "52249824218": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "52257192159": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2501,
- "checked_at": "2026-12-28T14:01"
+ "used": 2502,
+ "checked_at": "2026-12-28T14:31"
 }
