@@ -5441,22 +5441,22 @@
  "B0FLXZV4XR": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/INTERNATIONAL-Spiritual-Significance-Devotion-Bringing/dp/B0FLXZV4XR"
  },
  "B0CV2H3HZN": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/CraftVatika-Krishna-Wedding-Decorative-Showpiece/dp/B0CV2H3HZN"
  },
  "B08KF66H4V": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Ascension-Designer-Krishna-Showpiece-Decoration/dp/B08KF66H4V?s=bazaar"
  },
  "B07XLZ5D7T": {
@@ -5476,29 +5476,29 @@
  "B0DD4S6ZVV": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Viventiq-painting-decoration-without-Mahadev/dp/B0DD4S6ZVV"
  },
  "B0DGQQN9HH": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Karvaan-Bahubali-Ganesha-Handcrafted-Bajrangbali/dp/B0DGQQN9HH"
  },
  "B094CWG1QB": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Shoppersduniya-Sitting-Hanuman-Dashboard-Showpiece/dp/B094CWG1QB"
  },
  "B0H8HZ5TLG": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.6",
   "evidence": "https://www.amazon.in/Dashboard-Freshener-Automatic-Fragrance-Decorative/dp/B0H8HZ5TLG"
  },
  "B00NNODZG6": {
@@ -5511,43 +5511,43 @@
  "B0DW8MKMT1": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/NEODRIFT-NeoWheel-Premium-Perfume-Freshener/dp/B0DW8MKMT1"
  },
  "B0CVQ6SQKF": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Perfume-Dashboard-Refreshing-Freshener-Eliminator/dp/B0CVQ6SQKF"
  },
  "B0FLFWSXJ5": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Pretty-Car-Air-Freshener-Dashboard/dp/B0FLFWSXJ5"
  },
  "B08P3844WP": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Orient-Electric-Stark-Room-heater/dp/B08P3844WP"
  },
  "B085GPW32G": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "5.0",
   "evidence": "https://www.amazon.in/Orpat-OEH-1220-2000-Watt-Heater-1200-Watt/dp/B085GPW32G"
  },
  "B0CGHM332K": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Orpat-OEH-1220-Climate-Control-Element/dp/B0CGHM332K"
  },
  "B0G2CQT8RD": {
@@ -5581,8 +5581,8 @@
  "B0FRFSQDNH": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.8",
   "evidence": "https://www.amazon.in/Garnet-String-Curtain-Lights-Design/dp/B0FRFSQDNH"
  },
  "B0FYWMK1TS": {
@@ -5602,8 +5602,8 @@
  "B0C2J2VLFY": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.5",
   "evidence": "https://www.amazon.in/Giftana-Personalized-Keychain-Personalised-Business/dp/B0C2J2VLFY"
  },
  "B0DNJQ7RHS": {
@@ -5616,15 +5616,15 @@
  "B0H26N21R9": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Cross-Art-Corporate-Customise-Customize/dp/B0H26N21R9"
  },
  "B0H2BBZ2Z2": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Leatherette-Corporate-Notebook-Keychain-Business/dp/B0H2BBZ2Z2"
  },
  "B0DN1DYPK9": {
@@ -5637,15 +5637,92 @@
  "B0F9QBGR6W": {
   "attempts": 1,
   "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/CORPORATE-PORIUM-Personalized-Customized-Employees-Black/dp/B0F9QBGR6W"
  },
  "B0HR6CHSRD": {
   "attempts": 1,
   "last": "2026-12-28",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": "https://www.amazon.in/Anoka-Radha-Krishna-Idol-Housewarming/dp/B0HR6CHSRD"
+ },
+ "B0C1794DMK": {
+  "attempts": 1,
+  "last": "2026-12-28",
   "outcome": "retry",
   "detail": "not confirmed in search results",
-  "evidence": "https://www.amazon.in/Anoka-Radha-Krishna-Idol-Housewarming/dp/B0HR6CHSRD"
+  "evidence": "https://www.amazon.in/Shiva-Arts-Craft-Paintings-Decoration/dp/B0C1794DMK"
+ },
+ "B07QMHL36Y": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Walls-Murals-Painting-Copyright-Protected/dp/B07QMHL36Y"
+ },
+ "B0DFC48VC6": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "4.5",
+  "evidence": "https://www.amazon.in/Arkasto-Painting-Sparkle-Laminated-Bedroom/dp/B0DFC48VC6"
+ },
+ "B0FLPWMY57": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Mshine-Tealight-Multipurpose-Decoration-Multicolor/dp/B0FLPWMY57"
+ },
+ "B0FVW32J9V": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Golden-Lotus-Tealight-Candle-Holders/dp/B0FVW32J9V"
+ },
+ "B0FTZ893XQ": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Marble-Tealight-Candle-Holders-Interior/dp/B0FTZ893XQ"
+ },
+ "B0HBB5V9DV": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Handcrafted-Brass-Tealight-Candle-Holders/dp/B0HBB5V9DV"
+ },
+ "B0FTMBZ258": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Designer-Tealight-Festival-Decoration-Spiritual/dp/B0FTMBZ258"
+ },
+ "B0CWCY1YHF": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/BOOGYWOOGY-Vande-Bharat-Express-Train/dp/B0CWCY1YHF"
+ },
+ "B0FCXVTFH3": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/MAZEDAR-PLAY-Bharat-Battery-Operated/dp/B0FCXVTFH3"
+ },
+ "B0HT68KFXP": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Rechargeable-Electric-Velvet-Warmer-Cut-Off/dp/B0HT68KFXP"
  }
 }

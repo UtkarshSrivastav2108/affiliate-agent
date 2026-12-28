@@ -670,5 +670,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "papa-aur-car-shaukeen-ke-liye-gift-kaise-chune"
+ },
+ {
+  "date": "2026-12-28",
+  "cluster": "tiffin-box",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-28",
+  "cluster": "shawl-women",
+  "lang": "hi",
+  "status": "published",
+  "slug": "mahilaon-ke-liye-shawl-kaise-chune"
  }
 ]

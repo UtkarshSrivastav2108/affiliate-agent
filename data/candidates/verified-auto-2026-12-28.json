@@ -218,5 +218,125 @@
   "_verified_by": "search-check agent (WebSearch only), 2026-12-28",
   "verified_at": "2026-12-28T09:05",
   "_evidence": "https://www.amazon.in/Giftana-Personalized-Personalised-Corporate-Christmas/dp/B0DN1DYPK9"
+ },
+ {
+  "asin": "B0H8HZ5TLG",
+  "title": "Solar Car Dashboard Air Freshener with Rotating Perfume Diffuser",
+  "category": "Car Accessories",
+  "blurb": "A solar powered rotating perfume diffuser for the dashboard.",
+  "seen_at": "https://www.amazon.in/Dashboard-Freshener-Automatic-Fragrance-Decorative/dp/B0H8HZ5TLG",
+  "trend": {
+   "source": "bestseller",
+   "detail": "Solar rotating diffusers feature prominently in the Automobile Aroma Diffusers Best Sellers list (category-level signal)",
+   "evidence_url": "https://www.amazon.in/gp/bestsellers/automotive/52296795031"
+  },
+  "discovered_at": "2026-12-28T09:03",
+  "source": "trending-agent",
+  "_stars": 4.6,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-28",
+  "verified_at": "2026-12-28T22:05",
+  "_evidence": "https://www.amazon.in/Dashboard-Freshener-Automatic-Fragrance-Decorative/dp/B0H8HZ5TLG"
+ },
+ {
+  "asin": "B0FRFSQDNH",
+  "title": "wipro Garnet 10 Meter String Light for Home Décor",
+  "category": "Home Decor",
+  "blurb": "A ten metre string light for decorating the home.",
+  "seen_at": "https://www.amazon.in/Garnet-String-Curtain-Lights-Design/dp/B0FRFSQDNH",
+  "trend": {
+   "source": "season",
+   "detail": "New Year party and wedding season lighting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-28T09:03",
+  "source": "trending-agent",
+  "_stars": 4.8,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-28",
+  "verified_at": "2026-12-28T22:06",
+  "_evidence": "https://www.amazon.in/Garnet-String-Curtain-Lights-Design/dp/B0FRFSQDNH"
+ },
+ {
+  "asin": "B0C2J2VLFY",
+  "title": "Giftana Personalized Diary with Pen and Metal Keychain Gift Set",
+  "category": "Gifts & Decor",
+  "blurb": "A personalised diary, pen and keychain gift set.",
+  "seen_at": "https://www.amazon.in/Giftana-Personalized-Keychain-Personalised-Business/dp/B0C2J2VLFY",
+  "trend": {
+   "source": "season",
+   "detail": "New Year corporate and personal gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-28T09:03",
+  "source": "trending-agent",
+  "_stars": 4.5,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-28",
+  "verified_at": "2026-12-28T22:06",
+  "_evidence": "https://www.amazon.in/Giftana-Personalized-Keychain-Personalised-Business/dp/B0C2J2VLFY"
+ },
+ {
+  "asin": "B07QMHL36Y",
+  "title": "Walls and Murals Seven Running Horses Vastu Painting, Peel and Stick",
+  "category": "Home Decor",
+  "blurb": "A peel and stick seven horses poster for walls.",
+  "seen_at": "https://www.amazon.in/Walls-Murals-Painting-Copyright-Protected/dp/B07QMHL36Y",
+  "trend": {
+   "source": "season",
+   "detail": "New Year Vastu-themed home decor",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-28T09:03",
+  "source": "trending-agent",
+  "_stars": 4.1,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-28",
+  "verified_at": "2026-12-28T22:06",
+  "_evidence": "https://www.amazon.in/Walls-Murals-Painting-Copyright-Protected/dp/B07QMHL36Y"
+ },
+ {
+  "asin": "B0DFC48VC6",
+  "title": "Arkasto Seven Horses Vastu Art, Golden Frame, 40 cm x 40 cm",
+  "category": "Home Decor",
+  "blurb": "A golden-framed seven horses artwork for home or office.",
+  "seen_at": "https://www.amazon.in/Arkasto-Painting-Sparkle-Laminated-Bedroom/dp/B0DFC48VC6",
+  "trend": {
+   "source": "season",
+   "detail": "New Year Vastu-themed home decor",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-28T09:03",
+  "source": "trending-agent",
+  "_stars": 4.5,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-28",
+  "verified_at": "2026-12-28T22:06",
+  "_evidence": "https://www.amazon.in/Arkasto-Painting-Sparkle-Laminated-Bedroom/dp/B0DFC48VC6"
+ },
+ {
+  "asin": "B085GPW32G",
+  "title": "Orpat OEH-1220 2000W Fan Heater & OEI 187 1200W Dry Iron Combo",
+  "category": "Home & Kitchen",
+  "blurb": "A combo pairing an Orpat fan heater with a dry iron.",
+  "seen_at": "https://www.amazon.in/Orpat-OEH-1220-2000-Watt-Heater-1200-Watt/dp/B085GPW32G",
+  "trend": {
+   "source": "season",
+   "detail": "Winter demand for fan heaters",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-28T09:03",
+  "source": "trending-agent",
+  "_stars": 5.0,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-28",
+  "verified_at": "2026-12-28T22:07",
+  "_evidence": "https://www.amazon.in/Orpat-OEH-1220-2000-Watt-Heater-1200-Watt/dp/B085GPW32G"
  }
 ]

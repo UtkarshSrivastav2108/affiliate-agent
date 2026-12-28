@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-28",
+ "channel": "telegram",
+ "status": "prepared (not sent)",
+ "picks": [
+  {
+   "campaign": "evergreen-devotional",
+   "product": "B095YYFCMJ",
+   "title": "ESPLANADE Brass - Laxmi Ganesh Saraswati Idols",
+   "category": "Devotional",
+   "score": 71.4
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B0BFCZTYJH",
+   "title": "Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration",
+   "category": "Home Decor",
+   "score": 67.5
+  },
+  {
+   "campaign": "evergreen-kitchen",
+   "product": "B0HLFTY3T4",
+   "title": "HomeBasic 1500W Immersion Rod Water Heater for Bucket, Shockproof Handle",
+   "category": "Home & Kitchen",
+   "score": 60.0
+  },
+  {
+   "campaign": "evergreen-car",
+   "product": "B0FR3BZGQX",
+   "title": "Ganesha Idol for Car Dashboard, 10cm",
+   "category": "Car Dashboard Idols",
+   "score": 65.9
+  },
+  {
+   "campaign": "evergreen-devotional",
+   "product": "B0BCVW3TKJ",
+   "title": "kunya Moving Hand Solar Powered Ganesha Statue for Car Dashboard",
+   "category": "Car Dashboard Idols",
+   "score": 65.4
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B0F5KGC7N7",
+   "title": "Soul Spark Wedding Gift Couple Showpiece",
+   "category": "Gifts & Decor",
+   "score": 65.9
+  }
+ ]
+}

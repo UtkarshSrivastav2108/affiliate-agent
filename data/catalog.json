@@ -4720,6 +4720,18 @@
     "at": "2026-12-28T08:41:43",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4728,7 +4740,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-28T08:41:43",
+  "status_at": "2026-12-28T22:07:05",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5377,6 +5389,18 @@
     "at": "2026-12-28T08:41:43",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5385,7 +5409,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-28T08:41:43",
+  "status_at": "2026-12-28T22:07:05",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6402,6 +6426,18 @@
     "at": "2026-12-28T08:41:43",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6410,7 +6446,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-28T08:41:43",
+  "status_at": "2026-12-28T22:07:05",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7497,6 +7533,18 @@
     "at": "2026-12-28T08:41:43",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7505,7 +7553,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-28T08:41:43",
+  "status_at": "2026-12-28T22:07:05",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -8552,6 +8600,18 @@
     "at": "2026-12-28T08:41:43",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -8560,7 +8620,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-28T08:41:43",
+  "status_at": "2026-12-28T22:07:05",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -45669,21 +45729,35 @@
  },
  "B09NSHQC2H": {
   "key": "B09NSHQC2H",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-26T22:06:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
-  "channels": {},
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
   "title": "Lifelong Electric Hot Water Bag",
   "category": "Personal Care",
   "store": "amazon",
-  "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site",
   "offer": {
    "offer_id": "amzn:B09NSHQC2H",
    "name": "Lifelong Electric Hot Water Bag",
@@ -45709,25 +45783,41 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 3.8,
+  "verified_at": "2026-12-28"
  },
  "B07KTR55X3": {
   "key": "B07KTR55X3",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-26T22:06:19",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
-  "channels": {},
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
   "title": "Kriti Women's Viscose Woollen Self Print Soft Winter Shawl Stole (Light Camel)",
   "category": "Fashion",
   "store": "amazon",
-  "status_at": "2026-12-26T22:06:19",
-  "source": "research-agent",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site",
   "offer": {
    "offer_id": "amzn:B07KTR55X3",
    "name": "Kriti Women's Viscose Woollen Self Print Soft Winter Shawl Stole (Light Camel)",
@@ -45753,7 +45843,9 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 3.8,
+  "verified_at": "2026-12-28"
  },
  "B0FZBWWYYV": {
   "key": "B0FZBWWYYV",
@@ -48963,5 +49055,1063 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "1526624575": {
+  "key": "1526624575",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05",
+   "telegram": "2026-12-28T22:07:05"
+  },
+  "title": "Harry Potter Slytherin House Editions Box Set",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "1408856778": {
+  "key": "1408856778",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05",
+   "telegram": "2026-12-28T22:07:05"
+  },
+  "title": "Harry Potter : The Complete Collection (Set of 7 Books)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "1526620294": {
+  "key": "1526620294",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Harry Potter 1-3 Box Set",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "1546172882": {
+  "key": "1546172882",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05",
+   "telegram": "2026-12-28T22:07:05"
+  },
+  "title": "Harry Potter Paperback Box Set Books 1-7 (Deluxe Edition with Stenciled Edges)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.8,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B00PQDO5W0": {
+  "key": "B00PQDO5W0",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Havells Comforter 2000 Watt Room Heater with Overheat Protection",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.9,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B00O24PUO6": {
+  "key": "B00O24PUO6",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Orpat OEH-1260 2000-Watt Fan Heater (Grey)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B01IQYO12O": {
+  "key": "B01IQYO12O",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Milton Glassy 500 Thermosteel Vacuum Insulated Flask, 500 ml",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.2,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B07YLT853Z": {
+  "key": "B07YLT853Z",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Milton Glassy 1000 Thermosteel Vacuum Insulated Flask with Jacket 1000 ml",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.6,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B0DCC3ZJ2V": {
+  "key": "B0DCC3ZJ2V",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Anupam Flxy 2027 Diary A5, 365 Days Daily Planner, One Page Per Day (Grey)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.2,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B0GXQ78YY1": {
+  "key": "B0GXQ78YY1",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05",
+   "telegram": "2026-12-28T22:07:05"
+  },
+  "title": "Brass Buddha Statue for Home Decor",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B09YN35WB8": {
+  "key": "B09YN35WB8",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Lux Inferno Mens Cotton Thermal Set (Charcoal Melange)",
+  "category": "Fashion",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B01FSTMWHQ": {
+  "key": "B01FSTMWHQ",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Lucky Jewellery White Gold Plated Kundan Bridal Wedding Set for Women",
+  "category": "Fashion",
+  "store": "amazon",
+  "stars": 4.8,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B09KCKRF7G": {
+  "key": "B09KCKRF7G",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "DIYA JEWELLERY Traditional Kundan Bridal Jewellery Set (Peach)",
+  "category": "Fashion",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B07VNFP3C2": {
+  "key": "B07VNFP3C2",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Prestige 1.5 Litre Kettle 1500-watts, Red",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.9,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B00MIYM0VS": {
+  "key": "B00MIYM0VS",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Milton Flip Lid 1000 Thermosteel Water Bottle",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.2,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B00NIWHQVI": {
+  "key": "B00NIWHQVI",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "Milton Flip Lid 500 Thermosteel Water Bottle",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.2,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B08PZ72J5G": {
+  "key": "B08PZ72J5G",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "NUTRI MIRACLE Nut and Chocolate Gift Hamper for Corporate Events and Employees",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 3.6,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B0D9S1V9QY": {
+  "key": "B0D9S1V9QY",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-28T22:07:05",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-28T22:07:05",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-28T22:07:05"
+  },
+  "title": "LUMONY Electric Hot Water Bag Heat Pad with Charging Cord (Multicolour)",
+  "category": "Personal Care",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2026-12-28",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "build_site"
+ },
+ "B0HT68KFXP": {
+  "key": "B0HT68KFXP",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Large Rechargeable Electric Hot Water Bag 1L with Cozy Fur Velvet",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0F9SSGFNK": {
+  "key": "B0F9SSGFNK",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "WAZDORF Velvet Electric Hot Water Bag",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0HT66HPFN": {
+  "key": "B0HT66HPFN",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "1L Electric Hot Water Bag with Cozy Velvet Fur for Body Comfort",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0FTW2KPP1": {
+  "key": "B0FTW2KPP1",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Premium Wool Shawl for Men & Women",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0DX7J9YCD": {
+  "key": "B0DX7J9YCD",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "LAVISHABLE Winter Acrylic Woolen Checkered Muffler/Stole/Shawl Combo",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0CX5F1C1K": {
+  "key": "B0CX5F1C1K",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Blessings Set Of 2 Metal Ganesha Keychain",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0HTZNH6B5": {
+  "key": "B0HTZNH6B5",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Orange Kundan Necklace Set with Matching Earrings, Gold Plated",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0HPTF478B": {
+  "key": "B0HPTF478B",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Kundan & Champagne Crystal Necklace, Earrings and Maangtikka Choker Set",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B08T5XMCFD": {
+  "key": "B08T5XMCFD",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Traditional Kundan & Pearl Red Gold Plated Meenakari Jewellery Set",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0C1794DMK": {
+  "key": "B0C1794DMK",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Shiva Arts N Craft Vastu Seven Running Horses Wall Painting, Framed",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0FLPWMY57": {
+  "key": "B0FLPWMY57",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Mshine Metal Brass Diyas Tealight Candle Holder Set",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0FVW32J9V": {
+  "key": "B0FVW32J9V",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Golden Lotus Tealight Candle Holders for Home Decor, Set of 2",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0FTZ893XQ": {
+  "key": "B0FTZ893XQ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "White Marble Tealight Candle Holders with Brass Interior",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0HBB5V9DV": {
+  "key": "B0HBB5V9DV",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Handcrafted Brass Lotus Urli Diya Stand with Tealight Candle Holders",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0FTMBZ258": {
+  "key": "B0FTMBZ258",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Krafted Glam Marble Brass Diya with Marble Base & Metal Holder",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0CWCY1YHF": {
+  "key": "B0CWCY1YHF",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "BOOGYWOOGY Vande Bharat Express Toy Train Set",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0FCXVTFH3": {
+  "key": "B0FCXVTFH3",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-28T22:07:05",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "MazedarPlay Vande Bharat Express Train Toy",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "research-agent"
+ },
+ "B0FLXZV4XR": {
+  "key": "B0FLXZV4XR",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "INTERNATIONAL GIFT Gold Plated Radha Krishna Idol for Home/Gift",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0CV2H3HZN": {
+  "key": "B0CV2H3HZN",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CraftVatika Radha Krishna with Cow Marble Dust Idol, 11 Inch",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B08KF66H4V": {
+  "key": "B08KF66H4V",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Ascension Metal Radha Krishna Idol Decorative Showpiece (7 x 6 Inches) Gold",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0DD4S6ZVV": {
+  "key": "B0DD4S6ZVV",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Viventiq Lord Shiva Painting for Wall Decoration",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0DGQQN9HH": {
+  "key": "B0DGQQN9HH",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Karvaan Combo Bahubali Hanuman & Lord Ganesha Car Dashboard Idol",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B094CWG1QB": {
+  "key": "B094CWG1QB",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Shoppersduniya Hanuman Idol Car Dashboard",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0DW8MKMT1": {
+  "key": "B0DW8MKMT1",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "NEODRIFT 'NeoWheel' Dashboard Car Air Freshener (Set of 1)",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0CVQ6SQKF": {
+  "key": "B0CVQ6SQKF",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Car Perfume Gel Dashboard Air Freshener Combo 2 Pack",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0FLFWSXJ5": {
+  "key": "B0FLFWSXJ5",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Pretty Car Air Freshener Dashboard Perfume for Car, Home & Offices",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0H26N21R9": {
+  "key": "B0H26N21R9",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Cross Art Premium Office Diary Gift Set with Metal Pen & Keychain",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0H2BBZ2Z2": {
+  "key": "B0H2BBZ2Z2",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "GLIQO 5-in-1 Leatherette Corporate Gift Set, Bottle Green",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0F9QBGR6W": {
+  "key": "B0F9QBGR6W",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CORPORATE PORIUM Personalized Diary, Pen & Metal Keychain Gift Set, Black",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0HR6CHSRD": {
+  "key": "B0HR6CHSRD",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Anoka Radha Krishna Idol in Glass Dome",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B08P3844WP": {
+  "key": "B08P3844WP",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Orient Electric Stark Quartz Room Heater",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
+ },
+ "B0CGHM332K": {
+  "key": "B0CGHM332K",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-28T22:07:05",
+    "source": "verified-auto-2026-12-28-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Orpat OEH-1220 Climate Control Element Heaters",
+  "status_at": "2026-12-28T22:07:05",
+  "source": "verified-auto-2026-12-28-rejected.json"
  }
 }
