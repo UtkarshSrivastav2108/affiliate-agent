@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-28",
+ "size": 15,
+ "mix": {
+  "trending": 7,
+  "deal": 0,
+  "evergreen": 8
+ },
+ "note": "",
+ "items": [
+  {
+   "key": "B0CPYHZLV5",
+   "title": "Ritwika's Abstract Lord Shiva Canvas, Brown",
+   "category": "Shiva Paintings",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 81.8,
+   "focus": true,
+   "final": 55.9,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0GXQ78YY1",
+   "title": "Brass Buddha Statue for Home Decor",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 62,
+   "deal_score": 0,
+   "base_score": 57.4,
+   "focus": false,
+   "final": 53.5,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Buddha statues appear in Amazon.in Home Decorative Accessories Best Sellers",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/kitchen/22809165031"
+   }
+  },
+  {
+   "key": "B0DDY6MJGR",
+   "title": "999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait",
+   "category": "Shiva Paintings",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 74.9,
+   "focus": true,
+   "final": 52.5,
+   "kind": "evergreen",
+   "trend": {
+    "source": "festival",
+    "detail": "Post-Diwali home décor refresh and devotional gifting drive strong demand for Shiva canvas paintings",
+    "evidence_url": "https://www.amazon.in/shiva-canvas-painting/s?k=shiva+canvas+painting"
+   }
+  },
+  {
+   "key": "1546172882",
+   "title": "Harry Potter Paperback Box Set Books 1-7 (Deluxe Edition with Stenciled Edges)",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 52,
+   "deal_score": 0,
+   "base_score": 58.4,
+   "focus": false,
+   "final": 50.0,
+   "kind": "trending",
+   "trend": {
+    "source": "google-trends",
+    "detail": "'harry potter series severus snape' is trending in India (1000+)",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "1526624575",
+   "title": "Harry Potter Slytherin House Editions Box Set",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 52,
+   "deal_score": 0,
+   "base_score": 56.4,
+   "focus": false,
+   "final": 49.0,
+   "kind": "trending",
+   "trend": {
+    "source": "google-trends",
+    "detail": "'harry potter series severus snape' is trending in India (1000+)",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "1408856778",
+   "title": "Harry Potter : The Complete Collection (Set of 7 Books)",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 52,
+   "deal_score": 0,
+   "base_score": 56.4,
+   "focus": false,
+   "final": 49.0,
+   "kind": "trending",
+   "trend": {
+    "source": "google-trends",
+    "detail": "'harry potter series severus snape' is trending in India (1000+)",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "1526620294",
+   "title": "Harry Potter 1-3 Box Set",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 52,
+   "deal_score": 0,
+   "base_score": 56.4,
+   "focus": false,
+   "final": 49.0,
+   "kind": "trending",
+   "trend": {
+    "source": "google-trends",
+    "detail": "'harry potter series severus snape' is trending in India (1000+)",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CWLPD8VP",
+   "title": "THE DECOR COMPANY Metal Analog Wall Clock Floral Design",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 67.4,
+   "focus": true,
+   "final": 48.7,
+   "kind": "evergreen",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding season and housewarming gifting in November–December boost decorative wall clock sales on Amazon.in",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CLHWY2WN",
+   "title": "Fabture Woolen Shawl for Women Winter Wear Warm Shawls Green",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 65.9,
+   "focus": true,
+   "final": 48.0,
+   "kind": "evergreen",
+   "trend": {
+    "source": "season",
+    "detail": "Peak November–December winter season drives woolen shawl sales on Amazon India",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DH2BX11X",
+   "title": "Fully Plain Pashmina Stole Shawl Scarf for Women and Girls Grey",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 64.5,
+   "focus": true,
+   "final": 47.2,
+   "kind": "evergreen",
+   "trend": {
+    "source": "season",
+    "detail": "November winter onset in India lifts demand for woolen shawls and stoles across women's fashion",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CH4Q3M2D",
+   "title": "ULTRA SHINE Metal Wall Art, Mountain with Deer",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 62.8,
+   "focus": true,
+   "final": 46.4,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B09KCKRF7G",
+   "title": "DIYA JEWELLERY Traditional Kundan Bridal Jewellery Set (Peach)",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 63.9,
+   "focus": false,
+   "final": 44.8,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "December wedding season",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B01FSTMWHQ",
+   "title": "Lucky Jewellery White Gold Plated Kundan Bridal Wedding Set for Women",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 61.9,
+   "focus": false,
+   "final": 43.8,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "December wedding season",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CJTKBMK7",
+   "title": "amazon basics Electric Multipurpose Kettle Stainless Steel Auto Shut-off",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 55.0,
+   "focus": true,
+   "final": 42.5,
+   "kind": "evergreen",
+   "trend": {
+    "source": "season",
+    "detail": "Winter season boosts electric kettle searches as Indian consumers seek hot beverages and quick cooking",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0756K5DYZ",
+   "title": "Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 53.5,
+   "focus": true,
+   "final": 41.8,
+   "kind": "evergreen",
+   "trend": null
+  }
+ ]
+}

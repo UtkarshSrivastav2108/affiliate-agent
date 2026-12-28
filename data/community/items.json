@@ -5470,9 +5470,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "A clock looks stunning in a modern home when it suits the wall and the furniture around it, so decide on size and style before browsing.\n\nFor size, a clock above a sofa or console usually needs to be fairly large, or it will look lost. A useful trick is to cut a paper circle of the planned diameter and tape it to the wall for a day.\n\nStyles that work well:\n\n1. Minimal dials with slim hands and no numbers, for clean, neutral rooms.\n2. Wooden faces, which warm up white or grey walls.\n3. Metal frames in black or brass tones, for a contemporary or industrial look.\n4. Ornate or floral metal designs, which work as a statement piece on an otherwise plain wall.\n\nPractical points matter too. Choose a silent sweep movement for bedrooms and study areas, check that the time is readable from where you sit, and avoid glossy glass opposite a window because of glare. Keep metal clocks away from damp walls, wipe them with a dry soft cloth, and use a proper wall plug for heavier pieces instead of a small nail.\n\nIf it helps, one option: THE DECOR COMPANY Metal Analog Wall Clock Floral Design. An ornate metal analog wall clock with a floral design suited for living room display and gifting. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b0cwlpd8vp.html?utm_source=quora&utm_medium=answer&utm_campaign=q-e086e4e016\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -5483,6 +5483,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -5529,9 +5543,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "Some popular styles of tabletop Christmas tree are:\n\n1. Pre-lit artificial mini trees, the classic green look with very little setup.\n2. Trees with wooden bases and LED lights, which have a minimal, modern feel and look good in groups of different heights.\n3. Snow-flocked trees, which have a wintry look, though they can shed a little.\n4. Bottle-brush trees, tiny and good for shelves or a dining centrepiece.\n5. Wooden or wire trees, which are reusable and suit people who dislike plastic foliage.\n6. Potted live plants such as araucaria (often sold as a Christmas tree plant), which you can keep after the season if it gets suitable light and care.\n\nBefore choosing, measure the space. A tree around 3 feet tall is quite large on a desk or side table and may look better on a low stool or in a corner. Check that the base is wide and steady, especially with children or pets around. Also see whether the lights run on batteries or need a socket, since that decides where you can put it. Keep lights away from curtains and candles, and store the tree in its box or a cloth bag so the branches keep their shape.\n\nIf it helps, one option: 3ft Small Christmas Tree with Lights, Mini Christmas Trees Tabletop Decor. A small lit Christmas tree for tabletop or corner decoration. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b0d8hn5q74.html?utm_source=quora&utm_medium=answer&utm_campaign=q-619fb01114\n\nIf it helps, one option: The Decor Wick Set of 3 Christmas LED Table Tree Set with Wooden Base. A set of three LED table trees on wooden bases for Christmas styling. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b0cntklq69.html?utm_source=quora&utm_medium=answer&utm_campaign=q-619fb01114\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "skipped",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -5542,6 +5556,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "draft_generated",
+    "to": "skipped",
+    "actor": "auto",
+    "note": "not answer-first (at least two helpful sentences before any product or link)"
    }
   ],
   "posted_at": ""
@@ -5852,9 +5880,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
+  "draft": "Start with her, not just the fact that she's Christian. For some people Christmas is mainly about faith and church, for others it's about family, food and dressing up, and often it's both.\n\nIf her faith matters to her, consider a good journal, a devotional book, a Bible in a translation or language she likes (ask a friend what she already has), or a simple cross pendant if she wears jewellery.\n\nIf she enjoys the festive side, plum cake from a bakery she loves (or one you bake), an outfit or accessory for the Christmas service or lunch, earrings, a perfume she already uses, or a small hamper of her favourite snacks would all work.\n\nThe most memorable option is usually personal: a handwritten letter, a photo book of your time together, or a plan to go carol singing or see the decorations with her. If you're comfortable and she invites you, attending the Christmas service with her can mean a lot.\n\nAvoid novelty religious items chosen just because they look Christian, and check her family's customs before turning up with anything involving alcohol, such as liqueur chocolates or wine. If Christmas has already passed, the season traditionally runs until early January, so a thoughtful gift now is still in keeping.",
   "mentions_product": false,
-  "status": "discovered",
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -5865,6 +5893,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -5882,8 +5924,8 @@
   "source": "web-agent",
   "product_asins": [
    "B0G2XNCZ4Y",
-   "B0CR1851X8",
-   "B0BTD6QYCW"
+   "B0BTD6QYCW",
+   "B0CR1851X8"
   ],
   "score": 68.0,
   "score_explanation": {
@@ -5911,9 +5953,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "The corporate gifts people keep are usually useful or consumable, and suitable for colleagues of any faith.\n\nSome ideas beyond the usual diary and mug:\n\n1. A festive hamper with plum cake, good coffee or tea, dry fruits and chocolates.\n2. A desk plant in a simple planter.\n3. Handmade items from Indian artisans, such as block-printed pouches, wooden desk organisers or terracotta pieces.\n4. A themed gift box with a few well-chosen items and a handwritten note.\n5. Small desk decor, such as a mini tree or LED light, for teams that decorate the office.\n6. A donation made in the team's name, paired with a small card.\n\nA few practical points help. Keep branding small, because a large logo makes a gift feel like advertising. Check expiry dates and eggless options for food, avoid alcohol and sized clothing, and check each client's gift policy, since many companies limit what employees can accept. For bulk orders, ask for one sample first to check the packaging and quality, and order well ahead because the festive season gets busy. If you're late for Christmas, present it as a New Year gift and keep the packaging neutral.\n\nIf it helps, one option: Phool Polar Express Christmas Gift Box. A Christmas-themed gift box from Phool. It is a fit if you are looking for a home gift.\nhttps://goingsocial-deals.netlify.app/p/b0g2xncz4y.html?utm_source=quora&utm_medium=answer&utm_campaign=q-d5ab096219\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -5924,6 +5966,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -7154,6 +7210,388 @@
   "history": [
    {
     "at": "2026-12-27T08:48:18",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-41568d491d": {
+  "id": "q-41568d491d",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-the-best-mixer-grinder-available-in-India-which-can-crush-ice-and-grind-nuts-chocolates-etc",
+  "url": "https://www.quora.com/What-is-the-best-mixer-grinder-available-in-India-which-can-crush-ice-and-grind-nuts-chocolates-etc",
+  "community": "",
+  "title": "What is the best mixer grinder available in India which can crush ice and grind nuts, chocolates etc.?",
+  "excerpt": "Wants a mixer grinder sold in India that can handle ice, nuts and chocolate.",
+  "discovered_at": "2026-12-28T08:51:02",
+  "source": "web-agent",
+  "product_asins": [
+   "B0756K5DYZ",
+   "B0FDKKLYWV",
+   "B07D2N8FDG"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0756K5DYZ: grinder, mixer"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, what, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "No single mixer grinder is best for everyone, so match it to the three jobs you mentioned.\n\nIce is the hardest on the machine. Look for at least 750W (more if you crush ice often), sturdy stainless steel blades and jar couplers, and a pulse function. Check the manual to confirm ice crushing is allowed, because some makers advise against it or ask you to add water. Use small cubes, fill the jar only partly and run short pulses.\n\nFor nuts, use the small dry-grinding jar and pulse. If you run it continuously, the oils come out and you get a paste instead of a powder. That is great for nut butter, but not for cake or dessert toppings.\n\nChocolate melts from the heat of the blades. Chill it first, break it into small pieces and pulse for a few seconds at a time. Make sure the jar is completely dry.\n\nAlso check for overload protection, a lid that locks or seals well, and service centres near you. Let the motor rest between batches, as the manual advises, since long runs are a common way to burn one out. If ice drinks are a daily habit, a dedicated high-power blender will cope better than a regular mixer grinder.\n\nIf it helps, one option: Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar. A 750W mixer grinder with three steel jars plus a juicer jar. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0756k5dyz.html?utm_source=quora&utm_medium=answer&utm_campaign=q-41568d491d\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-28T08:51:02",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-18988175b3": {
+  "id": "q-18988175b3",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-brand-is-best-in-mixer-grinder-with-juicer",
+  "url": "https://www.quora.com/Which-brand-is-best-in-mixer-grinder-with-juicer",
+  "community": "",
+  "title": "Which brand is best in mixer grinder with juicer?",
+  "excerpt": "Asks which brand is best for a mixer grinder that includes a juicer.",
+  "discovered_at": "2026-12-28T08:51:02",
+  "source": "web-agent",
+  "product_asins": [
+   "B0756K5DYZ",
+   "B0FDKKLYWV",
+   "B07D2N8FDG"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0756K5DYZ: grinder, juicer, mixer"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-28T08:51:02",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-318d092d32": {
+  "id": "q-318d092d32",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-the-best-Harry-Potter-box-set-to-buy-in-India",
+  "url": "https://www.quora.com/What-is-the-best-Harry-Potter-box-set-to-buy-in-India",
+  "community": "",
+  "title": "What is the best Harry Potter box set to buy in India?",
+  "excerpt": "Asks which Harry Potter box set is the best one to buy in India.",
+  "discovered_at": "2026-12-28T08:51:02",
+  "source": "web-agent",
+  "product_asins": [
+   "1408856778",
+   "1546172882",
+   "1526624575"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with 1408856778: harry, potter, set"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, buy, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "The best set depends on who it's for and how it will be used.\n\nFor a first-time reader or a child, a paperback set of all seven books is usually the sensible choice. It is lighter to hold, easier to carry around and less painful if a spine gets creased. For a collector or a long-term family shelf, hardbacks last longer, though they are bulky and the later books are heavy.\n\nCheck which edition you're getting. The British (Bloomsbury) and American (Scholastic) versions differ in cover art and some wording. For example, the first book is \"Philosopher's Stone\" in the British edition and \"Sorcerer's Stone\" in the American one. Readers in India are often more used to British spelling. House editions and illustrated editions are lovely too, but make sure the whole series is actually available in that style before you start collecting it.\n\nPirated copies are a real problem, so buy from a reliable seller. Warning signs include thin greyish paper, blurry cover printing, uneven ink, pages cut crookedly and weak glue. Compare the ISBN on the listing with the one on the box when it arrives, and read the description to confirm it includes all seven books and not just the first few.\n\nIf it helps, one option: Harry Potter : The Complete Collection (Set of 7 Books). A seven-book set of the complete Harry Potter collection. It is a fit if you are looking for a home gift.\nhttps://goingsocial-deals.netlify.app/p/1408856778.html?utm_source=quora&utm_medium=answer&utm_campaign=q-318d092d32\n\nIf it helps, one option: Harry Potter Paperback Box Set Books 1-7 (Deluxe Edition with Stenciled Edges). A deluxe paperback box set of books 1 to 7 with stenciled edges. It is a fit if you are looking for a home gift.\nhttps://goingsocial-deals.netlify.app/p/1546172882.html?utm_source=quora&utm_medium=answer&utm_campaign=q-318d092d32\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "skipped",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-28T08:51:02",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-28T08:54:06",
+    "from": "draft_generated",
+    "to": "skipped",
+    "actor": "auto",
+    "note": "not answer-first (at least two helpful sentences before any product or link)"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-39d2549e0a": {
+  "id": "q-39d2549e0a",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Harry-Potter-Should-I-buy-boxed-set-or-individual-books-in-India",
+  "url": "https://www.quora.com/Harry-Potter-Should-I-buy-boxed-set-or-individual-books-in-India",
+  "community": "",
+  "title": "Harry Potter: Should I buy boxed set or individual books in India?",
+  "excerpt": "Deciding between a Harry Potter boxed set and buying the books one by one in India.",
+  "discovered_at": "2026-12-28T08:51:02",
+  "source": "web-agent",
+  "product_asins": [
+   "1408856778",
+   "1546172882",
+   "1526624575"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with 1408856778: book, harry, potter, set"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, buy"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-28T08:51:02",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-8d6549ce20": {
+  "id": "q-8d6549ce20",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Where-can-I-get-a-Harry-Potter-book-set-at-the-cheapest-rate-and-of-good-quality-paper",
+  "url": "https://www.quora.com/Where-can-I-get-a-Harry-Potter-book-set-at-the-cheapest-rate-and-of-good-quality-paper",
+  "community": "",
+  "title": "Where can I get a Harry Potter book set at the cheapest rate and of good quality paper?",
+  "excerpt": "Looking for an affordable Harry Potter set with good paper quality.",
+  "discovered_at": "2026-12-28T08:51:02",
+  "source": "web-agent",
+  "product_asins": [
+   "1408856778",
+   "1546172882",
+   "1526624575"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with 1408856778: book, harry, potter, set"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-28T08:51:02",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-b1df8d93a3": {
+  "id": "q-b1df8d93a3",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "I-have-a-big-empty-wall-in-my-living-room-What-should-I-put-there-a-big-poster-size-family-picture-a-painting-or-smaller-photo-frames",
+  "url": "https://www.quora.com/I-have-a-big-empty-wall-in-my-living-room-What-should-I-put-there-a-big-poster-size-family-picture-a-painting-or-smaller-photo-frames",
+  "community": "",
+  "title": "I have a big empty wall in my living room. What should I put there- a big poster size family picture, a painting or smaller photo frames?",
+  "excerpt": "Has a large blank living room wall and is weighing a family poster, a painting or small frames.",
+  "discovered_at": "2026-12-28T08:51:02",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CH4Q3M2D",
+   "B0H6G1TFF6",
+   "B09RB7BR2C"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CH4Q3M2D: living, room, wall"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-28T08:51:02",
     "from": null,
     "to": "discovered",
     "actor": "auto",

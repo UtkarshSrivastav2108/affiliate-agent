@@ -4708,6 +4708,18 @@
     "at": "2026-12-27T22:07:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-28T08:41:43",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-28T08:41:43",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4716,7 +4728,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-27T22:07:02",
+  "status_at": "2026-12-28T08:41:43",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5353,6 +5365,18 @@
     "at": "2026-12-27T22:07:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-28T08:41:43",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-28T08:41:43",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5361,7 +5385,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-27T22:07:02",
+  "status_at": "2026-12-28T08:41:43",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6366,6 +6390,18 @@
     "at": "2026-12-27T22:07:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-28T08:41:43",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-28T08:41:43",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6374,7 +6410,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-27T22:07:02",
+  "status_at": "2026-12-28T08:41:43",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7449,6 +7485,18 @@
     "at": "2026-12-27T22:07:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-28T08:41:43",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-28T08:41:43",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7457,7 +7505,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-27T22:07:02",
+  "status_at": "2026-12-28T08:41:43",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -8492,6 +8540,18 @@
     "at": "2026-12-27T22:07:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-28T08:41:43",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-28T08:41:43",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -8500,7 +8560,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-27T22:07:02",
+  "status_at": "2026-12-28T08:41:43",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -46631,7 +46691,43 @@
   "stars": 4.0,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B08HR96F84",
+   "name": "INTERNATIONAL GIFT Silver Plated Radha Krishna Tree Idol with Velvet Box",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B08HR96F84?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B08HR96F84",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "diwali-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07BMVVJFT": {
   "key": "B07BMVVJFT",
@@ -46661,7 +46757,45 @@
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B07BMVVJFT",
+   "name": "Collectible India Laxmi Ganesh Idol Set with Hanging Bells Wooden Temple Base",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B07BMVVJFT?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B07BMVVJFT",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "diwali-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02",
+    "telegram": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B095YYFCMJ": {
   "key": "B095YYFCMJ",
@@ -46689,7 +46823,43 @@
   "stars": 4.9,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B095YYFCMJ",
+   "name": "ESPLANADE Brass - Laxmi Ganesh Saraswati Idols",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B095YYFCMJ?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B095YYFCMJ",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.9,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "diwali-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09V35JR4L": {
   "key": "B09V35JR4L",
@@ -46719,7 +46889,44 @@
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B09V35JR4L",
+   "name": "The Sikh Essential Gold Plated Khanda Sahib Ji Symbol, Car Dashboard",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B09V35JR4L?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B09V35JR4L",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "evergreen-car",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02",
+    "telegram": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07G5CH6K4": {
   "key": "B07G5CH6K4",
@@ -46749,7 +46956,44 @@
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B07G5CH6K4",
+   "name": "Saubhagya Global Gold Plated Khanda Sahib Symbol for Car Dashboard",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B07G5CH6K4?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B07G5CH6K4",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "evergreen-car",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02",
+    "telegram": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BWTMK826": {
   "key": "B0BWTMK826",
@@ -46779,7 +47023,44 @@
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0BWTMK826",
+   "name": "Baby Ganesha Idol for Car Dashboard & Home Decor",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0BWTMK826?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0BWTMK826",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "evergreen-car",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02",
+    "telegram": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B092VG17GH": {
   "key": "B092VG17GH",
@@ -46807,7 +47088,43 @@
   "stars": 4.2,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B092VG17GH",
+   "name": "Bell electric blankets - Certified Premium Electric Blanket (Single Bed)",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B092VG17GH?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B092VG17GH",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.2,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B074RHMP5R": {
   "key": "B074RHMP5R",
@@ -46835,7 +47152,43 @@
   "stars": 4.0,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B074RHMP5R",
+   "name": "Expressions Polar Electric Bed Warmer - Electric Under Blanket, Single Bed",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B074RHMP5R?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B074RHMP5R",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FR97D4WV": {
   "key": "B0FR97D4WV",
@@ -46863,7 +47216,43 @@
   "stars": 4.5,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0FR97D4WV",
+   "name": "Utopia Bedding Electric Blanket for Single Bed",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0FR97D4WV?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FR97D4WV",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.5,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FS1WV36L": {
   "key": "B0FS1WV36L",
@@ -46891,7 +47280,43 @@
   "stars": 3.8,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0FS1WV36L",
+   "name": "Lifelong Electric Under Blanket for Single Bed (180 x 92 cm)",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0FS1WV36L?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FS1WV36L",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.8,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BQN515DF": {
   "key": "B0BQN515DF",
@@ -46919,7 +47344,41 @@
   "stars": 4.3,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0BQN515DF",
+   "name": "KALP The Talking Diary - 2027 Dated Planner",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0BQN515DF?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0BQN515DF",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.3,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CM3VLNF8": {
   "key": "B0CM3VLNF8",
@@ -46947,7 +47406,43 @@
   "stars": 4.6,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0CM3VLNF8",
+   "name": "BEHOMA Metal Owls Votive Holder Mother and Child Set",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0CM3VLNF8?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CM3VLNF8",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.6,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0D2P9V3H9": {
   "key": "B0D2P9V3H9",
@@ -46975,7 +47470,43 @@
   "stars": 4.0,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0D2P9V3H9",
+   "name": "Desidiya Universe Crystal Ball Night Light with Wooden Base",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0D2P9V3H9?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0D2P9V3H9",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FND92771": {
   "key": "B0FND92771",
@@ -47003,7 +47534,43 @@
   "stars": 4.0,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0FND92771",
+   "name": "Sujata Room Heater for Bedroom, 2-Rod Quartz Heat, 400W & 800W",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0FND92771?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FND92771",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B085GP6SJK": {
   "key": "B085GP6SJK",
@@ -47031,7 +47598,43 @@
   "stars": 4.7,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B085GP6SJK",
+   "name": "Orpat OEH-1220 Fan Heater White and OEH-1260 Fan Heater Grey Combo",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B085GP6SJK?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B085GP6SJK",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.7,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HLFTY3T4": {
   "key": "B0HLFTY3T4",
@@ -47059,7 +47662,43 @@
   "stars": 5.0,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0HLFTY3T4",
+   "name": "HomeBasic 1500W Immersion Rod Water Heater for Bucket, Shockproof Handle",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0HLFTY3T4?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0HLFTY3T4",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G3WKL185": {
   "key": "B0G3WKL185",
@@ -47087,7 +47726,41 @@
   "stars": 5.0,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0G3WKL185",
+   "name": "Jagruk Journal 2027",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0G3WKL185?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0G3WKL185",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CMV64P7H": {
   "key": "B0CMV64P7H",
@@ -47115,7 +47788,37 @@
   "stars": 5.0,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0CMV64P7H",
+   "name": "Hasruna Enterprise Woolen Winter Cap with Neck Muffler and Hand Gloves Set",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0CMV64P7H?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CMV64P7H",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B016ZA76QO": {
   "key": "B016ZA76QO",
@@ -47143,7 +47846,37 @@
   "stars": 4.3,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B016ZA76QO",
+   "name": "ST. D'VENCE Alpine Winter Edition Body Lotion for Dry Skin Women & Men",
+   "category": "Beauty",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B016ZA76QO?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B016ZA76QO",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.3,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CN3CQQD3": {
   "key": "B0CN3CQQD3",
@@ -47171,7 +47904,37 @@
   "stars": 4.1,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0CN3CQQD3",
+   "name": "Nimson Complete Essential Winter Care Combo Pack of 8 With Travel Pouch",
+   "category": "Beauty",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0CN3CQQD3?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CN3CQQD3",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.1,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07LGSLR5Q": {
   "key": "B07LGSLR5Q",
@@ -47199,7 +47962,37 @@
   "stars": 3.7,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B07LGSLR5Q",
+   "name": "YouBella Gold Plated Kundan Bridal Necklace Set with Earrings (Green)",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B07LGSLR5Q?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B07LGSLR5Q",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.7,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FJRN72WH": {
   "key": "B0FJRN72WH",
@@ -47227,7 +48020,37 @@
   "stars": 5.0,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0FJRN72WH",
+   "name": "QUEEN ART Traditional Kundan Necklace Set for Women",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0FJRN72WH?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FJRN72WH",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0H7PM42DY": {
   "key": "B0H7PM42DY",
@@ -47255,7 +48078,37 @@
   "stars": 4.0,
   "verified_at": "2026-12-27",
   "status_at": "2026-12-27T22:07:02",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0H7PM42DY",
+   "name": "Gold Plated Kundan Choker Necklace Set with Earrings, Antique Bridal Jewellery",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0H7PM42DY?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0H7PM42DY",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-27",
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-27T22:07:02"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08L9KZ98L": {
   "key": "B08L9KZ98L",
@@ -47273,7 +48126,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-27T22:07:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B08L9KZ98L",
+   "name": "HORNBULL Gift Set for Men",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BYXYZHJD": {
   "key": "B0BYXYZHJD",
@@ -47291,7 +48170,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-27T22:07:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0BYXYZHJD",
+   "name": "The Wallet Store Personalised Leather Gift Set for Men",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GWMMW1RD": {
   "key": "B0GWMMW1RD",
@@ -47309,7 +48214,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-27T22:07:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GWMMW1RD",
+   "name": "Lord Shiva Keychain, Copper Finish Metal Pendant with Trishul",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0H7WPGGPZ": {
   "key": "B0H7WPGGPZ",
@@ -47327,7 +48258,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-27T22:07:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0H7WPGGPZ",
+   "name": "Shiva Trishul Damru Metal Keychain, Copper Finish, 5 cm",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0F53ZGDCX": {
   "key": "B0F53ZGDCX",
@@ -47345,7 +48302,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-27T22:07:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0F53ZGDCX",
+   "name": "ZENTIMO STORE Krishna Metal Keychain",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FTRQQFMR": {
   "key": "B0FTRQQFMR",
@@ -47363,7 +48346,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-27T22:07:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FTRQQFMR",
+   "name": "M Men Style Lord Shiva Metal Keychain with Trishul",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09MPJ8LDL": {
   "key": "B09MPJ8LDL",
@@ -47381,7 +48390,33 @@
   "category": "Keychains",
   "store": "amazon",
   "status_at": "2026-12-27T22:07:02",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B09MPJ8LDL",
+   "name": "My.Shop Oxodised Keyring God Shiva Keychain Religious Gift",
+   "category": "Keychains",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CLDTVLLK": {
   "key": "B0CLDTVLLK",
@@ -47397,7 +48432,33 @@
   "channels": {},
   "title": "7 Colours Decors Canvas Madhubani Radha Krishna Painting With Frame",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CLDTVLLK",
+   "name": "7 Colours Decors Canvas Madhubani Radha Krishna Painting With Frame",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BMVVF8NV": {
   "key": "B0BMVVF8NV",
@@ -47413,7 +48474,33 @@
   "channels": {},
   "title": "The Seven Colours Madhubani Radha Krishna Painting With Frame (60x30 In)",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BMVVF8NV",
+   "name": "The Seven Colours Madhubani Radha Krishna Painting With Frame (60x30 In)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0B8DS31D6": {
   "key": "B0B8DS31D6",
@@ -47429,7 +48516,33 @@
   "channels": {},
   "title": "The Seven Colours Radha Krishna Painting with Frame for Living Room",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0B8DS31D6",
+   "name": "The Seven Colours Radha Krishna Painting with Frame for Living Room",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0D4K7XF91": {
   "key": "B0D4K7XF91",
@@ -47445,7 +48558,33 @@
   "channels": {},
   "title": "Frame House Radha Krishna Framed Painting 14X14 Inches with Acrylic Glass",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0D4K7XF91",
+   "name": "Frame House Radha Krishna Framed Painting 14X14 Inches with Acrylic Glass",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0D8KZFMNR": {
   "key": "B0D8KZFMNR",
@@ -47461,7 +48600,33 @@
   "channels": {},
   "title": "IT SOLUTION Radha Krishna Wall Painting with Frame (10 * 14)",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0D8KZFMNR",
+   "name": "IT SOLUTION Radha Krishna Wall Painting with Frame (10 * 14)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07PNJHRMF": {
   "key": "B07PNJHRMF",
@@ -47477,7 +48642,33 @@
   "channels": {},
   "title": "Tamatina Religious Art Canvas Painting - Lord Shiva Mahadev",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B07PNJHRMF",
+   "name": "Tamatina Religious Art Canvas Painting - Lord Shiva Mahadev",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DRVZ7CYW": {
   "key": "B0DRVZ7CYW",
@@ -47493,7 +48684,33 @@
   "channels": {},
   "title": "Viventiq Lord Shiva Painting Without Frame",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DRVZ7CYW",
+   "name": "Viventiq Lord Shiva Painting Without Frame",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B093QLVV36": {
   "key": "B093QLVV36",
@@ -47509,7 +48726,33 @@
   "channels": {},
   "title": "Rizmonk Shiva Mahadev Canvas Painting Unframed (36X36 Inches)",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B093QLVV36",
+   "name": "Rizmonk Shiva Mahadev Canvas Painting Unframed (36X36 Inches)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CHN7FZZ6": {
   "key": "B0CHN7FZZ6",
@@ -47525,7 +48768,33 @@
   "channels": {},
   "title": "Sikhash Lord Shiva Mahadev Canvas Painting, Unframed, 14 X 8 inches",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CHN7FZZ6",
+   "name": "Sikhash Lord Shiva Mahadev Canvas Painting, Unframed, 14 X 8 inches",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B00KA7VUD4": {
   "key": "B00KA7VUD4",
@@ -47541,7 +48810,33 @@
   "channels": {},
   "title": "Bajaj 1000 W Immersion Water Heater Rod",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B00KA7VUD4",
+   "name": "Bajaj 1000 W Immersion Water Heater Rod",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FW51WHJD": {
   "key": "B0FW51WHJD",
@@ -47557,7 +48852,33 @@
   "channels": {},
   "title": "Lux Inferno Men's Thermal Set",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0FW51WHJD",
+   "name": "Lux Inferno Men's Thermal Set",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0H1R13M2N": {
   "key": "B0H1R13M2N",
@@ -47573,7 +48894,33 @@
   "channels": {},
   "title": "Royal Emerald Heritage Bridal Kundan Jewellery Set, Green and Gold, 9-Piece",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0H1R13M2N",
+   "name": "Royal Emerald Heritage Bridal Kundan Jewellery Set, Green and Gold, 9-Piece",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0D58Y44GT": {
   "key": "B0D58Y44GT",
@@ -47589,6 +48936,32 @@
   "channels": {},
   "title": "Sushirama Keys Lord Shiva Keychain With Initials, Stainless Steel",
   "status_at": "2026-12-27T22:07:02",
-  "source": "verified-auto-2026-12-27-rejected.json"
+  "source": "verified-auto-2026-12-27-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0D58Y44GT",
+   "name": "Sushirama Keys Lord Shiva Keychain With Initials, Stainless Steel",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }

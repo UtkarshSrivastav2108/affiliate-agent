@@ -2344,8 +2344,12 @@
   "52213610487": {
    "name": "SEO agent",
    "minutes": 23
+  },
+  "52217358208": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2465,
- "checked_at": "2026-12-28T09:00"
+ "used": 2466,
+ "checked_at": "2026-12-28T09:03"
 }

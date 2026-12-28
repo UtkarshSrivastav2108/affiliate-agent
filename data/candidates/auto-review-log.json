@@ -5437,5 +5437,215 @@
   "outcome": "retry",
   "detail": "not confirmed in search results",
   "evidence": "https://www.amazon.in/Elegant-Necklace-Earrings-Traditional-Jewelry/dp/B0FZJ5954W"
+ },
+ "B0FLXZV4XR": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/INTERNATIONAL-Spiritual-Significance-Devotion-Bringing/dp/B0FLXZV4XR"
+ },
+ "B0CV2H3HZN": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/CraftVatika-Krishna-Wedding-Decorative-Showpiece/dp/B0CV2H3HZN"
+ },
+ "B08KF66H4V": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Ascension-Designer-Krishna-Showpiece-Decoration/dp/B08KF66H4V?s=bazaar"
+ },
+ "B07XLZ5D7T": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Collectible-India-Laxmi-Ganesh-Showpiece/dp/B07XLZ5D7T"
+ },
+ "B0DHTZWZDG": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Castle-Decor-painting-Hotels-Wooden-Framed-654/dp/B0DHTZWZDG"
+ },
+ "B0DD4S6ZVV": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Viventiq-painting-decoration-without-Mahadev/dp/B0DD4S6ZVV"
+ },
+ "B0DGQQN9HH": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Karvaan-Bahubali-Ganesha-Handcrafted-Bajrangbali/dp/B0DGQQN9HH"
+ },
+ "B094CWG1QB": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Shoppersduniya-Sitting-Hanuman-Dashboard-Showpiece/dp/B094CWG1QB"
+ },
+ "B0H8HZ5TLG": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Dashboard-Freshener-Automatic-Fragrance-Decorative/dp/B0H8HZ5TLG"
+ },
+ "B00NNODZG6": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "3.9",
+  "evidence": "https://www.amazon.in/Godrej-aer-Twist-Freshener-Cool/dp/B00NNODZG6"
+ },
+ "B0DW8MKMT1": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/NEODRIFT-NeoWheel-Premium-Perfume-Freshener/dp/B0DW8MKMT1"
+ },
+ "B0CVQ6SQKF": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Perfume-Dashboard-Refreshing-Freshener-Eliminator/dp/B0CVQ6SQKF"
+ },
+ "B0FLFWSXJ5": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Pretty-Car-Air-Freshener-Dashboard/dp/B0FLFWSXJ5"
+ },
+ "B08P3844WP": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Orient-Electric-Stark-Room-heater/dp/B08P3844WP"
+ },
+ "B085GPW32G": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Orpat-OEH-1220-2000-Watt-Heater-1200-Watt/dp/B085GPW32G"
+ },
+ "B0CGHM332K": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Orpat-OEH-1220-Climate-Control-Element/dp/B0CGHM332K"
+ },
+ "B0G2CQT8RD": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/Christmas-Decorations-Snowman-Decoration-Ornaments/dp/B0G2CQT8RD"
+ },
+ "B09MSNCSTN": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/LAZYBEEE-Christmas-Artificial-Ornaments-Decoration/dp/B09MSNCSTN"
+ },
+ "B096XHWXGJ": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Artificial-Tabletop-Christmas-Ornaments-Decoration/dp/B096XHWXGJ"
+ },
+ "B07TTW14QL": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Tabletop-Artificial-Christmas-String-Ornaments/dp/B07TTW14QL"
+ },
+ "B0FRFSQDNH": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Garnet-String-Curtain-Lights-Design/dp/B0FRFSQDNH"
+ },
+ "B0FYWMK1TS": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/Purestory-Calendar-Calendars-Planner-Organizer/dp/B0FYWMK1TS"
+ },
+ "B0DC48TGM3": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/Anupam-Planner-Monthly-Calendar-Aesthetic/dp/B0DC48TGM3"
+ },
+ "B0C2J2VLFY": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Giftana-Personalized-Keychain-Personalised-Business/dp/B0C2J2VLFY"
+ },
+ "B0DNJQ7RHS": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/Tempt-Personalized-Keychain-Corporate-Employees/dp/B0DNJQ7RHS"
+ },
+ "B0H26N21R9": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Cross-Art-Corporate-Customise-Customize/dp/B0H26N21R9"
+ },
+ "B0H2BBZ2Z2": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Leatherette-Corporate-Notebook-Keychain-Business/dp/B0H2BBZ2Z2"
+ },
+ "B0DN1DYPK9": {
+  "attempts": 0,
+  "last": "2026-12-28",
+  "outcome": "approve",
+  "detail": "4.6",
+  "evidence": "https://www.amazon.in/Giftana-Personalized-Personalised-Corporate-Christmas/dp/B0DN1DYPK9"
+ },
+ "B0F9QBGR6W": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/CORPORATE-PORIUM-Personalized-Customized-Employees-Black/dp/B0F9QBGR6W"
+ },
+ "B0HR6CHSRD": {
+  "attempts": 1,
+  "last": "2026-12-28",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Anoka-Radha-Krishna-Idol-Housewarming/dp/B0HR6CHSRD"
  }
 }

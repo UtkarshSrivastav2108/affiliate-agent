@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T08:51:02",
+ "notes": [
+  "reddit api NOT_CONFIGURED (missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME); web agent used for Reddit threads"
+ ],
+ "ids": [
+  "q-2e56e1203c",
+  "q-41568d491d",
+  "q-18988175b3",
+  "q-c64955bd9a",
+  "q-efe622eb85",
+  "q-32e4ca0e19",
+  "q-318d092d32",
+  "q-53e80fb553",
+  "q-f8070fa3e3",
+  "q-6a00916927",
+  "q-39d2549e0a",
+  "q-8d6549ce20",
+  "q-b1df8d93a3",
+  "q-0d36daeb92",
+  "q-9f874d8813",
+  "q-ae219eb918",
+  "q-168c2e052a",
+  "q-e5a932eedd",
+  "q-588fd0a62c"
+ ]
+}

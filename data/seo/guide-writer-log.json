@@ -656,5 +656,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "shaadi-mein-couple-ko-kya-gift-den"
+ },
+ {
+  "date": "2026-12-28",
+  "cluster": "agarbatti",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-28",
+  "cluster": "gifts-for-men",
+  "lang": "hi",
+  "status": "published",
+  "slug": "papa-aur-car-shaukeen-ke-liye-gift-kaise-chune"
  }
 ]

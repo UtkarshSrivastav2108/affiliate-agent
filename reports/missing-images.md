@@ -1,28 +1,38 @@
 # Product images (2026-12-28)
 
-- Products: 206
+- Products: 226
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 167
+- Photo not available (compact panel, title + store button shown): 187
 - Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 206 (39 representative, 167 tile)
+- Products with a verified image: 226 (39 representative, 187 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 167 unavailable
+- By status: 39 representative, 187 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (167)
+## Products still needing an exact photo (187)
 
+- 1408856778 Harry Potter : The Complete Collection (Set of 7 Books)
+- 1526620294 Harry Potter 1-3 Box Set
+- 1526624575 Harry Potter Slytherin House Editions Box Set
+- 1546172882 Harry Potter Paperback Box Set Books 1-7 (Deluxe Edition with Stenciled Edges)
 - B007E9JC7W NIVEA Original Care Lip Balm
 - B00ABMASXG Bajaj Immersion 1500 Watts Water Heater Rod
 - B00B7GHQQW Orpat OEH-1220 2000-Watt Fan Heater (White)
+- B00MIYM0VS Milton Flip Lid 1000 Thermosteel Water Bottle
+- B00NIWHQVI Milton Flip Lid 500 Thermosteel Water Bottle
+- B00O24PUO6 Orpat OEH-1260 2000-Watt Fan Heater (Grey)
+- B00PQDO5W0 Havells Comforter 2000 Watt Room Heater with Overheat Protection
 - B00XA8PATK Harry Potter Hogwarts Crest Keychain
 - B016ZA76QO ST. D'VENCE Alpine Winter Edition Body Lotion for Dry Skin Women & Men
 - B01AGJBLYS Onlymat "Sweet Home" Coir Doormat
+- B01FSTMWHQ Lucky Jewellery White Gold Plated Kundan Bridal Wedding Set for Women
+- B01IQYO12O Milton Glassy 500 Thermosteel Vacuum Insulated Flask, 500 ml
 - B01LWYDEQ7 Pigeon Mini Handy Chopper with 3 Blades
 - B01MSAR9DS Pigeon by Stovekraft 1.5 Litre Stainless Steel Hot Electric Kettle
 - B074RHMP5R Expressions Polar Electric Bed Warmer - Electric Under Blanket, Single Bed
@@ -35,12 +45,15 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B07G5CH6K4 Saubhagya Global Gold Plated Khanda Sahib Symbol for Car Dashboard
 - B07JQV83CC Shining Diva Fashion Kundan Necklace Jewellery Set for Women and Girls
 - B07KMX8PLL fizzytech Star Fairy Curtain String Lights with 8 Lighting Modes, Warm White
+- B07KTR55X3 Kriti Women's Viscose Woollen Self Print Soft Winter Shawl Stole (Light Camel)
 - B07LF3PQYF Global Grabbers Meditating Sitting Buddha Idol Statue Showpiece
 - B07LGSLR5Q YouBella Gold Plated Kundan Bridal Necklace Set with Earrings (Green)
 - B07P74K52R Sukkhi Lavish Pearl Gold Plated Wedding Jewellery Kundan Choker Necklace Set
 - B07PNJGH6Q Tamatina Religious Art Canvas Painting - Shiva Mahadev - Lord Shiva - Large Wall
 - B07R5V2W1L Shining Diva Fashion Kundan Bridal Choker Necklace Set for Women (Green)
+- B07VNFP3C2 Prestige 1.5 Litre Kettle 1500-watts, Red
 - B07XJYFM5V Gold Plated Apple Shaped Ganesha Car Dashboard Idol
+- B07YLT853Z Milton Glassy 1000 Thermosteel Vacuum Insulated Flask with Jacket 1000 ml
 - B07ZQBTZJ6 Onlymat "Don't Ring Bell" Coir Doormat
 - B081WY4GBS Onlymat "Scrub The Floor" Coir Doormat
 - B0834Q1VK4 MILTON Delicious Lunch Box, 3 Steel Containers + Tumbler
@@ -57,6 +70,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
 - B08MV82R99 Bajaj Immersion Rod Heater
 - B08P37S4Q4 Orient Electric Quartz Room Heater
+- B08PZ72J5G NUTRI MIRACLE Nut and Chocolate Gift Hamper for Corporate Events and Employees
 - B08QNGKVJN eCraftIndia Golden Metal Radha Krishna Idol with Diya Showpiece
 - B08X3T1R7H Laps of Luxury Shiva Parivar Car Dashboard Hanging Idol
 - B08YYSL2BH CraftVatika Romantic Couple Gift Showpiece Glass Dome with Lighting
@@ -68,15 +82,18 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09GNT9WX7 12seasons Flower Jewellery Set for Women & Girls (Mehandi/Haldi/Bridal)
 - B09GVYMJJ2 Xiaomi Mi Beard Trimmer 2, Type-C Charging, LED Display
 - B09J8RBPPZ Vaseline Lip Tins Rosy Lips
+- B09KCKRF7G DIYA JEWELLERY Traditional Kundan Bridal Jewellery Set (Peach)
 - B09LV1CMGH Lifelong 2000 Watt Room Heater for Home with 3 Air Settings (LLFH921, White)
 - B09LVJ8C8T ESPLANADE Resin Meditating Buddha Showpiece Figurine
 - B09M789BBH nantan Handicrafts Love Couple Showpiece for Anniversary and Wedding Gifts
 - B09MMFCCX2 Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain
 - B09NRBHC8C REFULGIX 3D Moon Lamp 15 cm with Wooden Stand
+- B09NSHQC2H Lifelong Electric Hot Water Bag
 - B09RB7BR2C AbhiKalpya Wall Photo Frame Collage, Set of 16
 - B09RXY328G VM DECOR Wooden Floating Wall Shelves, Set of 4 (Teak)
 - B09V35JR4L The Sikh Essential Gold Plated Khanda Sahib Ji Symbol, Car Dashboard
 - B09WK9BG2J M Men Style Shiva Trishul Rudraksha Damru Keychain
+- B09YN35WB8 Lux Inferno Mens Cotton Thermal Set (Charcoal Melange)
 - B09ZV8JZ9P Havells Electric Kettle Altro 1250 Watts 1.5 liters, Double Layered
 - B0B18R54LD Panchmukhi Rudraksha Mala, 108 Beads
 - B0B2LVSH9R Craftribal Decorative Ceramic Flower Vase, Set of 2
@@ -128,8 +145,10 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0D3PWW2G5 Urban Space Handmade Cotton Sofa Throw with Tassels
 - B0D8HN5Q74 3ft Small Christmas Tree with Lights, Mini Christmas Trees Tabletop Decor
 - B0D9KB25P5 Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev Murti, 12
+- B0D9S1V9QY LUMONY Electric Hot Water Bag Heat Pad with Charging Cord (Multicolour)
 - B0DB2R2HXX Modern Floating Wall Shelves, Set of 3
 - B0DC6NHB6D LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (36 x 48 Inc
+- B0DCC3ZJ2V Anupam Flxy 2027 Diary A5, 365 Days Daily Planner, One Page Per Day (Grey)
 - B0DCC4PM3X Anupam Fuzen 2027 Diary B5, 365 Days Daily Planner, PU Cover (Tan)
 - B0DCG3XHVD Anupam Fash 2027 Diary B5, 365 Days Daily Planner with Dates
 - B0DDY6MJGR 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait
@@ -175,6 +194,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
 - B0GV88KY51 Romantic Couple Idol Showpiece for Gift
 - B0GV9DND8V The Hanging Story Shiv Family Wall Painting
+- B0GXQ78YY1 Brass Buddha Statue for Home Decor
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable
 - B0H6G1TFF6 Art Street Collage Photo Frames, Set of 10
 - B0H7PM42DY Gold Plated Kundan Choker Necklace Set with Earrings, Antique Bridal Jewellery

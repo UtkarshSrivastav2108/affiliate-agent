@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "status": "ok",
  "checked": 60,
  "results": {
@@ -117,7 +117,7 @@
   },
   "https://goingsocial-deals.netlify.app/coupons/acer.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -173,7 +173,7 @@
   },
   "https://goingsocial-deals.netlify.app/privacy.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -221,7 +221,7 @@
   },
   "https://goingsocial-deals.netlify.app/guides/buddha-statue-for-home-vastu.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -316,12 +316,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/electric-kettle-kaise-chune.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-27T22:02:48Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/electric-kettle-kaise-chune.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/ganesh-ji-ki-murti-ghar-mein-kaise-rakhe.html": {
    "verdict": "PASS",
@@ -348,12 +348,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/gift-for-father-and-car-lovers-india.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-27T04:09:24Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/gift-for-father-and-car-lovers-india.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/griha-pravesh-gift-ideas-kya-de.html": {
    "verdict": "PASS",
@@ -421,7 +421,7 @@
   },
   "https://goingsocial-deals.netlify.app/guides/how-to-wear-rudraksha-mala.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",

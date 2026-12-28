@@ -765,9 +765,553 @@
      "note": "no public rules quoted yet"
     }
    ]
+  },
+  "c-rankbazaar-in": {
+   "id": "c-rankbazaar-in",
+   "name": "RankBazaar",
+   "url": "https://www.rankbazaar.in/",
+   "platform": "other",
+   "topic": "Indian deals, coupons and bank offers; deals posted by members, editors and businesses",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://www.rankbazaar.in/legal/terms",
+   "rules_quote": "No posting your own referral or affiliate links inside deals or comments. If you are connected to a merchant, say so in the post. No scraping, bulk downloading, or automated access without our written permission. One account per person.",
+   "link_policy": "allows_links",
+   "deal_submissions": "allowed",
+   "submission_method": "deal_form",
+   "required_fields": [
+    "product name",
+    "deal price",
+    "MRP",
+    "product link",
+    "product image"
+   ],
+   "format_notes": "Member form is at https://www.rankbazaar.in/post; its fields did not load. It says \"A moderator checks every deal before it goes live.\" The required fields listed here come from the business listing page https://www.rankbazaar.in/list-your-deals (submitted by email), which also asks for any coupon or bank offer with terms, and an end date if there is one. Paid listings are labelled 'Sponsored'.",
+   "account_requirements": "18 or older; one account per person",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "not_allowed",
+   "status_reason": "rules forbid promotion/affiliate posts or links",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "not_allowed",
+     "actor": "auto",
+     "note": "rules forbid promotion/affiliate posts or links"
+    }
+   ]
+  },
+  "c-indiaoffers-in": {
+   "id": "c-indiaoffers-in",
+   "name": "IndiaOffers.in",
+   "url": "https://indiaoffers.in/",
+   "platform": "other",
+   "topic": "Indian deals site with user deal submissions and reward points",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://indiaoffers.in/terms",
+   "rules_quote": "Submitted deals must be genuine, live and your own find — no spam, duplicates or misleading links. Our team reviews every submission; approval and the points awarded are at our discretion.",
+   "link_policy": "allows_links",
+   "deal_submissions": "allowed",
+   "submission_method": "deal_form",
+   "required_fields": [
+    "product link",
+    "deal price"
+   ],
+   "format_notes": "Coupon code is optional. Submission page: https://indiaoffers.in/submit-deal (login required). Partner page https://indiaoffers.in/become-partner says \"You need a free IndiaOffers account to submit deals.\" The terms do not address users' own affiliate links.",
+   "account_requirements": "Free account",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "not_allowed",
+   "status_reason": "rules forbid promotion/affiliate posts or links",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "not_allowed",
+     "actor": "auto",
+     "note": "rules forbid promotion/affiliate posts or links"
+    }
+   ]
+  },
+  "c-aish4aish-in": {
+   "id": "c-aish4aish-in",
+   "name": "Aish4Aish",
+   "url": "https://www.aish4aish.in/",
+   "platform": "other",
+   "topic": "Indian deals and offers with public deal submission",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://www.aish4aish.in/pages/terms-of-use",
+   "rules_quote": "The deal is genuine and currently available. The price and discount information is accurate. You are not affiliated with the seller in an undisclosed way. The deal URL links to a legitimate Indian store.",
+   "link_policy": "allows_links",
+   "deal_submissions": "allowed",
+   "submission_method": "deal_form",
+   "required_fields": [
+    "deal URL",
+    "deal title (10-200 characters)",
+    "current price",
+    "store",
+    "category",
+    "your name",
+    "your email"
+   ],
+   "format_notes": "Form: https://www.aish4aish.in/post-deal. Optional: MRP, coupon code, deal type, description (up to 1000 characters), image, expiry. Submissions are \"reviewed and published within 24 hours.\" The terms do not address users' own affiliate links.",
+   "account_requirements": "No account needed",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "needs_review",
+   "status_reason": "rules quoted but don't clearly allow deal submissions",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "rules quoted but don't clearly allow deal submissions"
+    }
+   ]
+  },
+  "c-broadband-forum-forums-deals-206": {
+   "id": "c-broadband-forum-forums-deals-206",
+   "name": "India Broadband Forum - Deals",
+   "url": "https://broadband.forum/forums/deals.206/",
+   "platform": "forum",
+   "topic": "Indian broadband and tech forum with a deals section",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://broadband.forum/threads/to-dos-and-donts.205726/",
+   "rules_quote": "Affiliate Links; Advertisements and other forms of promotions; Competing platforms like Telegram Groups and forums; Shortened links",
+   "link_policy": "allows_links",
+   "deal_submissions": "allowed",
+   "submission_method": "thread",
+   "required_fields": [],
+   "format_notes": "The quoted items are from the forum's prohibited list. The forum adds its own affiliate links, including in deal threads. Ordinary links appear permitted, which is inferred from what the list leaves out.",
+   "account_requirements": "No post-count threshold stated; some features are restricted on new accounts",
+   "official_api": "",
+   "relevance": 67,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus",
+    "matches our categories: Electronics"
+   ],
+   "status": "needs_review",
+   "status_reason": "rules quoted but don't clearly allow deal submissions",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "rules quoted but don't clearly allow deal submissions"
+    }
+   ]
+  },
+  "c-team-bhp-com-forum": {
+   "id": "c-team-bhp-com-forum",
+   "name": "Team-BHP",
+   "url": "https://www.team-bhp.com/forum/",
+   "platform": "forum",
+   "topic": "Indian car forum; relevant to car accessories",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://www.team-bhp.com/forum/indian-car-scene/announcement-team-bhp-rules-please-read-before-postin.html",
+   "rules_quote": "Strictly NO marketing on the forum for automotive goods / services.",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "thread",
+   "required_fields": [],
+   "format_notes": "Quote is from a search snippet; the page returned 403. Treat promotion of car accessories as prohibited.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 44,
+   "relevance_reasons": [
+    "India focus",
+    "matches our categories: Car Dashboard Idols, Fashion"
+   ],
+   "status": "needs_review",
+   "status_reason": "rules quoted but don't clearly allow deal submissions",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "rules quoted but don't clearly allow deal submissions"
+    }
+   ]
+  },
+  "c-houzz-in": {
+   "id": "c-houzz-in",
+   "name": "Houzz India Discussions",
+   "url": "https://www.houzz.in/",
+   "platform": "forum",
+   "topic": "Home decor and interior design discussions, including kitchens",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://www.houzz.in/magazine/how-to-participate-on-the-houzz-discussion-forum-stsetivw-vs~104416225",
+   "rules_quote": "Don’t promote yourself on the discussions forum by posting pictures of your work. Discussions are only meant for architecture and interior design dilemmas.",
+   "link_policy": "unknown",
+   "deal_submissions": "not_allowed",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "'not_allowed' is inferred from the topic restriction; deals are not mentioned. Business discussion among professionals belongs in the Pro to Pro section.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "India focus",
+    "matches our categories: Home Decor, Gifts & Decor, Home & Kitchen"
+   ],
+   "status": "not_allowed",
+   "status_reason": "rules do not accept deal submissions",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "not_allowed",
+     "actor": "auto",
+     "note": "rules do not accept deal submissions"
+    }
+   ]
+  },
+  "c-rcindia-org-deals-and-special-offers": {
+   "id": "c-rcindia-org-deals-and-special-offers",
+   "name": "RC India - Deals and Special Offers",
+   "url": "https://www.rcindia.org/deals-and-special-offers/",
+   "platform": "forum",
+   "topic": "Radio-control hobby forum with a deals board (niche; weak fit for the catalog)",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://www.rcindia.org/deals-and-special-offers/rules-for-posting-in-the-deals-and-special-offers-section/",
+   "rules_quote": "The offer value should be clear, either as a percentage of normal cost. Both the pre-offer and offer rates should be clearly mentioned on this forum itself. The duration or end date has to be explicitly noted.",
+   "link_policy": "unknown",
+   "deal_submissions": "allowed",
+   "submission_method": "thread",
+   "required_fields": [
+    "pre-offer price",
+    "offer price",
+    "discount",
+    "end date or stock on hand"
+   ],
+   "format_notes": "The first quoted sentence may be truncated. Breaking both-rule compliance gets the thread removed.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "needs_review",
+   "status_reason": "rules quoted but don't clearly allow deal submissions",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "rules quoted but don't clearly allow deal submissions"
+    }
+   ]
+  },
+  "c-indiaforums-com-forum-kitchen-champion": {
+   "id": "c-indiaforums-com-forum-kitchen-champion",
+   "name": "IndiaForums",
+   "url": "https://www.indiaforums.com/forum/kitchen-champion",
+   "platform": "forum",
+   "topic": "Mainly entertainment forum with some food and kitchen sections",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://www.indiaforums.com/helpcenter/questions?cid=4",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "thread",
+   "required_fields": [],
+   "format_notes": "The help page returned 403. A search summary indicates members under 100 posts cannot post links (unverified).",
+   "account_requirements": "Possibly 100 posts before links (unverified)",
+   "official_api": "",
+   "relevance": 32,
+   "relevance_reasons": [
+    "India focus",
+    "matches our categories: Home & Kitchen"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-techtobo-com": {
+   "id": "c-techtobo-com",
+   "name": "TechTobo Forums",
+   "url": "https://www.techtobo.com/",
+   "platform": "forum",
+   "topic": "Tech forum; India focus not confirmed",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "https://www.techtobo.com/threads/terms-and-rules.1/",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "The page returned 403. A search summary suggests affiliate or referral links are accepted only when the ID is needed to get the offer (unverified).",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 32,
+   "relevance_reasons": [
+    "India focus",
+    "matches our categories: Electronics"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-facebook-com-groups-1556214091340531": {
+   "id": "c-facebook-com-groups-1556214091340531",
+   "name": "Grehlakshmi Grand Bazaar",
+   "url": "https://www.facebook.com/groups/1556214091340531/",
+   "platform": "facebook-group",
+   "topic": "Buy and sell group: clothing, jewellery, accessories, gifts, home decor",
+   "members": 17000,
+   "members_source": "https://www.insidermonkey.com/blog/15-most-popular-facebook-groups-in-india-577025",
+   "members_seen_at": "2026-12-28",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "Third-party count from about 2017; current status and privacy not verified.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 45,
+   "relevance_reasons": [
+    "matches our categories: Home Decor, Gifts & Decor, Fashion, Keychains",
+    "public member count 17,000 (https://www.insidermonkey.com/blog/15-most-popular-facebook-groups-in-india-577025)"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-facebook-com-groups-homebakersguild": {
+   "id": "c-facebook-com-groups-homebakersguild",
+   "name": "Home Bakers Guild",
+   "url": "https://www.facebook.com/groups/homebakersguild/",
+   "platform": "facebook-group",
+   "topic": "Home bakers sharing recipes and photos (kitchen interest, not deals)",
+   "members": 145000,
+   "members_source": "https://www.insidermonkey.com/blog/15-most-popular-facebook-groups-in-india-577025",
+   "members_seen_at": "2026-12-28",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "Third-party count from about 2017; current status and privacy not verified.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 69,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "matches our categories: Home Decor, Home & Kitchen",
+    "public member count 145,000 (https://www.insidermonkey.com/blog/15-most-popular-facebook-groups-in-india-577025)"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-homedecorcentral-in": {
+   "id": "c-homedecorcentral-in",
+   "name": "Home Decor Central (Facebook group)",
+   "url": "https://homedecorcentral.in/",
+   "platform": "facebook-group",
+   "topic": "Indian home decoration community",
+   "members": 500000,
+   "members_source": "https://homedecorcentral.in/",
+   "members_seen_at": "2026-12-28",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "Self-reported approximate count seen only in a search summary; the site failed to load. The URL is the website, as I did not find the group's URL.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 54,
+   "relevance_reasons": [
+    "India focus",
+    "matches our categories: Home Decor, Gifts & Decor",
+    "public member count 500,000 (https://homedecorcentral.in/)"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-disboard-org-server-1401536238879768586": {
+   "id": "c-disboard-org-server-1401536238879768586",
+   "name": "DealDrops",
+   "url": "https://disboard.org/server/1401536238879768586",
+   "platform": "discord",
+   "topic": "Daily Amazon and Flipkart affiliate deals, tagged India",
+   "members": null,
+   "members_source": "",
+   "members_seen_at": "",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "From a search listing only; the page returned 403. It appears to be a curated feed.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 55,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
+  },
+  "c-disboard-org-server-1478438867156733972": {
+   "id": "c-disboard-org-server-1478438867156733972",
+   "name": "Deals Alerts India",
+   "url": "https://disboard.org/server/1478438867156733972",
+   "platform": "discord",
+   "topic": "Daily Amazon deals and coupon codes",
+   "members": 2,
+   "members_source": "https://disboard.org/server/1478438867156733972",
+   "members_seen_at": "2026-12-28",
+   "rules_url": "",
+   "rules_quote": "",
+   "link_policy": "unknown",
+   "deal_submissions": "unknown",
+   "submission_method": "unknown",
+   "required_fields": [],
+   "format_notes": "Count of 2 is from a search summary of the listing. The server is very small and probably not worth pursuing.",
+   "account_requirements": "",
+   "official_api": "",
+   "relevance": 60,
+   "relevance_reasons": [
+    "deals/shopping community",
+    "India focus",
+    "public member count 2 (https://disboard.org/server/1478438867156733972)"
+   ],
+   "status": "needs_review",
+   "status_reason": "no public rules quoted yet",
+   "discovered_at": "2026-12-28T08:53:27",
+   "updated_at": "2026-12-28T08:53:27",
+   "history": [
+    {
+     "at": "2026-12-28T08:53:27",
+     "from": null,
+     "to": "needs_review",
+     "actor": "auto",
+     "note": "no public rules quoted yet"
+    }
+   ]
   }
  },
- "updated_at": "2026-12-21T15:39:07",
+ "updated_at": "2026-12-28T08:53:27",
  "telegram_refs": [
   "https://t.me/DealsBaba_Best_Loot_Deals_Offers",
   "https://t.me/GrabOnIndiaOfficial",

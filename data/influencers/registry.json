@@ -1359,5 +1359,886 @@
     "actor": "auto"
    }
   ]
+ },
+ "instagram:bangotanaya02": {
+  "key": "instagram:bangotanaya02",
+  "name": "Rajashree Chakraborty",
+  "handle": "@bangotanaya02",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/bangotanaya02/",
+  "niches": [
+   "home decor",
+   "home organisation"
+  ],
+  "language": null,
+  "region": "Bangalore",
+  "followers": {
+   "count": 84200,
+   "as_shown": "84.2k",
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "listing says about 15 posts a month: decor and organisation reels",
+   "listing says available for UGC collaborations"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 70,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 10,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:payaljoshiarts": {
+  "key": "instagram:payaljoshiarts",
+  "name": "Payal Joshi (Art • Craft • Fun)",
+  "handle": "@payaljoshiarts",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/payaljoshiarts/",
+  "niches": [
+   "home decor",
+   "diy crafts"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 87500,
+   "as_shown": "87.5k",
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "listing says about 14 posts a month on decor and craft ideas"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 60,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:stylesanskar": {
+  "key": "instagram:stylesanskar",
+  "name": "Anant Vohra Sarin (Sonia)",
+  "handle": "@stylesanskar",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/stylesanskar/",
+  "niches": [
+   "home decor",
+   "budget decor",
+   "diy"
+  ],
+  "language": null,
+  "region": "Gurgaon",
+  "followers": {
+   "count": 97000,
+   "as_shown": "97.0k",
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "affordable decor ideas and simple DIY; near the 100k ceiling"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:myhome_mygarden13": {
+  "key": "instagram:myhome_mygarden13",
+  "name": "Michelle",
+  "handle": "@myhome_mygarden13",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/myhome_mygarden13/",
+  "niches": [
+   "home decor",
+   "gardening"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 25100,
+   "as_shown": "25.1k",
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "interior styling and product features"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 60,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:samikshacreates": {
+  "key": "instagram:samikshacreates",
+  "name": "Samiksha Mhadeshwar",
+  "handle": "@samikshacreates",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/samikshacreates/",
+  "niches": [
+   "home decor",
+   "rangoli",
+   "festive diy"
+  ],
+  "language": null,
+  "region": "Mumbai",
+  "followers": {
+   "count": 17700,
+   "as_shown": "17.7k",
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "rangoli, muggulu and kolam designs"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:artforallwall": {
+  "key": "instagram:artforallwall",
+  "name": "Anjushree Dwivedi",
+  "handle": "@artforallwall",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/artforallwall/",
+  "niches": [
+   "home decor",
+   "diy"
+  ],
+  "language": null,
+  "region": "Mumbai",
+  "followers": {
+   "count": 20200,
+   "as_shown": "20.2k",
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "textured art and decor projects"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:decor_diy_widpriya": {
+  "key": "instagram:decor_diy_widpriya",
+  "name": "Priya Raghav",
+  "handle": "@decor_diy_widpriya",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/decor_diy_widpriya/",
+  "niches": [
+   "home decor",
+   "diy"
+  ],
+  "language": null,
+  "region": "Bangalore",
+  "followers": {
+   "count": 32400,
+   "as_shown": "32.4k",
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "living room and wall decor DIY",
+   "listing says 200+ brand collaborations"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 70,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 10,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:dreamhousecanvas": {
+  "key": "instagram:dreamhousecanvas",
+  "name": "Bushra Saqlaini",
+  "handle": "@dreamhousecanvas",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/dreamhousecanvas/",
+  "niches": [
+   "home decor",
+   "diy",
+   "gardening",
+   "recipes"
+  ],
+  "language": "hi",
+  "region": null,
+  "followers": {
+   "count": 92100,
+   "as_shown": "92.1k",
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "Hindi DIY and decor posts",
+   "listing says has worked with brand partners"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html"
+  ],
+  "score": 70,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 10,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:decor_by_dimpykaur": {
+  "key": "instagram:decor_by_dimpykaur",
+  "name": "Dimpy Kaur",
+  "handle": "@decor_by_dimpykaur",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/decor_by_dimpykaur/",
+  "niches": [
+   "home decor",
+   "kitchen styling",
+   "diy",
+   "plants"
+  ],
+  "language": null,
+  "region": "Delhi",
+  "followers": {
+   "count": 71200,
+   "as_shown": "71.2k",
+   "source_url": "https://www.grynow.in/blog/top-micro-home-and-living-influencers-in-india-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "Linktree shows an Amazon India influencer storefront",
+   "listing says has partnered with Amazon and Chumbak"
+  ],
+  "evidence_urls": [
+   "https://linktr.ee/decor_by_dimpykaur",
+   "https://www.amazon.in/shop/influencer-a3c4b37c",
+   "https://youtube.com/channel/UCtmPB7jTXQMzrriBga-Zs_w"
+  ],
+  "score": 80,
+  "score_parts": {
+   "relevance": 40,
+   "audience": 30,
+   "content": 10,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home & Kitchen",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:geetasweethome": {
+  "key": "instagram:geetasweethome",
+  "name": "Geeta Parihar",
+  "handle": "@geetasweethome",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/geetasweethome/",
+  "niches": [
+   "home decor",
+   "gardening"
+  ],
+  "language": null,
+  "region": "Uttarakhand",
+  "followers": {
+   "count": 63000,
+   "as_shown": "over 63,000",
+   "source_url": "https://www.grynow.in/blog/top-home-and-living-influencers-in-uttarakhand-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "listing says about 20 posts a month",
+   "listing states 3.25% engagement rate (third-party figure)"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-home-and-living-influencers-in-uttarakhand-on-instagram.html"
+  ],
+  "score": 70,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 10,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:gharvibes_": {
+  "key": "instagram:gharvibes_",
+  "name": "Mukta Chauhan Panwar",
+  "handle": "@gharvibes_",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/gharvibes_/",
+  "niches": [
+   "home decor",
+   "product styling",
+   "diy"
+  ],
+  "language": null,
+  "region": "Roorkee",
+  "followers": {
+   "count": 24600,
+   "as_shown": "24.6k",
+   "source_url": "https://www.grynow.in/blog/top-home-and-living-influencers-in-uttarakhand-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "listing describes the account as active, with nature-inspired decor"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-home-and-living-influencers-in-uttarakhand-on-instagram.html"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:viral_art_mania": {
+  "key": "instagram:viral_art_mania",
+  "name": "Viral Art Mania",
+  "handle": "@viral_art_mania",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/viral_art_mania/",
+  "niches": [
+   "diy crafts",
+   "home decor"
+  ],
+  "language": null,
+  "region": "Surat",
+  "followers": {
+   "count": 32100,
+   "as_shown": "32.1k",
+   "source_url": "https://www.grynow.in/blog/top-home-and-living-influencers-in-gujarat-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "low frequency: listing says about 2 posts a month"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-home-and-living-influencers-in-gujarat-on-instagram.html"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:dikoma_diy": {
+  "key": "instagram:dikoma_diy",
+  "name": "dikoma_diy",
+  "handle": "@dikoma_diy",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/dikoma_diy/",
+  "niches": [
+   "home decor",
+   "lippan art",
+   "diy"
+  ],
+  "language": null,
+  "region": "Dehradun",
+  "followers": {
+   "count": 10500,
+   "as_shown": "10.5k",
+   "source_url": "https://www.grynow.in/blog/top-home-and-living-influencers-in-uttarakhand-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "handmade decor; takes custom orders"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-home-and-living-influencers-in-uttarakhand-on-instagram.html"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:smita_jaipuria": {
+  "key": "instagram:smita_jaipuria",
+  "name": "Smita Jaipuria",
+  "handle": "@smita_jaipuria",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/smita_jaipuria/",
+  "niches": [
+   "festive decor",
+   "handcrafted home",
+   "gifting"
+  ],
+  "language": null,
+  "region": "Jaipur",
+  "followers": {
+   "count": 53600,
+   "as_shown": "53.6k",
+   "source_url": "https://www.grynow.in/blog/top-female-home-and-living-influencers-in-jaipur-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "festive hampers and decor"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-female-home-and-living-influencers-in-jaipur-on-instagram.html"
+  ],
+  "score": 35,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:shambhavit": {
+  "key": "instagram:shambhavit",
+  "name": "Shambhavi T",
+  "handle": "@shambhavit",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/shambhavit/",
+  "niches": [
+   "diy",
+   "interiors",
+   "gardening"
+  ],
+  "language": null,
+  "region": "Jaipur",
+  "followers": {
+   "count": 57300,
+   "as_shown": "57.3k",
+   "source_url": "https://www.grynow.in/blog/top-female-home-and-living-influencers-in-jaipur-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "DIY, textile and block-print projects"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-female-home-and-living-influencers-in-jaipur-on-instagram.html"
+  ],
+  "score": 35,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:_mamtachoudhary___": {
+  "key": "instagram:_mamtachoudhary___",
+  "name": "Mamta Choudhary",
+  "handle": "@_mamtachoudhary___",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/_mamtachoudhary___/",
+  "niches": [
+   "diy",
+   "upcycling"
+  ],
+  "language": null,
+  "region": "Jaipur",
+  "followers": {
+   "count": 51400,
+   "as_shown": "51.4k",
+   "source_url": "https://www.grynow.in/blog/top-female-home-and-living-influencers-in-jaipur-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "upcycles old clothes; posts on Instagram and YouTube"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-female-home-and-living-influencers-in-jaipur-on-instagram.html"
+  ],
+  "score": 35,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:shuchitasancheti": {
+  "key": "instagram:shuchitasancheti",
+  "name": "Shuchita Sancheti Garg",
+  "handle": "@shuchitasancheti",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/shuchitasancheti/",
+  "niches": [
+   "home decor",
+   "diy",
+   "handcrafted decor"
+  ],
+  "language": null,
+  "region": "Jaipur",
+  "followers": {
+   "count": 5800,
+   "as_shown": "5.8k",
+   "source_url": "https://www.grynow.in/blog/top-female-home-and-living-influencers-in-jaipur-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "founder of vVyom; shares interior inspiration"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-female-home-and-living-influencers-in-jaipur-on-instagram.html"
+  ],
+  "score": 65,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:ravae.in": {
+  "key": "instagram:ravae.in",
+  "name": "Anubha",
+  "handle": "@ravae.in",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/ravae.in/",
+  "niches": [
+   "candles",
+   "diy decor"
+  ],
+  "language": null,
+  "region": "Jaipur",
+  "followers": {
+   "count": 22300,
+   "as_shown": "22.3k",
+   "source_url": "https://www.grynow.in/blog/top-female-home-and-living-influencers-in-jaipur-on-instagram.html",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "candle maker who runs workshops; may be more a small business than a creator"
+  ],
+  "evidence_urls": [
+   "https://www.grynow.in/blog/top-female-home-and-living-influencers-in-jaipur-on-instagram.html"
+  ],
+  "score": 35,
+  "score_parts": {
+   "relevance": 0,
+   "audience": 30,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [],
+  "status": "discovered",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto"
+   }
+  ]
+ },
+ "instagram:anindiansummer": {
+  "key": "instagram:anindiansummer",
+  "name": "Bhavna Bhatnagar",
+  "handle": "@anindiansummer",
+  "platform": "instagram",
+  "profile_url": "https://www.instagram.com/anindiansummer/",
+  "niches": [
+   "home decor",
+   "boho styling"
+  ],
+  "language": null,
+  "region": null,
+  "followers": {
+   "count": 15000,
+   "as_shown": "~15K",
+   "source_url": "https://interioratoz.com/home-decor-influencers-instagram/",
+   "seen_at": "2026-12-28"
+  },
+  "business_contact": null,
+  "content_signals": [
+   "boho-travel-artistic home styling"
+  ],
+  "evidence_urls": [
+   "https://interioratoz.com/home-decor-influencers-instagram/"
+  ],
+  "score": 60,
+  "score_parts": {
+   "relevance": 30,
+   "audience": 25,
+   "content": 5,
+   "engagement": 0
+  },
+  "matched_categories": [
+   "Gifts & Decor",
+   "Home Decor"
+  ],
+  "status": "qualified",
+  "history": [
+   {
+    "at": "2026-12-28T08:50",
+    "from": null,
+    "to": "qualified",
+    "actor": "auto"
+   }
+  ]
  }
 }
