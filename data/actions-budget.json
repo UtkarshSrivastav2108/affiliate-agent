@@ -2316,8 +2316,20 @@
   "52145391573": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "52168014132": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "52166070128": {
+   "name": "Evening run",
+   "minutes": 2
+  },
+  "52152757999": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2432,
- "checked_at": "2026-12-28T00:01"
+ "used": 2436,
+ "checked_at": "2026-12-28T06:11"
 }
