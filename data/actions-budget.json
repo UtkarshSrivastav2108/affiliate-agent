@@ -2348,8 +2348,12 @@
   "52217358208": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "52214856119": {
+   "name": "Morning run",
+   "minutes": 26
   }
  },
- "used": 2466,
- "checked_at": "2026-12-28T09:03"
+ "used": 2492,
+ "checked_at": "2026-12-28T09:11"
 }
