@@ -2360,8 +2360,12 @@
   "52224646040": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "52232086723": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2494,
- "checked_at": "2026-12-28T11:01"
+ "used": 2495,
+ "checked_at": "2026-12-28T12:01"
 }
