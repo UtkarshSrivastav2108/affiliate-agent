@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-28T08:46",
+ "checked_at": "2026-12-28T16:25",
  "deploy_allowed": true,
  "checks": {
   "tests": {
    "pass": true,
-   "detail": "Ran 624 tests in 62.356s OK (skipped=2)"
+   "detail": "Ran 624 tests in 86.982s OK (skipped=4)"
   },
   "site": {
    "pass": true,
@@ -20,7 +20,7 @@
   },
   "sitemap": {
    "pass": true,
-   "detail": "335 URLs (live: 314)"
+   "detail": "335 URLs (live: 335)"
   },
   "tags": {
    "pass": true,

@@ -15,7 +15,9 @@
  ],
  "last_run": "2026-12-28",
  "last_results": {
-  "trending": "OK: queued 49 new candidates (49 with a trend signal) for manual review",
+  "coupons": "3 live coupon(s); expired today 0; admitad: 36 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
+  "build": "build + checks + pre-deploy gate OK",
+  "deploy": "deployed",
   "report": "reports/daily/2026-12-28.md"
  },
  "feed": {
@@ -47,6 +49,6 @@
    "feed_items_newer_than_latest_pin": 0
   }
  },
- "last_deploy_hash": "26ea828956b8e9d6ec55b043447fb5fadacdc7e50b446f4b7cc4361589bca0f9",
+ "last_deploy_hash": "edc71f994caf35df7a63f73b9f84e3ae43d3309daba4e0625c473e19639c2142",
  "last_deploy": "2026-12-28"
 }
