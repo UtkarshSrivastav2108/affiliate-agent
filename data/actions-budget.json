@@ -2501,10 +2501,6 @@
    "name": "Blogger posts",
    "minutes": 1
   },
-  "52433598787": {
-   "name": "Facebook posts",
-   "minutes": 1
-  },
   "52441484752": {
    "name": "Facebook posts",
    "minutes": 1
@@ -2512,8 +2508,12 @@
   "52438859004": {
    "name": "Morning run",
    "minutes": 22
+  },
+  "52433598787": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
  "used": 2610,
- "checked_at": "2026-12-29T09:11"
+ "checked_at": "2026-12-29T09:02"
 }
