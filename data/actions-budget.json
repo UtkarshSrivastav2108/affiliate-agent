@@ -2468,8 +2468,32 @@
   "52348074441": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "52416742763": {
+   "name": "Evening run",
+   "minutes": 2
+  },
+  "52415172562": {
+   "name": "Telegram posts",
+   "minutes": 1
+  },
+  "52406102220": {
+   "name": "Blogger posts",
+   "minutes": 1
+  },
+  "52382367292": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "52368385043": {
+   "name": "SEO agent",
+   "minutes": 4
+  },
+  "52358622263": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2572,
- "checked_at": "2026-12-29T00:01"
+ "used": 2582,
+ "checked_at": "2026-12-29T06:11"
 }
