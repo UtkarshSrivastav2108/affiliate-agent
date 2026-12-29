@@ -470,25 +470,17 @@
  "B0DB2R2HXX": {
   "asin": "B0DB2R2HXX",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:09+00:00",
+  "checked_at": "2026-12-29T03:14:58+00:00",
   "reasons": [
-   "3217ea0c-9580-4e31-87fb-4a46e17a64f0: 333x500 too small",
-   "3f76f0b4-61f8-42a2-9624-c66d7328e36a: license by-sa not allowed",
-   "8fa6b253-a056-4911-819d-822774b7dce5: not relevant (title lacks core keyword)",
-   "b16a61ca-1f31-4cf0-bac5-c4f180b77f07: not relevant (tags lack product keywords)",
-   "3383ce39-c8d9-46d9-b437-8f747ab7821e: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B09RXY328G": {
   "asin": "B09RXY328G",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:10+00:00",
+  "checked_at": "2026-12-29T03:15:00+00:00",
   "reasons": [
-   "3217ea0c-9580-4e31-87fb-4a46e17a64f0: 333x500 too small",
-   "3f76f0b4-61f8-42a2-9624-c66d7328e36a: license by-sa not allowed",
-   "8fa6b253-a056-4911-819d-822774b7dce5: not relevant (title lacks core keyword)",
-   "b16a61ca-1f31-4cf0-bac5-c4f180b77f07: not relevant (tags lack product keywords)",
-   "3383ce39-c8d9-46d9-b437-8f747ab7821e: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B08NYJKG4D": {
@@ -520,25 +512,17 @@
  "B0FN6BPW8J": {
   "asin": "B0FN6BPW8J",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:16+00:00",
+  "checked_at": "2026-12-29T03:15:02+00:00",
   "reasons": [
-   "bc3b2ee8-3422-46f0-a924-75065072dee4: license by-sa not allowed",
-   "8d7c1294-28ba-4825-a4e7-68e875390def: not relevant (title lacks core keyword)",
-   "8f82092a-8425-456d-9998-4414054e31c9: not relevant (title lacks core keyword)",
-   "4da43910-c5f1-440e-820f-28356cff52f7: not relevant (title lacks core keyword)",
-   "c868c0ca-eca8-457c-9ab8-fd6155986749: title does not name the product type (room heater)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0DPVCGGXJ": {
   "asin": "B0DPVCGGXJ",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:18+00:00",
+  "checked_at": "2026-12-29T03:15:03+00:00",
   "reasons": [
-   "bc3b2ee8-3422-46f0-a924-75065072dee4: license by-sa not allowed",
-   "8d7c1294-28ba-4825-a4e7-68e875390def: not relevant (title lacks core keyword)",
-   "8f82092a-8425-456d-9998-4414054e31c9: not relevant (title lacks core keyword)",
-   "4da43910-c5f1-440e-820f-28356cff52f7: not relevant (title lacks core keyword)",
-   "c868c0ca-eca8-457c-9ab8-fd6155986749: title does not name the product type (room heater)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0CJTKBMK7": {
@@ -622,45 +606,33 @@
  "B0DDY6MJGR": {
   "asin": "B0DDY6MJGR",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:20+00:00",
+  "checked_at": "2026-12-29T03:15:05+00:00",
   "reasons": [
-   "43649f7c-f1b1-4234-89e0-3cd09c69cbce: not relevant (title names a place/landmark ('temple'), not a product)",
-   "ec5e3ec3-8446-4894-87cb-37ab297a7d9e: not relevant (title names a place/landmark ('temple'), not a product)",
-   "82f36191-c027-4528-b26d-e760ae76f1d1: not relevant (title names a place/landmark ('temple'), not a product)",
-   "d3a14fa4-238f-4376-8835-e70fec1765b1: not relevant (title names a place/landmark ('temple'), not a product)",
-   "d4a6decb-373a-44c0-aef4-2e2f1fb73c7e: not relevant (title names a place/landmark ('temple'), not a product)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0C5MT21KB": {
   "asin": "B0C5MT21KB",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:23+00:00",
+  "checked_at": "2026-12-29T03:15:07+00:00",
   "reasons": [
-   "8a3a998d-ca5e-4922-8247-7fa97782c509: license by-sa not allowed",
-   "b04161f3-d3e9-4b9c-8fd6-ecfc256647c0: not relevant (title lacks core keyword)",
-   "bc896770-73c7-4ebf-ba43-1333f97c42b0: license by-sa not allowed",
-   "8a62d332-6700-4294-999a-1063ef90a67e: license by-sa not allowed",
-   "aa2aacf2-7480-44cc-88fe-31a0479e1f0f: license by-sa not allowed"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0FWKK76M1": {
   "asin": "B0FWKK76M1",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:25+00:00",
+  "checked_at": "2026-12-29T03:15:08+00:00",
   "reasons": [
-   "f0d6b263-8dbd-4777-97eb-45a4e23d79dc: 500x375 too small",
-   "f38eeaf1-0f70-447d-9a22-01cf183b9754: not relevant (title names a place/landmark ('exhibition'), not a product)",
-   "60b4b494-4cfc-4c1c-98ee-0be8121ec7bc: not relevant (title lacks core keyword)",
-   "1c08c268-2ed6-4bf7-9f82-df5fed392ba2: title does not name the product type (tealight candle holder)",
-   "9e7eb82f-707b-429b-81d6-45ca806d1055: title does not name the product type (tealight candle holder)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0BFCZTYJH": {
   "asin": "B0BFCZTYJH",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:27+00:00",
+  "checked_at": "2026-12-29T03:15:10+00:00",
   "reasons": [
-   "no results"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0CWLPD8VP": {
@@ -796,13 +768,9 @@
  "B0CR1851X8": {
   "asin": "B0CR1851X8",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:34+00:00",
+  "checked_at": "2026-12-29T03:15:11+00:00",
   "reasons": [
-   "5dc6bc63-afd7-4fc4-8303-0098a2ca2ea8: not relevant (title lacks core keyword)",
-   "5aa53805-d900-4f5c-b32b-a34b21932416: not relevant (title lacks core keyword)",
-   "9aceacd1-076f-412c-8831-bc7c75035b46: not relevant (title lacks core keyword)",
-   "0983c6fb-74ba-4b07-853b-ea7ce6a00318: not relevant (title lacks core keyword)",
-   "46eb2cc8-251a-4090-8815-c0a5c93efa88: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0HBR7B2WZ": {
@@ -860,25 +828,17 @@
  "B0CPYHZLV5": {
   "asin": "B0CPYHZLV5",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:36+00:00",
+  "checked_at": "2026-12-29T03:15:13+00:00",
   "reasons": [
-   "43649f7c-f1b1-4234-89e0-3cd09c69cbce: not relevant (title names a place/landmark ('temple'), not a product)",
-   "ec5e3ec3-8446-4894-87cb-37ab297a7d9e: not relevant (title names a place/landmark ('temple'), not a product)",
-   "82f36191-c027-4528-b26d-e760ae76f1d1: not relevant (title names a place/landmark ('temple'), not a product)",
-   "d3a14fa4-238f-4376-8835-e70fec1765b1: not relevant (title names a place/landmark ('temple'), not a product)",
-   "d4a6decb-373a-44c0-aef4-2e2f1fb73c7e: not relevant (title names a place/landmark ('temple'), not a product)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0G1YBM73M": {
   "asin": "B0G1YBM73M",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:38+00:00",
+  "checked_at": "2026-12-29T03:15:14+00:00",
   "reasons": [
-   "b9eec48f-ab3d-4f59-923e-70a9a694f1ca: not relevant (title names a place/landmark ('temple'), not a product)",
-   "e416d513-8fe5-40c3-84dc-da1a251f8602: 500x375 too small",
-   "e47807bb-1cef-4ab1-96d8-3960d3b45003: not relevant (no bronze/figurine/handicraft/idol in the title (may be the wrong kind of object))",
-   "5edc1e04-b47a-47a1-a3f1-908abd086651: not relevant (tags lack product keywords)",
-   "5579c53c-62fd-415d-a1fb-a1ce4909f57a: not relevant (title names a place/landmark ('temple'), not a product)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0DF5D9241": {
@@ -910,13 +870,9 @@
  "B084FFQK38": {
   "asin": "B084FFQK38",
   "status": "none",
-  "checked_at": "2026-12-15T22:39:40+00:00",
+  "checked_at": "2026-12-29T03:15:16+00:00",
   "reasons": [
-   "949a168f-80db-426c-94f7-abde4cfb1dc5: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
-   "23c8ce01-061b-448b-8bb6-faf3f8fa0a61: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
-   "e48e912f-4a24-40d8-a722-98c6fb5f2de9: license by-sa not allowed",
-   "1e778036-4903-46dc-8fc7-7abfbcd24dca: license by-sa not allowed",
-   "2974aa34-ed21-4bd7-98c6-fa0a3c0da6ec: license by-sa not allowed"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B07XJYFM5V": {
@@ -2174,6 +2130,30 @@
   "asin": "B0G3KZX8RY",
   "status": "none",
   "checked_at": "2026-12-28T03:14:44+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0FT4R96VY": {
+  "asin": "B0FT4R96VY",
+  "status": "none",
+  "checked_at": "2026-12-29T03:15:17+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0DNW5W2D8": {
+  "asin": "B0DNW5W2D8",
+  "status": "none",
+  "checked_at": "2026-12-29T03:15:19+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0FP9KBKDF": {
+  "asin": "B0FP9KBKDF",
+  "status": "none",
+  "checked_at": "2026-12-29T03:15:20+00:00",
   "reasons": [
    "no product type for a similar-image search"
   ]

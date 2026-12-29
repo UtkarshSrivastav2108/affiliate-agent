@@ -1,21 +1,21 @@
 # Product images (2026-12-29)
 
-- Products: 226
+- Products: 243
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 187
+- Photo not available (compact panel, title + store button shown): 204
 - Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 226 (39 representative, 187 tile)
+- Products with a verified image: 243 (39 representative, 204 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 187 unavailable
+- By status: 39 representative, 204 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (187)
+## Products still needing an exact photo (204)
 
 - 1408856778 Harry Potter : The Complete Collection (Set of 7 Books)
 - 1526620294 Harry Potter 1-3 Box Set
@@ -26,6 +26,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B00B7GHQQW Orpat OEH-1220 2000-Watt Fan Heater (White)
 - B00MIYM0VS Milton Flip Lid 1000 Thermosteel Water Bottle
 - B00NIWHQVI Milton Flip Lid 500 Thermosteel Water Bottle
+- B00NNODZG6 Godrej aer Twist Car Air Freshener
 - B00O24PUO6 Orpat OEH-1260 2000-Watt Fan Heater (Grey)
 - B00PQDO5W0 Havells Comforter 2000 Watt Room Heater with Overheat Protection
 - B00XA8PATK Harry Potter Hogwarts Crest Keychain
@@ -50,9 +51,12 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B07LGSLR5Q YouBella Gold Plated Kundan Bridal Necklace Set with Earrings (Green)
 - B07P74K52R Sukkhi Lavish Pearl Gold Plated Wedding Jewellery Kundan Choker Necklace Set
 - B07PNJGH6Q Tamatina Religious Art Canvas Painting - Shiva Mahadev - Lord Shiva - Large Wall
+- B07QMHL36Y Walls and Murals Seven Running Horses Vastu Painting, Peel and Stick
 - B07R5V2W1L Shining Diva Fashion Kundan Bridal Choker Necklace Set for Women (Green)
+- B07TTW14QL 24"/60cm Tabletop Artificial Mini Christmas Tree with LED Lights & Ornaments
 - B07VNFP3C2 Prestige 1.5 Litre Kettle 1500-watts, Red
 - B07XJYFM5V Gold Plated Apple Shaped Ganesha Car Dashboard Idol
+- B07XLZ5D7T Collectible India Laxmi Ganesh Set Idol Showpiece Metal Gold Plated
 - B07YLT853Z Milton Glassy 1000 Thermosteel Vacuum Insulated Flask with Jacket 1000 ml
 - B07ZQBTZJ6 Onlymat "Don't Ring Bell" Coir Doormat
 - B081WY4GBS Onlymat "Scrub The Floor" Coir Doormat
@@ -60,6 +64,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B083KGR7BC MILTON Steel On 5 Tier Insulated Tiffin, 1.80 L
 - B084FFQK38 U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic
 - B085GP6SJK Orpat OEH-1220 Fan Heater White and OEH-1260 Fan Heater Grey Combo
+- B085GPW32G Orpat OEH-1220 2000W Fan Heater & OEI 187 1200W Dry Iron Combo
 - B087FXHB6J ZEBRONICS Companion 107 Wireless Keyboard & Mouse Combo
 - B089QT2XKN BENGALEN Pooja Thali Set Brass Puja Thali Pital 8 Inch With Accessories
 - B08F3JJ9HP Mannarcraft Nilavilakku - Kerala Brass Oil Lamp (Set of 2, 9 Inch Height)
@@ -78,6 +83,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B092VG17GH Bell electric blankets - Certified Premium Electric Blanket (Single Bed)
 - B095YYFCMJ ESPLANADE Brass - Laxmi Ganesh Saraswati Idols
 - B0965L8WVH Sawcart Couple on Scooter Figurine Showpiece, 23 cm
+- B096XHWXGJ Mini Xmas Tree 24"/60cm Tabletop with LED String Lights & Ornaments
 - B09961Q2KF Home Self Design Cotton Table Runner, 4 Seater
 - B09GNT9WX7 12seasons Flower Jewellery Set for Women & Girls (Mehandi/Haldi/Bridal)
 - B09GVYMJJ2 Xiaomi Mi Beard Trimmer 2, Type-C Charging, LED Display
@@ -87,6 +93,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09LVJ8C8T ESPLANADE Resin Meditating Buddha Showpiece Figurine
 - B09M789BBH nantan Handicrafts Love Couple Showpiece for Anniversary and Wedding Gifts
 - B09MMFCCX2 Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain
+- B09MSNCSTN LAZYBEEE 24'' Table Top Mini Christmas Tree with LED Lights & 30 Ornaments
 - B09NRBHC8C REFULGIX 3D Moon Lamp 15 cm with Wooden Stand
 - B09NSHQC2H Lifelong Electric Hot Water Bag
 - B09RB7BR2C AbhiKalpya Wall Photo Frame Collage, Set of 16
@@ -109,6 +116,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0BVR7PGQ7 Noise ColorFit Ultra 3 Bluetooth Calling Smart Watch, 1.96" AMOLED
 - B0BWTMK826 Baby Ganesha Idol for Car Dashboard & Home Decor
 - B0BX6XR539 Gesto USB Curtain LED String Lights
+- B0C2J2VLFY Giftana Personalized Diary with Pen and Metal Keychain Gift Set
 - B0C46R8KMK Art Street Green Ceramic Flower Vase with Groove
 - B0C53VDCF7 SATYAM KRAFT Romantic Couple Figurine
 - B0C5MT21KB Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated
@@ -147,15 +155,20 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0D9KB25P5 Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev Murti, 12
 - B0D9S1V9QY LUMONY Electric Hot Water Bag Heat Pad with Charging Cord (Multicolour)
 - B0DB2R2HXX Modern Floating Wall Shelves, Set of 3
+- B0DC48TGM3 Anupam Dash 2027 Diary A5, 365 Days Daily Planner, Brown
 - B0DC6NHB6D LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (36 x 48 Inc
 - B0DCC3ZJ2V Anupam Flxy 2027 Diary A5, 365 Days Daily Planner, One Page Per Day (Grey)
 - B0DCC4PM3X Anupam Fuzen 2027 Diary B5, 365 Days Daily Planner, PU Cover (Tan)
 - B0DCG3XHVD Anupam Fash 2027 Diary B5, 365 Days Daily Planner with Dates
 - B0DDY6MJGR 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait
+- B0DFC48VC6 Arkasto Seven Horses Vastu Art, Golden Frame, 40 cm x 40 cm
 - B0DFQL9FZL TechPride Leaf LED Curtain String Lights
 - B0DGTWJCBR Cortina White Ceramic Flower Vase
+- B0DHTZWZDG The Castle Decor Lord Shiva Painting with Frame, Big Size 27x48
 - B0DK1SC38C ESCAPER Motivational Desk Calendar 2027 (A5 Size), Inspirational Quotes
 - B0DM1MJT3F Purestory 2027 Desk Calendar 8.5 x 6.5 inches with Planner
+- B0DN1DYPK9 Giftana 4 in 1 Personalized Diary, Pen, Card Holder & Keychain Set (Cork)
+- B0DNJQ7RHS Tempt Personalized Diary, Pen, Keychain, Bottle 4in1 Gift Set (Red)
 - B0DNJXG174 fizzytech 120 LED Waterfall Curtain Lights, Warm White
 - B0DNW5W2D8 Diarymart Hard Bound New Year Planner Diary 2027, One Day a Page, A5
 - B0DP2S1Y2N Kaameri Bazaar Table Calendar 2027 for Office & Desk
@@ -177,6 +190,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0FQHCZ25W Longway LWIR01 1500W Immersion Water Heater Rod
 - B0FR3BZGQX Ganesha Idol for Car Dashboard, 10cm
 - B0FR97D4WV Utopia Bedding Electric Blanket for Single Bed
+- B0FRFSQDNH wipro Garnet 10 Meter String Light for Home Décor
 - B0FS1WV36L Lifelong Electric Under Blanket for Single Bed (180 x 92 cm)
 - B0FSSTXTX9 Hastcraft Gold Metal African Elephant Showpiece
 - B0FT4R96VY ALDIVO Paper Cover Hard Bound New Year Diary 2027
@@ -184,8 +198,10 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0FV2ZDBJ6 Mimikry 2027 Desk Calendar
 - B0FWKK76M1 Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting
 - B0FWRW6FGF The Better Home Fumato 2000 W Room Heater (Fan-Blower)
+- B0FYWMK1TS Purestory 2027 Small Calendar With Pad and Sticky Notes
 - B0FZKLDB7C Purestory 2027 Desk Calendar 6 x 9 inches with Planner - Atomic Habits
 - B0G1YBM73M Livin'luxe Nataraja Round Embossed Wall Art
+- B0G2CQT8RD Christmas Wall Decorations LED Light Box
 - B0G2XNCZ4Y Phool Polar Express Christmas Gift Box
 - B0G3KXV7WV Jhingalala Diary 2027 Floral Hard Bound Daily & Monthly Planner
 - B0G3KZX8RY Jhingalala Diary 2027 Printed Hard Bound Daily & Monthly Planner
@@ -198,6 +214,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable
 - B0H6G1TFF6 Art Street Collage Photo Frames, Set of 10
 - B0H7PM42DY Gold Plated Kundan Choker Necklace Set with Earrings, Antique Bridal Jewellery
+- B0H8HZ5TLG Solar Car Dashboard Air Freshener with Rotating Perfume Diffuser
 - B0H9LK148H Orient Electric Heat Prime 1500W Immersion Water Heater Rod
 - B0HG5JGJ1T Gesto Star Curtain Fairy Lights for Decoration
 - B0HLFTY3T4 HomeBasic 1500W Immersion Rod Water Heater for Bucket, Shockproof Handle

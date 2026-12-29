@@ -4102,10 +4102,10 @@
   "evidence": "https://www.amazon.in/eCraftIndia-Krishna-Decorative-Showpiece-AGRK507/dp/B08QNGKVJN"
  },
  "B09JP4GB77": {
-  "attempts": 0,
-  "last": "2026-12-23",
-  "outcome": "approve",
-  "detail": "4.2",
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
   "evidence": "https://www.amazon.in/Nexplora-Industries-Pvt-Ltd-Showpiece/dp/B09JP4GB77"
  },
  "B08HR72TBK": {
@@ -5650,9 +5650,9 @@
  },
  "B0C1794DMK": {
   "attempts": 1,
-  "last": "2026-12-28",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "last": "2026-12-29",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Shiva-Arts-Craft-Paintings-Decoration/dp/B0C1794DMK"
  },
  "B07QMHL36Y": {
@@ -5724,5 +5724,201 @@
   "outcome": "retry",
   "detail": "not confirmed in search results",
   "evidence": "https://www.amazon.in/Rechargeable-Electric-Velvet-Warmer-Cut-Off/dp/B0HT68KFXP"
+ },
+ "B0CH1G69J1": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Canvas-Pe-laminated-meditation-Synthetic/dp/B0CH1G69J1"
+ },
+ "B0C2KG7KM8": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://www.amazon.in/Adiyogi-Shiva-Paintings-Wall-Decoration/dp/B0C2KG7KM8"
+ },
+ "B0CKGVKL2F": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.2",
+  "evidence": "https://www.amazon.in/Mad-Masters-Adiyogi-Painting-Decoration/dp/B0CKGVKL2F"
+ },
+ "B0DPDSKPGC": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Krishna-Peacock-Figurine-Showpiece-Decorative/dp/B0DPDSKPGC"
+ },
+ "B0HH32VCX5": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Batuk-Krishna-Traditional-Spiritual-Gifting/dp/B0HH32VCX5"
+ },
+ "B07NZKVM78": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.6",
+  "evidence": "https://www.amazon.in/Gold-India-Plated-Terracotta-Ganesha/dp/B07NZKVM78"
+ },
+ "B09R1K6LCP": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Gold-Art-India-Matte-Dashboard/dp/B09R1K6LCP"
+ },
+ "B0DCVPMR83": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Karigaari-Dashboard-Ganesha-Ganpati-Figurine/dp/B0DCVPMR83"
+ },
+ "B0GDXF45QN": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.6",
+  "evidence": "https://www.amazon.in/UNOVATE-Hanuman-Murti-Dashboard-Office/dp/B0GDXF45QN"
+ },
+ "B0DS9BTBJ6": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/UNOVATE-Hanuman-Prosperity-Golden-PreInstalled/dp/B0DS9BTBJ6"
+ },
+ "B0GYDML1KS": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Amazing-Deep-Dashboard-Bajrangbali-Spiritual/dp/B0GYDML1KS"
+ },
+ "B0F9LFKN5C": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Lacuesta-Rotating-Car-Freshener-Solar-Powered/dp/B0F9LFKN5C"
+ },
+ "B0F2TVC737": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "3.5",
+  "evidence": "https://www.amazon.in/KRIDARSH-Aromatherapy-Solar-Powered-Autorotation-Eco-Friendly/dp/B0F2TVC737"
+ },
+ "B085CGCXWX": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "reject",
+  "detail": "rating 3.0 below 3.5",
+  "evidence": "https://www.amazon.in/Decor-Production-Running-Painting-Adhesive/dp/B085CGCXWX"
+ },
+ "B0DFTM4Q66": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://www.amazon.in/ArtX-Canvas-Painting-Running-Multicolor/dp/B0DFTM4Q66"
+ },
+ "B08WCG84TK": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://www.amazon.in/KridayKraft-Metal-Kissing-Statue-Standard/dp/B08WCG84TK"
+ },
+ "B0H7PMLPLN": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Crystal-Showpiece-Mirrored-Decorative-Figurine/dp/B0H7PMLPLN"
+ },
+ "B0DF31D9QH": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Mayii-handcarved-showpiece-Premium-Tabletop/dp/B0DF31D9QH"
+ },
+ "B08Z23M5LT": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://www.amazon.in/Craftomanic-Meditating-Sculpture-Decorative-Showpieces/dp/B08Z23M5LT"
+ },
+ "B0BZM9WXSQ": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://www.amazon.in/Advitya-Polymarble-Meditation-Showpiece-Decoration/dp/B0BZM9WXSQ"
+ },
+ "B0C5MVDVR5": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/ALILA-Meditating-Buddha-Statue-inches/dp/B0C5MVDVR5"
+ },
+ "B0B21TQ2LN": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/CPENSUS-Landscape-showpieces-Decoration-Decorative/dp/B0B21TQ2LN"
+ },
+ "B0BMX1NLRM": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Christmas-Decoration-Colleague-decoration-Decoration/dp/B0BMX1NLRM"
+ },
+ "B0DKP5W67H": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.5",
+  "evidence": "https://www.amazon.in/Mimikry-Calendar-Aesthetic-Standing-Desktop/dp/B0DKP5W67H"
+ },
+ "B01LXB8SCO": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Sukeshcraft-Planner-Calendar-14-Month-Desktop/dp/B01LXB8SCO"
+ },
+ "B0HN62XHNN": {
+  "attempts": 0,
+  "last": "2026-12-29",
+  "outcome": "approve",
+  "detail": "4.5",
+  "evidence": "https://www.amazon.in/Alicia-Souza-Interactive-Calendoodler-Activities/dp/B0HN62XHNN"
+ },
+ "B0BT21JB12": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/KALP-Talking-illustrated-Ink-Bleed-Hard-bound/dp/B0BT21JB12"
+ },
+ "B0G4VNFCG9": {
+  "attempts": 1,
+  "last": "2026-12-29",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Customized-Diary-Leather-Finish-Notebook/dp/B0G4VNFCG9"
  }
 }

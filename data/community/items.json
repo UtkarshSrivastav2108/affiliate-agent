@@ -1406,9 +1406,9 @@
   "discovered_at": "2026-11-29T03:34:17",
   "source": "web-agent",
   "product_asins": [
-   "B0F195HLY2",
+   "B0DB2R2HXX",
    "B07LF3PQYF",
-   "B0DB2R2HXX"
+   "B0F195HLY2"
   ],
   "score": 68.0,
   "score_explanation": {
@@ -1436,9 +1436,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "With a budget of up to Rs. 10,000 - 15,000, you don't need to spend all of it. A very expensive gift can make a colleague feel awkward, so one good, useful item usually lands better than something grand. If several people are contributing, pooling the money for a single quality gift works very well.\n\nGood choices include a quality dinner set, a set of good bed linen, a kitchen appliance they don't already own, a nice table or floor lamp, an air purifier if their city has bad air, or indoor plants in attractive planters. For appliances and larger items, quietly check with someone close to them to avoid duplicates, since new homes often receive several of the same thing.\n\nDecor is riskier because taste is personal. Neutral, simple pieces such as wall shelves, a clock or a plain vase are safer than large paintings or bold showpieces. For anything wall-mounted, remember they may be renting or may not want to drill. Religious items are best given only if you know the family's beliefs and preferences.\n\nAdd a handwritten card with everyone's names and keep the bill or gift receipt, so they can exchange it if needed.\n\nIf it helps, one option: Modern Floating Wall Shelves, Set of 3. A set of three modern floating wall-mounted display shelves. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b0db2r2hxx.html?utm_source=quora&utm_medium=answer&utm_campaign=q-588fd0a62c\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "skipped",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -1449,6 +1449,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "draft_generated",
+    "to": "skipped",
+    "actor": "auto",
+    "note": "contains a price/discount/rating/availability claim"
    }
   ],
   "posted_at": ""
@@ -7333,9 +7347,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "No single brand is best for everyone, so choose by what you actually make and by how good the service support is where you live. For a typical Indian kitchen doing chutneys, masalas and idli or dosa batter, a motor of around 750W is a comfortable choice. Look for stainless steel jars with tight lids and sturdy handles, an overload protector, and a clear motor warranty. Before buying, check that there is an authorised service centre near you and that spare jars, blades and couplers are easy to get. That matters more over the years than the name on the front.\n\nBe realistic about the juicer part. A juicer jar on a mixer grinder is fine for occasional mosambi, pineapple or tomato juice, but it usually leaves wetter pulp than a dedicated juicer and takes some effort to clean. If you want juice every day, especially from hard things like carrot and beetroot, a separate juicer is worth considering.\n\nTo make it last, don't overfill the jars, run it in short bursts, let the motor rest between heavy grinding, and let hot ingredients cool before blending. Rinse the juicer mesh right after use, because dried pulp is much harder to remove.\n\nIf it helps, one option: Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar. A 750W mixer grinder with three steel jars plus a juicer jar. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0756k5dyz.html?utm_source=quora&utm_medium=answer&utm_campaign=q-18988175b3\n\nIf it helps, one option: Prestige Astra 750W Mixer Grinder with 5 Jars. A 750W mixer grinder that comes with five jars including a juicer jar. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0fdkklywv.html?utm_source=quora&utm_medium=answer&utm_campaign=q-18988175b3\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -7346,6 +7360,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -7592,6 +7620,711 @@
   "history": [
    {
     "at": "2026-12-28T08:51:02",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-58adb44d6e": {
+  "id": "q-58adb44d6e",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-is-the-best-car-perfume-in-India",
+  "url": "https://www.quora.com/Which-is-the-best-car-perfume-in-India",
+  "community": "",
+  "title": "Which is the best car perfume in India?",
+  "excerpt": "Asks which car perfume is the best one available in India.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CST1FX5B",
+   "B0H8HZ5TLG",
+   "B07XLZ5D7T"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0H8HZ5TLG: car, perfume"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "The best car perfume depends more on your car, your habits and your nose than on any one brand. The common types behave differently. Hanging pods or cards are simple and mild, and suit small cabins. Vent clips spread fragrance quickly with the AC but can feel strong. Gel cans last steadily and stay out of sight. Sprays give an instant boost but fade fast.\n\nIndian summers matter too. A parked car gets extremely hot, which makes liquid perfumes evaporate quickly and can cause leaks. Liquid on the dashboard can mark or damage the plastic, so keep bottles upright and away from direct contact with surfaces. A hanging option should be short enough that it doesn't swing into your line of sight.\n\nFor scent, lighter notes such as lavender or citrus tend to be easier on long drives, while sandalwood and other woody notes feel warmer and richer. If anyone travelling with you gets headaches or motion sickness, or has asthma, start very mild or skip fragrance altogether.\n\nFinally, perfume only covers smells. If the car smells musty or stale, vacuum the mats, dry any damp carpet and get the cabin air filter checked first. Any freshener will work much better after that.\n\nIf it helps, one option: Aromahpure Car Perfume Hanging Pod Combo, Lavender, Rose, Sandalwood (Pack 3). A pack of three hanging car perfume pods. It is a fit if you are kitting out a car.\nhttps://goingsocial-deals.netlify.app/p/b0cst1fx5b.html?utm_source=quora&utm_medium=answer&utm_campaign=q-58adb44d6e\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-dd6cc4214a": {
+  "id": "q-dd6cc4214a",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-are-the-best-car-perfumes-under-Rs500",
+  "url": "https://www.quora.com/What-are-the-best-car-perfumes-under-Rs500",
+  "community": "",
+  "title": "What are the best car perfumes, under Rs500?",
+  "excerpt": "Asks for car perfume recommendations on a budget of under Rs 500.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CST1FX5B",
+   "B08X3T1R7H",
+   "B0H8HZ5TLG"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0H8HZ5TLG: car, perfume"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "On a budget of under Rs500, you get more value by picking the right format than by chasing a brand name. Hanging pods and cards are easy and spill less than open bottles. Gel fresheners release scent slowly and can sit under a seat or in a cup holder. Vent clips work well if you use the AC a lot, but try a mild one first because the airflow makes the smell much stronger. Sprays are handy for a quick refresh but don't last.\n\nA multipack can be a sensible choice, since you can use one at a time and keep the others sealed until needed. Check whether the pack has different fragrances or the same one repeated, and pick scents you already know you like. Lavender and similar light notes are usually comfortable on long drives, while sandalwood is warmer and heavier.\n\nAvoid leaving liquid perfume where it can tip or drip on the dashboard, especially when the car is parked in the sun. Also clean the mats and upholstery first. A fragrance layered over food, smoke or damp smells often ends up worse than either one alone.\n\nIf it helps, one option: Aromahpure Car Perfume Hanging Pod Combo, Lavender, Rose, Sandalwood (Pack 3). A pack of three hanging car perfume pods. It is a fit if you are kitting out a car.\nhttps://goingsocial-deals.netlify.app/p/b0cst1fx5b.html?utm_source=quora&utm_medium=answer&utm_campaign=q-dd6cc4214a\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "skipped",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "draft_generated",
+    "to": "skipped",
+    "actor": "auto",
+    "note": "contains a price/discount/rating/availability claim"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-b12712fd63": {
+  "id": "q-b12712fd63",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-the-best-artificial-Christmas-tree-for-an-apartment",
+  "url": "https://www.quora.com/What-is-the-best-artificial-Christmas-tree-for-an-apartment",
+  "community": "",
+  "title": "What is the best artificial Christmas tree for an apartment?",
+  "excerpt": "Asks which artificial Christmas tree suits apartment living.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B07TTW14QL",
+   "B0CNTKLQ69",
+   "B0D8HN5Q74"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B07TTW14QL: artificial, christma, living, tree"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "For an apartment, the best tree is the one that fits your space and can be stored easily for the rest of the year. Start by deciding where it will go. If you have a free corner, a slim or pencil-style tree gives you height without taking up much floor. If there is no floor space at all, a tabletop tree of around 2 feet on a side table, shelf or console works very well.\n\nMeasure the height including the topper, and check the width of the base and lower branches, not just the height. Make sure it doesn't block a door, walkway or balcony access. For quality, look for dense branches that can be bent and fluffed, and a stable stand that won't tip if a child or pet bumps it.\n\nPre-lit or pre-decorated trees save setup time and storage, but check how the lights are powered so you aren't running a wire across the room. Keep any lights away from curtains and switch them off when you go out or sleep.\n\nWhen the season is over, fold the branches upwards, put the ornaments in a separate box and store the tree in a bag or carton somewhere dry, so it keeps its shape for next year.\n\nIf it helps, one option: 24\"/60cm Tabletop Artificial Mini Christmas Tree with LED Lights & Ornaments. A green tabletop Christmas tree with lights and ornaments. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b07ttw14ql.html?utm_source=quora&utm_medium=answer&utm_campaign=q-b12712fd63\n\nIf it helps, one option: The Decor Wick Set of 3 Christmas LED Table Tree Set with Wooden Base. A set of three LED table trees on wooden bases for Christmas styling. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b0cntklq69.html?utm_source=quora&utm_medium=answer&utm_campaign=q-b12712fd63\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-492bc082ed": {
+  "id": "q-492bc082ed",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-are-some-alternative-Christmas-tree-ideas-for-small-apartments",
+  "url": "https://www.quora.com/What-are-some-alternative-Christmas-tree-ideas-for-small-apartments",
+  "community": "",
+  "title": "What are some alternative Christmas tree ideas for small apartments?",
+  "excerpt": "Wants Christmas tree ideas that work in a small apartment.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B096XHWXGJ",
+   "B0D8HN5Q74",
+   "B07TTW14QL"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B096XHWXGJ: idea, tree"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, ideas, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "You have plenty of options that use little or no floor space. A wall tree is the easiest: arrange string lights, a garland or twigs in a triangle on the wall using removable hooks, then hang a few light ornaments and cards from it. This also works well in a rented flat, as long as you test the hooks on your paint first.\n\nYou could also stack books in a tapering pile and wind lights around them, decorate a small wooden ladder, or dress up an indoor plant you already own with ribbon and a few lightweight baubles. A branch standing in a heavy vase looks simple and elegant. Paper or cardboard trees are fun to make with children and fold flat afterwards.\n\nIf you still want something that looks like a real tree, go for a small tabletop one on a side table or window ledge, or a compact tree of about 3 feet in an unused corner. Raising a small tree on a stool makes it feel bigger.\n\nWhichever you choose, stick to one or two colours so a small room doesn't look cluttered, keep lights away from curtains and paper, and keep fragile ornaments out of reach of pets and toddlers.\n\nIf it helps, one option: Mini Xmas Tree 24\"/60cm Tabletop with LED String Lights & Ornaments. A small tabletop pine tree with lights and ornaments for home or office. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b096xhwxgj.html?utm_source=quora&utm_medium=answer&utm_campaign=q-492bc082ed\n\nIf it helps, one option: 3ft Small Christmas Tree with Lights, Mini Christmas Trees Tabletop Decor. A small lit Christmas tree for tabletop or corner decoration. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b0d8hn5q74.html?utm_source=quora&utm_medium=answer&utm_campaign=q-492bc082ed\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-29T08:50:07",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-8c36a2bb40": {
+  "id": "q-8c36a2bb40",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-are-the-essential-car-accessories-I-need-to-fit-in-a-maruti-swift-basic-model-And-what-are-the-other-luxury-accessories-needed",
+  "url": "https://www.quora.com/What-are-the-essential-car-accessories-I-need-to-fit-in-a-maruti-swift-basic-model-And-what-are-the-other-luxury-accessories-needed",
+  "community": "",
+  "title": "What are the essential car accessories I need to fit in a maruti swift basic model? And what are the other luxury accessories needed?",
+  "excerpt": "Has a base-model Maruti Swift and asks which essential and premium accessories to add.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B0H8HZ5TLG",
+   "B08X3T1R7H",
+   "B0CJTKBMK7"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0H8HZ5TLG: accessorie, car"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-7b0458ed6f": {
+  "id": "q-7b0458ed6f",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "I-want-to-purchase-Panchmukhi-Rudraksh-Mala-Where-should-I-go-for",
+  "url": "https://www.quora.com/I-want-to-purchase-Panchmukhi-Rudraksh-Mala-Where-should-I-go-for",
+  "community": "",
+  "title": "I want to purchase Panchmukhi Rudraksh Mala. Where should I go for?",
+  "excerpt": "Wants to buy a Panchmukhi Rudraksha mala and asks where to get it.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B0B18R54LD",
+   "B0CFDWCYLQ",
+   "B09WK9BG2J"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0B18R54LD: mala, panchmukhi, rudraksha"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-ab9834682c": {
+  "id": "q-ab9834682c",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Where-can-I-get-an-original-Rudraksh-Mala",
+  "url": "https://www.quora.com/Where-can-I-get-an-original-Rudraksh-Mala",
+  "community": "",
+  "title": "Where can I get an original Rudraksh Mala?",
+  "excerpt": "Asks where to buy a genuine Rudraksha mala.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B0B18R54LD",
+   "B09WK9BG2J",
+   "B007E9JC7W"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0B18R54LD: mala, rudraksha"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-a9007409b2": {
+  "id": "q-a9007409b2",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "How-can-I-decorate-a-small-pre-lit-artificial-Christmas-tree",
+  "url": "https://www.quora.com/How-can-I-decorate-a-small-pre-lit-artificial-Christmas-tree",
+  "community": "",
+  "title": "How to decorate a small, pre-lit, artificial Christmas tree",
+  "excerpt": "Asks for ways to decorate a small pre-lit artificial Christmas tree.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B07TTW14QL",
+   "B0D8HN5Q74",
+   "B0CNTKLQ69"
+  ],
+  "score": 58.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B07TTW14QL: artificial, christma, tree"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 0,
+    "max": 15,
+    "why": "buyer-intent cues: none"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-7c078c1483": {
+  "id": "q-7c078c1483",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Where-is-the-best-place-to-buy-a-beautiful-artificial-Christmas-tree-for-the-best-price",
+  "url": "https://www.quora.com/Where-is-the-best-place-to-buy-a-beautiful-artificial-Christmas-tree-for-the-best-price",
+  "community": "",
+  "title": "Where is the best place to buy a beautiful artificial Christmas tree for the best price?",
+  "excerpt": "Asks where to buy a good-looking artificial Christmas tree at the best price.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B096XHWXGJ",
+   "B07TTW14QL",
+   "B0CNTKLQ69"
+  ],
+  "score": 53.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 20.0,
+    "max": 40,
+    "why": "shared terms with B096XHWXGJ: tree"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, buy, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-cd32202ef9": {
+  "id": "q-cd32202ef9",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Where-can-I-buy-personalised-corporate-gifts-online-in-India",
+  "url": "https://www.quora.com/Where-can-I-buy-personalised-corporate-gifts-online-in-India",
+  "community": "",
+  "title": "Where can I buy personalised corporate gifts online in India?",
+  "excerpt": "Looking for places to buy personalised corporate gifts online in India.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B0C2J2VLFY",
+   "B0CR1851X8",
+   "B08PZ72J5G"
+  ],
+  "score": 53.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 20.0,
+    "max": 40,
+    "why": "shared terms with B0C2J2VLFY: gift"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, buy, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-91e2d27d2c": {
+  "id": "q-91e2d27d2c",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-kind-of-lights-should-I-use-for-decoration",
+  "url": "https://www.quora.com/What-kind-of-lights-should-I-use-for-decoration",
+  "community": "",
+  "title": "What kind of lights should I use for decoration?",
+  "excerpt": "Asks which type of lights to use for decorating.",
+  "discovered_at": "2026-12-29T08:49:30",
+  "source": "web-agent",
+  "product_asins": [
+   "B0FRFSQDNH",
+   "B0G2CQT8RD",
+   "B0BFCZTYJH"
+  ],
+  "score": 48.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 20.0,
+    "max": 40,
+    "why": "shared terms with B0FRFSQDNH: light"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-29T08:49:30",
     "from": null,
     "to": "discovered",
     "actor": "auto",

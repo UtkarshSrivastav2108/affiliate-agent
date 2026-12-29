@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "status": "ok",
  "checked": 60,
  "results": {
@@ -220,12 +220,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/buddha-statue-for-home-vastu.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-28T07:58:05Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/buddha-statue-for-home-vastu.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/buddha-statue-for-home.html": {
    "verdict": "PASS",
@@ -236,12 +236,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/buddha-statue-kaise-chune.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-28T13:54:54Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/buddha-statue-kaise-chune.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/budget-earbuds-smartwatches-power-banks.html": {
    "verdict": "PASS",
@@ -420,12 +420,12 @@
    "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/how-to-wear-rudraksha-mala.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-28T03:58:02Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/how-to-wear-rudraksha-mala.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/kitchen-essentials-for-new-homes.html": {
    "verdict": "PASS",
@@ -467,19 +467,19 @@
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   },
+  "https://goingsocial-deals.netlify.app/guides/mahilaon-ke-liye-shawl-kaise-chune.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/mandir-kis-disha-mein-rakhein-ghar-mein.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "lastCrawlTime": "2026-12-25T09:59:16Z",
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/mandir-kis-disha-mein-rakhein-ghar-mein.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/mandir-kis-disha-mein-rakhna-chahie.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-25T03:48:40Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/mandir-kis-disha-mein-rakhna-chahie.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   }
@@ -489,7 +489,7 @@
   {
    "path": "https://goingsocial-deals.netlify.app/sitemap.xml",
    "lastSubmitted": "2026-12-23T08:50:12.998Z",
-   "lastDownloaded": "2026-12-26T05:00:38.675Z",
+   "lastDownloaded": "2026-12-28T21:41:07.978Z",
    "isPending": false,
    "errors": "0",
    "warnings": "0"
