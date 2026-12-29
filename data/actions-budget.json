@@ -2536,8 +2536,16 @@
   "52470474526": {
    "name": "Blogger posts",
    "minutes": 1
+  },
+  "52473348421": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "52473264742": {
+   "name": "Coupon refresh",
+   "minutes": 1
   }
  },
- "used": 2643,
- "checked_at": "2026-12-29T13:01"
+ "used": 2645,
+ "checked_at": "2026-12-29T13:10"
 }
