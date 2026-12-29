@@ -238,5 +238,165 @@
   "_verified_by": "search-check agent (WebSearch only), 2026-12-29",
   "verified_at": "2026-12-29T09:01",
   "_evidence": "https://www.amazon.in/Alicia-Souza-Interactive-Calendoodler-Activities/dp/B0HN62XHNN"
+ },
+ {
+  "asin": "B0DCVPMR83",
+  "title": "Karigaari India Gold Finish Ganesh Idol for Car Dashboard",
+  "category": "Car Dashboard Idols",
+  "blurb": "A gold-finish Ganesh idol for a car dashboard, puja room or desk.",
+  "seen_at": "https://www.amazon.in/Karigaari-Dashboard-Ganesha-Ganpati-Figurine/dp/B0DCVPMR83",
+  "trend": {
+   "source": "season",
+   "detail": "New Year gifting and auspicious new-start purchases",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-29T08:59",
+  "source": "trending-agent",
+  "_stars": 4.4,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-29",
+  "verified_at": "2026-12-29T22:05",
+  "_evidence": "https://www.amazon.in/Karigaari-Dashboard-Ganesha-Ganpati-Figurine/dp/B0DCVPMR83"
+ },
+ {
+  "asin": "B0G4VNFCG9",
+  "title": "New Year Diary 2027 with Dates, PU Leather Finish Hard Bound B5",
+  "category": "Gifts & Decor",
+  "blurb": "A dated B5 hardbound diary for 2027.",
+  "seen_at": "https://www.amazon.in/Customized-Diary-Leather-Finish-Notebook/dp/B0G4VNFCG9",
+  "trend": {
+   "source": "article",
+   "detail": "Dec 2026 article on 2027 diaries selling on Amazon.in (read 1 Dec 2026)",
+   "evidence_url": "https://zoutons.com/news/diary-2027-price-amazon-vs-flipkart-december-2026"
+  },
+  "discovered_at": "2026-12-29T08:59",
+  "source": "trending-agent",
+  "_stars": 5.0,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-29",
+  "verified_at": "2026-12-29T22:06",
+  "_evidence": "https://www.amazon.in/Customized-Diary-Leather-Finish-Notebook/dp/B0G4VNFCG9"
+ },
+ {
+  "asin": "B0FTZ893XQ",
+  "title": "White Marble Tealight Candle Holders with Brass Interior",
+  "category": "Home Decor",
+  "blurb": "White marble tealight holders with a brass interior.",
+  "seen_at": "https://www.amazon.in/Marble-Tealight-Candle-Holders-Interior/dp/B0FTZ893XQ",
+  "trend": {
+   "source": "season",
+   "detail": "New Year and wedding season home gifting",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-28T09:03",
+  "source": "trending-agent",
+  "_stars": 5.0,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-29",
+  "verified_at": "2026-12-29T22:06",
+  "_evidence": "https://www.amazon.in/Marble-Tealight-Candle-Holders-Interior/dp/B0FTZ893XQ"
+ },
+ {
+  "asin": "B0CWCY1YHF",
+  "title": "BOOGYWOOGY Vande Bharat Express Toy Train Set",
+  "category": "Gifts & Decor",
+  "blurb": "A Vande Bharat Express toy train set for children.",
+  "seen_at": "https://www.amazon.in/BOOGYWOOGY-49-Piece-Battery-Operated-Educational-Enthusiasts/dp/B0CWCY1YHF",
+  "trend": {
+   "source": "google-trends",
+   "detail": "'वंदे भारत एक्सप्रेस' (1000+) in today's Google Trends India; toy link is an inference",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-28T09:03",
+  "source": "trending-agent",
+  "_stars": 3.8,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-29",
+  "verified_at": "2026-12-29T22:06",
+  "_evidence": "https://www.amazon.in/BOOGYWOOGY-49-Piece-Battery-Operated-Educational-Enthusiasts/dp/B0CWCY1YHF"
+ },
+ {
+  "asin": "B009P2LKQ2",
+  "title": "Bajaj Blow Hot 2000 Watts Fan Heater",
+  "category": "Home & Kitchen",
+  "blurb": "A 2000 watt fan heater for warming a room.",
+  "seen_at": "https://www.amazon.in/Bajaj-Blow-2000-Watts-Heater/dp/B009P2LKQ2",
+  "trend": {
+   "source": "season",
+   "detail": "Peak North Indian winter drives room heater demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-29T08:59",
+  "source": "trending-agent",
+  "_stars": 3.9,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-29",
+  "verified_at": "2026-12-29T22:07",
+  "_evidence": "https://www.amazon.in/Bajaj-Blow-2000-Watts-Heater/dp/B009P2LKQ2"
+ },
+ {
+  "asin": "B091T61DWB",
+  "title": "Bell Electric Blanket Single Bed, Four Heat Settings",
+  "category": "Home & Kitchen",
+  "blurb": "A single-bed electric bed warmer with four heat settings.",
+  "seen_at": "https://www.amazon.in/Bell-Electric-Blanket-Single-Bed/dp/B091T61DWB",
+  "trend": {
+   "source": "season",
+   "detail": "Peak winter bed-warmer demand",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-29T08:59",
+  "source": "trending-agent",
+  "_stars": 4.0,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-29",
+  "verified_at": "2026-12-29T22:07",
+  "_evidence": "https://www.amazon.in/Bell-Electric-Blanket-Single-Bed/dp/B091T61DWB"
+ },
+ {
+  "asin": "B0CNY17TTZ",
+  "title": "Antil's Soft Velvet Electric Rechargeable Hot Water Heating Bag",
+  "category": "Home & Kitchen",
+  "blurb": "A rechargeable velvet heating bag for body warmth.",
+  "seen_at": "https://www.amazon.in/Electric-Rechargeable-Heating-Warming-Multi-Color/dp/B0CNY17TTZ",
+  "trend": {
+   "source": "bestseller",
+   "detail": "Electric heating bags lead the Electric Heating Pads Best Sellers",
+   "evidence_url": "https://www.amazon.in/gp/bestsellers/hpc/11364890031"
+  },
+  "discovered_at": "2026-12-29T08:59",
+  "source": "trending-agent",
+  "_stars": 4.0,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-29",
+  "verified_at": "2026-12-29T22:07",
+  "_evidence": "https://www.amazon.in/Electric-Rechargeable-Heating-Warming-Multi-Color/dp/B0CNY17TTZ"
+ },
+ {
+  "asin": "B09Y5FZK9N",
+  "title": "Pigeon 1.5 L Electric Kettle and Stainless Steel Water Bottle Combo",
+  "category": "Home & Kitchen",
+  "blurb": "An electric kettle and steel bottle combo for hot drinks.",
+  "seen_at": "https://www.amazon.in/Pigeon-Stainless-boiling-Instant-Noodles/dp/B09Y5FZK9N",
+  "trend": {
+   "source": "season",
+   "detail": "Winter demand for boiling water and hot drinks",
+   "evidence_url": ""
+  },
+  "discovered_at": "2026-12-29T08:59",
+  "source": "trending-agent",
+  "_stars": 3.9,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-29",
+  "verified_at": "2026-12-29T22:07",
+  "_evidence": "https://www.amazon.in/Pigeon-Stainless-boiling-Instant-Noodles/dp/B09Y5FZK9N"
  }
 ]

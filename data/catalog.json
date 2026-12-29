@@ -4744,6 +4744,18 @@
     "at": "2026-12-29T08:41:50",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4752,7 +4764,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-29T08:41:50",
+  "status_at": "2026-12-29T22:07:09",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5425,6 +5437,18 @@
     "at": "2026-12-29T08:41:50",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5433,7 +5457,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-29T08:41:50",
+  "status_at": "2026-12-29T22:07:09",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6474,6 +6498,18 @@
     "at": "2026-12-29T08:41:50",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6482,7 +6518,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-29T08:41:50",
+  "status_at": "2026-12-29T22:07:09",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7593,6 +7629,18 @@
     "at": "2026-12-29T08:41:50",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7601,7 +7649,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-29T08:41:50",
+  "status_at": "2026-12-29T22:07:09",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -8672,6 +8720,18 @@
     "at": "2026-12-29T08:41:50",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -8680,7 +8740,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-29T08:41:50",
+  "status_at": "2026-12-29T22:07:09",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -50658,21 +50718,27 @@
  },
  "B0C1794DMK": {
   "key": "B0C1794DMK",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-28T22:07:05",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Shiva Arts N Craft Vastu Seven Running Horses Wall Painting, Framed",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-28T22:07:05",
-  "source": "research-agent",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json",
   "offer": {
    "offer_id": "amzn:B0C1794DMK",
    "name": "Shiva Arts N Craft Vastu Seven Running Horses Wall Painting, Framed",
@@ -50702,21 +50768,27 @@
  },
  "B0FLPWMY57": {
   "key": "B0FLPWMY57",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-28T22:07:05",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Mshine Metal Brass Diyas Tealight Candle Holder Set",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-28T22:07:05",
-  "source": "research-agent",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FLPWMY57",
    "name": "Mshine Metal Brass Diyas Tealight Candle Holder Set",
@@ -50746,21 +50818,27 @@
  },
  "B0FVW32J9V": {
   "key": "B0FVW32J9V",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-28T22:07:05",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Golden Lotus Tealight Candle Holders for Home Decor, Set of 2",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-28T22:07:05",
-  "source": "research-agent",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FVW32J9V",
    "name": "Golden Lotus Tealight Candle Holders for Home Decor, Set of 2",
@@ -50834,21 +50912,27 @@
  },
  "B0HBB5V9DV": {
   "key": "B0HBB5V9DV",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-28T22:07:05",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Handcrafted Brass Lotus Urli Diya Stand with Tealight Candle Holders",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-28T22:07:05",
-  "source": "research-agent",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json",
   "offer": {
    "offer_id": "amzn:B0HBB5V9DV",
    "name": "Handcrafted Brass Lotus Urli Diya Stand with Tealight Candle Holders",
@@ -50878,21 +50962,27 @@
  },
  "B0FTMBZ258": {
   "key": "B0FTMBZ258",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-28T22:07:05",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Krafted Glam Marble Brass Diya with Marble Base & Metal Holder",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-28T22:07:05",
-  "source": "research-agent",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FTMBZ258",
    "name": "Krafted Glam Marble Brass Diya with Marble Base & Metal Holder",
@@ -50966,21 +51056,27 @@
  },
  "B0FCXVTFH3": {
   "key": "B0FCXVTFH3",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-28T22:07:05",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "MazedarPlay Vande Bharat Express Train Toy",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-28T22:07:05",
-  "source": "research-agent",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json",
   "offer": {
    "offer_id": "amzn:B0FCXVTFH3",
    "name": "MazedarPlay Vande Bharat Express Train Toy",
@@ -51637,5 +51733,963 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B07XLZ5D7T": {
+  "key": "B07XLZ5D7T",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "Collectible India Laxmi Ganesh Set Idol Showpiece Metal Gold Plated",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B0DHTZWZDG": {
+  "key": "B0DHTZWZDG",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "The Castle Decor Lord Shiva Painting with Frame, Big Size 27x48",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B00NNODZG6": {
+  "key": "B00NNODZG6",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "Godrej aer Twist Car Air Freshener",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "stars": 3.9,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B0G2CQT8RD": {
+  "key": "B0G2CQT8RD",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09",
+   "telegram": "2026-12-29T22:07:09"
+  },
+  "title": "Christmas Wall Decorations LED Light Box",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B09MSNCSTN": {
+  "key": "B09MSNCSTN",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "LAZYBEEE 24'' Table Top Mini Christmas Tree with LED Lights & 30 Ornaments",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 3.8,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B096XHWXGJ": {
+  "key": "B096XHWXGJ",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09",
+   "telegram": "2026-12-29T22:07:09"
+  },
+  "title": "Mini Xmas Tree 24\"/60cm Tabletop with LED String Lights & Ornaments",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B07TTW14QL": {
+  "key": "B07TTW14QL",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09",
+   "telegram": "2026-12-29T22:07:09"
+  },
+  "title": "24\"/60cm Tabletop Artificial Mini Christmas Tree with LED Lights & Ornaments",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0FYWMK1TS": {
+  "key": "B0FYWMK1TS",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "Purestory 2027 Small Calendar With Pad and Sticky Notes",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B0DC48TGM3": {
+  "key": "B0DC48TGM3",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "Anupam Dash 2027 Diary A5, 365 Days Daily Planner, Brown",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B0DNJQ7RHS": {
+  "key": "B0DNJQ7RHS",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "Tempt Personalized Diary, Pen, Keychain, Bottle 4in1 Gift Set (Red)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B0DN1DYPK9": {
+  "key": "B0DN1DYPK9",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "Giftana 4 in 1 Personalized Diary, Pen, Card Holder & Keychain Set (Cork)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B0H8HZ5TLG": {
+  "key": "B0H8HZ5TLG",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09",
+   "telegram": "2026-12-29T22:07:09"
+  },
+  "title": "Solar Car Dashboard Air Freshener with Rotating Perfume Diffuser",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0FRFSQDNH": {
+  "key": "B0FRFSQDNH",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "wipro Garnet 10 Meter String Light for Home Décor",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.8,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B0C2J2VLFY": {
+  "key": "B0C2J2VLFY",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "Giftana Personalized Diary with Pen and Metal Keychain Gift Set",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.5,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B07QMHL36Y": {
+  "key": "B07QMHL36Y",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "Walls and Murals Seven Running Horses Vastu Painting, Peel and Stick",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B0DFC48VC6": {
+  "key": "B0DFC48VC6",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "Arkasto Seven Horses Vastu Art, Golden Frame, 40 cm x 40 cm",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.5,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B085GPW32G": {
+  "key": "B085GPW32G",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-29T22:07:09",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-29T22:07:09",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-29T22:07:09"
+  },
+  "title": "Orpat OEH-1220 2000W Fan Heater & OEI 187 1200W Dry Iron Combo",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-29",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "build_site"
+ },
+ "B0HHYNR9VX": {
+  "key": "B0HHYNR9VX",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Premium Mahakal Trishul Damru Metal Keychain",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B0CV5BLPMW": {
+  "key": "B0CV5BLPMW",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "KD COLLECTIONS Ganesha Keychain Metal for Car Bike, Pack of 1",
+  "category": "Keychains",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B074RH5JFG": {
+  "key": "B074RH5JFG",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Expressions Polar Electric Bed Warmer Under Blanket, Single Bed",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B07V315LZF": {
+  "key": "B07V315LZF",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Milton Thermosteel Flip Lid Flask 1000 ml + Steel Fridge Bottle 930ml",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B0CZ9HQ1L8": {
+  "key": "B0CZ9HQ1L8",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Milton Eco-Flip 1000 Thermosteel Vacuum Insulated Flask",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B0CD85BJQC": {
+  "key": "B0CD85BJQC",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Joy Intense Moisture Winter Body Lotion 600ml",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B093G1LN9D": {
+  "key": "B093G1LN9D",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "NIVEA Lip Balm Original Care & Fruity Strawberry Shine, Pack of 2",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B097346B3T": {
+  "key": "B097346B3T",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "NIVEA Lip Balm Original Care & NIVEA Men Active Care Lip Balm",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B08348ZT9R": {
+  "key": "B08348ZT9R",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "TEEPIRE Thermal Underwear for Men Long Johns Set Fleece Lined",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B07CWY7VW6": {
+  "key": "B07CWY7VW6",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Gajraj Men's Woolen Cap, Muffler and Gloves Set",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B09PGGV2HT": {
+  "key": "B09PGGV2HT",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "iSWEVEN Men's Woolen Cap with Neck Muffler, Fleece Lined, Set of 2",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B08R63V7MB": {
+  "key": "B08R63V7MB",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Snow Proof Inside Fur Wool Unisex Beanie Cap with Neck Warmer Set",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B09NNT8GDB": {
+  "key": "B09NNT8GDB",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-29T22:07:09",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Kabello Women Winter Warm Shawl, Soft Wool Stole Wrap",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "research-agent"
+ },
+ "B085CGCXWX": {
+  "key": "B085CGCXWX",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "rating 3.0 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Decor Production Lucky 7 Running Horses Vastu Wall Painting, 12x18",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0CH1G69J1": {
+  "key": "B0CH1G69J1",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Canvas Pe Shiva Adiyogi Painting with Frame, 14x20 Inch",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0DPDSKPGC": {
+  "key": "B0DPDSKPGC",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "PVS Metal Radha Krishna Idol Statue with Diya Peacock Design",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0HH32VCX5": {
+  "key": "B0HH32VCX5",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Batuk Brass Radha Krishna Idol 10 cm (400 g)",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B09JP4GB77": {
+  "key": "B09JP4GB77",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Nexplora Brass Radha Krishna Idol Showpiece, 20 cm, Gold Antique",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B09R1K6LCP": {
+  "key": "B09R1K6LCP",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Gold Art India Gold Matte Ganesh Idol for Car Dashboard, 5 cm",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0GYDML1KS": {
+  "key": "B0GYDML1KS",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Amazing Deep Lord Hanuman Idol for Car Dashboard (8 cm, Orange)",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0F9LFKN5C": {
+  "key": "B0F9LFKN5C",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Lacuesta Rotating Car Air Freshener Solar-Powered Dashboard Diffuser",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0H7PMLPLN": {
+  "key": "B0H7PMLPLN",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Aura & Hues Crystal Swan Pair Showpiece with Mirrored Base",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0DF31D9QH": {
+  "key": "B0DF31D9QH",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Mayii Pair of Wooden Handcarved Swan Showpiece, Set of 2",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0C5MVDVR5": {
+  "key": "B0C5MVDVR5",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "ALILA Big Size Meditating Buddha Idol Statue Showpiece",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0B21TQ2LN": {
+  "key": "B0B21TQ2LN",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "CPENSUS Moving Sand Art Picture Glass 3D Landscape Showpiece",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0BMX1NLRM": {
+  "key": "B0BMX1NLRM",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "AICA Merry Christmas & Happy New Year LED Lamp",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B01LXB8SCO": {
+  "key": "B01LXB8SCO",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Sukeshcraft 4-colour 2027 Table Planner with Base",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
+ },
+ "B0BT21JB12": {
+  "key": "B0BT21JB12",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-29T22:07:09",
+    "source": "verified-auto-2026-12-29-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "KALP 2027 Diary, The Talking Diary, Illustrated Hard Bound",
+  "status_at": "2026-12-29T22:07:09",
+  "source": "verified-auto-2026-12-29-rejected.json"
  }
 }
