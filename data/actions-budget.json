@@ -2616,8 +2616,16 @@
   "52564293862": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "52567403006": {
+   "name": "SEO agent",
+   "minutes": 1
+  },
+  "52560535414": {
+   "name": "Evening run",
+   "minutes": 27
   }
  },
- "used": 2686,
- "checked_at": "2026-12-29T22:07"
+ "used": 2714,
+ "checked_at": "2026-12-29T23:00"
 }
