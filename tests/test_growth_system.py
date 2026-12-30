@@ -117,6 +117,10 @@ class TestIgPage(unittest.TestCase):
         self.assertNotIn(gone, bs.ig_page([p for p in prods if p.get("asin") != gone]))
         self.assertNotIn("₹", html)
         self.assertNotIn("cta.js", bs.snippet_for("ig.html", ""))
+        buttons = re.findall(r'<a class="it" href="([^"]+)".*?<span class="go">(\w+) पर देखें', html)
+        self.assertGreater(len(buttons), 10)
+        for url, store in buttons:   # a button names the store it really opens (30 Dec 2026: two said Amazon but went to Wishlink)
+            self.assertIn({"Amazon": "https://www.amazon.in/", "Wishlink": "wishlink.com/"}.get(store, "https://"), url)
 
     def test_instagram_tag_configured(self):
         self.assertEqual(json.loads((ROOT / "data" / "tracking-ids.json").read_text()).get("instagram"), "goingsocialig-21")
