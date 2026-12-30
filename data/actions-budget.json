@@ -2744,8 +2744,16 @@
   "52736041733": {
    "name": "Coupon refresh",
    "minutes": 3
+  },
+  "52742423686": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "52742420231": {
+   "name": "Telegram posts",
+   "minutes": 1
   }
  },
- "used": 2849,
- "checked_at": "2026-12-30T17:11"
+ "used": 2851,
+ "checked_at": "2026-12-30T17:51"
 }
