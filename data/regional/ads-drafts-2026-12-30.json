@@ -1,0 +1,166 @@
+{
+ "status": "DRAFT_ONLY",
+ "note": "No ads API is called. Budget empty until the owner approves a budget.",
+ "drafts": [
+  {
+   "cluster": "north",
+   "objective": "OUTCOME_TRAFFIC",
+   "locations": [
+    {
+     "city": "Lucknow",
+     "radius_km": 25
+    },
+    {
+     "city": "Kanpur",
+     "radius_km": 25
+    },
+    {
+     "city": "Varanasi",
+     "radius_km": 25
+    },
+    {
+     "city": "Prayagraj",
+     "radius_km": 25
+    },
+    {
+     "city": "Agra",
+     "radius_km": 25
+    },
+    {
+     "city": "Jaipur",
+     "radius_km": 25
+    },
+    {
+     "city": "Ajmer",
+     "radius_km": 25
+    },
+    {
+     "city": "Dehradun",
+     "radius_km": 25
+    },
+    {
+     "city": "Meerut",
+     "radius_km": 25
+    },
+    {
+     "city": "Gorakhpur",
+     "radius_km": 25
+    }
+   ],
+   "needs_cities": false,
+   "budget_inr": null,
+   "creative": "primary",
+   "status": "DRAFT_ONLY"
+  },
+  {
+   "cluster": "central",
+   "objective": "OUTCOME_TRAFFIC",
+   "locations": [
+    {
+     "city": "Indore",
+     "radius_km": 25
+    },
+    {
+     "city": "Bhopal",
+     "radius_km": 25
+    },
+    {
+     "city": "Ujjain",
+     "radius_km": 25
+    },
+    {
+     "city": "Jabalpur",
+     "radius_km": 25
+    },
+    {
+     "city": "Gwalior",
+     "radius_km": 25
+    },
+    {
+     "city": "Raipur",
+     "radius_km": 25
+    }
+   ],
+   "needs_cities": false,
+   "budget_inr": null,
+   "creative": null,
+   "status": "DRAFT_ONLY"
+  },
+  {
+   "cluster": "east",
+   "objective": "OUTCOME_TRAFFIC",
+   "locations": [
+    {
+     "city": "Patna",
+     "radius_km": 25
+    },
+    {
+     "city": "Ranchi",
+     "radius_km": 25
+    },
+    {
+     "city": "Dhanbad",
+     "radius_km": 25
+    },
+    {
+     "city": "Bhubaneswar",
+     "radius_km": 25
+    },
+    {
+     "city": "Cuttack",
+     "radius_km": 25
+    },
+    {
+     "city": "Siliguri",
+     "radius_km": 25
+    },
+    {
+     "city": "Guwahati",
+     "radius_km": 25
+    }
+   ],
+   "needs_cities": false,
+   "budget_inr": null,
+   "creative": null,
+   "status": "DRAFT_ONLY"
+  },
+  {
+   "cluster": "south-west",
+   "objective": "OUTCOME_TRAFFIC",
+   "locations": [
+    {
+     "city": "Coimbatore",
+     "radius_km": 25
+    },
+    {
+     "city": "Vijayawada",
+     "radius_km": 25
+    },
+    {
+     "city": "Mysuru",
+     "radius_km": 25
+    },
+    {
+     "city": "Nagpur",
+     "radius_km": 25
+    },
+    {
+     "city": "Surat",
+     "radius_km": 25
+    },
+    {
+     "city": "Nashik",
+     "radius_km": 25
+    },
+    {
+     "city": "Vadodara",
+     "radius_km": 25
+    }
+   ],
+   "needs_cities": false,
+   "budget_inr": null,
+   "creative": null,
+   "status": "DRAFT_ONLY"
+  }
+ ]
+}

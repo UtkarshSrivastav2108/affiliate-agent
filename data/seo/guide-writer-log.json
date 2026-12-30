@@ -712,5 +712,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "mahadev-keychain-kaise-chune-bike-car-chabi"
+ },
+ {
+  "date": "2026-12-30",
+  "cluster": "office-lunch-box",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-30",
+  "cluster": "radha-krishna-painting",
+  "lang": "hi",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "status": "ok",
  "checked": 60,
  "results": {
@@ -173,7 +173,7 @@
   },
   "https://goingsocial-deals.netlify.app/privacy.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -387,21 +387,29 @@
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   },
-  "https://goingsocial-deals.netlify.app/guides/housewarming-gift-ideas.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/how-to-choose-flower-vase.html": {
+  "https://goingsocial-deals.netlify.app/guides/home-decoration-items-guide.html": {
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/housewarming-gift-ideas.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
+  "https://goingsocial-deals.netlify.app/guides/how-to-choose-flower-vase.html": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-29T04:48:32Z",
+   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/how-to-choose-flower-vase.html",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED"
   },
   "https://goingsocial-deals.netlify.app/guides/how-to-choose-mixer-grinder.html": {
    "verdict": "PASS",
@@ -451,6 +459,14 @@
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   },
+  "https://goingsocial-deals.netlify.app/guides/mahadev-keychain-kaise-chune-bike-car-chabi.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/mahadev-keychains.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -464,22 +480,6 @@
    "coverageState": "Submitted and indexed",
    "lastCrawlTime": "2026-12-03T04:10:17Z",
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/mahadev-painting-living-room-ke-liye-kaise-chune.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/mahilaon-ke-liye-shawl-kaise-chune.html": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/mandir-kis-disha-mein-rakhein-ghar-mein.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-25T09:59:16Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/mandir-kis-disha-mein-rakhein-ghar-mein.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   }

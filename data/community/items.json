@@ -5806,8 +5806,8 @@
   "source": "web-agent",
   "product_asins": [
    "B0CJVMHGC6",
-   "B095PWB3B4",
-   "B0FWKK76M1"
+   "B0FWKK76M1",
+   "B095PWB3B4"
   ],
   "score": 73.0,
   "score_explanation": {
@@ -5835,9 +5835,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "You can find inexpensive scented candles at local home decor and gift shops, stationery stores, festive markets, small home-based candle makers and the larger online marketplaces. Buying in a shop lets you smell the candle first, while multi-packs are worth a look if you want several fragrances without committing to one large candle.\n\nA cheap candle can still be a good one if you check a few things. Look at the wax type (soy and other plant wax blends are popular, paraffin is common in budget ones), the net weight rather than just the size of the jar, and the burn time if it is mentioned. The wick should be centred. For a bedroom or bathroom a mild scent like lavender or vanilla is usually enough, while a living room can take something stronger.\n\nTo make them last, let the top layer melt evenly to the edges on the first burn so it doesn't tunnel, and trim the wick to about half a centimetre before lighting again. Keep them away from fans, which cause uneven burning and soot, and from curtains. Never leave one burning unattended. In Indian summers, store them somewhere cool and out of direct sunlight, or they may soften and lose fragrance.\n\nIf it helps, one option: Andme Scented Candles for Home Decor (Pack of 5). A pack of five scented candles for home decor. It is a fit if you are looking for a home gift.\nhttps://goingsocial-deals.netlify.app/p/b0cjvmhgc6.html?utm_source=quora&utm_medium=answer&utm_campaign=q-b5ff92de57\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -5848,6 +5848,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -6040,9 +6054,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "You can get Kundan sets from local jewellers, imitation jewellery markets, bridal accessory shops and online marketplaces. First decide whether you want real Kundan work set in gold, which is an investment bought from a trusted jeweller with a proper bill, or a fashion set for functions, which is far more practical for occasional wear.\n\nFor a fashion set, check that the stones sit evenly with no gaps or glue marks, the plating colour is uniform, the pearls or beads are strung firmly, and the back is smoothly finished so it won't scratch your neck. Check that the drawstring or clasp lets you adjust the length, and feel the weight of the earrings, since heavy ones become painful within an hour. If buying online, read the dimensions, because necklaces often look bigger in photos, and check the return terms.\n\nMatch the style to your outfit: a choker suits deep or off-shoulder necklines, while a longer necklace works better with high necks and heavy sarees.\n\nTo keep it looking good, wear it after applying perfume, hairspray and makeup, wipe it with a dry soft cloth after use, never wash it with water, and store it in an airtight box or pouch with cotton.\n\nIf it helps, one option: Shining Diva Fashion Kundan Necklace Jewellery Set for Women and Girls. A Kundan necklace jewellery set for women and girls. It is a fit if you want an everyday accessory.\nhttps://goingsocial-deals.netlify.app/p/b07jqv83cc.html?utm_source=quora&utm_medium=answer&utm_campaign=q-9f874d8813\n\nIf it helps, one option: Sukkhi Lavish Pearl Gold Plated Wedding Jewellery Kundan Choker Necklace Set. A gold plated Kundan and pearl choker set for weddings. It is a fit if you want an everyday accessory.\nhttps://goingsocial-deals.netlify.app/p/b07p74k52r.html?utm_source=quora&utm_medium=answer&utm_campaign=q-9f874d8813\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -6053,6 +6067,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -8325,6 +8353,416 @@
   "history": [
    {
     "at": "2026-12-29T08:49:30",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-6b855d7532": {
+  "id": "q-6b855d7532",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-the-best-agarbatti-brand-in-India",
+  "url": "https://www.quora.com/What-is-the-best-agarbatti-brand-in-India",
+  "community": "",
+  "title": "What is the best agarbatti brand in India?",
+  "excerpt": "Asks which incense stick brand in India is best.",
+  "discovered_at": "2026-12-30T08:46:53",
+  "source": "web-agent",
+  "product_asins": [
+   "B0BGM5VH4S",
+   "B0CP9VC4TY",
+   "B07NZKVM78"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0BGM5VH4S: agarbatti, incense, stick"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "There isn't one best agarbatti for everyone, because it depends on the fragrance you like, the size of the room and how sensitive your family is to smoke. It is better to judge by quality than by the biggest name.\n\nFor daily puja in a small room or flat, choose low-smoke sticks. Charcoal-free ones are worth trying if heavy black smoke bothers you, though any burning incense still produces some smoke. Natural-smelling bases and oils such as sandalwood tend to feel softer than very sharp synthetic perfumes. A good stick burns evenly without going out midway, and its fragrance stays pleasant instead of giving a burnt smell.\n\nIf you haven't settled on a favourite, start with a mixed fragrance pack (rose, mogra, sandal and so on) and note which one you enjoy after a week of use. Buying a large quantity of an untested scent is the most common mistake.\n\nAlso keep a window slightly open, use a proper holder that catches the ash, and store the packet sealed in a dry place, since moisture and open air weaken the fragrance. If anyone at home has asthma, or there is a newborn, limit use or avoid it in that room.\n\nIf it helps, one option: Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chandan. Premium low-smoke, zero-charcoal chandan incense sticks for daily puja, meditation, and home fragrance. It is a fit if you are setting up a home pooja space.\nhttps://goingsocial-deals.netlify.app/p/b0bgm5vh4s.html?utm_source=quora&utm_medium=answer&utm_campaign=q-6b855d7532\n\nIf it helps, one option: Deepam Multi Fragrance Agarbatti for Puja 6 Fragrance 100 Sticks. A multi-fragrance agarbatti set with six varieties including rose, mogra, and rajnigandha for daily puja. It is a fit if you are setting up a home pooja space.\nhttps://goingsocial-deals.netlify.app/p/b0cp9vc4ty.html?utm_source=quora&utm_medium=answer&utm_campaign=q-6b855d7532\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-30T08:46:53",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-c2c1630734": {
+  "id": "q-c2c1630734",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-should-I-buy-as-gifts-for-friends-and-relatives-this-New-Year",
+  "url": "https://www.quora.com/What-should-I-buy-as-gifts-for-friends-and-relatives-this-New-Year",
+  "community": "",
+  "title": "What should I buy as gifts for friends and relatives this New Year?",
+  "excerpt": "Looking for New Year gift ideas for friends and relatives.",
+  "discovered_at": "2026-12-30T08:46:53",
+  "source": "web-agent",
+  "product_asins": [
+   "B0G4VNFCG9",
+   "B0FT4R96VY",
+   "B0DNW5W2D8"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0G4VNFCG9: gift, idea, new, year"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, buy, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "The easiest way is to sort your list by how close you are to each person, then pick something they will actually use.\n\nFor close friends, choose something tied to their habits: a book by an author they like, a good water bottle or mug for someone always at their desk, or a plant for someone who enjoys their home. For relatives and elders, practical and shareable things work well, such as dry fruits, a box of sweets, a warm shawl for winter or a simple home decor piece. For colleagues or a large group, a diary or planner with a good pen is a safe choice, because it suits almost any age and fits the start of a new year. For children, art supplies, puzzles and storybooks usually last longer than noisy toys.\n\nA few things to check: if you buy a diary, make sure it is dated for 2027 and see whether it gives a full page per day or shares pages, since regular writers care about that. Avoid clothes unless you know the size, and be careful with perfumes, which are very personal.\n\nWith New Year so close, pick things you can get in hand in time, and add a short handwritten note. It makes even a small gift feel thought about.\n\nIf it helps, one option: New Year Diary 2027 with Dates, PU Leather Finish Hard Bound B5. A dated B5 hardbound diary for 2027. It is a fit if you are looking for a home gift.\nhttps://goingsocial-deals.netlify.app/p/b0g4vnfcg9.html?utm_source=quora&utm_medium=answer&utm_campaign=q-c2c1630734\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-30T08:46:53",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-9f6a2a4c29": {
+  "id": "q-9f6a2a4c29",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-the-best-toy-train-for-a-child",
+  "url": "https://www.quora.com/What-is-the-best-toy-train-for-a-child",
+  "community": "",
+  "title": "What is the best toy train for a child?",
+  "excerpt": "Asks for a recommendation on a toy train for a child.",
+  "discovered_at": "2026-12-30T08:46:53",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CWCY1YHF",
+   "B0CQRQK8L8",
+   "B0BVR7PGQ7"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CWCY1YHF: toy, train"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "The best toy train depends mostly on the child's age.\n\nFor toddlers under 3, go for a chunky push-along train with large connected pieces, no small detachable parts and no button batteries within reach. Wooden or thick plastic ones survive being dropped and chewed much better than thin plastic.\n\nFor ages 3 to 5, a simple track set that they can snap together and take apart is ideal. A battery-run engine is fun, but the building and rearranging is what keeps them interested.\n\nFor 6 and above, look for longer tracks with more layout options, extra coaches, bridges or signals. A train modelled on one they know from real life can make it more exciting.\n\nBefore buying, check the recommended age on the box, how the track joints fit (loose joints mean constant derailing and a frustrated child), whether the edges are smooth, and whether the battery compartment is closed with a screw. Also check the assembled track size against your floor space, and whether batteries are included. On the first day, set it up together on a flat hard floor, because thick carpets often make small engines struggle.\n\nIf it helps, one option: BOOGYWOOGY Vande Bharat Express Toy Train Set. A Vande Bharat Express toy train set for children. It is a fit if you are looking for a home gift.\nhttps://goingsocial-deals.netlify.app/p/b0cwcy1yhf.html?utm_source=quora&utm_medium=answer&utm_campaign=q-9f6a2a4c29\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "skipped",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-30T08:46:53",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "draft_generated",
+    "to": "skipped",
+    "actor": "auto",
+    "note": "not answer-first (at least two helpful sentences before any product or link)"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-e041c697e2": {
+  "id": "q-e041c697e2",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Where-can-I-buy-hot-water-bag",
+  "url": "https://www.quora.com/Where-can-I-buy-hot-water-bag",
+  "community": "",
+  "title": "Where can I buy hot water bag?",
+  "excerpt": "Asks where to buy a hot water bag.",
+  "discovered_at": "2026-12-30T08:46:53",
+  "source": "web-agent",
+  "product_asins": [
+   "B0CNY17TTZ",
+   "B0D9S1V9QY",
+   "B0CHVY2DXJ"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0CNY17TTZ: bag, hot, water"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, buy, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "Hot water bags are easy to find at most medical stores and pharmacies, at many general and household shops, and on the larger online marketplaces. If you need one today, a nearby medical store is the simplest option.\n\nThere are two common types. The traditional rubber bag is simple and needs no charging: fill it about two thirds with hot but not boiling water, press out the air, tighten the cap and wrap it in a cloth. Check it for cracks and leaks before use. The electric rechargeable type comes pre-filled with liquid, so you just charge it and it warms up. It is more convenient, especially if you don't want to boil water each time.\n\nIf you choose an electric one, look for automatic cut-off, a soft outer cover and clear instructions. Never use it or hold it while it is charging, don't press or sit on it hard, and stop using it if it swells, leaks or has a damaged charging point.\n\nWith either type, don't sleep on it or keep it directly on bare skin for long. Be extra careful with small children, elderly people and anyone with diabetes or reduced sensation, as burns can happen without them noticing.\n\nIf it helps, one option: Antil's Soft Velvet Electric Rechargeable Hot Water Heating Bag. A rechargeable velvet heating bag for body warmth. It is a fit if you are setting up or upgrading a kitchen.\nhttps://goingsocial-deals.netlify.app/p/b0cny17ttz.html?utm_source=quora&utm_medium=answer&utm_campaign=q-e041c697e2\n\nIf it helps, one option: LUMONY Electric Hot Water Bag Heat Pad with Charging Cord (Multicolour). A rechargeable electric heating bag with a charging cord. It is a fit if you want a home grooming tool.\nhttps://goingsocial-deals.netlify.app/p/b0d9s1v9qy.html?utm_source=quora&utm_medium=answer&utm_campaign=q-e041c697e2\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-30T08:46:53",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-30T08:47:21",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-bc4a99a6ca": {
+  "id": "q-bc4a99a6ca",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Where-should-I-place-a-Buddha-Small-Statue-at-home-for-positive-energy",
+  "url": "https://www.quora.com/Where-should-I-place-a-Buddha-Small-Statue-at-home-for-positive-energy",
+  "community": "",
+  "title": "Where should I place a Buddha Small Statue at home for positive energy?",
+  "excerpt": "Asks where in the home to place a small Buddha statue.",
+  "discovered_at": "2026-12-30T08:46:53",
+  "source": "web-agent",
+  "product_asins": [
+   "B08Z23M5LT",
+   "B0BZM9WXSQ",
+   "B07LF3PQYF"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B08Z23M5LT: buddha, home, statue"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, where"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-30T08:46:53",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-580d209c36": {
+  "id": "q-580d209c36",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-are-the-best-car-perfumes-available-in-India-to-buy-online",
+  "url": "https://www.quora.com/Which-are-the-best-car-perfumes-available-in-India-to-buy-online",
+  "community": "",
+  "title": "Which are the best car perfumes available in India to buy online?",
+  "excerpt": "Asks which car perfumes sold online in India are worth buying.",
+  "discovered_at": "2026-12-30T08:46:53",
+  "source": "web-agent",
+  "product_asins": [
+   "B0F2TVC737",
+   "B07NZKVM78",
+   "B0CST1FX5B"
+  ],
+  "score": 53.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 20.0,
+    "max": 40,
+    "why": "shared terms with B0F2TVC737: car"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, buy, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-30T08:46:53",
     "from": null,
     "to": "discovered",
     "actor": "auto",

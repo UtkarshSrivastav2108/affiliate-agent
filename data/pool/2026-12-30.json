@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-30",
+ "size": 15,
+ "mix": {
+  "trending": 12,
+  "deal": 0,
+  "evergreen": 3
+ },
+ "note": "",
+ "items": [
+  {
+   "key": "B0GDXF45QN",
+   "title": "UNOVATE Hanuman Idol for Car Dashboard, Hanuman ji ki Murti",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 62,
+   "deal_score": 0,
+   "base_score": 62.4,
+   "focus": false,
+   "final": 56.0,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Hanuman idols feature often in Amazon's Dashboard Figurines & Idols Best Sellers",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/automotive/5816261031"
+   }
+  },
+  {
+   "key": "B0DS9BTBJ6",
+   "title": "UNOVATE Lord Hanuman Idol for Car Dashboard, Home, Office Desk",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 62,
+   "deal_score": 0,
+   "base_score": 60.4,
+   "focus": false,
+   "final": 55.0,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Hanuman idols feature often in Amazon's Dashboard Figurines & Idols Best Sellers",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/automotive/5816261031"
+   }
+  },
+  {
+   "key": "B08Z23M5LT",
+   "title": "Craftomanic Meditating Buddha Statue for Home Decor, 23cm",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 62,
+   "deal_score": 0,
+   "base_score": 56.4,
+   "focus": false,
+   "final": 53.0,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "A meditating Buddha leads the Home Decorative Accessories Best Sellers",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/kitchen/22809165031"
+   }
+  },
+  {
+   "key": "B0BZM9WXSQ",
+   "title": "The Advitya Polymarble Meditating Buddha Statue",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 62,
+   "deal_score": 0,
+   "base_score": 56.4,
+   "focus": false,
+   "final": 53.0,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Buddha showpieces rank high in Home Decorative Accessories Best Sellers",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/kitchen/22809165031"
+   }
+  },
+  {
+   "key": "B0DT1PCM7F",
+   "title": "SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 66.4,
+   "focus": true,
+   "final": 48.2,
+   "kind": "evergreen",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding-season gifting of puja items",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CNY17TTZ",
+   "title": "Antil's Soft Velvet Electric Rechargeable Hot Water Heating Bag",
+   "category": "Home & Kitchen",
+   "store": "amazon",
+   "trend_score": 62,
+   "deal_score": 0,
+   "base_score": 45.5,
+   "focus": false,
+   "final": 47.5,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Electric heating bags lead the Electric Heating Pads Best Sellers",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/hpc/11364890031"
+   }
+  },
+  {
+   "key": "B0G4VNFCG9",
+   "title": "New Year Diary 2027 with Dates, PU Leather Finish Hard Bound B5",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 60.4,
+   "focus": false,
+   "final": 47.0,
+   "kind": "trending",
+   "trend": {
+    "source": "article",
+    "detail": "Dec 2026 article on 2027 diaries selling on Amazon.in (read 1 Dec 2026)",
+    "evidence_url": "https://zoutons.com/news/diary-2027-price-amazon-vs-flipkart-december-2026"
+   }
+  },
+  {
+   "key": "B0F2TVC737",
+   "title": "KRIDARSH Solar Aromatherapy Car Air Freshener",
+   "category": "Car Accessories",
+   "store": "amazon",
+   "trend_score": 62,
+   "deal_score": 0,
+   "base_score": 40.2,
+   "focus": false,
+   "final": 44.9,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Solar rotating diffusers dominate Automobile Aroma Diffusers Best Sellers",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/automotive/52296795031"
+   }
+  },
+  {
+   "key": "B07NZKVM78",
+   "title": "Gold Art India Ganesha Gold Plated Idol for Car Dashboard",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 62.4,
+   "focus": false,
+   "final": 44.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year is a common time for auspicious gifts and new beginnings",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CKGVKL2F",
+   "title": "Mad Masters Lord Shiva Adiyogi Painting Photo Frame, 8x12 Inch",
+   "category": "Shiva Paintings",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 61.4,
+   "focus": false,
+   "final": 43.5,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year home décor and gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0C2KG7KM8",
+   "title": "ART RJ14 Adiyogi Shiva Painting for Wall Decoration, Set of 5",
+   "category": "Shiva Paintings",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 60.4,
+   "focus": false,
+   "final": 43.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year home décor refresh",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0CWCY1YHF",
+   "title": "BOOGYWOOGY Vande Bharat Express Toy Train Set",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 44,
+   "deal_score": 0,
+   "base_score": 48.4,
+   "focus": false,
+   "final": 41.8,
+   "kind": "trending",
+   "trend": {
+    "source": "google-trends",
+    "detail": "'वंदे भारत एक्सप्रेस' (1000+) in today's Google Trends India; toy link is an inference",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0FTZ893XQ",
+   "title": "White Marble Tealight Candle Holders with Brass Interior",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 24,
+   "deal_score": 0,
+   "base_score": 63.4,
+   "focus": false,
+   "final": 41.3,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year and wedding season home gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0BGM5VH4S",
+   "title": "Agarbatti for Pooja Luxury Incense Sticks Low Smoke Zero Charcoal Chandan",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 75.2,
+   "focus": false,
+   "final": 37.6,
+   "kind": "evergreen",
+   "trend": {
+    "source": "festival",
+    "detail": "Post-Diwali puja season and ongoing wedding ceremonies sustain strong agarbatti demand on Amazon.in",
+    "evidence_url": "https://www.amazon.in/best-agarbatti-fragrance/s?k=best+agarbatti+fragrance"
+   }
+  },
+  {
+   "key": "B0CYHG36QS",
+   "title": "House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 73.6,
+   "focus": false,
+   "final": 36.8,
+   "kind": "evergreen",
+   "trend": null
+  }
+ ]
+}

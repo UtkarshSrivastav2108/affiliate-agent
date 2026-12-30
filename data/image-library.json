@@ -878,49 +878,33 @@
  "B07XJYFM5V": {
   "asin": "B07XJYFM5V",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:03+00:00",
+  "checked_at": "2026-12-30T03:13:45+00:00",
   "reasons": [
-   "8a3a998d-ca5e-4922-8247-7fa97782c509: license by-sa not allowed",
-   "b04161f3-d3e9-4b9c-8fd6-ecfc256647c0: not relevant (title lacks core keyword)",
-   "bc896770-73c7-4ebf-ba43-1333f97c42b0: license by-sa not allowed",
-   "8a62d332-6700-4294-999a-1063ef90a67e: license by-sa not allowed",
-   "aa2aacf2-7480-44cc-88fe-31a0479e1f0f: license by-sa not allowed"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B09WK9BG2J": {
   "asin": "B09WK9BG2J",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:10+00:00",
+  "checked_at": "2026-12-30T03:13:46+00:00",
   "reasons": [
-   "f1831bad-a588-4ff8-8148-a2e9b04259e0: shows another brand/logo (bitcoin)",
-   "9a68b359-5cb8-4003-b144-340f164815d1: not relevant (title lacks core keyword)",
-   "386b2387-47a5-4e8d-af54-ad53bde61891: 500x299 too small",
-   "669dc70d-79dd-401f-a882-f477abb4ab09: 377x500 too small",
-   "d9346536-e621-47c6-8f2b-ffe6cbe18df1: 333x500 too small"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0D1R4P5JH": {
   "asin": "B0D1R4P5JH",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:11+00:00",
+  "checked_at": "2026-12-30T03:13:48+00:00",
   "reasons": [
-   "f1831bad-a588-4ff8-8148-a2e9b04259e0: shows another brand/logo (bitcoin)",
-   "9a68b359-5cb8-4003-b144-340f164815d1: not relevant (title lacks core keyword)",
-   "386b2387-47a5-4e8d-af54-ad53bde61891: 500x299 too small",
-   "669dc70d-79dd-401f-a882-f477abb4ab09: 377x500 too small",
-   "d9346536-e621-47c6-8f2b-ffe6cbe18df1: 333x500 too small"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0B18R54LD": {
   "asin": "B0B18R54LD",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:16+00:00",
+  "checked_at": "2026-12-30T03:13:49+00:00",
   "reasons": [
-   "b1098c74-8606-47aa-8178-4bdb92f7fe23: title does not name the product type (rudraksha mala)",
-   "291d8cb2-5ab5-4264-87fd-c957c0076240: license by-sa not allowed",
-   "363bdc75-6d26-4ad6-b7d9-f8c77fb0fcc2: not relevant (title names a place/landmark ('temple'), not a product)",
-   "8f68651b-1395-4c8c-bd2f-f66b3795d33c: not relevant (title lacks core keyword)",
-   "ef43358b-25f1-4938-ad40-8e6e2b691c75: license by-sa not allowed"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0D7MM7SLT": {
@@ -978,73 +962,49 @@
  "B0CH4Q3M2D": {
   "asin": "B0CH4Q3M2D",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:22+00:00",
+  "checked_at": "2026-12-30T03:13:51+00:00",
   "reasons": [
-   "ec6c8253-032c-449e-8b5f-3b0f6c7b2750: license by-sa not allowed",
-   "96f86884-e7af-4dfd-867d-67d1b47fa40a: not relevant (title lacks core keyword)",
-   "64016c48-9a6f-40e4-9d14-7c00bc386a69: not relevant (title lacks core keyword)",
-   "a913ab0a-44e8-4b98-b0ce-4f615d6f67ff: not relevant (title lacks core keyword)",
-   "e015835b-fcc6-4b58-a0f0-f2db5e16bc86: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0G8KJRDMM": {
   "asin": "B0G8KJRDMM",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:24+00:00",
+  "checked_at": "2026-12-30T03:13:53+00:00",
   "reasons": [
-   "ec6c8253-032c-449e-8b5f-3b0f6c7b2750: license by-sa not allowed",
-   "96f86884-e7af-4dfd-867d-67d1b47fa40a: not relevant (title lacks core keyword)",
-   "64016c48-9a6f-40e4-9d14-7c00bc386a69: not relevant (title lacks core keyword)",
-   "a913ab0a-44e8-4b98-b0ce-4f615d6f67ff: not relevant (title lacks core keyword)",
-   "e015835b-fcc6-4b58-a0f0-f2db5e16bc86: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0CTFD4MGD": {
   "asin": "B0CTFD4MGD",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:26+00:00",
+  "checked_at": "2026-12-30T03:13:54+00:00",
   "reasons": [
-   "ec6c8253-032c-449e-8b5f-3b0f6c7b2750: license by-sa not allowed",
-   "96f86884-e7af-4dfd-867d-67d1b47fa40a: not relevant (title lacks core keyword)",
-   "64016c48-9a6f-40e4-9d14-7c00bc386a69: not relevant (title lacks core keyword)",
-   "a913ab0a-44e8-4b98-b0ce-4f615d6f67ff: not relevant (title lacks core keyword)",
-   "e015835b-fcc6-4b58-a0f0-f2db5e16bc86: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0H6G1TFF6": {
   "asin": "B0H6G1TFF6",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:32+00:00",
+  "checked_at": "2026-12-30T03:13:56+00:00",
   "reasons": [
-   "5dc6bc63-afd7-4fc4-8303-0098a2ca2ea8: not relevant (title lacks core keyword)",
-   "5aa53805-d900-4f5c-b32b-a34b21932416: not relevant (title lacks core keyword)",
-   "9aceacd1-076f-412c-8831-bc7c75035b46: not relevant (title lacks core keyword)",
-   "0983c6fb-74ba-4b07-853b-ea7ce6a00318: not relevant (title lacks core keyword)",
-   "46eb2cc8-251a-4090-8815-c0a5c93efa88: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B09RB7BR2C": {
   "asin": "B09RB7BR2C",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:34+00:00",
+  "checked_at": "2026-12-30T03:13:57+00:00",
   "reasons": [
-   "5dc6bc63-afd7-4fc4-8303-0098a2ca2ea8: not relevant (title lacks core keyword)",
-   "5aa53805-d900-4f5c-b32b-a34b21932416: not relevant (title lacks core keyword)",
-   "9aceacd1-076f-412c-8831-bc7c75035b46: not relevant (title lacks core keyword)",
-   "0983c6fb-74ba-4b07-853b-ea7ce6a00318: not relevant (title lacks core keyword)",
-   "46eb2cc8-251a-4090-8815-c0a5c93efa88: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0F7LLN5KL": {
   "asin": "B0F7LLN5KL",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:35+00:00",
+  "checked_at": "2026-12-30T03:13:59+00:00",
   "reasons": [
-   "5dc6bc63-afd7-4fc4-8303-0098a2ca2ea8: not relevant (title lacks core keyword)",
-   "5aa53805-d900-4f5c-b32b-a34b21932416: not relevant (title lacks core keyword)",
-   "9aceacd1-076f-412c-8831-bc7c75035b46: not relevant (title lacks core keyword)",
-   "0983c6fb-74ba-4b07-853b-ea7ce6a00318: not relevant (title lacks core keyword)",
-   "46eb2cc8-251a-4090-8815-c0a5c93efa88: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B08L1WH5WH": {
@@ -1076,9 +1036,9 @@
  "B09NRBHC8C": {
   "asin": "B09NRBHC8C",
   "status": "none",
-  "checked_at": "2026-12-16T14:00:42+00:00",
+  "checked_at": "2026-12-30T03:14:01+00:00",
   "reasons": [
-   "openverse search failed: HTTP Error 500: Internal Server Error"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0G5FQJDP2": {
@@ -1110,37 +1070,25 @@
  "B0913LWRKP": {
   "asin": "B0913LWRKP",
   "status": "none",
-  "checked_at": "2026-12-16T14:01:01+00:00",
+  "checked_at": "2026-12-30T03:14:02+00:00",
   "reasons": [
-   "d6512993-fc07-476e-9670-470f682360b5: not relevant (title names a place/landmark ('temple'), not a product)",
-   "727d9dd2-b813-49dc-8d31-a8a0db461bb0: not relevant (title lacks core keyword)",
-   "ee646e63-f70e-45d4-a5c7-04627451f2ae: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
-   "13c1b51a-6af3-4103-90db-b5e6b51ff61c: 340x500 too small",
-   "6629d214-a9b7-448c-82e7-6b3c3ffd99fe: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0FSSTXTX9": {
   "asin": "B0FSSTXTX9",
   "status": "none",
-  "checked_at": "2026-12-16T14:01:03+00:00",
+  "checked_at": "2026-12-30T03:14:04+00:00",
   "reasons": [
-   "d6512993-fc07-476e-9670-470f682360b5: not relevant (title names a place/landmark ('temple'), not a product)",
-   "727d9dd2-b813-49dc-8d31-a8a0db461bb0: not relevant (title lacks core keyword)",
-   "ee646e63-f70e-45d4-a5c7-04627451f2ae: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))",
-   "13c1b51a-6af3-4103-90db-b5e6b51ff61c: 340x500 too small",
-   "6629d214-a9b7-448c-82e7-6b3c3ffd99fe: not relevant (no figurine/handicraft/idol/miniature in the title (may be the wrong kind of object))"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0C53VDCF7": {
   "asin": "B0C53VDCF7",
   "status": "none",
-  "checked_at": "2026-12-16T14:01:07+00:00",
+  "checked_at": "2026-12-30T03:14:05+00:00",
   "reasons": [
-   "1a751f66-eabb-4216-a774-e06bf8c1d419: not relevant (title lacks core keyword)",
-   "90e744ef-d9a1-4206-8072-13bfc94e987c: not relevant (title lacks core keyword)",
-   "da181fc7-672b-404f-95d0-da609adcc0e7: not relevant (title lacks core keyword)",
-   "db312115-534f-4055-9331-3451cbba829b: license by-sa not allowed",
-   "8475657b-b573-41aa-bfee-a33c608f5065: not relevant (title lacks core keyword)"
+   "openverse search failed: HTTP Error 429: Too Many Requests"
   ]
  },
  "B0965L8WVH": {
@@ -2154,6 +2102,14 @@
   "asin": "B0FP9KBKDF",
   "status": "none",
   "checked_at": "2026-12-29T03:15:20+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0FV2ZDBJ6": {
+  "asin": "B0FV2ZDBJ6",
+  "status": "none",
+  "checked_at": "2026-12-30T03:14:07+00:00",
   "reasons": [
    "no product type for a similar-image search"
   ]

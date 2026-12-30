@@ -1,27 +1,28 @@
 # Product images (2026-12-30)
 
-- Products: 243
+- Products: 263
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 204
+- Photo not available (compact panel, title + store button shown): 224
 - Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 243 (39 representative, 204 tile)
+- Products with a verified image: 263 (39 representative, 224 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 204 unavailable
+- By status: 39 representative, 224 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (204)
+## Products still needing an exact photo (224)
 
 - 1408856778 Harry Potter : The Complete Collection (Set of 7 Books)
 - 1526620294 Harry Potter 1-3 Box Set
 - 1526624575 Harry Potter Slytherin House Editions Box Set
 - 1546172882 Harry Potter Paperback Box Set Books 1-7 (Deluxe Edition with Stenciled Edges)
 - B007E9JC7W NIVEA Original Care Lip Balm
+- B009P2LKQ2 Bajaj Blow Hot 2000 Watts Fan Heater
 - B00ABMASXG Bajaj Immersion 1500 Watts Water Heater Rod
 - B00B7GHQQW Orpat OEH-1220 2000-Watt Fan Heater (White)
 - B00MIYM0VS Milton Flip Lid 1000 Thermosteel Water Bottle
@@ -49,6 +50,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B07KTR55X3 Kriti Women's Viscose Woollen Self Print Soft Winter Shawl Stole (Light Camel)
 - B07LF3PQYF Global Grabbers Meditating Sitting Buddha Idol Statue Showpiece
 - B07LGSLR5Q YouBella Gold Plated Kundan Bridal Necklace Set with Earrings (Green)
+- B07NZKVM78 Gold Art India Ganesha Gold Plated Idol for Car Dashboard
 - B07P74K52R Sukkhi Lavish Pearl Gold Plated Wedding Jewellery Kundan Choker Necklace Set
 - B07PNJGH6Q Tamatina Religious Art Canvas Painting - Shiva Mahadev - Lord Shiva - Large Wall
 - B07QMHL36Y Walls and Murals Seven Running Horses Vastu Painting, Peel and Stick
@@ -77,9 +79,12 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B08P37S4Q4 Orient Electric Quartz Room Heater
 - B08PZ72J5G NUTRI MIRACLE Nut and Chocolate Gift Hamper for Corporate Events and Employees
 - B08QNGKVJN eCraftIndia Golden Metal Radha Krishna Idol with Diya Showpiece
+- B08WCG84TK KridayKraft Kissing Swan Pair Showpiece, 14 cm Golden Aluminium
 - B08X3T1R7H Laps of Luxury Shiva Parivar Car Dashboard Hanging Idol
 - B08YYSL2BH CraftVatika Romantic Couple Gift Showpiece Glass Dome with Lighting
+- B08Z23M5LT Craftomanic Meditating Buddha Statue for Home Decor, 23cm
 - B0913LWRKP Chhariya Golden Metal Elephant Showpiece, Set of 2
+- B091T61DWB Bell Electric Blanket Single Bed, Four Heat Settings
 - B092VG17GH Bell electric blankets - Certified Premium Electric Blanket (Single Bed)
 - B095YYFCMJ ESPLANADE Brass - Laxmi Ganesh Saraswati Idols
 - B0965L8WVH Sawcart Couple on Scooter Figurine Showpiece, 23 cm
@@ -100,6 +105,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09RXY328G VM DECOR Wooden Floating Wall Shelves, Set of 4 (Teak)
 - B09V35JR4L The Sikh Essential Gold Plated Khanda Sahib Ji Symbol, Car Dashboard
 - B09WK9BG2J M Men Style Shiva Trishul Rudraksha Damru Keychain
+- B09Y5FZK9N Pigeon 1.5 L Electric Kettle and Stainless Steel Water Bottle Combo
 - B09YN35WB8 Lux Inferno Mens Cotton Thermal Set (Charcoal Melange)
 - B09ZV8JZ9P Havells Electric Kettle Altro 1250 Watts 1.5 liters, Double Layered
 - B0B18R54LD Panchmukhi Rudraksha Mala, 108 Beads
@@ -116,7 +122,9 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0BVR7PGQ7 Noise ColorFit Ultra 3 Bluetooth Calling Smart Watch, 1.96" AMOLED
 - B0BWTMK826 Baby Ganesha Idol for Car Dashboard & Home Decor
 - B0BX6XR539 Gesto USB Curtain LED String Lights
+- B0BZM9WXSQ The Advitya Polymarble Meditating Buddha Statue
 - B0C2J2VLFY Giftana Personalized Diary with Pen and Metal Keychain Gift Set
+- B0C2KG7KM8 ART RJ14 Adiyogi Shiva Painting for Wall Decoration, Set of 5
 - B0C46R8KMK Art Street Green Ceramic Flower Vase with Groove
 - B0C53VDCF7 SATYAM KRAFT Romantic Couple Figurine
 - B0C5MT21KB Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated
@@ -130,12 +138,14 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CHWD6M18 SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-272
 - B0CHWFS59C SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273
 - B0CJVMHGC6 Andme Scented Candles for Home Decor (Pack of 5)
+- B0CKGVKL2F Mad Masters Lord Shiva Adiyogi Painting Photo Frame, 8x12 Inch
 - B0CM3VLNF8 BEHOMA Metal Owls Votive Holder Mother and Child Set
 - B0CM8LW18Z ARK Faux Fur Woolen Stole for Women, Winter Warm Wedding Shawl, White
 - B0CMV64P7H Hasruna Enterprise Woolen Winter Cap with Neck Muffler and Hand Gloves Set
 - B0CN3CQQD3 Nimson Complete Essential Winter Care Combo Pack of 8 With Travel Pouch
 - B0CNTKLQ69 The Decor Wick Set of 3 Christmas LED Table Tree Set with Wooden Base
 - B0CNXFK6MN Party Propz Christmas Decoration Items For Home - 24 Pcs, Ornament Balls
+- B0CNY17TTZ Antil's Soft Velvet Electric Rechargeable Hot Water Heating Bag
 - B0CP13XRN4 NNS Christmas Tree Decoration Hanging Ornaments Combo Set (Pack of 25)
 - B0CPYHZLV5 Ritwika's Abstract Lord Shiva Canvas, Brown
 - B0CQRQK8L8 Noise ColorFit Pulse 3 Bluetooth Calling Smart Watch, 1.96" Display
@@ -144,6 +154,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CTFD4MGD Brass Design Studio Large Metal Flower Wall Art
 - B0CTQ9CZ1N Ambrane 10000mAh Power Bank, 22.5W Fast Charging, USB Type-C
 - B0CVRXDBFN Ambrane 10000mAh Slim Power Bank, 22.5W, with Type-C Cable (Stylo 10)
+- B0CWCY1YHF BOOGYWOOGY Vande Bharat Express Toy Train Set
 - B0CWY34GHS SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.2 x 45 cm)
 - B0CYHG36QS House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in
 - B0D1R4P5JH M Men Style Lord Shiv Mahadev Bronze Keychain
@@ -160,12 +171,15 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0DCC3ZJ2V Anupam Flxy 2027 Diary A5, 365 Days Daily Planner, One Page Per Day (Grey)
 - B0DCC4PM3X Anupam Fuzen 2027 Diary B5, 365 Days Daily Planner, PU Cover (Tan)
 - B0DCG3XHVD Anupam Fash 2027 Diary B5, 365 Days Daily Planner with Dates
+- B0DCVPMR83 Karigaari India Gold Finish Ganesh Idol for Car Dashboard
 - B0DDY6MJGR 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait
 - B0DFC48VC6 Arkasto Seven Horses Vastu Art, Golden Frame, 40 cm x 40 cm
 - B0DFQL9FZL TechPride Leaf LED Curtain String Lights
+- B0DFTM4Q66 ArtX 7 Horses Vastu Frame Wall Art Painting, 58 x 45 cm
 - B0DGTWJCBR Cortina White Ceramic Flower Vase
 - B0DHTZWZDG The Castle Decor Lord Shiva Painting with Frame, Big Size 27x48
 - B0DK1SC38C ESCAPER Motivational Desk Calendar 2027 (A5 Size), Inspirational Quotes
+- B0DKP5W67H Mimikry 2027 Desk Calendar, Aesthetic Standing Desktop
 - B0DM1MJT3F Purestory 2027 Desk Calendar 8.5 x 6.5 inches with Planner
 - B0DN1DYPK9 Giftana 4 in 1 Personalized Diary, Pen, Card Holder & Keychain Set (Cork)
 - B0DNJQ7RHS Tempt Personalized Diary, Pen, Keychain, Bottle 4in1 Gift Set (Red)
@@ -173,8 +187,10 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0DNW5W2D8 Diarymart Hard Bound New Year Planner Diary 2027, One Day a Page, A5
 - B0DP2S1Y2N Kaameri Bazaar Table Calendar 2027 for Office & Desk
 - B0DPVCGGXJ Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black
+- B0DS9BTBJ6 UNOVATE Lord Hanuman Idol for Car Dashboard, Home, Office Desk
 - B0DT1PCM7F SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base
 - B0F2SJKH5J Hanuman Ji & Ganesha Idol for Car Dashboard Blessing Showpiece
+- B0F2TVC737 KRIDARSH Solar Aromatherapy Car Air Freshener
 - B0F5KGC7N7 Soul Spark Wedding Gift Couple Showpiece
 - B0F6BXM35X SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3
 - B0F7LLN5KL Multi-Photo Collage Gallery Wall Set, 11 Frames
@@ -194,6 +210,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0FS1WV36L Lifelong Electric Under Blanket for Single Bed (180 x 92 cm)
 - B0FSSTXTX9 Hastcraft Gold Metal African Elephant Showpiece
 - B0FT4R96VY ALDIVO Paper Cover Hard Bound New Year Diary 2027
+- B0FTZ893XQ White Marble Tealight Candle Holders with Brass Interior
 - B0FTZB3N91 CELLO Airlock Storage Canister Set of 6
 - B0FV2ZDBJ6 Mimikry 2027 Desk Calendar
 - B0FWKK76M1 Lotus Tealight Candle Holder Diya Stand Diwali Decoration Gifting
@@ -206,7 +223,9 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0G3KXV7WV Jhingalala Diary 2027 Floral Hard Bound Daily & Monthly Planner
 - B0G3KZX8RY Jhingalala Diary 2027 Printed Hard Bound Daily & Monthly Planner
 - B0G3WKL185 Jagruk Journal 2027
+- B0G4VNFCG9 New Year Diary 2027 with Dates, PU Leather Finish Hard Bound B5
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
+- B0GDXF45QN UNOVATE Hanuman Idol for Car Dashboard, Hanuman ji ki Murti
 - B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
 - B0GV88KY51 Romantic Couple Idol Showpiece for Gift
 - B0GV9DND8V The Hanging Story Shiv Family Wall Painting
@@ -220,5 +239,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0HLFTY3T4 HomeBasic 1500W Immersion Rod Water Heater for Bucket, Shockproof Handle
 - B0HLZ96K1V Rozi Decoration Christmas Tree Hanging Ornaments Set, 12 Pcs, Red
 - B0HN1SN4H5 Orient Electric Areva Pod Portable Room Heater
+- B0HN62XHNN Alicia Souza Interactive Calendoodler Calendar with Activities
 - B0HRTGVK23 Office-Decor Christmas Tree Ornaments Set, 10 Pcs Multicolor Xmas Decorations
 
