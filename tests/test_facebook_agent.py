@@ -208,7 +208,8 @@ class FacebookAgent(unittest.TestCase):
     def test_workflow_posts_to_facebook_every_hour(self):
         wf = (ROOT / ".github" / "workflows" / "facebook.yml").read_text()
         self.assertIn("meta_publish.py publish --source facebook --max 2", wf)
-        hours = __import__("re").search(r'cron: "15 ([\d,]+) \* \* \*"', wf).group(1).split(",")
+        hours = __import__("re").search(r'cron: "30 ([\d,]+) \* \* \*"', wf).group(1).split(",")
+        self.assertIn("6", hours)                                    # 06:30 UTC = 12:00 IST (owner, 30 Dec 2026)
         self.assertGreaterEqual(len(hours) * 2, 25)                  # enough runs for 25 posts/day
 
 
