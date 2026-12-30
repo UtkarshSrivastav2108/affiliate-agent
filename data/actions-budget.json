@@ -2788,8 +2788,12 @@
   "52788526697": {
    "name": "Evening run",
    "minutes": 29
+  },
+  "52793987803": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2892,
- "checked_at": "2026-12-30T22:10"
+ "used": 2893,
+ "checked_at": "2026-12-30T23:11"
 }
