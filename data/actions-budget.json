@@ -2680,8 +2680,12 @@
   "52672854330": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "52679444712": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2780,
- "checked_at": "2026-12-30T10:01"
+ "used": 2781,
+ "checked_at": "2026-12-30T11:00"
 }
