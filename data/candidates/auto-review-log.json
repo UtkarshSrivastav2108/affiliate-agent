@@ -5973,8 +5973,8 @@
  "B0HV1Y8M6K": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Kalnirnay-Calendar-Panchang-Festivals-Included/dp/B0HV1Y8M6K"
  },
  "B0HQ76MWCW": {
@@ -5987,22 +5987,22 @@
  "B0G2TX8J4P": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.8",
   "evidence": "https://www.amazon.in/Kalnirnay-Periodical-Auspicious-Foundation-Extra-Large/dp/B0G2TX8J4P"
  },
  "B0HN29NP4D": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Kalnirnay-Panchang-Kalnirnaya-Calendar-Periodical/dp/B0HN29NP4D"
  },
  "B0CB833NHY": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "3.7",
   "evidence": "https://www.amazon.in/CraftVatika-Metal-Radha-Krishna-Statue/dp/B0CB833NHY"
  },
  "B0CXL4HNJW": {
@@ -6015,8 +6015,8 @@
  "B089RJ9BJW": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Collectible-India-Plated-Krishna-Statue/dp/B089RJ9BJW"
  },
  "B081CVM41K": {
@@ -6057,8 +6057,8 @@
  "B098JM3QQK": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Artvarko-Muticolor-Handwork-Ethnic-Ganesha/dp/B098JM3QQK"
  },
  "B0DYK6C285": {
@@ -6078,8 +6078,8 @@
  "B079L7GHJN": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "rating 3.0 below 3.5",
   "evidence": "https://www.amazon.in/Latest-Car-Air-Perfume-TrendyAge/dp/B079L7GHJN"
  },
  "B077D7382D": {
@@ -6099,16 +6099,16 @@
  "B0HS7XBJFR": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/New-Year-Diary-2027-Dates/dp/B0HS7XBJFR"
  },
  "B0HSYGR7MX": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
-  "evidence": "https://www.amazon.in/Calendar-Christmas-Employees-decoration-Multicolor/dp/B0HSYGR7MX"
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
+  "evidence": null
  },
  "B0G449KJXW": {
   "attempts": 0,
@@ -6120,8 +6120,8 @@
  "B0HR63PJ5S": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Balloon-Decoration-Banner-Balloons-Curtains/dp/B0HR63PJ5S"
  },
  "B0G4SFWJCR": {
@@ -6141,8 +6141,8 @@
  "B0HTRFKQX3": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Happy-New-Year-Decoration-Kit/dp/B0HTRFKQX3"
  },
  "B0DTPD5Z2H": {
@@ -6155,15 +6155,15 @@
  "B0DFZF78J2": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/SAARTHI-Kissing-Showpiece-Couple-Statue/dp/B0DFZF78J2"
  },
  "B0CW61N7XG": {
   "attempts": 1,
   "last": "2026-12-30",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Showpiece-Spiritual-Fengshui-Thanksgiving-Birthday/dp/B0CW61N7XG"
  },
  "B0CKLNVLQS": {
@@ -6179,5 +6179,124 @@
   "outcome": "approve",
   "detail": "3.9",
   "evidence": "https://www.amazon.in/Amazon-Brand-Solimo-2000-Watt-certified/dp/B07VX71FZP"
+ },
+ "B0CH18PGBP": {
+  "attempts": 0,
+  "last": "2026-12-30",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/Longway-Hot-Max-Heater-Approved/dp/B0CH18PGBP"
+ },
+ "B0G2MK3HK6": {
+  "attempts": 0,
+  "last": "2026-12-30",
+  "outcome": "approve",
+  "detail": "4.5",
+  "evidence": "https://www.amazon.in/LEDURE-High-Power-Adjustable-Thermostat-Protection/dp/B0G2MK3HK6"
+ },
+ "B0CFVN8ZJZ": {
+  "attempts": 0,
+  "last": "2026-12-30",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/Longway-Magma-Heater-Approved-White/dp/B0CFVN8ZJZ"
+ },
+ "B0BKT6BGFP": {
+  "attempts": 0,
+  "last": "2026-12-30",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/Approved-Overheat-Protection-Portable-Settings/dp/B0BKT6BGFP"
+ },
+ "B0GNSHR53D": {
+  "attempts": 1,
+  "last": "2026-12-30",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Robustt-Transparent-Umbrella-Windproof-Unobstructed/dp/B0GNSHR53D"
+ },
+ "B099RQFRQH": {
+  "attempts": 0,
+  "last": "2026-12-30",
+  "outcome": "approve",
+  "detail": "4.6",
+  "evidence": "https://www.amazon.in/RAINGLORY-Umbrella-Windproof-Travel-Automatic/dp/B099RQFRQH"
+ },
+ "B0FDQDJD6M": {
+  "attempts": 1,
+  "last": "2026-12-30",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Portable-Auto-Travel-Umbrella-Windproof/dp/B0FDQDJD6M"
+ },
+ "B0B4H66M56": {
+  "attempts": 1,
+  "last": "2026-12-30",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/URVINOUS-Umbrella-Umberalla-Windproof-Umbrellas/dp/B0B4H66M56"
+ },
+ "B0H75NBTG3": {
+  "attempts": 0,
+  "last": "2026-12-30",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/MASIWEAR-Necklace-Matching-Engagement-Traditional/dp/B0H75NBTG3"
+ },
+ "B0DXD4WHKL": {
+  "attempts": 1,
+  "last": "2026-12-30",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Khannak-Traditional-Gold-Plated-Jewellery-Occassions/dp/B0DXD4WHKL"
+ },
+ "B07P3GRXN4": {
+  "attempts": 1,
+  "last": "2026-12-30",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Shining-Diva-Fashion-Necklace-Jewellery/dp/B07P3GRXN4"
+ },
+ "B08MZ6C2D9": {
+  "attempts": 0,
+  "last": "2026-12-30",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/Kashmiri-Winter-Womens-Embroidered-Zamour/dp/B08MZ6C2D9"
+ },
+ "B0FYGGWGSP": {
+  "attempts": 1,
+  "last": "2026-12-30",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Traditional-Kashmiri-Special-Intricate-Pattern/dp/B0FYGGWGSP"
+ },
+ "B09GGDZVQF": {
+  "attempts": 1,
+  "last": "2026-12-30",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Kashmiri-Pashmina-Woolen-Embroidery-Zamour/dp/B09GGDZVQF"
+ },
+ "B0GD79N6QC": {
+  "attempts": 1,
+  "last": "2026-12-30",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Winter-Muffler-Gloves-Thermal-Cap-mafler/dp/B0GD79N6QC"
+ },
+ "B00IJ72QWQ": {
+  "attempts": 1,
+  "last": "2026-12-30",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Nivea-Nourishing-Lotion-Moisture-Almond/dp/B00IJ72QWQ?s=bazaar"
+ },
+ "B08KRCBH4J": {
+  "attempts": 1,
+  "last": "2026-12-30",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/NIVEA-Body-Lotion-Nourishing-Milk/dp/B08KRCBH4J?s=bazaar"
  }
 }

@@ -4768,6 +4768,18 @@
     "at": "2026-12-30T08:41:35",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4776,7 +4788,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-30T08:41:35",
+  "status_at": "2026-12-30T22:08:44",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5473,6 +5485,18 @@
     "at": "2026-12-30T08:41:35",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5481,7 +5505,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-30T08:41:35",
+  "status_at": "2026-12-30T22:08:44",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6546,6 +6570,18 @@
     "at": "2026-12-30T08:41:35",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6554,7 +6590,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-30T08:41:35",
+  "status_at": "2026-12-30T22:08:44",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7689,6 +7725,18 @@
     "at": "2026-12-30T08:41:35",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7697,7 +7745,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-30T08:41:35",
+  "status_at": "2026-12-30T22:08:44",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -8792,6 +8840,18 @@
     "at": "2026-12-30T08:41:35",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -8800,7 +8860,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-30T08:41:35",
+  "status_at": "2026-12-30T22:08:44",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -50928,21 +50988,35 @@
  },
  "B0FTZ893XQ": {
   "key": "B0FTZ893XQ",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-28T22:07:05",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
-  "channels": {},
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
   "title": "White Marble Tealight Candle Holders with Brass Interior",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-28T22:07:05",
-  "source": "research-agent",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site",
   "offer": {
    "offer_id": "amzn:B0FTZ893XQ",
    "name": "White Marble Tealight Candle Holders with Brass Interior",
@@ -50968,7 +51042,9 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 5.0,
+  "verified_at": "2026-12-30"
  },
  "B0HBB5V9DV": {
   "key": "B0HBB5V9DV",
@@ -51072,21 +51148,35 @@
  },
  "B0CWCY1YHF": {
   "key": "B0CWCY1YHF",
-  "status": "pending_verification",
+  "status": "published",
   "history": [
    {
     "status": "pending_verification",
     "at": "2026-12-28T22:07:05",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
    }
   ],
-  "channels": {},
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
   "title": "BOOGYWOOGY Vande Bharat Express Toy Train Set",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2026-12-28T22:07:05",
-  "source": "research-agent",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site",
   "offer": {
    "offer_id": "amzn:B0CWCY1YHF",
    "name": "BOOGYWOOGY Vande Bharat Express Toy Train Set",
@@ -51112,7 +51202,9 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "stars": 3.8,
+  "verified_at": "2026-12-30"
  },
  "B0FCXVTFH3": {
   "key": "B0FCXVTFH3",
@@ -54080,5 +54172,927 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B0C2KG7KM8": {
+  "key": "B0C2KG7KM8",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "ART RJ14 Adiyogi Shiva Painting for Wall Decoration, Set of 5",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B0CKGVKL2F": {
+  "key": "B0CKGVKL2F",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "Mad Masters Lord Shiva Adiyogi Painting Photo Frame, 8x12 Inch",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "stars": 4.2,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B07NZKVM78": {
+  "key": "B07NZKVM78",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "Gold Art India Ganesha Gold Plated Idol for Car Dashboard",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B0GDXF45QN": {
+  "key": "B0GDXF45QN",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44",
+   "telegram": "2026-12-30T22:08:44"
+  },
+  "title": "UNOVATE Hanuman Idol for Car Dashboard, Hanuman ji ki Murti",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0DS9BTBJ6": {
+  "key": "B0DS9BTBJ6",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44",
+   "telegram": "2026-12-30T22:08:44"
+  },
+  "title": "UNOVATE Lord Hanuman Idol for Car Dashboard, Home, Office Desk",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0F2TVC737": {
+  "key": "B0F2TVC737",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "KRIDARSH Solar Aromatherapy Car Air Freshener",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "stars": 3.5,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B0DFTM4Q66": {
+  "key": "B0DFTM4Q66",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "ArtX 7 Horses Vastu Frame Wall Art Painting, 58 x 45 cm",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B08WCG84TK": {
+  "key": "B08WCG84TK",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "KridayKraft Kissing Swan Pair Showpiece, 14 cm Golden Aluminium",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B08Z23M5LT": {
+  "key": "B08Z23M5LT",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44",
+   "telegram": "2026-12-30T22:08:44"
+  },
+  "title": "Craftomanic Meditating Buddha Statue for Home Decor, 23cm",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0BZM9WXSQ": {
+  "key": "B0BZM9WXSQ",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44",
+   "telegram": "2026-12-30T22:08:44"
+  },
+  "title": "The Advitya Polymarble Meditating Buddha Statue",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0DKP5W67H": {
+  "key": "B0DKP5W67H",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "Mimikry 2027 Desk Calendar, Aesthetic Standing Desktop",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.5,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B0HN62XHNN": {
+  "key": "B0HN62XHNN",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "Alicia Souza Interactive Calendoodler Calendar with Activities",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.5,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B0DCVPMR83": {
+  "key": "B0DCVPMR83",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "Karigaari India Gold Finish Ganesh Idol for Car Dashboard",
+  "category": "Car Dashboard Idols",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B0G4VNFCG9": {
+  "key": "B0G4VNFCG9",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "New Year Diary 2027 with Dates, PU Leather Finish Hard Bound B5",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B009P2LKQ2": {
+  "key": "B009P2LKQ2",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "Bajaj Blow Hot 2000 Watts Fan Heater",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.9,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B091T61DWB": {
+  "key": "B091T61DWB",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "Bell Electric Blanket Single Bed, Four Heat Settings",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B0CNY17TTZ": {
+  "key": "B0CNY17TTZ",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "Antil's Soft Velvet Electric Rechargeable Hot Water Heating Bag",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B09Y5FZK9N": {
+  "key": "B09Y5FZK9N",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-30T22:08:44",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-30T22:08:44",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-30T22:08:44"
+  },
+  "title": "Pigeon 1.5 L Electric Kettle and Stainless Steel Water Bottle Combo",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.9,
+  "verified_at": "2026-12-30",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "build_site"
+ },
+ "B0GNSHR53D": {
+  "key": "B0GNSHR53D",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Robustt Transparent Big Size Umbrella for Rain",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B0FDQDJD6M": {
+  "key": "B0FDQDJD6M",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Portable Auto Travel Umbrella - Windproof, Auto Open/Close Button",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B0B4H66M56": {
+  "key": "B0B4H66M56",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "URVINOUS Big Size Windproof Umbrella, 3 Fold, Auto Open and Close (Black)",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B0DXD4WHKL": {
+  "key": "B0DXD4WHKL",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Khannak Gold-Plated Kundan & Pearl Choker Necklace Set for Women",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B07P3GRXN4": {
+  "key": "B07P3GRXN4",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Shining Diva Fashion Kundan Choker Jewellery Set for Women (Green)",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B0FYGGWGSP": {
+  "key": "B0FYGGWGSP",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Traditional Kashmiri Red Woolen Shawl for Women with Floral Pattern",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B09GGDZVQF": {
+  "key": "B09GGDZVQF",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Zamour Kashmiri White Shawl Stole for Women, Nalki Embroidery",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B0GD79N6QC": {
+  "key": "B0GD79N6QC",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "K D Winter Wear 3-in-1 Cap Muffler Gloves Set for Adults",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B00IJ72QWQ": {
+  "key": "B00IJ72QWQ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "NIVEA Nourishing Body Milk 400ml Body Lotion",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B08KRCBH4J": {
+  "key": "B08KRCBH4J",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "NIVEA Body Lotion, Nourishing Body Milk, 400 ml in NIVEA Care Box",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B01MQZ7J8K": {
+  "key": "B01MQZ7J8K",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Prestige 1.5L PKOSS Stainless Steel Electric Kettle",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B0CJJ22YQY": {
+  "key": "B0CJJ22YQY",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "AGARO Electric Hot Water Bag HB361, Heating Pad (Pink)",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B0DP6FY6KJ": {
+  "key": "B0DP6FY6KJ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-30T22:08:44",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Ross Electric Hot Water Bag & Heating Pad",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "research-agent"
+ },
+ "B0HV1Y8M6K": {
+  "key": "B0HV1Y8M6K",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Kalnirnay 2027 Marathi Wall Calendar with Panchang Details",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
+ },
+ "B0HN29NP4D": {
+  "key": "B0HN29NP4D",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Kalnirnay Hindi Panchang Office Wall Calendar Periodical 2027 - 2 Pcs",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
+ },
+ "B089RJ9BJW": {
+  "key": "B089RJ9BJW",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Collectible India Gold Plated Metal Radha Krishna Statue Showpiece",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
+ },
+ "B098JM3QQK": {
+  "key": "B098JM3QQK",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Artvarko Brass Ganesh Large Ganesha Diya with Bells, 5 Diyas, 9 Inches",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
+ },
+ "B079L7GHJN": {
+  "key": "B079L7GHJN",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "rating 3.0 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Asleesha Car Air Perfume and Air Freshener",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
+ },
+ "B0HS7XBJFR": {
+  "key": "B0HS7XBJFR",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "New Year Diary 2027 with Dates",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
+ },
+ "B0HSYGR7MX": {
+  "key": "B0HSYGR7MX",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Table Calendar 2027 for Office Desk",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
+ },
+ "B0HR63PJ5S": {
+  "key": "B0HR63PJ5S",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Happy New Year 2027 Balloon Decoration Kit",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
+ },
+ "B0HTRFKQX3": {
+  "key": "B0HTRFKQX3",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Happy New Year Decoration Kit",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
+ },
+ "B0DFZF78J2": {
+  "key": "B0DFZF78J2",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "SAARTHI Metal Kissing Swan Showpiece",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
+ },
+ "B0CW61N7XG": {
+  "key": "B0CW61N7XG",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-30T22:08:44",
+    "source": "verified-auto-2026-12-30-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Swan Pair Showpiece, Love Symbol, Pair of Kissing Duck",
+  "status_at": "2026-12-30T22:08:44",
+  "source": "verified-auto-2026-12-30-rejected.json"
  }
 }

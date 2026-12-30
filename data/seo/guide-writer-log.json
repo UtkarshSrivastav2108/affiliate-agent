@@ -726,5 +726,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-30",
+  "cluster": "kitchen-containers",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-30",
+  "cluster": "anniversary-gifts",
+  "lang": "hi",
+  "status": "published",
+  "slug": "saalgirah-ka-gift-kaise-chune"
  }
 ]

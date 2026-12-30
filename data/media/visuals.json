@@ -218,7 +218,7 @@
  },
  "B0DC6NHB6D": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-23T03:06:31"
+  "checked_at": "2026-12-30T22:06:27"
  },
  "B09MMFCCX2": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -830,5 +830,17 @@
  "B085GPW32G": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
   "checked_at": "2026-12-29T22:04:46"
+ },
+ "B0C2KG7KM8": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-30T22:06:27"
+ },
+ "B0GDXF45QN": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-30T22:06:31"
+ },
+ "B0DS9BTBJ6": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2026-12-30T22:06:31"
  }
 }

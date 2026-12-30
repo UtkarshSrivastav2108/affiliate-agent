@@ -316,8 +316,8 @@
   "date": "2026-12-28"
  },
  "page:/guides.html": {
-  "hash": "bb81539dff35f053",
-  "date": "2026-12-29"
+  "hash": "e09a9e336f468692",
+  "date": "2026-12-30"
  },
  "page:/guides/budget-earbuds-smartwatches-power-banks.html": {
   "hash": "02b4550405b7e2c2",
@@ -336,7 +336,7 @@
   "date": "2026-11-29"
  },
  "page:/home-decor.html": {
-  "hash": "aa94fde9832a8c6b",
+  "hash": "02028e43aaf0d176",
   "date": "2026-12-30"
  },
  "page:/home-kitchen.html": {
@@ -344,7 +344,7 @@
   "date": "2026-12-30"
  },
  "page:/": {
-  "hash": "fdd56e072500fee4",
+  "hash": "0f9e40fea1a4641f",
   "date": "2026-12-30"
  },
  "page:/p/b0123g8cz8.html": {
@@ -500,8 +500,8 @@
   "date": "2026-12-29"
  },
  "page:/p/b09rb7br2c.html": {
-  "hash": "28da75ddd099b968",
-  "date": "2026-11-30"
+  "hash": "b30721e49705451c",
+  "date": "2026-12-30"
  },
  "page:/p/b09rxy328g.html": {
   "hash": "8de410a7e07c2827",
@@ -800,7 +800,7 @@
   "date": "2026-12-30"
  },
  "page:/ghar-sajane-ka-saman.html": {
-  "hash": "e7502bb59230d14b",
+  "hash": "1e1c7408b187ea9f",
   "date": "2026-12-30"
  },
  "page:/guides/buddha-ki-murti-ghar-mein-kahan-rakhe.html": {
@@ -876,8 +876,8 @@
   "date": "2026-12-01"
  },
  "page:/hindi-guides.html": {
-  "hash": "393b407a347c1676",
-  "date": "2026-12-29"
+  "hash": "af475ef4f546bc8d",
+  "date": "2026-12-30"
  },
  "page:/how-we-write-guides.html": {
   "hash": "b80b2556eb886226",
@@ -1196,7 +1196,7 @@
   "date": "2026-12-22"
  },
  "page:/all-pages.html": {
-  "hash": "46213112e5b22ea6",
+  "hash": "11f1d55c42f54ccb",
   "date": "2026-12-30"
  },
  "page:/guides/room-heater-for-winter-guide.html": {
@@ -1284,8 +1284,8 @@
   "date": "2026-12-25"
  },
  "page:/p/b07jqv83cc.html": {
-  "hash": "01b2025438c4cedb",
-  "date": "2026-12-29"
+  "hash": "a2a32cab824a7ca0",
+  "date": "2026-12-30"
  },
  "page:/p/b07p74k52r.html": {
   "hash": "b549118e7e1b4e37",
@@ -1316,8 +1316,8 @@
   "date": "2026-12-29"
  },
  "page:/p/b08yysl2bh.html": {
-  "hash": "82c7157afa3c4371",
-  "date": "2026-12-25"
+  "hash": "ee919cd1408af06d",
+  "date": "2026-12-30"
  },
  "page:/p/b09gnt9wx7.html": {
   "hash": "181d58828f814d3a",
@@ -1720,7 +1720,7 @@
   "date": "2026-12-30"
  },
  "page:/p/b08wcg84tk.html": {
-  "hash": "4e0cd76d273d2133",
+  "hash": "aab0ed47dc2cfa99",
   "date": "2026-12-30"
  },
  "page:/p/b08z23m5lt.html": {
@@ -1785,6 +1785,14 @@
  },
  "page:/p/b0hn62xhnn.html": {
   "hash": "055f78bf7a91b5f2",
+  "date": "2026-12-30"
+ },
+ "/guides/saalgirah-ka-gift-kaise-chune.html": {
+  "hash": "1d1bfeb6e2e42ec2",
+  "date": "2026-12-30"
+ },
+ "page:/guides/saalgirah-ka-gift-kaise-chune.html": {
+  "hash": "1df40231a6bb986c",
   "date": "2026-12-30"
  }
 }
