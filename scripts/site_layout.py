@@ -378,8 +378,8 @@ def inject_layout(site, nav):
     done = []
     for f in sorted(Path(site).rglob("*.html")):
         rel = f.relative_to(site).as_posix()
-        if f.name.startswith("google") or rel.startswith("zz-"):
-            continue
+        if f.name.startswith("google") or rel.startswith("zz-") or rel == "ig.html":
+            continue  # ig.html is stand-alone (scripts/ig_landing.py)
         t = f.read_text(encoding="utf-8")
         if "</head>" not in t or "<body" not in t or re.match(r"\s*<!doctype html>\s*<html[^>]*⚡", t[:400], re.I):
             continue  # AMP Web Stories (scripts/web_stories.py) keep their own valid-AMP markup

@@ -135,6 +135,10 @@ class TestBuiltSite(unittest.TestCase):
             if rel.startswith("stories/"):  # AMP Web Stories: Google's fixed format (tests/test_web_stories.py)
                 self.assertIn("<html ⚡", t, rel)
                 continue
+            if rel == "ig.html":  # stand-alone Instagram page (scripts/ig_landing.py); rules in check_site.py + test_growth_system.py
+                self.assertIn(L.DISCLOSURE.split(".")[1].strip()[:40], t, rel)
+                self.assertNotIn("GSHEADER", t, rel)
+                continue
             self.assertIn("<!-- GSHEADER:START -->", t, rel)
             self.assertIn("data-theme-toggle", t, rel)
             self.assertIn('role="search"', t, rel)

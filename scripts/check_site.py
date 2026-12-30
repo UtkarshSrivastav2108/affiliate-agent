@@ -50,7 +50,7 @@ import seo_rules  # noqa: E402
 G_CFG = analytics_tags.config(_env)
 DISCLOSURE = "As an Amazon Associate we earn from qualifying purchases"
 PRICE_SOURCES = {"pa-api", "network-feed", "earnkaro"}
-CTA_EXCLUDE = {"privacy.html"}
+CTA_EXCLUDE = {"privacy.html", "ig.html"}
 errors, warnings = [], []
 FORBIDDEN_LD = {"offers", "price", "priceCurrency", "lowPrice", "highPrice", "availability", "aggregateRating",
                 "review", "reviewRating", "ratingValue", "reviewCount"}
@@ -178,11 +178,24 @@ for page in pages:
     amp_story = bool(re.match(r"\s*<!doctype html>\s*<html[^>]*⚡", text[:400], re.I))
     if amp_story and has_affiliate:
         errors.append(f"{rel}: Web Story with store links (Google: not overly commercial; link the guide instead)")
-    if not amp_story and ("<!-- GSHEADER:START -->" not in text or 'role="search"' not in text or "data-theme-toggle" not in text):
+    own_page = str(rel) == "ig.html"   # stand-alone Instagram page (scripts/ig_landing.py): no shop header, its own rules
+    if own_page:
+        if DISCLOSURE not in text or "#ad" not in text or "/affiliate-disclosure.html" not in text or "/privacy.html" not in text:
+            errors.append(f"{rel}: missing the affiliate disclosure, #ad or the privacy link")
+        if not ('name="robots" content="noindex' in text):
+            errors.append(f"{rel}: must stay noindex")
+        if set(re.findall(r"[?&]tag=([\w-]+)", text)) - {"goingsocialig-21"}:
+            errors.append(f"{rel}: Amazon link without the Instagram tracking ID")
+        if "₹" in text:
+            errors.append(f"{rel}: price shown")
+        for a in re.findall(r'<a [^>]*href="https://www\.(?:amazon\.in|wishlink\.com)[^>]*>', text):
+            if 'rel="sponsored nofollow noopener"' not in a:
+                errors.append(f"{rel}: store link without rel=sponsored nofollow")
+    if not amp_story and not own_page and ("<!-- GSHEADER:START -->" not in text or 'role="search"' not in text or "data-theme-toggle" not in text):
         errors.append(f"{rel}: missing shared header (search + theme toggle)")
-    if not amp_story and ("<!-- GSFOOTER:START -->" not in text or DISCLOSURE not in text):
+    if not amp_story and not own_page and ("<!-- GSFOOTER:START -->" not in text or DISCLOSURE not in text):
         errors.append(f"{rel}: missing shared footer with the affiliate disclosure")
-    if not amp_story and ("/assets/site.css" not in text or "/assets/site.js" not in text):
+    if not amp_story and not own_page and ("/assets/site.css" not in text or "/assets/site.js" not in text):
         errors.append(f"{rel}: missing design-system assets")
     if 'rel="canonical"' not in text:
         errors.append(f"{rel}: missing canonical URL")

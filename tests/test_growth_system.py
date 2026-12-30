@@ -1,6 +1,7 @@
 """Final growth system: central Telegram cap, Shorts pause, /ig.html, GA4 Data API client, private data bundle."""
 import datetime as dt
 import json
+import re
 import shutil
 import sys
 import tempfile
@@ -102,6 +103,20 @@ class TestIgPage(unittest.TestCase):
         self.assertIn('data-ig-landing="1"', html)
         self.assertIn("As an Amazon Associate", html)
         self.assertIn('data-ig-cat="shiva"', html)
+        self.assertNotIn("formless.realm_", html)   # old handle; the live account is @bholenath.ki.katha
+
+    def test_bio_page_shows_only_live_products_and_has_no_bars(self):
+        import build_site as bs
+        import ig_landing
+        prods = json.loads((ROOT / "data" / "products.json").read_text())
+        live = {str(p.get("asin")) for p in prods}
+        html = bs.ig_page(prods)
+        for asin in re.findall(r"/dp/([A-Z0-9]{10})", html):
+            self.assertIn(asin, live)
+        gone = ig_landing.PICKS[0][3][0][0]
+        self.assertNotIn(gone, bs.ig_page([p for p in prods if p.get("asin") != gone]))
+        self.assertNotIn("₹", html)
+        self.assertNotIn("cta.js", bs.snippet_for("ig.html", ""))
 
     def test_instagram_tag_configured(self):
         self.assertEqual(json.loads((ROOT / "data" / "tracking-ids.json").read_text()).get("instagram"), "goingsocialig-21")

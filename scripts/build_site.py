@@ -50,7 +50,7 @@ ICONS = {
 }
 STORE_LABEL = {"amazon": "Amazon", "wishlink": "Amazon", "flipkart": "Flipkart", "meesho": "Meesho"}
 # Pages that never get the sticky Telegram bar (legal page; Search Console files are skipped separately).
-CTA_EXCLUDE = {"privacy.html"}
+CTA_EXCLUDE = {"privacy.html", "ig.html"}   # ig.html: one job, reel -> product
 FOOTER_EXTRA = ""  # kept for compatibility (under-299 link now lives in the homepage collections)
 PRICE_SOURCES = {"pa-api", "creators-api", "network-feed", "earnkaro"}
 FRESH_HOURS = 48
@@ -511,14 +511,12 @@ def wishlink_post_for(asin):
     return hits[-1] if hits else None   # newest post first (ids grow)
 
 
-def formless_featured(products, tag, limit=4):
-    """'आज की कथा से जुड़ी चीज़': products mapped to the newest Formless Realm reels (data/formless-wishlink-map.json),
-    newest first, shown at the top of the Instagram bio pages. Real catalogue products only; each card keeps our
-    tagged store link and adds the owner's Wishlink link. No prices; '#ad · affiliate link' stays visible."""
+def formless_rows(products, limit=4):
+    """(product, Wishlink URL, Hindi label) of the newest mapped reels, newest first."""
     try:
         items = json.loads(FORMLESS_MAP.read_text(encoding="utf-8")).get("items", [])
     except (OSError, ValueError):
-        return ""
+        return []
     by_asin = {str(p.get("asin", "")).upper(): p for p in products if p.get("asin")}
     rows, seen = [], set()
     for it in sorted(items, key=lambda x: x.get("added", ""), reverse=True):
@@ -530,6 +528,14 @@ def formless_featured(products, tag, limit=4):
         rows.append((p, wl, it.get("label_hi") or p["title"]))
         if len(rows) >= limit:
             break
+    return rows
+
+
+def formless_featured(products, tag, limit=4):
+    """'आज की कथा से जुड़ी चीज़': products mapped to the newest Formless Realm reels (data/formless-wishlink-map.json),
+    newest first, shown at the top of the Instagram bio pages. Real catalogue products only; each card keeps our
+    tagged store link and adds the owner's Wishlink link. No prices; '#ad · affiliate link' stays visible."""
+    rows = formless_rows(products, limit)
     if not rows:
         return ""
     cards = "".join(card(p, tag, placement="formless-today") for p, _, _ in rows)
@@ -1264,33 +1270,12 @@ def ig_sections(products):
     return out
 
 
-def ig_page(products, nav):
-    """Link-in-bio page for @formless.realm_ (Instagram). Real catalogue products only; Amazon links carry the
-    Instagram tracking ID; campaign page: noindex and not in the sitemap. GA4 (after consent): ig_landing_view,
-    ig_category_click, product_card_clicked; outbound clicks = the existing affiliate_outbound_clicked."""
+def ig_page(products, nav=None):
+    """Page behind the Instagram bio link (@bholenath.ki.katha): stand-alone Hindi phone page, see scripts/ig_landing.py.
+    Instagram tracking ID, noindex, not in the sitemap. Events: ig_landing_view, ig_category_click, affiliate_outbound_clicked."""
+    import ig_landing
     tag = gs.amazon_tag("instagram")
-    secs = ig_sections(products)
-    chips = "".join(f'<a class="gs-quick-a" href="#{sid}" data-ig-cat="{sid}">{e(label)} <span aria-hidden="true">{len(items)}</span></a>'
-                    for sid, label, items in secs)
-    blocks = "".join(f"""
-  <section class="gs-section ig-sec" id="{sid}" aria-labelledby="h-{sid}"><h2 id="h-{sid}">{e(label)}</h2>
-    <div class="pgrid">{"".join(card(p, tag, placement=f"ig-{sid}") for p in items)}</div></section>""" for sid, label, items in secs)
-    if not secs:
-        blocks = '<p class="gs-empty">No devotional products are listed right now. Please check back soon.</p>'
-    body = f"""<div class="gs-container ig">
-  {formless_featured(products, tag)}
-  <div class="gs-pagehead"><p class="gs-kicker">From @formless.realm_</p><h1 class="gs-display">Devotional finds for your home &amp; car</h1>
-    <p class="gs-pagehead__lede">Shiva paintings, idols and pooja essentials we picked from Amazon India. Tap a product to see photos and today’s price on the store.</p></div>
-  <nav class="gs-quick" aria-label="Sections">{chips}</nav>
-  {blocks}
-  <p class="ig-wishlink"><a class="gs-link-more" href="{L.WISHLINK}" target="_blank" rel="sponsored noopener">Formless Realm की पूरी शॉप (Wishlink) {L.I['arrow']}</a></p>
-  <p class="gs-fine ig-disclosure">Links on this page are affiliate links. As an Amazon Associate we earn from qualifying purchases. Product photos and today’s price are on the store page.</p>
-  <p><a class="gs-link-more" href="/">Browse everything on Going Social Deals {L.I['arrow']}</a></p>
-</div>"""
-    return L.page(title="Devotional finds from @formless.realm_ | Going Social Deals",
-                  desc="Shiva paintings, car dashboard idols and pooja essentials picked from Amazon India: the link-in-bio page for @formless.realm_.",
-                  path="/ig.html", body=body, nav=nav, active="/devotional.html", robots="noindex, follow",
-                  body_attrs=' data-ig-landing="1"')
+    return ig_landing.render(products, ig_sections(products), formless_rows(products), lambda p: affiliate_url(p, tag))
 
 
 def editorial_html():
