@@ -2740,8 +2740,12 @@
   "52735273740": {
    "name": "Coupon refresh",
    "minutes": 5
+  },
+  "52736041733": {
+   "name": "Coupon refresh",
+   "minutes": 3
   }
  },
- "used": 2846,
- "checked_at": "2026-12-30T16:31"
+ "used": 2849,
+ "checked_at": "2026-12-30T17:10"
 }
