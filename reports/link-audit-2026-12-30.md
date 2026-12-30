@@ -4,7 +4,7 @@ Errors: 0 · Warnings: 0
 
 | Source | Affiliate links checked |
 |---|---|
-| website | 4165 |
+| website | 4116 |
 | pinterest feed | 0 |
 | telegram (generated) | 526 |
 | telegram queue | 96 |

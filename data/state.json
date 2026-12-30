@@ -17,7 +17,9 @@
  ],
  "last_run": "2026-12-30",
  "last_results": {
-  "trending": "OK: queued 50 new candidates (50 with a trend signal) for manual review",
+  "coupons": "3 live coupon(s); expired today 0; admitad: 175 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
+  "build": "ERROR: pre-deploy gate failed; deploy blocked:\nFAIL  tests: FAILED (errors=1, skipped=4); ERROR: test_workflow_posts_to_facebook_every_hour (test_facebook_agent.FacebookAgent.test_workflow_posts_to_facebook_every_hour)\nPASS  site: OK\nPASS  feed: 87 items\nPASS  schema: no JSON-LD errors\nPASS  sitemap: 380 U",
+  "deploy": "skipped (checks not OK)",
   "report": "reports/daily/2026-12-30.md"
  },
  "feed": {

@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-30T08:45",
- "deploy_allowed": true,
+ "checked_at": "2026-12-30T16:29",
+ "deploy_allowed": false,
  "checks": {
   "tests": {
-   "pass": true,
-   "detail": "Ran 624 tests in 64.020s OK (skipped=2)"
+   "pass": false,
+   "detail": "FAILED (errors=1, skipped=4); ERROR: test_workflow_posts_to_facebook_every_hour (test_facebook_agent.FacebookAgent.test_workflow_posts_to_facebook_every_hour)"
   },
   "site": {
    "pass": true,
@@ -20,7 +20,7 @@
   },
   "sitemap": {
    "pass": true,
-   "detail": "380 URLs (live: 360)"
+   "detail": "380 URLs (live: 380)"
   },
   "tags": {
    "pass": true,
@@ -28,7 +28,7 @@
   },
   "links": {
    "pass": true,
-   "detail": "link audit: 4816 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-12-30.md"
+   "detail": "link audit: 4767 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-12-30.md"
   }
  }
 }
