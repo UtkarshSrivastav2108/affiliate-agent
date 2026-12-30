@@ -2664,8 +2664,16 @@
   "52663373359": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "52668753025": {
+   "name": "Morning run",
+   "minutes": 20
+  },
+  "52667383993": {
+   "name": "SEO agent",
+   "minutes": 30
   }
  },
- "used": 2728,
- "checked_at": "2026-12-30T08:58"
+ "used": 2778,
+ "checked_at": "2026-12-30T09:01"
 }
