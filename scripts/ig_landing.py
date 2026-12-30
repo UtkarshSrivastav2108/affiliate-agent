@@ -79,8 +79,9 @@ def e(s):
 
 def row(p, name, note, url, sid):
     k = e(p.get("asin") or "")
+    go = "Amazon पर देखें" if re.match(r"https://www\.amazon\.in/", url) else "Wishlink पर देखें" if "wishlink.com/" in url else "स्टोर पर देखें"
     return (f'<li><a class="it" href="{e(url)}" target="_blank" rel="sponsored nofollow noopener" data-key="{k}" data-placement="ig-{sid}">'
-            f'<span><b>{e(name)}</b><small>{e(note)}</small></span><span class="go">Amazon पर देखें</span></a></li>')
+            f'<span><b>{e(name)}</b><small>{e(note)}</small></span><span class="go">{go}</span></a></li>')
 
 
 def render(products, sections, featured, url_for):
@@ -90,7 +91,7 @@ def render(products, sections, featured, url_for):
     today = ""
     if featured:
         lis = "".join(row(p, label, "रील से जुड़ी चीज़", url_for(p), "today").replace("</li>", "")
-                      + f'<a class="wl" href="{e(wl)}" target="_blank" rel="sponsored nofollow noopener">Wishlink पर देखें</a></li>'
+                      + ("" if wl == url_for(p) else f'<a class="wl" href="{e(wl)}" target="_blank" rel="sponsored nofollow noopener">Wishlink पर देखें</a>') + "</li>"
                       for p, wl, label in featured)
         today = ('<section class="ff-today" aria-labelledby="h-ff-today"><h2 id="h-ff-today">आज की कथा से जुड़ी चीज़</h2>'
                  f'<p class="sub">फोटो और आज की कीमत स्टोर पर दिखेगी। #ad · affiliate link</p><ul>{lis}</ul></section>')
