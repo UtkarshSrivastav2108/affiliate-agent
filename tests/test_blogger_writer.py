@@ -74,3 +74,26 @@ def test_run_posts_its_share_with_our_links(tmp_path):
     data = json.loads(log.read_text())
     assert [e["status"] for e in data] == ["published", "published"]
     assert len({e["query"] for e in data}) == 2, "one search per post"
+
+
+def test_claude_down_stops_the_run_and_keeps_the_topics(tmp_path):
+    log, calls = tmp_path / "log.json", []
+    env = {"BLOGGER_BLOG_ID": "1", "BLOGGER_CLIENT_ID": "c", "BLOGGER_CLIENT_SECRET": "s", "BLOGGER_REFRESH_TOKEN": "r"}
+    km = {"clusters": [{"id": "x", "priority": "high", "queries": [f"q {i}" for i in range(50)]}]}
+
+    def down(text):
+        calls.append(1)
+        raise RuntimeError("claude exit 1")
+    with mock.patch.object(bw, "LOG", log), mock.patch.object(gs, "env", lambda k, d="": env.get(k, d)), \
+            mock.patch.object(bw.gs, "load_json", side_effect=lambda p, d=None: km if p == bw.KEYWORDS else
+                              (json.loads(Path(p).read_text()) if Path(p).exists() else d)):
+        bw.run(today=dt.date(2026, 12, 2), ask=down, pub=lambda *a: 1 / 0, runs_left=1)
+    assert len(calls) == 4, "two searches, two attempts each, then stop"
+    assert json.loads(log.read_text()) == []
+
+
+def test_topics_lost_to_an_outage_come_back():
+    km = {"clusters": [{"id": "x", "priority": "high", "queries": ["a q", "b q", "c q"]}]}
+    log = [{"query": "a q", "status": "rejected", "why": "answer unreadable: claude exit 1"},
+           {"query": "b q", "status": "rejected", "why": "only 90 words"}]
+    assert [q for q, _ in bw.topics(km, log)] == ["a q", "c q"]

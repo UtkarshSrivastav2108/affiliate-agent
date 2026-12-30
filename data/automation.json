@@ -42,7 +42,8 @@
   "_note": "Owner 2 Dec 2026: 10 original SEO articles/day on Blogger. Ramp 4->7->10/day over two weeks so the new blog does not look like a spam blog."
  },
  "wpcom_writer": {
-  "enabled": true,
+  "enabled": false,
+  "_off": "30 Dec 2026: the WordPress.com site answers 410 Gone, so articles would be written and lost. Set true when the site opens again.",
   "ramp": [
    4,
    7,

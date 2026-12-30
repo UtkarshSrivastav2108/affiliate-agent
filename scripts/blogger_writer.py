@@ -79,11 +79,16 @@ def daily_cap(log, today, ramp=RAMP):
     return ramp[min(week, len(ramp) - 1)]
 
 
+def no_answer(why):
+    return str(why or "").startswith("answer unreadable")
+
+
 def topics(km=None, log=None):
     """Unused searches, devotional/Hindi-first clusters and high priority first, one search per post."""
     real = km is None   # tests pass their own keyword map and log
     km = km or gs.load_json(KEYWORDS, {})
-    used = {e["query"].lower() for e in (log if log is not None else load_log())}
+    # a search whose answer never arrived (Claude down or at its limit) was not judged, so it stays available
+    used = {e["query"].lower() for e in (log if log is not None else load_log()) if not no_answer(e.get("why"))}
     if real:
         used |= used_queries()
     pri = {"high": 0, "medium": 1, "low": 2}
@@ -243,13 +248,20 @@ def run(max_posts=None, dry_run=False, today=None, ask=None, pub=None, runs_left
     n = min(share, max_posts) if max_posts else share
     gs.log(NAME, f"cap {cap}/day, {done_today} done today, writing {n} now")
     used_titles = {e["title"].lower() for e in log if e.get("title")}
-    posted = 0
+    posted = silent = 0
     for query, cluster in topics(log=log):
         if posted >= n:
             break
         post, prods, errs = write_one(query, cluster, today, ask, used_titles)
         if not post:
             gs.log(NAME, f"skip '{query}': {'; '.join(errs)[:200]}")
+            if no_answer("; ".join(errs)):
+                silent += 1
+                if silent >= 2:   # the writer itself is down: stop, the next run tries again
+                    gs.log(NAME, "FAILED: no answer from Claude twice, stopping this run")
+                    break
+                continue
+            silent = 0
             if not dry_run:
                 log.append({"date": today.isoformat(), "query": query, "cluster": cluster["id"], "title": "",
                             "status": "rejected", "why": "; ".join(errs)[:200]})
