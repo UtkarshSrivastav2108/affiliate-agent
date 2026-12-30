@@ -1,5 +1,6 @@
 import json
 import re
+import shutil
 import sys
 import tempfile
 import unittest
@@ -66,6 +67,21 @@ class CatalogGuides(unittest.TestCase):
             self.assertIsNone(build_site.catalog_guide(g, prods[:guide_data.MIN_PICKS - 1], "tag-21", nav, site=site))
             self.assertFalse((site / "guides" / f"{g['slug']}.html").exists())
 
+
+    def test_paired_guides_carry_the_same_hreflang_set(self):
+        site = Path(tempfile.mkdtemp())
+        try:
+            (site / "guides").mkdir()
+            en, hi = "car-dashboard-idols", "car-dashboard-par-bhagwan-ki-murti"
+            (site / "guides" / f"{en}.html").write_text("x")
+            self.assertEqual(build_site.guide_alternates(en, "en", site), "")      # the other page does not exist yet
+            (site / "guides" / f"{hi}.html").write_text("x")
+            tags = build_site.guide_alternates(en, "en", site)
+            self.assertEqual(tags, build_site.guide_alternates(hi, "hi", site))    # one-sided hreflang is ignored
+            self.assertIn(f'hreflang="en-IN" href="{L.SITE_URL}/guides/{en}.html"', tags)
+            self.assertIn(f'hreflang="hi-IN" href="{L.SITE_URL}/guides/{hi}.html"', tags)
+        finally:
+            shutil.rmtree(site, ignore_errors=True)
 
     def test_hindi_guide_marks_page_language(self):
         g = next(x for x in guide_data.GUIDES if x.get("lang") == "hi")

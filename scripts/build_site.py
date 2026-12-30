@@ -100,7 +100,7 @@ CATEGORY_GUIDES = {
     "electronics.html": [("/guides/budget-earbuds-smartwatches-power-banks.html", "Budget earbuds, smartwatches and power banks")],
 }
 ALWAYS_GUIDES = [("/fake-discount-guide.html", "How to spot a fake discount")]
-CAR_GUIDE = ("/guides/car-dashboard-idols.html", "Car dashboard idols: how to choose and fix one")
+CAR_GUIDE = ("/guides/car-dashboard-idols.html", "How to stick an idol on a car dashboard")
 CATEGORY_GUIDES["car.html"] = [CAR_GUIDE]
 CATEGORY_GUIDES["devotional.html"] = CATEGORY_GUIDES["devotional.html"] + [CAR_GUIDE]
 for _g in guide_data.GUIDES:  # catalogue guides link from their category page (only shown once the page exists)
@@ -865,11 +865,16 @@ CAR_GUIDE_PICKS = [
     ("B0CYHG36QS", "House of Wemy Hanuman Ji idol, 2.75 in", "Small dashboards",
      "About 2.75 inches tall and gold plated as listed; small enough for a narrow dashboard or a desk."),
 ]
+CAR_GUIDE_H1 = "How to stick an idol on a car dashboard, and which one to choose"
 CAR_GUIDE_FAQ = [
     ("Where should I place a dashboard idol?",
      "Keep it low on the dashboard where it does not block your view of the road, and never on or near the airbag cover, because an airbag can throw objects when it opens."),
     ("How do I fix an idol so it does not fall?",
-     "Most dashboard idols come with double-sided adhesive tape. Wipe the spot clean and dry, press the base firmly for about 30 seconds, and give the tape a few hours to set before driving."),
+     "Remove dust and polish from the spot, let it dry, cover the whole base with double-sided foam tape, press firmly for about 30 seconds and leave it for a day. Many dashboard idols come with tape; check the store page."),
+    ("How do I stick an idol on a textured or curved dashboard?",
+     "Tape needs a flat contact. Look for the flattest hard patch and use a thicker foam tape, which fills a light texture. On a soft, leather-like or strongly curved surface no tape holds well for long, so choose a very light idol or another place."),
+    ("Which way should the idol face?",
+     "Families differ. Some keep the idol facing the people in the car, others facing the road in the direction of travel. This is custom, not a safety rule, so follow what your family does."),
     ("Will the adhesive damage my dashboard?",
      "Tape usually peels off a hard plastic dashboard. Remove it slowly; warming it with a hair dryer on a low setting softens the glue. Textured or soft-touch dashboards can mark, so test a hidden spot first."),
     ("How do I clean a gold- or silver-plated idol?",
@@ -888,39 +893,51 @@ def car_guide(products, tag, nav, site=None):
             target.unlink()
         return None
     path = "/guides/car-dashboard-idols.html"
-    title = f"Car dashboard idols: choose & fix one | {L.NAME}"
-    desc = ("Ganesha, Hanuman or Shiva dashboard idol? How to pick the size and material, where to place it safely "
-            "away from the airbag, and how to fix it so it stays put.")
+    title = f"How to stick an idol on a car dashboard | {L.NAME}"
+    desc = ("Clean, dry, press, wait: how to stick an idol on a car dashboard so it stays, which tape to use, where it is "
+            "safe from the airbag, and how to remove it.")
     crumbs = [("Home", "/"), ("Guides", "/guides.html"), ("Car dashboard idols", None)]
     rows = "".join(f'<tr><th scope="row"><a href="#p-{e(pkey(x))}">{e(n)}</a></th><td data-label="Best for">{e(b)}</td>'
                    f'<td data-label="Why it\'s on the list">{e(w)}</td></tr>' for x, n, b, w in picks)
     cards = "".join(f'<div id="p-{e(pkey(x))}">{card(x, tag, "guide-car-idols")}</div>' for x, *_ in picks)
     fq_html, fq_ld = faq_block(CAR_GUIDE_FAQ, "Frequently asked questions")
-    banner = guide_images.banner_for("car-dashboard-idols", "Car dashboard idols: how to choose and fix one")
-    hero = (f'<img class="gs-guide-hero" src="{banner}" width="1200" height="675" alt="Car dashboard idols: how to choose and fix one" '
+    banner = guide_images.banner_for("car-dashboard-idols", CAR_GUIDE_H1)
+    hero = (f'<img class="gs-guide-hero" src="{banner}" width="1200" height="675" alt="{e(CAR_GUIDE_H1)}" '
             'decoding="async">' if banner else "")
     body = f"""<div class="gs-container">{L.crumbs(crumbs)}
-  <div class="gs-pagehead"><p class="gs-kicker">Guide</p><h1 class="gs-display">Car dashboard idols: how to choose and fix one</h1>
-    <p>A small idol on the dashboard is one of the first things many families add to a new car. The right one depends less on the design and more on your dashboard: how much flat space it has, where the airbag is, and how hot the car gets when parked.</p>
+  <div class="gs-pagehead"><p class="gs-kicker">Guide</p><h1 class="gs-display">{e(CAR_GUIDE_H1)}</h1>
+    <p>Clean the spot, let it dry, use double-sided foam tape cut to the size of the base, press hard for 30 seconds, and leave it for a day before you drive. Keep the idol low and away from the airbag. The steps, the right tape for your dashboard and a short list of idols are below.</p>
     <p class="gs-pagehead__tip">Contains affiliate links. Prices change daily, so we link to the store for today's price.</p>{guide_pair_link('car-dashboard-idols', site)}{hero}</div>
   <div class="gs-prose" style="max-width:none">
-  <h2 id="quick-answer">Quick answer</h2>
+  <h2 id="how-to-stick">How to stick the idol, step by step</h2>
+  <ol>
+    <li><strong>Pick the spot.</strong> Choose a flat, hard part of the dashboard, low and out of your view of the road. Never use the airbag cover (often marked SRS or AIRBAG) or the area right around it.</li>
+    <li><strong>Clean it.</strong> Tape does not hold on dust or dashboard polish. Wipe the spot and the idol's base with a little isopropyl alcohol mixed with water, then let both dry. Test the mix on a hidden corner first.</li>
+    <li><strong>Cut the tape.</strong> Use double-sided foam tape and cover the whole base, not just the middle.</li>
+    <li><strong>Press.</strong> Put the idol down once and press firmly for about 30 seconds. Lifting it and sticking it again weakens the tape.</li>
+    <li><strong>Wait.</strong> Leave it for a day if you can. 3M's data for one of its VHB foam tapes gives about 50% of full strength after 20 minutes, 90% after 24 hours and 100% after 72 hours, at room temperature.</li>
+    <li><strong>Check it.</strong> Give it a light push every few weeks, more often in summer, when a parked car gets very hot.</li>
+  </ol>
+  <h2>Which tape or pad to use</h2>
+  <div class="gs-table-wrap"><table class="gs-table"><caption>Ways to fix a dashboard idol</caption>
+    <thead><tr><th scope="col">Method</th><th scope="col">Good for</th><th scope="col">Keep in mind</th></tr></thead>
+    <tbody>
+    <tr><th scope="row">Double-sided foam tape</th><td data-label="Good for">Most idols on a smooth, hard dashboard</td><td data-label="Keep in mind">Holds firmly, so it takes patience to remove.</td></tr>
+    <tr><th scope="row">Reusable gel pad or putty</th><td data-label="Good for">Small, light idols you may want to move</td><td data-label="Keep in mind">Weaker hold. Dust makes it slip, so check it often.</td></tr>
+    <tr><th scope="row">Non-slip mat</th><td data-label="Good for">Placing an idol only while parked</td><td data-label="Keep in mind">The idol is not fixed and can fly off when you brake, so do not drive with it.</td></tr>
+    <tr><th scope="row">Super glue</th><td data-label="Good for">We do not suggest it</td><td data-label="Keep in mind">It can mark the plastic, and the idol may not come off cleanly.</td></tr>
+    </tbody></table></div>
+  <h2 id="quick-answer">Which idol to choose</h2>
   <div class="gs-table-wrap"><table class="gs-table qa-table"><caption>Our shortlist, from the idols we currently list</caption>
     <thead><tr><th scope="col">Idol</th><th scope="col">Best for</th><th scope="col">Why it's on the list</th></tr></thead>
     <tbody>{rows}</tbody></table></div>
-  <h2>How to choose</h2>
+  <h2>Size, place and material</h2>
   <ul>
     <li><strong>Measure the flat space.</strong> Dashboard idols in our list run from about 2.75 inches (7 cm) to 12.7 cm. Anything that rises into your view of the road is too tall; the store page lists the exact size.</li>
     <li><strong>Pick the place before the idol.</strong> The centre of the dashboard or the passenger side, kept low, works in most cars. Never put it on the airbag cover (often marked SRS or AIRBAG).</li>
     <li><strong>Material decides the weight.</strong> Acrylic is light and does not rust. Metal and gold- or silver-plated idols look richer but are heavier, so they need a bigger base and stronger tape. Resin shows fine detail but can chip.</li>
     <li><strong>Choose the form you pray to.</strong> Ganesha is traditionally worshipped at new beginnings, Hanuman for strength and protection, and Shiva by Mahadev devotees. Combined idols save space if your family prays to more than one.</li>
   </ul>
-  <h2>How to fix it so it stays put</h2>
-  <ol>
-    <li>Wipe the spot with a dry cloth so it is free of dust and polish.</li>
-    <li>Peel the tape backing and press the base down firmly for about 30 seconds.</li>
-    <li>Give the tape a few hours to set before driving. Strong summer heat can soften adhesive, so check it now and then.</li>
-  </ol>
   </div>
   <h2 class="gs-display" style="margin-top:32px">The idols on our shortlist</h2>
   <div class="pgrid">{cards}</div>
@@ -928,15 +945,16 @@ def car_guide(products, tag, nav, site=None):
   <p class="gs-note">Sizes and materials are as listed by the sellers on Amazon India. Prices and availability change often; check the store page before buying. We are not the seller.</p>
 </div>"""
     org = {"@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/", "publishingPrinciples": L.SITE_URL + "/how-we-write-guides.html"}
-    article = {"@context": "https://schema.org", "@type": "Article", "headline": "Car dashboard idols: how to choose and fix one",
+    article = {"@context": "https://schema.org", "@type": "Article", "headline": CAR_GUIDE_H1,
                "description": desc, "author": org, "publisher": org, "mainEntityOfPage": L.SITE_URL + path,
                "datePublished": "2026-11-29", "inLanguage": "en-IN",
-               "dateModified": content_date(path, [CAR_GUIDE_PICKS, CAR_GUIDE_FAQ, [pkey(x) for x, *_ in picks]])}
+               "dateModified": content_date(path, [CAR_GUIDE_H1, desc, CAR_GUIDE_PICKS, CAR_GUIDE_FAQ, [pkey(x) for x, *_ in picks]])}
     if banner:
         article["image"] = [L.SITE_URL + banner]
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(L.page(title=title, desc=desc, path=path, body=body, nav=nav, active="/guides.html", og_type="article",
                              og_image=(L.SITE_URL + banner) if banner else None,
+                             head_more=guide_alternates("car-dashboard-idols", "en", site),
                              lds=[L.crumbs_ld(crumbs, path), article, fq_ld]))
     return path
 
@@ -997,8 +1015,8 @@ def lastmod_payload(page, html_text):
     return [" ".join(t.split()), keys]
 
 
-def guide_pair_link(slug, site=None):
-    """'Read this in Hindi/English' line for a guide that has the same topic in the other language ("" otherwise)."""
+def guide_pair(slug, site=None):
+    """(slug, language) of the same guide in the other language, or None. Only a pair whose page exists counts."""
     site = site or SITE
     other = None
     for x in guide_data.GUIDES:
@@ -1006,7 +1024,24 @@ def guide_pair_link(slug, site=None):
             other = (x["pair"], "en")
         elif x.get("pair") == slug:
             other = (x["slug"], "hi")
-    if not other or not (site / "guides" / f"{other[0]}.html").exists():
+    return other if other and (site / "guides" / f"{other[0]}.html").exists() else None
+
+
+def guide_alternates(slug, lang="en", site=None):
+    """hreflang tags of a guide with a Hindi/English pair, so Google treats the two pages as one guide in two
+    languages and not as competitors. Both pages carry the same set (Google ignores one-sided hreflang)."""
+    other = guide_pair(slug, site)
+    if not other:
+        return ""
+    urls = {lang: slug, other[1]: other[0]}
+    tag = '\n<link rel="alternate" hreflang="{}" href="{}/guides/{}.html">'.format
+    return "".join(tag(f"{k}-IN", L.SITE_URL, urls[k]) for k in ("en", "hi")) + tag("x-default", L.SITE_URL, urls["en"])
+
+
+def guide_pair_link(slug, site=None):
+    """'Read this in Hindi/English' line for a guide that has the same topic in the other language ("" otherwise)."""
+    other = guide_pair(slug, site)
+    if not other:
         return ""
     label = "यह गाइड हिंदी में पढ़ें" if other[1] == "hi" else "Read this guide in English"
     lang = "hi" if other[1] == "hi" else "en"
@@ -1209,7 +1244,8 @@ def catalog_guide(g, products, tag, nav, site=None):
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(L.page(title=f"{g['title']} | {L.NAME}", desc=g["desc"], path=path, body=body, nav=nav, lang=T["lang"],
                              og_image=(L.SITE_URL + banner) if banner else None,
-                             active="/guides.html", og_type="article", lds=[L.crumbs_ld(crumbs, path), article, item_list, fq_ld]))
+                             active="/guides.html", og_type="article", head_more=guide_alternates(g["slug"], g.get("lang", "en"), site),
+                             lds=[L.crumbs_ld(crumbs, path), article, item_list, fq_ld]))
     return path
 
 
