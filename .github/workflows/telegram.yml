@@ -1,10 +1,10 @@
 name: Telegram posts
 
-# 4 runs a day at 09, 13, 17, 21 IST = 03:30, 07:30, 11:30, 15:30 UTC; at most 5 curated posts/day in total (central cap).
+# 4 runs a day at 09, 12, 17, 21 IST = 03:30, 06:30, 11:30, 15:30 UTC; at most 5 curated posts/day in total (central cap).
 # Fewer, fuller runs = fewer billed minutes (GitHub rounds every job up to a whole minute).
 on:
   schedule:
-    - cron: "30 3,7,11,15 * * *"
+    - cron: "30 3,6,11,15 * * *"
   workflow_dispatch:
 permissions:
   contents: write

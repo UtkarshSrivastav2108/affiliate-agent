@@ -10,35 +10,35 @@ export const config = { schedule: "*/10 * * * *" };
 
 export const REPO = "UtkarshSrivastav2108/affiliate-agent";
 export const SLOTS = [            // [workflow file, "HH:MM" UTC]   (IST = UTC + 5:30)
-  ["coupons.yml", "00:30"],       // 06:00 IST coupon refresh
+  ["coupons.yml", "06:30"],       // 12:00 IST coupon refresh
   ["seo-agent.yml", "02:45"],     // 08:15 IST SEO agent run 1
-  ["morning.yml", "03:00"],       // 08:30 IST morning run
+  ["morning.yml", "06:30"],       // 12:00 IST morning run
   ["telegram.yml", "03:30"],      // 09:00 IST
-  ["telegram.yml", "07:30"],      // 13:00 IST
-  ["seo-agent.yml", "08:45"],     // 14:15 IST SEO agent run 2
+  ["telegram.yml", "06:30"],      // 12:00 IST
+  ["seo-agent.yml", "06:30"],     // 12:00 IST SEO agent run 2
   ["telegram.yml", "11:30"],      // 17:00 IST
   ["telegram.yml", "15:30"],      // 21:00 IST
   ["summary.yml", "16:00"],       // 21:30 IST evening run
-  ["blogger.yml", "01:00"],       // 06:30 IST Blogger articles
-  ["blogger.yml", "07:00"],       // 12:30 IST Blogger articles
-  ["blogger.yml", "13:00"],       // 18:30 IST Blogger articles
-  ["facebook.yml", "02:15"],     // 07:45 IST Facebook posts
-  ["facebook.yml", "03:15"],     // 08:45 IST Facebook posts
-  ["facebook.yml", "04:15"],     // 09:45 IST Facebook posts
-  ["facebook.yml", "05:15"],     // 10:45 IST Facebook posts
-  ["facebook.yml", "06:15"],     // 11:45 IST Facebook posts
-  ["facebook.yml", "07:15"],     // 12:45 IST Facebook posts
-  ["facebook.yml", "08:15"],     // 13:45 IST Facebook posts
-  ["facebook.yml", "09:15"],     // 14:45 IST Facebook posts
-  ["facebook.yml", "10:15"],     // 15:45 IST Facebook posts
-  ["facebook.yml", "11:15"],     // 16:45 IST Facebook posts
-  ["facebook.yml", "12:15"],     // 17:45 IST Facebook posts
-  ["facebook.yml", "13:15"],     // 18:45 IST Facebook posts
-  ["facebook.yml", "14:15"],     // 19:45 IST Facebook posts
-  ["facebook.yml", "15:15"],     // 20:45 IST Facebook posts
-  ["facebook.yml", "16:15"],     // 21:45 IST Facebook posts
-  ["facebook.yml", "17:15"],     // 22:45 IST Facebook posts
-  ["facebook.yml", "18:15"],     // 23:45 IST Facebook posts
+  ["blogger.yml", "01:30"],       // 07:00 IST Blogger articles
+  ["blogger.yml", "06:30"],       // 12:00 IST Blogger articles
+  ["blogger.yml", "13:30"],       // 19:00 IST Blogger articles
+  ["facebook.yml", "02:30"],     // 08:00 IST Facebook posts
+  ["facebook.yml", "03:30"],     // 09:00 IST Facebook posts
+  ["facebook.yml", "04:30"],     // 10:00 IST Facebook posts
+  ["facebook.yml", "05:30"],     // 11:00 IST Facebook posts
+  ["facebook.yml", "06:30"],     // 12:00 IST Facebook posts
+  ["facebook.yml", "07:30"],     // 13:00 IST Facebook posts
+  ["facebook.yml", "08:30"],     // 14:00 IST Facebook posts
+  ["facebook.yml", "09:30"],     // 15:00 IST Facebook posts
+  ["facebook.yml", "10:30"],     // 16:00 IST Facebook posts
+  ["facebook.yml", "11:30"],     // 17:00 IST Facebook posts
+  ["facebook.yml", "12:30"],     // 18:00 IST Facebook posts
+  ["facebook.yml", "13:30"],     // 19:00 IST Facebook posts
+  ["facebook.yml", "14:30"],     // 20:00 IST Facebook posts
+  ["facebook.yml", "15:30"],     // 21:00 IST Facebook posts
+  ["facebook.yml", "16:30"],     // 22:00 IST Facebook posts
+  ["facebook.yml", "17:30"],     // 23:00 IST Facebook posts
+  ["facebook.yml", "18:30"],     // 24:00 IST Facebook posts
 ];
 export const GRACE_MIN = 10;     // give GitHub's own cron a head start
 export const WINDOW_MIN = 120;   // catch up on a slot for up to 2 h

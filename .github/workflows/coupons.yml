@@ -1,11 +1,11 @@
 name: Coupon refresh
 
-# 06:00 IST (00:30 UTC): coupon refresh agent (expire by real dates, sync approved India programs, take down offers
+# 12:00 IST (06:30 UTC; owner 30 Dec 2026: every agent runs at 12): coupon refresh agent (expire by real dates, sync approved India programs, take down offers
 # the network no longer returns, replacements, reports/coupons/<date>.md), then rebuild + checks + deploy.
 # A network/API failure makes the coupons step ERROR (visible in the summary + health alert); valid coupons stay.
 on:
   schedule:
-    - cron: "30 0 * * *"
+    - cron: "30 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write

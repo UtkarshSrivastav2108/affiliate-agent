@@ -1,11 +1,11 @@
 name: Blogger posts
 
 # Original Hindi articles on goingsocialofficial.blogspot.com, each answering one real Google search
-# (scripts/blogger_writer.py). 3 runs a day at 06:30, 12:30, 18:30 IST = 01:00, 07:00, 13:00 UTC; the daily cap
+# (scripts/blogger_writer.py). 3 runs a day at 07:00, 12:00, 19:00 IST = 01:30, 06:30, 13:30 UTC; the daily cap
 # ramps 4 -> 7 -> 10 posts/day over the first two weeks and each run posts its share of what is left.
 on:
   schedule:
-    - cron: "0 1,7,13 * * *"
+    - cron: "30 1,6,13 * * *"
   workflow_dispatch:
 permissions:
   contents: write

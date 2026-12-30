@@ -51,7 +51,7 @@ DEFAULTS = {
     "title_max": 60, "desc_min": 70, "desc_max": 155, "stale_hours": 9,
     "exclude": ["zz-", "google"],
 }
-SLOTS = {1: "08:15", 2: "14:15", 3: "20:15"}
+SLOTS = {1: "08:15", 2: "12:00", 3: "20:15"}
 
 
 # ------------------------------------------------------------------ paths (resolved per call: tests patch gs.DATA)

@@ -1,10 +1,10 @@
 name: SEO agent
 
-# Runs 1 and 2 of the SEO agent at 08:15 and 14:15 IST (02:45, 08:45 UTC); run 3 is in the Evening run (21:30).
+# Runs 1 and 2 of the SEO agent at 08:15 and 12:00 IST (02:45, 06:30 UTC); run 3 is in the Evening run (21:30).
 on:
   schedule:
     - cron: "45 2 * * *"
-    - cron: "45 8 * * *"
+    - cron: "30 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
