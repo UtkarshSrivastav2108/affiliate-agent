@@ -1,16 +1,17 @@
 {
  "date": "2026-12-30",
  "category_weight": {
-  "devotional.html": 0.62,
+  "devotional.html": 0.621,
   "car.html": 0.377,
   "home-decor.html": 0.001,
+  "electronics.html": 0.0,
   "grooming.html": 0.0,
   "home-kitchen.html": 0.0,
-  "electronics.html": 0.0,
   "fashion.html": 0.0
  },
  "product_boost": {
-  "B0GXQ78YY1": 0.0,
+  "B07XJYFM5V": 1.15,
+  "B0D7MM7SLT": 1.67,
   "B0CHN76Y2H": 1.26,
   "B0CR1851X8": 0.0,
   "1546172882": 0.0,
@@ -28,12 +29,12 @@
   "B0CQRQK8L8": 0.0,
   "B07TTW14QL": 0.0,
   "B0GDXF45QN": 0.0,
+  "B0DS9BTBJ6": 0.0,
   "B0CWY34GHS": 3.0,
   "B0GGRWS65G": 2.71,
   "B0D9KB25P5": 2.32,
   "B0CFDWCYLQ": 2.32,
   "B0DF5D9241": 1.35,
-  "B0D7MM7SLT": 1.35,
   "B0CP9VC4TY": 1.35,
   "B0B18R54LD": 1.35,
   "B09MMFCCX2": 1.26,
@@ -43,7 +44,6 @@
   "B0G1YBM73M": 1.26,
   "B0CPYHZLV5": 1.26,
   "B0CHWFS59C": 1.26,
-  "B07XJYFM5V": 0.97,
   "B0F2SJKH5J": 0.97,
   "B0CYHG36QS": 0.97,
   "B084FFQK38": 0.97
@@ -78,16 +78,16 @@
    "site_clicks": 24
   },
   {
-   "product": "B0DF5D9241",
-   "title": "Nozvera Radha Krishna Painting, Round Golden Frame",
-   "youtube_views": 0,
+   "product": "B0D7MM7SLT",
+   "title": "ARUM HANDICRAFT Brass Trishul, Om & Swastik Wall Art",
+   "youtube_views": 66,
    "telegram_views": 0,
    "site_clicks": 14
   }
  ],
  "sources": {
-  "youtube_videos": 0,
-  "youtube_views_total": 0,
+  "youtube_videos": 15,
+  "youtube_views_total": 11448,
   "telegram_posts": 20,
   "telegram_views_total": 20,
   "site_outbound_clicks_7d": 0,
@@ -101,7 +101,6 @@
   }
  },
  "notes": [
-  "youtube: unavailable (HTTP Error 503: Service Unavailable)",
   "ga4: unavailable (HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n})"
  ]
 }
