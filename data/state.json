@@ -18,8 +18,8 @@
  "last_run": "2026-12-30",
  "last_results": {
   "coupons": "3 live coupon(s); expired today 0; admitad: 175 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
-  "build": "ERROR: pre-deploy gate failed; deploy blocked:\nFAIL  tests: FAILED (errors=1, skipped=4); ERROR: test_workflow_posts_to_facebook_every_hour (test_facebook_agent.FacebookAgent.test_workflow_posts_to_facebook_every_hour)\nPASS  site: OK\nPASS  feed: 87 items\nPASS  schema: no JSON-LD errors\nPASS  sitemap: 380 U",
-  "deploy": "skipped (checks not OK)",
+  "build": "build + checks + pre-deploy gate OK",
+  "deploy": "deployed",
   "report": "reports/daily/2026-12-30.md"
  },
  "feed": {
@@ -51,6 +51,6 @@
    "feed_items_newer_than_latest_pin": 0
   }
  },
- "last_deploy_hash": "7cfd0a7ab5019aceded529daad954ce7f3c0aeac50f7dc5fe365d1086cdfd986",
+ "last_deploy_hash": "2b846fb476eb84b6d1427bc44701fc1c53f28a8296b93ab026f6d05a3f76b406",
  "last_deploy": "2026-12-30"
 }

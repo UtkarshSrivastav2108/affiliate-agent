@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-30T16:29",
- "deploy_allowed": false,
+ "checked_at": "2026-12-30T16:33",
+ "deploy_allowed": true,
  "checks": {
   "tests": {
-   "pass": false,
-   "detail": "FAILED (errors=1, skipped=4); ERROR: test_workflow_posts_to_facebook_every_hour (test_facebook_agent.FacebookAgent.test_workflow_posts_to_facebook_every_hour)"
+   "pass": true,
+   "detail": "Ran 628 tests in 57.624s OK (skipped=4)"
   },
   "site": {
    "pass": true,
