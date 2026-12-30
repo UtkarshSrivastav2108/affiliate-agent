@@ -17,6 +17,17 @@ PRODUCTS = [{"asin": "B000000001", "title": "Agarbatti", "category": "Devotional
             {"asin": "B000000003", "title": "Car idol", "category": "Car Dashboard Idols"}]
 
 
+class SearchConsoleTotals(unittest.TestCase):
+    def test_newest_report_with_data_is_used(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(pl.gs, "DATA", Path(d)):
+            (Path(d) / "seo").mkdir()
+            self.assertIsNone(pl.gsc_totals())
+            (Path(d) / "seo" / "gsc-2026-12-29.json").write_text(json.dumps(
+                {"status": "ok", "analysis": {"totals": {"clicks": 2, "impressions": 157}}}))
+            (Path(d) / "seo" / "gsc-2026-12-30.json").write_text(json.dumps({"status": "error"}))
+            self.assertEqual(pl.gsc_totals(), {"file": "gsc-2026-12-29.json", "impressions": 157, "clicks": 2})
+
+
 class Learn(unittest.TestCase):
     def test_views_and_clicks_become_weights_and_boosts(self):
         import gs_common as gs

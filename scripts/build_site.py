@@ -973,6 +973,24 @@ def content_date(key, payload, today=None):
     return cur["date"]
 
 
+def lastmod_payload(page, html_text):
+    """What counts as a real change of a page for the sitemap: its own words, not the parts every build reshuffles.
+    Rotating product cards, filter counts, related links and "checked on" dates made 300+ pages look new every day
+    (Dec 2026), and Google ignores lastmod values it cannot trust. Listing pages (site root) also count which
+    products they show; on guides and product pages the cards are only suggestions."""
+    m = re.search(r"<main\b.*?</main>", html_text, re.S)
+    t = m.group(0) if m else html_text
+    keys = [] if "/" in page else sorted(set(re.findall(r'<article class="pcard"[^>]*?data-key="([^"]+)"', t)))
+    for rx in (r'<article class="pcard".*?</article>', r"<(script|style)\b.*?</\1>", r'<label class="fopt".*?</label>',
+               r'<section class="gs-related.*?</section>'):
+        t = re.sub(rx, " ", t, flags=re.S)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = re.sub(r"Listing checked\s+\d{1,2} \w+ \d{4}", " ", t)
+    t = re.sub(r"\d{4}-\d\d-\d\d|\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{4}", " ", t)
+    t = re.sub(r"\b\d+ (?=(?:picks?|products?|guides?|items?|coupons?|offers?)\b)", " ", t)
+    return [" ".join(t.split()), keys]
+
+
 def guide_pair_link(slug, site=None):
     """'Read this in Hindi/English' line for a guide that has the same topic in the other language ("" otherwise)."""
     site = site or SITE
@@ -1869,8 +1887,7 @@ def main():
             t = f.read_text(encoding="utf-8")
         except OSError:
             return ""
-        m = re.search(r"<main\b.*?</main>", t, re.S)
-        return f"<lastmod>{content_date('sitemap:/' + p, m.group(0) if m else t)}</lastmod>"
+        return f"<lastmod>{content_date('page:/' + p, lastmod_payload(p, t))}</lastmod>"
     def image_tag(p):  # guide banners -> Google Images (image sitemap extension)
         try:
             m = re.search(r'class="gs-guide-hero" src="([^"]+)"', (SITE / (p or "index.html")).read_text(encoding="utf-8"))

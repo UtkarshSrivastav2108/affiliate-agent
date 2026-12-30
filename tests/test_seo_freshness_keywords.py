@@ -26,6 +26,29 @@ class ContentDate(unittest.TestCase):
         self.assertEqual((a, b, c), ("2026-12-01", "2026-12-01", "2026-12-09"))
 
 
+class LastmodPayload(unittest.TestCase):
+    CARD = '<article class="pcard" id="A" data-key="%s" data-score="%d"><h3>%s</h3></article>'
+
+    def page(self, text, key="B1", score=1, checked="23 Dec 2026"):
+        return (f"<nav>99</nav><main><h1>{text}</h1><p>47 picks, updated 2026-12-29</p>"
+                f"<dl><dt>Listing checked</dt><dd>{checked}</dd></dl>{self.CARD % (key, score, key)}</main>")
+
+    def test_reshuffled_cards_and_dates_are_not_a_change(self):
+        f = build_site.lastmod_payload
+        a = self.page("Shivling guide")
+        b = self.page("Shivling guide", "B2", 9, "30 Dec 2026").replace("47 picks", "53 picks").replace("-29", "-30")
+        for p in ("guides/x.html", "p/x.html"):
+            self.assertEqual(f(p, a), f(p, b))
+        no_date = a.replace("<dt>Listing checked</dt><dd>23 Dec 2026</dd>", "")
+        self.assertEqual(f("p/x.html", a), f("p/x.html", no_date))
+
+    def test_new_words_or_new_products_on_a_listing_page_are_a_change(self):
+        f = build_site.lastmod_payload
+        self.assertNotEqual(f("guides/x.html", self.page("Old")), f("guides/x.html", self.page("New")))
+        self.assertNotEqual(f("car.html", self.page("Car", "B1")), f("car.html", self.page("Car", "B2")))
+        self.assertEqual(f("car.html", self.page("Car", "B1", 1)), f("car.html", self.page("Car", "B1", 5)))
+
+
 class KeywordDiscover(unittest.TestCase):
     def test_filters_price_and_photo_queries_and_adds_cluster_with_evidence(self):
         self.assertFalse(kd.keep("room heater price"))

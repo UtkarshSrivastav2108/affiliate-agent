@@ -116,12 +116,13 @@ def pinterest_pins(opener=None):
 
 
 def gsc_totals():
-    files = sorted((gs.DATA / "seo").glob("gsc-20*.json"))  # dated reports only, not gsc-changes.json (a list)
-    if not files:
-        return None
-    d = gs.load_json(files[-1], {})
-    tot = d.get("totals") or {}
-    return {"file": files[-1].name, "impressions": tot.get("impressions", 0), "clicks": tot.get("clicks", 0)}
+    """Totals of the newest report that has data (dated files only, not gsc-changes.json, which is a list).
+    The numbers sit under "analysis"; reports with status NOT_CONFIGURED / error have none and are skipped."""
+    for f in sorted((gs.DATA / "seo").glob("gsc-20*.json"), reverse=True):
+        tot = (gs.load_json(f, {}).get("analysis") or {}).get("totals")
+        if tot:
+            return {"file": f.name, "impressions": tot.get("impressions", 0), "clicks": tot.get("clicks", 0)}
+    return None
 
 
 # ------------------------------------------------------------------ learning
