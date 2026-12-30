@@ -7,16 +7,16 @@ Read by: guide_writer (topic order), pin_plan (category pin order), video_pipeli
 - Telegram: 20 recent posts, 20 views in total
 - Website (GA4, consent-gated): 0 sessions and 0 store clicks in 7 days; sources -
 - Pinterest: 25 pins listed on the profile feed
-- Search Console: {'file': 'gsc-2026-11-29.json', 'impressions': 0, 'clicks': 0}
+- Search Console: {'file': 'gsc-2026-12-30.json', 'impressions': 50, 'clicks': 0}
 
 ## Category weights (0-1)
 - devotional.html: 0.62
 - car.html: 0.377
 - home-decor.html: 0.001
-- fashion.html: 0.0
-- home-kitchen.html: 0.0
 - grooming.html: 0.0
+- home-kitchen.html: 0.0
 - electronics.html: 0.0
+- fashion.html: 0.0
 
 ## Best performers
 - SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76. (B0CWY34GHS): YouTube 0, Telegram 0, site clicks 31

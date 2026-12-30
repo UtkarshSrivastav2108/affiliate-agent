@@ -4,13 +4,12 @@
   "devotional.html": 0.62,
   "car.html": 0.377,
   "home-decor.html": 0.001,
-  "fashion.html": 0.0,
-  "home-kitchen.html": 0.0,
   "grooming.html": 0.0,
-  "electronics.html": 0.0
+  "home-kitchen.html": 0.0,
+  "electronics.html": 0.0,
+  "fashion.html": 0.0
  },
  "product_boost": {
-  "B0BWTMK826": 0.0,
   "B0GXQ78YY1": 0.0,
   "B0CHN76Y2H": 1.26,
   "B0CR1851X8": 0.0,
@@ -28,6 +27,7 @@
   "B096XHWXGJ": 0.0,
   "B0CQRQK8L8": 0.0,
   "B07TTW14QL": 0.0,
+  "B0GDXF45QN": 0.0,
   "B0CWY34GHS": 3.0,
   "B0GGRWS65G": 2.71,
   "B0D9KB25P5": 2.32,
@@ -95,8 +95,8 @@
   "sessions_by_source_7d": {},
   "pinterest_pins_listed": 25,
   "search_console": {
-   "file": "gsc-2026-11-29.json",
-   "impressions": 0,
+   "file": "gsc-2026-12-30.json",
+   "impressions": 50,
    "clicks": 0
   }
  },
