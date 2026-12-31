@@ -587,6 +587,25 @@ def render(products, tag, title, desc, h1, lede):
 
 # ------------------------------------------------------------------ homepage
 
+CAR_GUIDES = ("car-dashboard-idols", "car-dashboard-par-bhagwan-ki-murti")  # best search impressions, linked high on the homepage
+
+
+def season_guides(today=None, lead=50):
+    """Slugs of guides whose festival is 1-`lead` days away, nearest first, then the car guides."""
+    import guide_writer
+    today = today or dt.date.today()
+    data = gs.load_json(guide_writer.KEYWORDS, {})
+    rows = data.get("clusters", data) if isinstance(data, dict) else data
+    by_id = {c.get("id") or c.get("cluster"): c for c in rows} if isinstance(rows, list) else rows
+    near = []
+    for g in guide_data.GUIDES:
+        cluster = by_id.get(g.get("cluster"))
+        days = guide_writer.festival_days(cluster, today) if isinstance(cluster, dict) else None
+        if days is not None and 2 <= days <= lead:
+            near.append((days, g["slug"]))
+    return [slug for _, slug in sorted(near, key=lambda x: x[0])][:4] + list(CAR_GUIDES)
+
+
 def home_page(products, featured, trending, more, collections_, tag, nav, cat_tiles):
     import product_images as pi
     lead, side = (featured[0], featured[1:5]) if featured else (None, [])
@@ -614,8 +633,13 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
                     + f'<div><b>{e(lbl)}</b><span>{n} {"pick" if n == 1 else "picks"} · {e(", ".join(t[:2]))}</span></div></a>'
                     for f, lbl, n, src, t in cat_tiles)
     hero_pic, seasonal = banners.hero_picture(), banners.seasonal_html()
-    colls = "".join(f'<a class="coll" href="{e(h)}" data-collection="{e(h)}"><small>{e(k)}</small><b>{e(t)}</b><span>{e(s)}</span></a>'
-                    for k, t, s, h in collections_)
+    def coll_cards(rows):
+        return "".join(f'<a class="coll" href="{e(h)}" data-collection="{e(h)}"><small>{e(k)}</small><b>{e(t)}</b><span>{e(s)}</span></a>'
+                       for k, t, s, h in rows)
+    order = [f"/guides/{slug}.html" for slug in season_guides()]
+    now = sorted((c for c in collections_ if c[3] in order), key=lambda c: order.index(c[3]))
+    season_html = coll_cards(now)
+    colls = coll_cards(c for c in collections_ if c not in now)
     quick = "".join(f'<a href="/{f}">{e(lbl)}</a>' for f, lbl, n, _, _ in cat_tiles)
     total = len(products)
     trust = "".join(f'<li>{L.I["check"]}<span><b>{b}</b>{s}</span></li>' for b, s in [
@@ -652,6 +676,11 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
     <a class="gs-link-more" href="/picks.html">All {total} picks {L.I['arrow']}</a></div>
   <div class="feature">{lead_html}<div class="feature__side">{side_html}</div></div>
 </div></section>
+
+{f'''<section class="gs-section"><div class="gs-container">
+  <div class="gs-section__head"><div><p class="gs-kicker">Festival &amp; car guides</p><h2 class="gs-display">Coming up soon</h2></div></div>
+  <div class="coll-grid">{season_html}</div>
+</div></section>''' if season_html else ''}
 
 {f'''<section class="gs-section"><div class="gs-container rail-wrap">
   <div class="gs-section__head"><div><p class="gs-kicker">Updated daily</p><h2 class="gs-display">Trending today</h2><p>Seasonal, trending and evergreen picks from today’s list.</p></div>
