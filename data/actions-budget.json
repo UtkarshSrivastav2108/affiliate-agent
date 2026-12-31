@@ -2888,8 +2888,16 @@
   "52935189848": {
    "name": "Coupon refresh",
    "minutes": 4
+  },
+  "52943195258": {
+   "name": "SEO agent",
+   "minutes": 2
+  },
+  "52941115932": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2996,
- "checked_at": "2026-12-31T15:08"
+ "used": 2999,
+ "checked_at": "2026-12-31T16:11"
 }
