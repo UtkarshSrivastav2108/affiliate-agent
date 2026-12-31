@@ -1615,7 +1615,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-31T22:11:27"
   },
   "title": "Wipro 9W WiFi Smart LED Bulb (Alexa & Google Assistant)",
   "category": "Home & Kitchen",
@@ -1658,7 +1659,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0BPCQBCNP": {
   "key": "B0BPCQBCNP",
@@ -4796,6 +4798,18 @@
     "at": "2026-12-31T12:12:04",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4804,7 +4818,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-31T12:12:04",
+  "status_at": "2026-12-31T22:11:27",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5525,6 +5539,18 @@
     "at": "2026-12-31T12:12:04",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5533,7 +5559,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-31T12:12:04",
+  "status_at": "2026-12-31T22:11:27",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6622,6 +6648,18 @@
     "at": "2026-12-31T12:12:04",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6630,7 +6668,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-31T12:12:04",
+  "status_at": "2026-12-31T22:11:27",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7789,6 +7827,18 @@
     "at": "2026-12-31T12:12:04",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7797,7 +7847,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-31T12:12:04",
+  "status_at": "2026-12-31T22:11:27",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -8916,6 +8966,18 @@
     "at": "2026-12-31T12:12:04",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -8924,7 +8986,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-31T12:12:04",
+  "status_at": "2026-12-31T22:11:27",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -56438,5 +56500,1343 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B0HQ76MWCW": {
+  "key": "B0HQ76MWCW",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "New Year 2027, Kalnirnay Marathi Wall Calendar",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0CXL4HNJW": {
+  "key": "B0CXL4HNJW",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "CHHARIYA CRAFTS Metal Radha Krishna Statue Gold Plated Showpiece",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B081CVM41K": {
+  "key": "B081CVM41K",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Sacred Blessings Polyresin Lord Radha Krishna Statue Idol Showpiece",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.2,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B081CSW3T7": {
+  "key": "B081CSW3T7",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Sacred Blessings Polyresin Radha Krishna Murti (16.5 x 10 x 27 cm)",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B09X6TLWSB": {
+  "key": "B09X6TLWSB",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Two Moustaches Brass 8.5 Inches Dancing Ganesha Idol with Gemstone Work",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B07BPGG972": {
+  "key": "B07BPGG972",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Kartique Brass Ganesha Diya Wall Hanging with Bells for Puja Room",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.7,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0BH4W5LD4": {
+  "key": "B0BH4W5LD4",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "CraftVatika Ganesha on Chair Idol with Brass Small Kuber Diya",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0DYK6C285": {
+  "key": "B0DYK6C285",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Sounce Car Phone Holder Mount for Dashboard, Windshield, Air Vent",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "stars": 3.6,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B07YYV8GKK": {
+  "key": "B07YYV8GKK",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27",
+   "telegram": "2026-12-31T22:11:27"
+  },
+  "title": "APPS2Car Magnetic Car Phone Holder Mount with Suction Cup",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B077D7382D": {
+  "key": "B077D7382D",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "The Bangalore Press English Table Top Calendar - 2027 (Pack of 4)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0HPT4RWP3": {
+  "key": "B0HPT4RWP3",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Papboo 2027 Essential Kit Gift Box 2027 Stationery Gift Set",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0G449KJXW": {
+  "key": "B0G449KJXW",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "PAPBOO 2027 A7 Desk Calendar with MDF Stand",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0G4SFWJCR": {
+  "key": "B0G4SFWJCR",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Silberoly 2027 Happy New Year Decoration Kit - 42 Pcs with Banner",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.5,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0DPC8B6T1": {
+  "key": "B0DPC8B6T1",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "1iAM Happy New Year 2027 Multicolor Banner & Balloons with Pump, 123 Pieces",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0DTPD5Z2H": {
+  "key": "B0DTPD5Z2H",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "AFTERSTITCH Swan Showpieces for Home Decor, Couple Gift (White Pair)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0CKLNVLQS": {
+  "key": "B0CKLNVLQS",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "fizzytech Artificial Leaf Curtain Lights",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 3.9,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B07VX71FZP": {
+  "key": "B07VX71FZP",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Amazon Brand - Solimo 2000-Watts Room Heater (ISI certified, White)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.9,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0G2TX8J4P": {
+  "key": "B0G2TX8J4P",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Kalnirnay English Big Size Calendar 2027",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.8,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0CB833NHY": {
+  "key": "B0CB833NHY",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "CraftVatika Metal Radha Krishna Statue Showpiece (3.2 Inch)",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 3.7,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0CH18PGBP": {
+  "key": "B0CH18PGBP",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Longway Hot Max 2000/1000 W Fan Room Heater With ISI Approved (White)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.8,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0G2MK3HK6": {
+  "key": "B0G2MK3HK6",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "LEDURE 2000W Velar Turbonite Room Heater with 1 Year Warranty",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.5,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0CFVN8ZJZ": {
+  "key": "B0CFVN8ZJZ",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Longway Magma Fan Room Heater",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.8,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0BKT6BGFP": {
+  "key": "B0BKT6BGFP",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Longway Hot Max 2000W/1000W Fan Room Heater",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 3.8,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B099RQFRQH": {
+  "key": "B099RQFRQH",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27",
+   "telegram": "2026-12-31T22:11:27"
+  },
+  "title": "RAINGLORY Windproof Travel Umbrella - Automatic Folding Umbrella, Black",
+  "category": "Fashion",
+  "store": "amazon",
+  "stars": 4.6,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0H75NBTG3": {
+  "key": "B0H75NBTG3",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "MASIWEAR Kundan Choker Necklace Set with Jhumka Earrings & Tikka",
+  "category": "Fashion",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B08MZ6C2D9": {
+  "key": "B08MZ6C2D9",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2026-12-31T22:11:27",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2026-12-31T22:11:27",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2026-12-31T22:11:27"
+  },
+  "title": "Zamour Kashmiri Winter Women's Embroidered Woolen Shawl/Stole (Black)",
+  "category": "Fashion",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2026-12-31",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "build_site"
+ },
+ "B0G4M16VRY": {
+  "key": "B0G4M16VRY",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Kenstar Warmo Powerful 2000W Fan Room Heater",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0G81MVCB4": {
+  "key": "B0G81MVCB4",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "elove Single Bed Electric Blanket",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B092VFMG27": {
+  "key": "B092VFMG27",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Bell Electric Blanket for Single Bed, Bed Warmer with 4 Heat Settings",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0CWL2ZY6C": {
+  "key": "B0CWL2ZY6C",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Healthshine Electric Hot Water Bag, Heating Pad Heat Pouch",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B08T74TGXC": {
+  "key": "B08T74TGXC",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Heltus Electric Hot Water Bag, Heating Pad Heat Pouch, Multicolour",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0GVJ7Z9B4": {
+  "key": "B0GVJ7Z9B4",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Electric Heating Bag Rechargeable Heat Pouch for Winter Warm Use",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0DQ4NGTVB": {
+  "key": "B0DQ4NGTVB",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "LUX Inferno Men's Thermal Wear Set - Striped Grey",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0CM8XNHLL": {
+  "key": "B0CM8XNHLL",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "ARK Women Bridal Wear Pure Wool Shawl, Winter Warm Shawl for Wedding",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B09GG12R2S": {
+  "key": "B09GG12R2S",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "NYOLY Multicolor Women Bridal Wear Pure Wool Shawl, Size 40 x 80",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0HHMV7XPD": {
+  "key": "B0HHMV7XPD",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Gold-Plated Kundan Heavy Bridal Necklace Set, Multicolor",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0CL2FDLJC": {
+  "key": "B0CL2FDLJC",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Multipurpose Grater Kaddukas for Carrots, Potato, Cucumber, Iron Square Grater",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0DS2SHDSW": {
+  "key": "B0DS2SHDSW",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Grater Vegetable Cutter, Paneer Gajar Mooli Slicer, Stainless Steel",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0FSSP3ZLQ": {
+  "key": "B0FSSP3ZLQ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Stainless Steel Kadukas, Cheese Grater and Vegetable Shredder for Kitchen",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0GT1FQ3CY": {
+  "key": "B0GT1FQ3CY",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "1000 ML Stainless Steel Water Bottle for Hot & Cold 1 Litre",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0FGDV2HZK": {
+  "key": "B0FGDV2HZK",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2026-12-31T22:11:27",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "OPAL Moisturising Lotion 100ml Combo Pack of 3",
+  "category": "Beauty",
+  "store": "amazon",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "research-agent"
+ },
+ "B0D5QTHPGC": {
+  "key": "B0D5QTHPGC",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "rating 3.1 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Party Propz White and Pink Backdrop Decorations with Lotus Hangings (12Pcs)",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0HTR3L1JY": {
+  "key": "B0HTR3L1JY",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Wall Calendar 2027 - Thakur Prasad Panchang",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0HMRXY18B": {
+  "key": "B0HMRXY18B",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Vijay Shri Kal Darshak 2027 Hindi Wall Calendar",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0FY6X23NL": {
+  "key": "B0FY6X23NL",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "RUDRADHAM Lala Ramswaroop Ramnarayan Calendar 2027, Hindu Panchang",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0HHFQCG8M": {
+  "key": "B0HHFQCG8M",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Rupesh Thakur Prasad Panchang Calendar 2027 Hindi",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0HP9XT9MN": {
+  "key": "B0HP9XT9MN",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Lala Ramswaroop Hindi Calendar 2027",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0HLGWLN8H": {
+  "key": "B0HLGWLN8H",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Prabhu Upasana 2027 Table Calendar",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0GF339BR6": {
+  "key": "B0GF339BR6",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Handcrafted Eco-Friendly Mitti (Clay) Saraswati Idol for Puja - 9 Inch",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0DVPX31FT": {
+  "key": "B0DVPX31FT",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "NEEANN Saraswati Devi Idol 4.5\" Polystone, Antique Silver & White Finish",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0G6LPQXVP": {
+  "key": "B0G6LPQXVP",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "INDIAN ART VILLA Brass Saraswati Murti 2.5 Inch for Pooja & Study Desk",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0CT3RY8CD": {
+  "key": "B0CT3RY8CD",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Goddess Saraswati Idol with Veena and Swan for Home Temple (8 Inch)",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0FR2FBH3F": {
+  "key": "B0FR2FBH3F",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Mahadeb Shiva Religious Photo Frame, Wood, A4 Size Wall Painting with Frame",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0CF96T2PW": {
+  "key": "B0CF96T2PW",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "VOILA White Plastic Base Indian Flag for Car Dashboard and Office Table",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0HC4GF4Y6": {
+  "key": "B0HC4GF4Y6",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "XpertTech Car Dashboard Indian Flag with Quartz Clock, Gold-Tone Stand",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0827Q6WVD": {
+  "key": "B0827Q6WVD",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "OPZET INDIA Double Sided Indian Flag Cross Design Dashboard Stand",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0CY2KKCK6": {
+  "key": "B0CY2KKCK6",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "rating 1.0 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Fabbay Car Windshield Sunshade/Snow Cover, Frost Protector for Cars",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0FT4FTLY5": {
+  "key": "B0FT4FTLY5",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "variant of a product already listed (same title without size/colour/design)"
+   }
+  ],
+  "channels": {},
+  "title": "ALDIVO Paper Cover Hard Bound New Year Diary 2027",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0CPM5X8ST": {
+  "key": "B0CPM5X8ST",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Backdropon Happy Lohri Festival Backdrop Cloth for Pooja Decoration (5 x 8 ft)",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0DDYC82J7": {
+  "key": "B0DDYC82J7",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "rating 3.0 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Party Propz Multicolor Backdrop with Triangle Hanging, LED Light",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0GHFLLQ4W": {
+  "key": "B0GHFLLQ4W",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Portable Fan Room Heater",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
+ },
+ "B0CQYTWB6M": {
+  "key": "B0CQYTWB6M",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2026-12-31T22:11:27",
+    "source": "verified-auto-2026-12-31-rejected.json",
+    "note": "rating 3.4 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Hilton Electric Fan Heater 1000/2000 Watts Fan Room Heater with Thermostat",
+  "status_at": "2026-12-31T22:11:27",
+  "source": "verified-auto-2026-12-31-rejected.json"
  }
 }

@@ -98,6 +98,7 @@ We do not claim to have tested products; product facts come from the brands' lis
 - [Wedding gift ideas for Indian couples](https://goingsocial-deals.netlify.app/guides/wedding-gift-ideas-indian-couple.html): Simple wedding gift ideas for an Indian couple: traditional puja gifts, a personalised frame and useful items for the new home.
 - [Ghar ke mandir mein murti: kya rakhein](https://goingsocial-deals.netlify.app/guides/which-murti-to-keep-in-home-mandir.html): Which murti to keep or avoid in a ghar ka mandir, how many to place, shivling and shankh customs, and safe diya use. A plain guide for first-time buyers.
 - [Winter gift ideas for her and him](https://goingsocial-deals.netlify.app/guides/winter-gift-ideas-for-her-and-him.html): Simple winter gift ideas for wife, girlfriend, mom or him: shawls, stoles, cap sets, thermals and more, with size and safety tips.
+- [Keyboard, mouse and desk accessories](https://goingsocial-deals.netlify.app/guides/wireless-keyboard-mouse-desk-accessories.html): A simple guide for first-time buyers to a wireless keyboard and mouse combo, a 65W Type-C cable, a desk organiser, a pen holder and a calendar.
 
 ## Buying guides (Hindi / हिंदी)
 
@@ -110,6 +111,7 @@ We do not claim to have tested products; product facts come from the brands' lis
 - [दीवार घड़ी किस दिशा में लगाएं](https://goingsocial-deals.netlify.app/guides/deewar-ghadi-kis-disha-mein-lagaye.html): दीवार घड़ी किस दीवार पर लगाएं, लिविंग रूम के लिए कितनी बड़ी लें, कितनी ऊँचाई पर टांगें और साइलेंट स्वीप घड़ी क्या होती है।
 - [इलेक्ट्रिक केतली कैसे चुनें](https://goingsocial-deals.netlify.app/guides/electric-kettle-kaise-chune.html): 1.5 लीटर केतली काफ़ी है या नहीं? चाय, दूध और गर्म पानी के लिए वॉट, स्टील, ऑटो शट-ऑफ और सफ़ाई की सीधी जानकारी।
 - [गणेश जी की मूर्ति घर में कैसे रखें](https://goingsocial-deals.netlify.app/guides/ganesh-ji-ki-murti-ghar-mein-kaise-rakhe.html): घर में गणेश जी की मूर्ति कहाँ, किस दिशा में और कितनी रखें? परंपरा के अनुसार सरल जानकारी और मूर्ति चुनने के आसान तरीके।
+- [घर के लिए त्रिशूल कैसे चुनें](https://goingsocial-deals.netlify.app/guides/ghar-ke-liye-trishul-kaise-chune.html): घर के मंदिर, मुख्य दरवाज़े या छत के लिए त्रिशूल कैसा लें? साइज़, सामग्री, लगाने की जगह, सफ़ाई और सावधानी की आसान जानकारी।
 - [घर के मंदिर में कौन सी मूर्ति रखें](https://goingsocial-deals.netlify.app/guides/ghar-ke-mandir-mein-kaun-si-murti-rakhein.html): घर के मंदिर में कितनी मूर्ति रखें, शिवलिंग और शंख कैसे रखें, कौन सी मूर्ति न रखें। परंपराओं की सरल जानकारी और कुछ चुनी हुई चीज़ें।
 - [गृह प्रवेश गिफ्ट आइडिया: क्या दें?](https://goingsocial-deals.netlify.app/guides/griha-pravesh-gift-ideas-kya-de.html): गृह प्रवेश पर क्या दें? पूजा थाली, गणेश-लक्ष्मी मूर्ति, अगरबत्ती, डोरमैट जैसे आसान और काम के गिफ्ट आइडिया, चुनने के टिप्स के साथ।
 - [हेयर ड्रायर कैसे चुनें](https://goingsocial-deals.netlify.app/guides/hair-dryer-kaise-chune.html): 1200W हेयर ड्रायर में क्या देखें? हॉट-कोल्ड सेटिंग, फोल्डिंग हैंडल और ओवरहीट प्रोटेक्शन पर सीधी और आसान गाइड।

@@ -754,5 +754,19 @@
   "lang": "hi",
   "status": "no fit",
   "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-31",
+  "cluster": "desk-setup",
+  "lang": "en",
+  "status": "published",
+  "slug": "wireless-keyboard-mouse-desk-accessories"
+ },
+ {
+  "date": "2026-12-31",
+  "cluster": "trishul-om-wall-art",
+  "lang": "hi",
+  "status": "published",
+  "slug": "ghar-ke-liye-trishul-kaise-chune"
  }
 ]

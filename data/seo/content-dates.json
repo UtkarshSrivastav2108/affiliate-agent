@@ -296,12 +296,12 @@
   "date": "2026-11-30"
  },
  "page:/devotional.html": {
-  "hash": "e15aa31554b4ab9e",
+  "hash": "72c1860a9bcdfb6d",
   "date": "2026-12-31"
  },
  "page:/electronics.html": {
-  "hash": "2f6a00a0aef15c18",
-  "date": "2026-12-16"
+  "hash": "b87799f5e5f78d7f",
+  "date": "2026-12-31"
  },
  "page:/fake-discount-guide.html": {
   "hash": "0d84f3fc21d8b1af",
@@ -316,7 +316,7 @@
   "date": "2026-12-28"
  },
  "page:/guides.html": {
-  "hash": "4ba2c01a244f7030",
+  "hash": "c6ae2cee52d35b6e",
   "date": "2026-12-31"
  },
  "page:/guides/budget-earbuds-smartwatches-power-banks.html": {
@@ -344,7 +344,7 @@
   "date": "2026-12-31"
  },
  "page:/": {
-  "hash": "3bf87e634881af29",
+  "hash": "a0528953d5cb4998",
   "date": "2026-12-31"
  },
  "page:/p/b0123g8cz8.html": {
@@ -428,8 +428,8 @@
   "date": "2026-12-31"
  },
  "page:/p/b087fxhb6j.html": {
-  "hash": "57146e4936e7bded",
-  "date": "2026-12-14"
+  "hash": "494854337b989d5e",
+  "date": "2026-12-31"
  },
  "page:/p/b08bxgnk36.html": {
   "hash": "89b970e31a4ba3d0",
@@ -644,7 +644,7 @@
   "date": "2026-11-30"
  },
  "page:/p/b0d7mm7slt.html": {
-  "hash": "f1209525cd495485",
+  "hash": "7566d90aaa09579c",
   "date": "2026-12-31"
  },
  "page:/p/b0d9kb25p5.html": {
@@ -752,8 +752,8 @@
   "date": "2026-11-30"
  },
  "page:/p/b0h1m3xb46.html": {
-  "hash": "86b11b5197df9edb",
-  "date": "2026-11-30"
+  "hash": "6b80ef19816e80ed",
+  "date": "2026-12-31"
  },
  "page:/p/b0h3769v5p.html": {
   "hash": "70827d71838e833a",
@@ -876,7 +876,7 @@
   "date": "2026-12-01"
  },
  "page:/hindi-guides.html": {
-  "hash": "acdbb4bcaa434c70",
+  "hash": "dc17859db2b9fdcf",
   "date": "2026-12-31"
  },
  "page:/how-we-write-guides.html": {
@@ -888,11 +888,11 @@
   "date": "2026-12-31"
  },
  "page:/p/b0ggrws65g.html": {
-  "hash": "95c718ad71aae082",
+  "hash": "7ece1f3e36602efb",
   "date": "2026-12-31"
  },
  "page:/shiv-ji-ki-painting-aur-murti.html": {
-  "hash": "2bf82bed9414e956",
+  "hash": "b6cad9453965f202",
   "date": "2026-12-31"
  },
  "page:/guides/naye-saal-ka-gift-kaise-chune.html": {
@@ -1196,7 +1196,7 @@
   "date": "2026-12-22"
  },
  "page:/all-pages.html": {
-  "hash": "1abae73e9decc293",
+  "hash": "bb865faf8861a582",
   "date": "2026-12-31"
  },
  "page:/guides/room-heater-for-winter-guide.html": {
@@ -1352,12 +1352,12 @@
   "date": "2026-12-25"
  },
  "page:/p/b0d35xl1n2.html": {
-  "hash": "b7778240a34d4945",
+  "hash": "d6af08f162d62b92",
   "date": "2026-12-31"
  },
  "page:/p/b0dm1mjt3f.html": {
-  "hash": "f43f40092974ed2d",
-  "date": "2026-12-25"
+  "hash": "379d424941b87a3f",
+  "date": "2026-12-31"
  },
  "page:/p/b0fm3k8gkk.html": {
   "hash": "120d260d7ea848a6",
@@ -1873,6 +1873,22 @@
  },
  "page:/p/b0hq76mwcw.html": {
   "hash": "575412edb8fd35cf",
+  "date": "2026-12-31"
+ },
+ "/guides/wireless-keyboard-mouse-desk-accessories.html": {
+  "hash": "03433b7150681dd8",
+  "date": "2026-12-31"
+ },
+ "/guides/ghar-ke-liye-trishul-kaise-chune.html": {
+  "hash": "ab70498a06b50540",
+  "date": "2026-12-31"
+ },
+ "page:/guides/ghar-ke-liye-trishul-kaise-chune.html": {
+  "hash": "8cdf439cfa4413b3",
+  "date": "2026-12-31"
+ },
+ "page:/guides/wireless-keyboard-mouse-desk-accessories.html": {
+  "hash": "66cdbbbd764726e5",
   "date": "2026-12-31"
  }
 }
