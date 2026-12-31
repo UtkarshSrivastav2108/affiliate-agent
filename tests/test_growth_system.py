@@ -142,7 +142,7 @@ class TestIgPage(unittest.TestCase):
         for a, b in re.findall(r'<li id="p-([A-Z0-9]{10})"><a class="it" href="https://www\.amazon\.in/dp/([A-Z0-9]{10})', html):
             self.assertEqual(a, b)
         self.assertEqual(html.count("play.google.com"), 1)
-        self.assertIn("referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dshivoham_ig", html)
+        self.assertIn("referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dshop_page", html)
 
     def test_instagram_tag_configured(self):
         self.assertEqual(json.loads((ROOT / "data" / "tracking-ids.json").read_text()).get("instagram"), "goingsocialig-21")

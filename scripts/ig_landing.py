@@ -8,13 +8,15 @@ import html
 import re
 
 HANDLE = "bholenath.ki.katha"
-APP = "https://play.google.com/store/apps/details?id=com.goingsocial.shivoham&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dshivoham_ig"
+APP = "https://play.google.com/store/apps/details?id=com.goingsocial.shivoham&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dshop_page"
 WALLPAPERS = "https://going-social-apps.web.app/hi/mahadev-wallpaper/?utm_source=instagram&utm_medium=social&utm_campaign=ig_page"
 # (section id, heading, line under it, [(ASIN, Hindi name, what to check)]). An item that leaves the catalogue disappears here too.
-# First group (owner, 31 Dec 2026): each ready reel names one of these and says "link profile par hai". Keep the order.
+# First group (owner, 31 Dec 2026): each ready reel names one of these and says "link profile par hai". The first three are the reels of 2, 3 and 4 Jan 2027.
 # No photos: we hold no licensed photo of these exact products, and store photos may only come from Amazon's API.
 REEL = [
+    ("B084FFQK38", "शिव जी की मूर्ति, गाड़ी के लिए", "ऐक्रेलिक, दोनों तरफ़ से दिखने वाली"),
     ("B0B18R54LD", "पंचमुखी रुद्राक्ष माला", "108 दाने"),
+    ("B09WK9BG2J", "त्रिशूल, डमरू, रुद्राक्ष कीचेन", "चाबी के लिए"),
     ("B0D7MM7SLT", "पीतल का त्रिशूल, ॐ और स्वस्तिक", "मुख्य दरवाज़े के लिए"),
     ("B0GGRWS65G", "त्रिशूल, ॐ और डमरू वाली मूर्ति", "रेज़िन, 4.5 इंच"),
     ("B0CWY34GHS", "शिव जी की पेंटिंग, 5 पैनल", "फ्रेम के साथ"),
@@ -22,8 +24,6 @@ REEL = [
     ("B0C2KG7KM8", "आदियोगी शिव पेंटिंग", "5 हिस्सों का सेट"),
     ("B0BGM5VH4S", "चंदन अगरबत्ती", "रोज़ की पूजा के लिए"),
     ("B0D35XL1N2", "महादेव LED वॉल हैंगिंग", "रोशनी वाली"),
-    ("B084FFQK38", "शिव जी की मूर्ति, गाड़ी के लिए", "ऐक्रेलिक, दोनों तरफ़ से दिखने वाली"),
-    ("B09WK9BG2J", "त्रिशूल, डमरू, रुद्राक्ष कीचेन", "चाबी के लिए"),
     ("B0GV9DND8V", "शिव परिवार की पेंटिंग", "दीवार पर टाँगने वाली"),
     ("B0D9KB25P5", "महादेव मूर्ति, डैशबोर्ड वाली", "12.7 सेमी"),
     ("B0CP9VC4TY", "अगरबत्ती, 6 खुशबू", "100 स्टिक"),
@@ -32,7 +32,7 @@ REEL = [
     ("B09MMFCCX2", "त्रिशूल, ॐ, स्वस्तिक कीचेन", "मेटल"),
     ("B0FWKK76M1", "कमल वाला दीया स्टैंड", "टीलाइट के लिए"),
 ]
-BEFORE_APP = 4   # the Shivoham block follows this many reel products
+BEFORE_APP = 17   # all reel products come before the Shivoham block (sales and app installs are measured apart)
 # Second group. Stock of B0CFDWCYLQ was not verified when this was written.
 TOP = [
     ("B0CFDWCYLQ", "पंचमुखी हनुमान जी की मूर्ति", "गाड़ी, घर या ऑफिस के लिए"),
@@ -116,7 +116,7 @@ def row(p, name, note, url, sid):
             f'<span><b>{e(name)}</b><small>{e(note)}</small></span><span class="go">{go}</span></a></li>')
 
 
-# Our own free app, right after the first reel products (owner, 31 Dec 2026).
+# Our own free app, after the reel products (owner, 31 Dec 2026).
 FREE = ('<section id="free" class="app" aria-labelledby="h-free"><div class="appcard">'
         '<img src="/assets/ig/shivoham-icon.png" width="72" height="72" alt="शिवोहम ऐप का आइकन">'
         '<div><h2 id="h-free">शिवोहम ऐप</h2><p>महादेव के वॉलपेपर, सुविचार और श्लोक। हमारा अपना फ्री Android ऐप।</p></div></div>'
