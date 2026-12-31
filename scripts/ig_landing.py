@@ -9,6 +9,7 @@ import re
 
 HANDLE = "bholenath.ki.katha"
 APP = "https://play.google.com/store/apps/details?id=com.goingsocial.shivoham&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio"
+WALLPAPERS = "https://going-social-apps.web.app/hi/mahadev-wallpaper/?utm_source=instagram&utm_medium=social&utm_campaign=ig_page"
 # (section id, heading, line under it, [(ASIN, Hindi name, what to check)]). An item that leaves the catalogue disappears here too.
 PICKS = [
     ("shiva", "घर की दीवार के लिए", "लेने से पहले दीवार की जगह नाप लें।", [
@@ -84,6 +85,14 @@ def row(p, name, note, url, sid):
             f'<span><b>{e(name)}</b><small>{e(note)}</small></span><span class="go">{go}</span></a></li>')
 
 
+# First on the page (31 Dec 2026): the reels bring devotees, not shoppers, so the free things come before the products.
+FREE = ('<section id="free" aria-labelledby="h-free"><h2 id="h-free">महादेव के फ्री वॉलपेपर</h2>'
+        '<p class="sub">अपने फ़ोन पर महादेव को सजाएँ। कोई पैसा नहीं।</p><ul>'
+        f'<li><a class="it" href="{e(WALLPAPERS)}" target="_blank" rel="noopener" data-ig-cat="free-wallpaper"><span><b>12 वॉलपेपर</b><small>सीधे डाउनलोड करें</small></span><span class="go">फ्री में लें</span></a></li>'
+        f'<li><a class="it" href="{e(APP)}" target="_blank" rel="noopener" data-ig-cat="shivoham-app"><span><b>शिवोहम ऐप</b><small>वॉलपेपर और श्लोक, Android के लिए</small></span><span class="go">ऐप खोलें</span></a></li>'
+        '</ul></section>')
+
+
 def render(products, sections, featured, url_for):
     """products: catalogue; sections: build_site.ig_sections(); featured: [(product, wishlink url, Hindi label)]; url_for(p): tagged link."""
     by = {str(p.get("asin", "")).upper(): p for p in products if p.get("asin")}
@@ -133,8 +142,9 @@ def render(products, sections, featured, url_for):
 <body data-ig-landing="1">
 <main class="wrap" id="main" tabindex="-1">
 <div class="hero"><picture><source srcset="/assets/ig/nandi.webp" type="image/webp"><img src="/assets/ig/nandi.jpg" width="720" height="1280" alt="नंदी के साथ विश्राम करते महादेव" fetchpriority="high"></picture>
-<div><h1>भोलेनाथ की कथा</h1><p>महादेव के भक्तों के लिए चुना हुआ सामान</p></div></div>
+<div><h1>भोलेनाथ की कथा</h1><p>फ्री वॉलपेपर और चुना हुआ सामान</p></div></div>
 <nav class="jump" aria-label="चीज़ें">{"".join(jump)}</nav>
+{FREE}
 {today}
 {"".join(blocks)}{empty}
 <section class="app" aria-labelledby="h-app"><img src="/assets/ig/shivling.webp" width="720" height="470" loading="lazy" alt="बादलों के बीच शिवलिंग के सामने झुका भक्त"><div><h2 id="h-app">महादेव के वॉलपेपर</h2>
