@@ -80,6 +80,33 @@ def redirect_sources():
     return _REDIRECT_SOURCES
 
 
+def store_link_issues(rel, text):
+    """Every store link must open one product: Amazon = https://www.amazon.in/dp/<ASIN> with exactly one tag; all store
+    links rel="sponsored nofollow"; a button never says Amazon when it opens Wishlink."""
+    import html as _html
+    from urllib.parse import parse_qsl
+    out = []
+    for m in re.finditer(r'<a\b([^>]*)>(.*?)</a>', re.sub(r"<!--.*?-->", "", text, flags=re.S), re.S):
+        h = re.search(r'\bhref="([^"]*)"', m.group(1))
+        url = _html.unescape(h.group(1)) if h else ""
+        u = urlparse(url)
+        host = u.netloc.lower()
+        amazon = re.fullmatch(r"(www\.)?amazon\.in|amzn\.(to|in)|a\.co", host)
+        if not amazon and not re.search(r"(^|\.)(wishlink\.com|flipkart\.com|meesho\.com|ekaro\.in|fktr\.in|myntr\.it|linkredirect\.in|linksredirect\.com)$", host):
+            continue
+        rel_attr = (re.search(r'\brel="([^"]*)"', m.group(1)) or ["", ""])[1].split()
+        if not {"sponsored", "nofollow"} <= set(rel_attr):
+            out.append(f"{rel}: store link without rel=sponsored nofollow: {url}")
+        if amazon:
+            if host != "www.amazon.in" or not re.fullmatch(r"/dp/[A-Z0-9]{10}/?", u.path):
+                out.append(f"{rel}: Amazon link is not a product link (/dp/<ASIN>): {url}")
+            if len([1 for k, _ in parse_qsl(u.query, keep_blank_values=True) if k == "tag"]) != 1:
+                out.append(f"{rel}: Amazon link needs exactly one tag: {url}")
+        elif "Amazon पर देखें" in m.group(2):
+            out.append(f"{rel}: button says Amazon but opens {host}: {url}")
+    return out
+
+
 def resolve(page, href):
     path = urlparse(href).path
     if path.startswith("/go/"):
@@ -129,6 +156,7 @@ for page in pages:
             continue
         elif not resolve(page, h):
             errors.append(f"{rel}: broken internal link: {h}")
+    errors += store_link_issues(rel, text)
     if has_affiliate and DISCLOSURE not in text:
         errors.append(f"{rel}: affiliate links but no Amazon Associate disclosure")
     for m in re.finditer(r'<article class="(?:card|pick|pcard)".*?</article>', text, re.S):
@@ -188,6 +216,13 @@ for page in pages:
             errors.append(f"{rel}: Amazon link without the Instagram tracking ID")
         if "₹" in text:
             errors.append(f"{rel}: price shown")
+        for h in hrefs:   # every shop link opens one product, never a shop front (ours, Amazon's or Wishlink's)
+            u = urlparse(h)
+            if re.search(r"(^|\.)(amazon\.in|wishlink\.com|goingsocial-deals\.netlify\.app)$", u.netloc) and re.fullmatch(r"/?|/formless\.realm/?", u.path) or h == "/":
+                errors.append(f"{rel}: link to a shop homepage: {h}")
+        ids = re.findall(r'<li id="(p-[A-Z0-9]{10})">', text)
+        if len(ids) != len(set(ids)):
+            errors.append(f"{rel}: product anchor used twice")
         for a in re.findall(r'<a [^>]*href="https://www\.(?:amazon\.in|wishlink\.com)[^>]*>', text):
             if 'rel="sponsored nofollow noopener"' not in a:
                 errors.append(f"{rel}: store link without rel=sponsored nofollow")

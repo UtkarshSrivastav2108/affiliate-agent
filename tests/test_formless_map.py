@@ -41,7 +41,7 @@ class BioPages(unittest.TestCase):
             if not f.exists():
                 continue
             t = f.read_text(encoding="utf-8")
-            i = t.find("आज की कथा से जुड़ी चीज़")
+            i = t.find("रील वाला सामान" if page == "ig.html" else "आज की कथा से जुड़ी चीज़")   # ig.html: the reel group is first
             self.assertGreater(i, 0, page)
             block = t[i:t.find("</section>", i)]
             self.assertIn("#ad · affiliate link", block)

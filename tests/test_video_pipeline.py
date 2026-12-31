@@ -634,6 +634,7 @@ class TestButtons(unittest.TestCase):
         self.assertEqual(bs.buy_label({"store": "amazon"}), "Amazon पर देखें")
         self.assertEqual(bs.buy_label({"store": "flipkart"}), "उत्पाद देखें")
         self.assertEqual(bs.buy_label({"store": "meesho"}), "उत्पाद देखें")
+        self.assertEqual(bs.buy_label({"store": "wishlink"}), "Wishlink पर देखें")   # names the page it opens
         src = (ROOT / "scripts" / "build_site.py").read_text()
         self.assertNotIn("Check price", src)
         self.assertIn("डील देखें", (ROOT / "scripts" / "coupon_pages.py").read_text())

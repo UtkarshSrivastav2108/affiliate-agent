@@ -266,7 +266,7 @@ if (typeof document !== "undefined") (function () {
       + '<div class="pcard__body"><div class="pcard__meta">' + meta + '</div>'
       + '<h3 class="pcard__title"><a href="' + GS.esc(it.url) + '">' + GS.esc(it.title) + '</a></h3>'
       + '<p class="pcard__blurb">' + GS.esc(it.blurb || "") + '</p>'
-      + '<div class="pcard__foot"><a class="gs-btn gs-btn--primary pcard__buy" href="' + GS.esc(it.buy) + '" target="_blank" rel="sponsored nofollow noopener"><span lang="hi">' + GS.esc(it.store === 'Amazon' ? 'Amazon पर देखें' : 'उत्पाद देखें') + '</span></a>'
+      + '<div class="pcard__foot"><a class="gs-btn gs-btn--primary pcard__buy" href="' + GS.esc(it.buy) + '" target="_blank" rel="sponsored nofollow noopener"><span lang="hi">' + GS.esc(/^https:\/\/(www\.)?wishlink\.com\//.test(it.buy) ? 'Wishlink पर देखें' : it.store === 'Amazon' ? 'Amazon पर देखें' : 'उत्पाद देखें') + '</span></a>'
       + '<p class="pcard__fine">Sold by the store · affiliate link</p></div></div></article>';
   }
 

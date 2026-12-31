@@ -113,7 +113,7 @@ class TestIgPage(unittest.TestCase):
         html = bs.ig_page(prods)
         for asin in re.findall(r"/dp/([A-Z0-9]{10})", html):
             self.assertIn(asin, live)
-        gone = ig_landing.PICKS[0][3][0][0]
+        gone = ig_landing.REEL[0][0]
         self.assertNotIn(gone, bs.ig_page([p for p in prods if p.get("asin") != gone]))
         self.assertNotIn("₹", html)
         self.assertNotIn("cta.js", bs.snippet_for("ig.html", ""))
@@ -121,6 +121,28 @@ class TestIgPage(unittest.TestCase):
         self.assertGreater(len(buttons), 10)
         for url, store in buttons:   # a button names the store it really opens (30 Dec 2026: two said Amazon but went to Wishlink)
             self.assertIn({"Amazon": "https://www.amazon.in/", "Wishlink": "wishlink.com/"}.get(store, "https://"), url)
+
+    def test_reel_products_come_first_then_app_then_the_rest(self):
+        import build_site as bs
+        import ig_landing
+        html = bs.ig_page(json.loads((ROOT / "data" / "products.json").read_text()))
+        ids = re.findall(r'<li id="p-([A-Z0-9]{10})">', html)
+        want = [a for a, _, _ in ig_landing.REEL + ig_landing.TOP]
+        self.assertEqual(ids[:len(want)], want)
+        self.assertEqual(len(ids), len(set(ids)))
+        for a in ("B0DPVCGGXJ", "B0FN6BPW8J", "B07LF3PQYF"):   # two room heaters and a Buddha: not for this page
+            self.assertNotIn(a, ids)
+        self.assertEqual(html[:html.index('id="free"')].count('<li id="p-'), ig_landing.BEFORE_APP)
+        self.assertIn("#ad · affiliate link", html[html.index('id="reel"'):html.index('id="free"')])
+
+    def test_every_product_has_its_own_anchor_and_the_app_is_separate(self):
+        import build_site as bs
+        html = bs.ig_page(json.loads((ROOT / "data" / "products.json").read_text()))
+        self.assertEqual(html.count('<li id="p-'), html.count('<a class="it"'))
+        for a, b in re.findall(r'<li id="p-([A-Z0-9]{10})"><a class="it" href="https://www\.amazon\.in/dp/([A-Z0-9]{10})', html):
+            self.assertEqual(a, b)
+        self.assertEqual(html.count("play.google.com"), 1)
+        self.assertIn("referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dshivoham_ig", html)
 
     def test_instagram_tag_configured(self):
         self.assertEqual(json.loads((ROOT / "data" / "tracking-ids.json").read_text()).get("instagram"), "goingsocialig-21")

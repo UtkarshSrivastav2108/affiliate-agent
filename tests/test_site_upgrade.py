@@ -294,6 +294,25 @@ class TestAnalyticsContract(unittest.TestCase):
             self.assertIn(f'"{ev}"', site)                                  # sent by site.js
         self.assertNotIn("search_used\", { q", site)                        # never the search text itself
 
+    @unittest.skipUnless(shutil.which("node"), "node not installed")
+    def test_store_click_carries_product_page_channel_and_campaign(self):
+        r = subprocess.run(["node", "--test", str(ROOT / "tests" / "js" / "track.test.mjs")], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout[-2000:] + r.stderr[-500:])
+
+    def test_store_link_rules(self):
+        src = (ROOT / "scripts" / "check_site.py").read_text()
+        ns = {"re": __import__("re"), "urlparse": __import__("urllib.parse").parse.urlparse}
+        exec(src[src.index("def store_link_issues"):src.index("def resolve(page, href)")], ns)
+        def issues(href, rel="sponsored nofollow noopener", text="Amazon पर देखें"):
+            return len(ns["store_link_issues"]("x.html", f'<a class="b" href="{href}" rel="{rel}"><span>{text}</span></a>'))
+        self.assertEqual(issues("https://www.amazon.in/dp/B084FFQK38?tag=a-21"), 0)
+        self.assertEqual(issues("https://www.amazon.in/dp/B084FFQK38?tag=a-21", rel="sponsored noopener"), 1)
+        for bad in ("/dp/B084FFQK38", "/dp/B084FFQK38?tag=a-21&amp;tag=b-21", "/?tag=a-21", "/s?k=shiva&amp;tag=a-21", "/dp/B084?tag=a-21"):
+            self.assertEqual(issues("https://www.amazon.in" + bad), 1, bad)
+        self.assertEqual(issues("https://amzn.to/abc"), 2)
+        self.assertEqual(issues("https://www.wishlink.com/share/x"), 1)
+        self.assertEqual(issues("https://www.wishlink.com/share/x", text="Wishlink पर देखें"), 0)
+
     def test_storage_is_guarded_and_clearable(self):
         site = (ROOT / "deals-site" / "assets" / "site.js").read_text()
         self.assertIn("try { var v = localStorage.getItem", site)

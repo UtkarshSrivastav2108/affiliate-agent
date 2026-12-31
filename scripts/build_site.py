@@ -317,10 +317,14 @@ def store_label(p):
 
 
 BUY_AMAZON, BUY_OTHER, BUY_DEAL = "Amazon पर देखें", "उत्पाद देखें", "डील देखें"
+BUY_WISHLINK = "Wishlink पर देखें"
 
 
 def buy_label(p):
-    """Owner rule (29 Nov 2026): Hindi buttons. Amazon products -> "Amazon पर देखें", other stores -> "उत्पाद देखें"."""
+    """Owner rule (29 Nov 2026): Hindi buttons. Amazon products -> "Amazon पर देखें", other stores -> "उत्पाद देखें".
+    The button names the page it really opens: a Wishlink share link says Wishlink, even if Amazon sells the product."""
+    if p.get("store") == "wishlink":
+        return BUY_WISHLINK
     return BUY_AMAZON if store_label(p) == "Amazon" else BUY_OTHER
 
 
@@ -539,8 +543,8 @@ def formless_featured(products, tag, limit=4):
     if not rows:
         return ""
     cards = "".join(card(p, tag, placement="formless-today") for p, _, _ in rows)
-    wls = "".join(f'<li style="margin:8px 0"><a class="gs-btn" href="{e(wl)}" target="_blank" rel="sponsored nofollow noopener">'
-                  f'Wishlink पर देखें: {e(label)}</a></li>' for _, wl, label in rows)
+    wls = "".join(f'<li style="margin:8px 0"><a class="gs-btn" href="{e(wl)}" target="_blank" rel="sponsored nofollow noopener" data-key="{e(pkey(p))}" data-placement="formless-today">'
+                  f'Wishlink पर देखें: {e(label)}</a></li>' for p, wl, label in rows)
     return (f'<section class="gs-section ff-today" aria-labelledby="h-ff-today" lang="hi">'
             f'<h2 id="h-ff-today">आज की कथा से जुड़ी चीज़</h2>'
             f'<p class="gs-fine">Formless Realm की reels में दिखी चीज़ें। फोटो और आज की कीमत store पेज पर। #ad · affiliate link</p>'

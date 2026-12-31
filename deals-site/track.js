@@ -4,6 +4,8 @@
  * to GA4 (gtag) and/or Google Tag Manager's dataLayer with the same name and params (GA4_MEASUREMENT_ID /
  * GTM_CONTAINER_ID at build time; scripts/analytics_tags.py). No personal data: only event names, page paths,
  * store/product ids, categories, offer ids, the traffic source, and counts (search sends query LENGTH, never text).
+ * Every event carries page, channel ("instagram" on /ig.html, else "web"), source and, for tagged visits, utm_medium and
+ * utm_campaign (kept for the tab session). A store click also carries the product id.
  * GA4 key event to mark in the GA4 UI: affiliate_click.
  *
  * GA4 receives standard/recommended names (one GA4 event per site event; Umami keeps the site names below):
@@ -26,6 +28,7 @@
  *   telegram_cta_impression     sticky Telegram bar shown            (cta.js)
  *   telegram_cta_click          "Join Telegram" in the bar tapped     (cta.js)
  *   telegram_cta_dismiss        bar dismissed for the session         (cta.js)
+ *   app_play_click              link to one of our Android apps on Google Play (app id, placement); separate from shop clicks
  *   under299_product_click      "View Deal" on /under-299.html        (data-track attributes)
  *   under299_share              share button used (method: web-share | copy)
  *   bank_offer_calculator_use   calculator used (tool, store, amount band; never the exact amount)
@@ -37,7 +40,7 @@
   var ALLOWED = { affiliate_outbound_clicked: 1, telegram_cta_impression: 1, telegram_cta_click: 1, telegram_cta_dismiss: 1,
     under299_product_click: 1, under299_share: 1, bank_offer_calculator_use: 1, bank_offer_affiliate_click: 1,
     search_used: 1, search_result_clicked: 1, filter_applied: 1, sort_changed: 1, product_card_clicked: 1,
-    product_detail_viewed: 1, wishlist_added: 1, collection_clicked: 1, theme_toggle: 1, ig_landing_view: 1, ig_category_click: 1,
+    product_detail_viewed: 1, wishlist_added: 1, collection_clicked: 1, theme_toggle: 1, ig_landing_view: 1, ig_category_click: 1, app_play_click: 1,
     newsletter_signup_submit: 1, push_optin_shown: 1, push_optin_dismissed: 1, push_optin_subscribed: 1, category_viewed: 1 };
   var GA_NAME = { affiliate_outbound_clicked: "affiliate_click", product_detail_viewed: "view_item",
     product_card_clicked: "select_item", search_result_clicked: "select_item", search_used: "search",
@@ -66,17 +69,31 @@
     for (var k in STORES) { if (host === k || host.slice(-k.length - 1) === "." + k) return STORES[k]; }
     return null;
   }
-  function source() {
+  // Where the visit came from. A tagged link (utm_source/medium/campaign) sets all three for the whole tab session, so
+  // they are still known when the visitor opens a product two pages later. Without tags: the site that sent the visitor.
+  function label(v) { v = String(v || ""); return v.indexOf("@") >= 0 ? "" : v.replace(/[^\w.~-]+/g, "_").slice(0, 60); }
+  function visit() {
+    var v = { source: "", medium: "", campaign: "" };
     try {
-      var q = new URLSearchParams(location.search);
-      var s = q.get("utm_source");
-      if (s) { sessionStorage.setItem("gs_src", s); return s; }
-      return sessionStorage.getItem("gs_src") || (document.referrer ? new URL(document.referrer).hostname : "direct");
-    } catch (e) { return "unknown"; }
+      var q = new URLSearchParams(location.search), ref = "";
+      v = { source: label(q.get("utm_source")), medium: label(q.get("utm_medium")), campaign: label(q.get("utm_campaign")) };
+      if (!v.source) {
+        try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
+        v = { source: ref && ref !== location.hostname ? ref : "direct", medium: "", campaign: "" };
+        var old = JSON.parse(sessionStorage.getItem("gs_visit") || "null");
+        if (old && old.source) return old;
+      }
+      sessionStorage.setItem("gs_visit", JSON.stringify(v));
+    } catch (e) { v.source = v.source || "unknown"; }
+    return v;
   }
-  var src = source();
+  var from = visit();
+  // The page's own channel = the Amazon tracking ID its links carry: ig.html is the Instagram page, the rest is web.
+  function channel() { return document.body && document.body.hasAttribute("data-ig-landing") ? "instagram" : "web"; }
   function clean(data) {
-    var out = { page: location.pathname, source: src };
+    var out = { page: location.pathname, channel: channel(), source: from.source };
+    if (from.medium) out.utm_medium = from.medium;
+    if (from.campaign) out.utm_campaign = from.campaign;
     for (var k in data || {}) {
       var v = data[k];
       if (typeof v === "number" || typeof v === "boolean") out[k] = v;
@@ -124,6 +141,11 @@
     }
     var url;
     try { url = new URL(a.href); } catch (e) { return; }
+    if (url.hostname === "play.google.com" && url.searchParams.get("id")) {   // our own app, never counted as a shop click
+      var spot = a.closest("[data-placement]");
+      window.gsTrack("app_play_click", { app: url.searchParams.get("id"), placement: spot ? spot.getAttribute("data-placement") : "" });
+      return;
+    }
     var store = storeOf(url.hostname), network = "", goCard = null;
     if (!store && url.hostname === location.hostname && /^\/go\/[A-Za-z0-9_-]+$/.test(url.pathname)) {
       // our coupon redirect (/go/<coupon-id> -> affiliate network): a store click too
@@ -137,8 +159,9 @@
     var cat = card ? (card.getAttribute("data-category") || card.getAttribute("data-cat") ||
       ((card.querySelector(".tag, .pick-top span:last-child") || {}).textContent || "")) : (document.body.getAttribute("data-category") || "");
     var place = a.closest("[data-placement]");
+    var keyed = a.closest("[data-key]");   // Wishlink/network links have no ASIN in the URL: use the product they sit on
     var tag = url.searchParams ? (url.searchParams.get("tag") || "") : "";
-    window.gsTrack("affiliate_outbound_clicked", { store: store, product: goCard ? ("coupon:" + goCard.getAttribute("data-cpn")) : (m ? m[1] : url.pathname.slice(0, 60)),
+    window.gsTrack("affiliate_outbound_clicked", { store: store, product: goCard ? ("coupon:" + goCard.getAttribute("data-cpn")) : (m ? m[1] : (keyed && keyed.getAttribute("data-key")) || url.pathname.slice(0, 60)),
       category: cat.trim().slice(0, 40), network: network, tag: tag,
       placement: place ? place.getAttribute("data-placement") : (goCard ? "coupon" : (document.body.getAttribute("data-product") ? "detail" : "")), alias: "outbound" });
   }, true);
