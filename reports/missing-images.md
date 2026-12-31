@@ -107,7 +107,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09M789BBH nantan Handicrafts Love Couple Showpiece for Anniversary and Wedding Gifts
 - B09MMFCCX2 Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain
 - B09MSNCSTN LAZYBEEE 24'' Table Top Mini Christmas Tree with LED Lights & 30 Ornaments
-- B09NRBHC8C REFULGIX 3D Moon Lamp 15 cm with Wooden Stand
+- B09NRBHC8C REFULGIX Rotating Sunset Projection Lamp with Remote
 - B09NSHQC2H Lifelong Electric Hot Water Bag
 - B09RB7BR2C AbhiKalpya Wall Photo Frame Collage, Set of 16
 - B09RXY328G VM DECOR Wooden Floating Wall Shelves, Set of 4 (Teak)

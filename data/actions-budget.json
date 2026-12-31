@@ -2868,8 +2868,16 @@
   "52917532497": {
    "name": "Coupon refresh",
    "minutes": 3
+  },
+  "52929601524": {
+   "name": "Blogger posts",
+   "minutes": 1
+  },
+  "52925203283": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 2984,
- "checked_at": "2026-12-31T13:11"
+ "used": 2986,
+ "checked_at": "2026-12-31T13:57"
 }
