@@ -94,6 +94,7 @@ def esc(s):
 
 BUTTON_PRODUCT = "उत्पाद देखें"
 CTA_HI = "उत्पाद देखने के लिए नीचे दिए गए बटन पर क्लिक करें"
+SHARE_HI = "किसी के काम आए तो यह पोस्ट उन्हें भेज दीजिए।"
 DISCLOSURE_HI = "#ad"  # owner (30 Nov 2026): no commission sentence; the short ad label stays (Amazon/ASCI rules)
 
 
@@ -120,8 +121,8 @@ def message(p, tag):
         f"{ICONS.get(p['category'], '🏷️')} <b>{esc(p['title'])}</b>\n\n"
         f"{esc(lead_hi(p))}\n\n"
         f"👇 {CTA_HI}\n"
-        f"🛒 <a href=\"{link(p, tag)}\">{store} पर देखें</a>\n"
-        f"🛍️ पूरी शॉप: https://wishlink.com/formless.realm\n\n"
+        f"🛒 <a href=\"{link(p, tag)}\">{store} पर देखें</a>\n\n"
+        f"{SHARE_HI}\n\n"
         f"<i>{DISCLOSURE_HI} · affiliate link</i>"
     )
 

@@ -124,6 +124,12 @@ FREE = ('<section id="free" class="app" aria-labelledby="h-free"><div class="app
         f'<a class="wl" href="{e(WALLPAPERS)}" target="_blank" rel="noopener" data-ig-cat="free-wallpaper">बिना ऐप के 12 वॉलपेपर देखें</a></section>')
 
 
+# Our Telegram channel (owner, 31 Dec 2026: bring people from our own pages to @goingsocial). Below the reel products, so the sales test stays readable.
+JOIN = ('<section id="telegram" class="app" aria-labelledby="h-tg"><h2 id="h-tg">Telegram पर जुड़िए</h2>'
+        '<p>रोज़ चुना हुआ सामान सीधे आपके फोन पर। जुड़ना फ्री है, जब चाहें छोड़ दें।</p>'
+        '<a class="big" style="margin-top:14px" href="https://t.me/goingsocial" target="_blank" rel="noopener" data-placement="ig-telegram" data-ig-cat="telegram">@goingsocial से जुड़ें</a></section>')
+
+
 # A reel or story sticker can point at one product: /ig.html#p-<ASIN>. That product then moves to the top of the page.
 ONE = ('<section id="one" aria-labelledby="h-one" hidden><h2 id="h-one">रील वाली चीज़</h2>'
        '<p class="sub">फोटो, कीमत और स्टॉक स्टोर पर देखें। <span class="ad">#ad · affiliate link</span></p><ul></ul></section>')
@@ -201,6 +207,7 @@ def render(products, sections, featured, url_for):
 {ONE}
 {lead}
 {FREE}
+{JOIN}
 {tail}
 {today}
 {"".join(blocks)}{empty}
