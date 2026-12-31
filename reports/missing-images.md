@@ -1,21 +1,21 @@
 # Product images (2026-12-31)
 
-- Products: 263
+- Products: 289
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 224
+- Photo not available (compact panel, title + store button shown): 250
 - Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 263 (39 representative, 224 tile)
+- Products with a verified image: 289 (39 representative, 250 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 224 unavailable
+- By status: 39 representative, 250 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (224)
+## Products still needing an exact photo (250)
 
 - 1408856778 Harry Potter : The Complete Collection (Set of 7 Books)
 - 1526620294 Harry Potter 1-3 Box Set
@@ -39,8 +39,10 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B01MSAR9DS Pigeon by Stovekraft 1.5 Litre Stainless Steel Hot Electric Kettle
 - B074RHMP5R Expressions Polar Electric Bed Warmer - Electric Under Blanket, Single Bed
 - B0756K5DYZ Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar
+- B077D7382D The Bangalore Press English Table Top Calendar - 2027 (Pack of 4)
 - B078YVH3VF ESPLANADE Brass Sleeping Buddha Reclining Statue Showpiece
 - B07BMVVJFT Collectible India Laxmi Ganesh Idol Set with Hanging Bells Wooden Temple Base
+- B07BPGG972 Kartique Brass Ganesha Diya Wall Hanging with Bells for Puja Room
 - B07D17R2PP Philips BT3221 Beard Trimmer, 20 Settings, 90 Min Run Time
 - B07D2N8FDG Prestige Star Mixer Grinder, 750W, 3 Jars
 - B07FWWMJ6N ATMAH "Oh Not You Again" Coir Doormat
@@ -57,10 +59,14 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B07R5V2W1L Shining Diva Fashion Kundan Bridal Choker Necklace Set for Women (Green)
 - B07TTW14QL 24"/60cm Tabletop Artificial Mini Christmas Tree with LED Lights & Ornaments
 - B07VNFP3C2 Prestige 1.5 Litre Kettle 1500-watts, Red
+- B07VX71FZP Amazon Brand - Solimo 2000-Watts Room Heater (ISI certified, White)
 - B07XJYFM5V Gold Plated Apple Shaped Ganesha Car Dashboard Idol
 - B07XLZ5D7T Collectible India Laxmi Ganesh Set Idol Showpiece Metal Gold Plated
 - B07YLT853Z Milton Glassy 1000 Thermosteel Vacuum Insulated Flask with Jacket 1000 ml
+- B07YYV8GKK APPS2Car Magnetic Car Phone Holder Mount with Suction Cup
 - B07ZQBTZJ6 Onlymat "Don't Ring Bell" Coir Doormat
+- B081CSW3T7 Sacred Blessings Polyresin Radha Krishna Murti (16.5 x 10 x 27 cm)
+- B081CVM41K Sacred Blessings Polyresin Lord Radha Krishna Statue Idol Showpiece
 - B081WY4GBS Onlymat "Scrub The Floor" Coir Doormat
 - B0834Q1VK4 MILTON Delicious Lunch Box, 3 Steel Containers + Tumbler
 - B083KGR7BC MILTON Steel On 5 Tier Insulated Tiffin, 1.80 L
@@ -76,6 +82,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B08HZBFQC5 HUNTSMANS ERA Winter Beanie Cap, Neck Warmer and Gloves Set (3 Piece) Black
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
 - B08MV82R99 Bajaj Immersion Rod Heater
+- B08MZ6C2D9 Zamour Kashmiri Winter Women's Embroidered Woolen Shawl/Stole (Black)
 - B08P37S4Q4 Orient Electric Quartz Room Heater
 - B08PZ72J5G NUTRI MIRACLE Nut and Chocolate Gift Hamper for Corporate Events and Employees
 - B08QNGKVJN eCraftIndia Golden Metal Radha Krishna Idol with Diya Showpiece
@@ -90,6 +97,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0965L8WVH Sawcart Couple on Scooter Figurine Showpiece, 23 cm
 - B096XHWXGJ Mini Xmas Tree 24"/60cm Tabletop with LED String Lights & Ornaments
 - B09961Q2KF Home Self Design Cotton Table Runner, 4 Seater
+- B099RQFRQH RAINGLORY Windproof Travel Umbrella - Automatic Folding Umbrella, Black
 - B09GNT9WX7 12seasons Flower Jewellery Set for Women & Girls (Mehandi/Haldi/Bridal)
 - B09GVYMJJ2 Xiaomi Mi Beard Trimmer 2, Type-C Charging, LED Display
 - B09J8RBPPZ Vaseline Lip Tins Rosy Lips
@@ -105,6 +113,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09RXY328G VM DECOR Wooden Floating Wall Shelves, Set of 4 (Teak)
 - B09V35JR4L The Sikh Essential Gold Plated Khanda Sahib Ji Symbol, Car Dashboard
 - B09WK9BG2J M Men Style Shiva Trishul Rudraksha Damru Keychain
+- B09X6TLWSB Two Moustaches Brass 8.5 Inches Dancing Ganesha Idol with Gemstone Work
 - B09Y5FZK9N Pigeon 1.5 L Electric Kettle and Stainless Steel Water Bottle Combo
 - B09YN35WB8 Lux Inferno Mens Cotton Thermal Set (Charcoal Melange)
 - B09ZV8JZ9P Havells Electric Kettle Altro 1250 Watts 1.5 liters, Double Layered
@@ -116,6 +125,8 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0BCVW3TKJ kunya Moving Hand Solar Powered Ganesha Statue for Car Dashboard
 - B0BFCZTYJH Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration
 - B0BGQF49SZ Lifelong Infinia Plus Room Heater, 2000-Watt Blower Heater, ISI Certified
+- B0BH4W5LD4 CraftVatika Ganesha on Chair Idol with Brass Small Kuber Diya
+- B0BKT6BGFP Longway Hot Max 2000W/1000W Fan Room Heater
 - B0BPCQBCNP CELLO Diamond Kitchen Storage Containers, Set of 24 with Lids
 - B0BQN515DF KALP The Talking Diary - 2027 Dated Planner
 - B0BTD6QYCW 24 Inch Tabletop Mini Christmas Tree Set with Led Lights and Ball Ornaments
@@ -130,7 +141,10 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0C5MT21KB Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated
 - B0C6FG6TCM CraftVatika Metal Radha Krishna Idol Showpiece Diya with Gift Box
 - B0C6FKVC8W Lux Inferno Men's Thermal Set
+- B0CB833NHY CraftVatika Metal Radha Krishna Statue Showpiece (3.2 Inch)
 - B0CFDWCYLQ Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home & Office Sh
+- B0CFVN8ZJZ Longway Magma Fan Room Heater
+- B0CH18PGBP Longway Hot Max 2000/1000 W Fan Room Heater With ISI Approved (White)
 - B0CH3C3VFS Usha 2 Rod Quartz Heater
 - B0CH4Q3M2D ULTRA SHINE Metal Wall Art, Mountain with Deer
 - B0CHN76Y2H Sikhash Modern Art Canvas Paintings, Lord Shiva, Mahadev, Unframed, 27 X 15 inch
@@ -139,6 +153,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CHWFS59C SAF Wooden Framed Lord Shiva Canvas Wall Painting 24X24 Inch CR-273
 - B0CJVMHGC6 Andme Scented Candles for Home Decor (Pack of 5)
 - B0CKGVKL2F Mad Masters Lord Shiva Adiyogi Painting Photo Frame, 8x12 Inch
+- B0CKLNVLQS fizzytech Artificial Leaf Curtain Lights
 - B0CM3VLNF8 BEHOMA Metal Owls Votive Holder Mother and Child Set
 - B0CM8LW18Z ARK Faux Fur Woolen Stole for Women, Winter Warm Wedding Shawl, White
 - B0CMV64P7H Hasruna Enterprise Woolen Winter Cap with Neck Muffler and Hand Gloves Set
@@ -156,6 +171,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CVRXDBFN Ambrane 10000mAh Slim Power Bank, 22.5W, with Type-C Cable (Stylo 10)
 - B0CWCY1YHF BOOGYWOOGY Vande Bharat Express Toy Train Set
 - B0CWY34GHS SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76.2 x 45 cm)
+- B0CXL4HNJW CHHARIYA CRAFTS Metal Radha Krishna Statue Gold Plated Showpiece
 - B0CYHG36QS House Of Wemy Hanuman Ji Car Dashboard Idol, 2.75 in
 - B0D1R4P5JH M Men Style Lord Shiv Mahadev Bronze Keychain
 - B0D25C6QP2 Amazon Basics Artificial Plants with Pot, Pack of 8
@@ -186,9 +202,12 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0DNJXG174 fizzytech 120 LED Waterfall Curtain Lights, Warm White
 - B0DNW5W2D8 Diarymart Hard Bound New Year Planner Diary 2027, One Day a Page, A5
 - B0DP2S1Y2N Kaameri Bazaar Table Calendar 2027 for Office & Desk
+- B0DPC8B6T1 1iAM Happy New Year 2027 Multicolor Banner & Balloons with Pump, 123 Pieces
 - B0DPVCGGXJ Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black
 - B0DS9BTBJ6 UNOVATE Lord Hanuman Idol for Car Dashboard, Home, Office Desk
 - B0DT1PCM7F SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base
+- B0DTPD5Z2H AFTERSTITCH Swan Showpieces for Home Decor, Couple Gift (White Pair)
+- B0DYK6C285 Sounce Car Phone Holder Mount for Dashboard, Windshield, Air Vent
 - B0F2SJKH5J Hanuman Ji & Ganesha Idol for Car Dashboard Blessing Showpiece
 - B0F2TVC737 KRIDARSH Solar Aromatherapy Car Air Freshener
 - B0F5KGC7N7 Soul Spark Wedding Gift Couple Showpiece
@@ -219,10 +238,14 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0FZKLDB7C Purestory 2027 Desk Calendar 6 x 9 inches with Planner - Atomic Habits
 - B0G1YBM73M Livin'luxe Nataraja Round Embossed Wall Art
 - B0G2CQT8RD Christmas Wall Decorations LED Light Box
+- B0G2MK3HK6 LEDURE 2000W Velar Turbonite Room Heater with 1 Year Warranty
+- B0G2TX8J4P Kalnirnay English Big Size Calendar 2027
 - B0G2XNCZ4Y Phool Polar Express Christmas Gift Box
 - B0G3KXV7WV Jhingalala Diary 2027 Floral Hard Bound Daily & Monthly Planner
 - B0G3KZX8RY Jhingalala Diary 2027 Printed Hard Bound Daily & Monthly Planner
 - B0G3WKL185 Jagruk Journal 2027
+- B0G449KJXW PAPBOO 2027 A7 Desk Calendar with MDF Stand
+- B0G4SFWJCR Silberoly 2027 Happy New Year Decoration Kit - 42 Pcs with Banner
 - B0G4VNFCG9 New Year Diary 2027 with Dates, PU Leather Finish Hard Bound B5
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
 - B0GDXF45QN UNOVATE Hanuman Idol for Car Dashboard, Hanuman ji ki Murti
@@ -232,6 +255,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0GXQ78YY1 Brass Buddha Statue for Home Decor
 - B0H3769V5P HOMADORN Cotton Table Runner, Machine Washable
 - B0H6G1TFF6 Art Street Collage Photo Frames, Set of 10
+- B0H75NBTG3 MASIWEAR Kundan Choker Necklace Set with Jhumka Earrings & Tikka
 - B0H7PM42DY Gold Plated Kundan Choker Necklace Set with Earrings, Antique Bridal Jewellery
 - B0H8HZ5TLG Solar Car Dashboard Air Freshener with Rotating Perfume Diffuser
 - B0H9LK148H Orient Electric Heat Prime 1500W Immersion Water Heater Rod
@@ -240,5 +264,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0HLZ96K1V Rozi Decoration Christmas Tree Hanging Ornaments Set, 12 Pcs, Red
 - B0HN1SN4H5 Orient Electric Areva Pod Portable Room Heater
 - B0HN62XHNN Alicia Souza Interactive Calendoodler Calendar with Activities
+- B0HPT4RWP3 Papboo 2027 Essential Kit Gift Box 2027 Stationery Gift Set
+- B0HQ76MWCW New Year 2027, Kalnirnay Marathi Wall Calendar
 - B0HRTGVK23 Office-Decor Christmas Tree Ornaments Set, 10 Pcs Multicolor Xmas Decorations
 

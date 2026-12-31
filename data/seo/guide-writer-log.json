@@ -740,5 +740,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "saalgirah-ka-gift-kaise-chune"
+ },
+ {
+  "date": "2026-12-31",
+  "cluster": "smartwatch-comparison",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2026-12-31",
+  "cluster": "smartwatch-calling",
+  "lang": "hi",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

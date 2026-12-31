@@ -11,19 +11,18 @@
   "verified-auto-2026-12-27.json",
   "verified-auto-2026-12-28.json",
   "verified-auto-2026-12-29.json",
+  "verified-auto-2026-12-30.json",
   "verified-batch1-pending.json",
   "verified-batch1-rejected.json",
   "verified-batch1.json"
  ],
  "last_run": "2026-12-31",
  "last_results": {
-  "coupons": "3 live coupon(s); expired today 0; admitad: 175 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
-  "build": "build + checks + pre-deploy gate OK",
-  "deploy": "deployed",
+  "trending": "OK: queued 48 new candidates (48 with a trend signal) for manual review",
   "report": "reports/daily/2026-12-31.md"
  },
  "feed": {
-  "checked_at": "2026-12-30T08:53:43",
+  "checked_at": "2026-12-31T12:25:51",
   "local": {
    "valid": true,
    "items": 87,
@@ -42,7 +41,7 @@
    "profile": "https://www.pinterest.com/infogoingsocial/",
    "pins_listed": 25,
    "latest_pin": "2026-12-23T13:47:55+00:00",
-   "pins_last_7_days": 25,
+   "pins_last_7_days": 0,
    "latest_titles": [
     "Simple new year gift ideas for girlfriend, husband, boyfriend, friends",
     "घर में गणेश जी की मूर्ति कहाँ, किस दिशा में और कितनी रखें? परंपरा के अ",
@@ -51,6 +50,6 @@
    "feed_items_newer_than_latest_pin": 0
   }
  },
- "last_deploy_hash": "349b73651e1be59b4a321aff500c7b15fc61e665a7b3d3dc4901948b65f9eae1",
+ "last_deploy_hash": "dc1b6ec99c278d6b9af751649ba0dbc8cd6e7f978a124183afe10ad45b9ea001",
  "last_deploy": "2026-12-31"
 }

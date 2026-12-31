@@ -6127,9 +6127,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "This comes from Vastu and Feng Shui tradition, so treat it as cultural guidance rather than a rule with proven effects. Traditions also differ a little between sources.\n\nThe most common suggestions are these. Near the main entrance, a pair of elephants facing each other or placed on both sides of the door is associated with welcome and protection. In the living room, the north side is often recommended for prosperity and good fortune. In a study or work area, an elephant is linked with focus, wisdom and steadiness. In a bedroom, a pair is usually chosen to represent a stable relationship.\n\nMany people prefer a raised trunk as a symbol of good luck, while a lowered trunk is read as calm and longevity. Avoid bathrooms, the floor in busy passages and cluttered corners, and replace or repair a chipped piece if that matters to your family's beliefs.\n\nPractically, pick a size in proportion to the shelf or table, make sure the base sits flat, and keep it where children or swinging doors won't knock it over. Metal finishes are best wiped with a soft dry cloth, without harsh cleaners that can strip the coating.\n\nIf it helps, one option: Hastcraft Gold Metal African Elephant Showpiece. A gold metal African elephant tabletop figurine. It is a fit if you are refreshing a room's walls or shelves.\nhttps://goingsocial-deals.netlify.app/p/b0fsstxtx9.html?utm_source=quora&utm_medium=answer&utm_campaign=q-74bacd085a\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -6140,6 +6140,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -6434,9 +6448,9 @@
   },
   "rules_status": "platform-policy",
   "publish_path": "manual",
-  "draft": "",
-  "mentions_product": false,
-  "status": "discovered",
+  "draft": "You can stay warm without hiding the saree if you plan the fabric, blouse and one outer layer together.\n\nFor a night function, heavier fabrics such as velvet, Banarasi or Kanjeevaram silk are warmer than chiffon, georgette or net, and rich jewel tones or metallic work look lovely under evening lights. Pair it with a full or elbow sleeve blouse in velvet, brocade or silk. A closed neck or a lined blouse helps a lot.\n\nFor the outer layer, you have a few good options. A shawl or stole can be draped over both shoulders, or over one shoulder and pinned so it doesn't keep slipping. A long embroidered jacket or a cape gives more coverage and keeps your hands free. Choose a plain layer if the saree is heavily worked, and a richer one if the saree is simple.\n\nDon't forget the hidden warmth: a skin-toned thermal top that sits below your blouse neckline, and fitted thermal leggings or shapewear under the petticoat. Closed footwear or block heels are more comfortable on cold lawns than thin open sandals. Try the whole drape with the layer on before the day, so you know your pallu and pins stay in place while sitting, eating and taking photos.\n\nIf it helps, one option: ARK Faux Fur Woolen Stole for Women, Winter Warm Wedding Shawl, White. A white faux fur stole for winter weddings and parties. It is a fit if you want an everyday accessory.\nhttps://goingsocial-deals.netlify.app/p/b0cm8lw18z.html?utm_source=quora&utm_medium=answer&utm_campaign=q-408eab43d8\n\nIf it helps, one option: Fabture Woolen Shawl for Women Winter Wear Warm Shawls Green. A high-quality woolen shawl in green designed to pair with ethnic and casual winter outfits for women. It is a fit if you want an everyday accessory.\nhttps://goingsocial-deals.netlify.app/p/b0clhwy2wn.html?utm_source=quora&utm_medium=answer&utm_campaign=q-408eab43d8\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
   "published_url": "",
   "published_at": "",
   "error": "",
@@ -6447,6 +6461,20 @@
     "to": "discovered",
     "actor": "auto",
     "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
    }
   ],
   "posted_at": ""
@@ -8763,6 +8791,416 @@
   "history": [
    {
     "at": "2026-12-30T08:46:53",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-8ea7182c09": {
+  "id": "q-8ea7182c09",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-car-mobile-holder-is-the-best-all-around-in-India",
+  "url": "https://www.quora.com/Which-car-mobile-holder-is-the-best-all-around-in-India",
+  "community": "",
+  "title": "Which car mobile holder is the best all around in India?",
+  "excerpt": "Asks which car mobile holder is the best all-round choice in India.",
+  "discovered_at": "2026-12-31T12:18:50",
+  "source": "web-agent",
+  "product_asins": [
+   "B0DYK6C285",
+   "B07YYV8GKK",
+   "B07NZKVM78"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0DYK6C285: car, holder"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "There isn't one holder that is best for every car, so choose by where you will mount it and how rough your roads are.\n\nA clamp or cradle type grips the phone from the sides and is usually the safer choice for potholes and speed breakers. A magnetic type is much quicker for putting the phone on and off, but it depends on a strong magnet and a well placed metal plate, and a thick case weakens the hold.\n\nFor placement, a dashboard or windshield suction mount keeps the screen close to your line of sight, but strong summer heat can loosen the suction, especially on textured dashboards. Clean the surface first and use a flat, smooth spot. Air vent mounts avoid that problem, but check your vent shape (round vents often don't suit clip mounts), and a heavy phone can make the slats sag. Hot air from the heater can also warm the phone.\n\nBefore buying, check that it fits your phone's width with the cover on, that the joint locks firmly without drooping, and that you can attach and remove the phone with one hand. Wherever you fix it, keep it clear of your view of the road and away from airbag covers.\n\nIf it helps, one option: Sounce Car Phone Holder Mount for Dashboard, Windshield, Air Vent. A phone mount for a car dashboard, windshield or air vent. It is a fit if you are kitting out a car.\nhttps://goingsocial-deals.netlify.app/p/b0dyk6c285.html?utm_source=quora&utm_medium=answer&utm_campaign=q-8ea7182c09\n\nIf it helps, one option: APPS2Car Magnetic Car Phone Holder Mount with Suction Cup. A magnetic suction-cup phone holder for cars. It is a fit if you are kitting out a car.\nhttps://goingsocial-deals.netlify.app/p/b07yyv8gkk.html?utm_source=quora&utm_medium=answer&utm_campaign=q-8ea7182c09\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-31T12:18:50",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-f82fa1068c": {
+  "id": "q-f82fa1068c",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-is-the-best-car-mobile-phone-holder-mount-in-India-Where-can-I-buy-it",
+  "url": "https://www.quora.com/Which-is-the-best-car-mobile-phone-holder-mount-in-India-Where-can-I-buy-it",
+  "community": "",
+  "title": "Which is the best car mobile phone holder & mount in India? Where can I buy it?",
+  "excerpt": "Wants a recommendation for a car phone holder and mount in India, and where to buy it.",
+  "discovered_at": "2026-12-31T12:18:50",
+  "source": "web-agent",
+  "product_asins": [
+   "B07YYV8GKK",
+   "B07NZKVM78",
+   "B0DYK6C285"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0DYK6C285: car, holder, mount, phone"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, buy, where, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "The best one depends mostly on your car's dashboard, your phone's weight and the roads you drive on.\n\nIf you mostly drive on broken or bumpy roads, or your phone is large and heavy, go for a mechanical clamp that holds the sides and supports the bottom. If you mainly want quick one-hand use in city driving, a magnetic mount is very convenient. With a magnetic one, the metal plate usually goes on the phone or inside the case. Keep it away from the wireless charging coil if your phone charges wirelessly.\n\nFor the mounting point, suction cups work well on glass and smooth plastic but struggle on grainy dashboards, and they can let go after the car has been parked in the sun. Vent clips are easy to move between cars but need sturdy, straight slats. Adhesive bases hold firmly but are hard to shift and may leave a mark.\n\nAs for where to buy, both large online marketplaces and local car accessory shops carry them. Buying locally lets you test the grip and fit on your own car. Online gives you more designs, so check the return policy and confirm the supported phone width before ordering.\n\nIf it helps, one option: APPS2Car Magnetic Car Phone Holder Mount with Suction Cup. A magnetic suction-cup phone holder for cars. It is a fit if you are kitting out a car.\nhttps://goingsocial-deals.netlify.app/p/b07yyv8gkk.html?utm_source=quora&utm_medium=answer&utm_campaign=q-f82fa1068c\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-31T12:18:50",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-bc70f6fbda": {
+  "id": "q-bc70f6fbda",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-is-the-best-magnetic-phone-car-mount-in-India",
+  "url": "https://www.quora.com/Which-is-the-best-magnetic-phone-car-mount-in-India",
+  "community": "",
+  "title": "Which is the best magnetic phone car mount in India?",
+  "excerpt": "Asks for the best magnetic phone mount for a car in India.",
+  "discovered_at": "2026-12-31T12:18:50",
+  "source": "web-agent",
+  "product_asins": [
+   "B07YYV8GKK",
+   "B07NZKVM78",
+   "B0DYK6C285"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B07YYV8GKK: car, magnetic, mount, phone"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "With magnetic mounts, the details matter more than the brand name.\n\nFirst, magnet strength and contact. The phone should stay put when you give it a firm shake, with your usual case on. Thick, rugged or leather cases reduce the grip considerably. A metal plate or ring stuck on the outside of a thin case, or a case with built-in magnets that match the mount, holds better than a plate buried under a thick cover.\n\nSecond, the base. A suction cup is flexible and removable, but it needs a clean, smooth surface and can loosen in summer heat. Vent clips are compact but may droop with heavy phones. Adhesive pads are steady but more or less permanent.\n\nThird, the joint. A ball joint with a tightening collar should lock firmly, otherwise the phone slowly tilts on every speed breaker. A short, stiff arm vibrates less than a long one.\n\nA common mistake is placing the metal plate over the wireless charging area, which can block charging or cause heating. Also keep cards with magnetic stripes away from the magnet. If you regularly drive on very bad roads with a heavy phone, a side-clamp holder is a safer choice than any magnetic mount.\n\nIf it helps, one option: APPS2Car Magnetic Car Phone Holder Mount with Suction Cup. A magnetic suction-cup phone holder for cars. It is a fit if you are kitting out a car.\nhttps://goingsocial-deals.netlify.app/p/b07yyv8gkk.html?utm_source=quora&utm_medium=answer&utm_campaign=q-bc70f6fbda\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "skipped",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-31T12:18:50",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "draft_generated",
+    "to": "skipped",
+    "actor": "auto",
+    "note": "not answer-first (at least two helpful sentences before any product or link)"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-22491e83d5": {
+  "id": "q-22491e83d5",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-the-best-windproof-folding-umbrella-to-buy",
+  "url": "https://www.quora.com/What-is-the-best-windproof-folding-umbrella-to-buy",
+  "community": "",
+  "title": "What is the best windproof folding umbrella to buy?",
+  "excerpt": "Wants a recommendation for a windproof folding umbrella.",
+  "discovered_at": "2026-12-31T12:18:50",
+  "source": "web-agent",
+  "product_asins": [
+   "B099RQFRQH",
+   "B0CQRQK8L8",
+   "B0BVR7PGQ7"
+  ],
+  "score": 73.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B099RQFRQH: folding, umbrella, windproof"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 15,
+    "max": 15,
+    "why": "buyer-intent cues: ?, best, buy, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "No folding umbrella is truly storm proof, but some designs cope with wind far better than others, so judge the construction and not just the word \"windproof\" on the label.\n\nLook at the ribs first. Fibreglass or fibreglass-reinforced ribs flex and spring back, while thin aluminium or plain steel ribs tend to bend and stay bent. More ribs, around eight or more, generally spread the load better. A double canopy with vents lets gusts pass through and reduces the chance of it flipping.\n\nThen check the joints and shaft. Wobble when open, loose stitching at the rib tips or flimsy plastic hinges are the usual early failure points.\n\nThink about size too. A very compact umbrella is easy to carry but gives less cover, especially for your legs and bag in slanting rain. A wider canopy protects more but catches more wind and weighs more. Automatic open and close is handy when you are getting in or out of a vehicle, though it adds some weight and moving parts.\n\nTo make it last, angle the top into the wind, don't force the button or shaft, and dry it open before folding it away so the metal parts don't rust.\n\nIf it helps, one option: RAINGLORY Windproof Travel Umbrella - Automatic Folding Umbrella, Black. A black automatic folding umbrella described as windproof. It is a fit if you want an everyday accessory.\nhttps://goingsocial-deals.netlify.app/p/b099rqfrqh.html?utm_source=quora&utm_medium=answer&utm_campaign=q-22491e83d5\n\nDisclosure: I run Going Social Deals and this is an affiliate link.",
+  "mentions_product": true,
+  "status": "ready",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-31T12:18:50",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "discovered",
+    "to": "draft_generated",
+    "actor": "auto",
+    "note": "draft written"
+   },
+   {
+    "at": "2026-12-31T12:19:26",
+    "from": "draft_generated",
+    "to": "ready",
+    "actor": "auto",
+    "note": "passed draft checks"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-a56bf344b4": {
+  "id": "q-a56bf344b4",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "What-is-a-good-car-phone-holder-under-Rs-800",
+  "url": "https://www.quora.com/What-is-a-good-car-phone-holder-under-Rs-800",
+  "community": "",
+  "title": "What is a good car phone holder under Rs. 800?",
+  "excerpt": "Looking for a good car phone holder on a budget of under Rs. 800.",
+  "discovered_at": "2026-12-31T12:18:50",
+  "source": "web-agent",
+  "product_asins": [
+   "B0DYK6C285",
+   "B07YYV8GKK",
+   "B09V35JR4L"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0DYK6C285: car, holder, phone"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, what"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-31T12:18:50",
+    "from": null,
+    "to": "discovered",
+    "actor": "auto",
+    "note": "found via web-agent"
+   }
+  ],
+  "posted_at": ""
+ },
+ "q-558a538c4e": {
+  "id": "q-558a538c4e",
+  "platform": "quora",
+  "kind": "answer",
+  "discussion_id": "Which-can-be-a-good-New-Year-s-corporate-gift",
+  "url": "https://www.quora.com/Which-can-be-a-good-New-Year-s-corporate-gift",
+  "community": "",
+  "title": "Which can be a good New Year's corporate gift?",
+  "excerpt": "Looking for ideas for a New Year corporate gift.",
+  "discovered_at": "2026-12-31T12:18:50",
+  "source": "web-agent",
+  "product_asins": [
+   "B0HPT4RWP3",
+   "B0DPC8B6T1",
+   "B0G4SFWJCR"
+  ],
+  "score": 68.0,
+  "score_explanation": {
+   "relevance": {
+    "points": 40.0,
+    "max": 40,
+    "why": "shared terms with B0HPT4RWP3: gift, idea"
+   },
+   "recency": {
+    "points": 6,
+    "max": 20,
+    "why": "posting time unknown"
+   },
+   "rules": {
+    "points": 12,
+    "max": 25,
+    "why": "rules status platform-policy (Quora policy: helpful answers allowed, disclose affiliations, no affiliate links)"
+   },
+   "intent": {
+    "points": 10,
+    "max": 15,
+    "why": "buyer-intent cues: ?, which"
+   },
+   "commission": "not used for ranking"
+  },
+  "rules_status": "platform-policy",
+  "publish_path": "manual",
+  "draft": "",
+  "mentions_product": false,
+  "status": "discovered",
+  "published_url": "",
+  "published_at": "",
+  "error": "",
+  "history": [
+   {
+    "at": "2026-12-31T12:18:50",
     "from": null,
     "to": "discovered",
     "actor": "auto",

@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-31",
+ "size": 15,
+ "mix": {
+  "trending": 12,
+  "deal": 0,
+  "evergreen": 3
+ },
+ "note": "",
+ "items": [
+  {
+   "key": "B099RQFRQH",
+   "title": "RAINGLORY Windproof Travel Umbrella - Automatic Folding Umbrella, Black",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 52,
+   "deal_score": 0,
+   "base_score": 59.9,
+   "focus": false,
+   "final": 50.8,
+   "kind": "trending",
+   "trend": {
+    "source": "google-trends",
+    "detail": "'पाऊस' (rain, 500+) is trending in India today",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B07YYV8GKK",
+   "title": "APPS2Car Magnetic Car Phone Holder Mount with Suction Cup",
+   "category": "Car Accessories",
+   "store": "amazon",
+   "trend_score": 62,
+   "deal_score": 0,
+   "base_score": 51.2,
+   "focus": false,
+   "final": 50.4,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Car phone cradles have an Amazon Best Sellers category; this item's rank was not verified",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/electronics/1389407031"
+   }
+  },
+  {
+   "key": "B07BMVVJFT",
+   "title": "Collectible India Laxmi Ganesh Idol Set with Hanging Bells Wooden Temple Base",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 66.4,
+   "focus": true,
+   "final": 48.2,
+   "kind": "evergreen",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding and housewarming gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0HQ76MWCW",
+   "title": "New Year 2027, Kalnirnay Marathi Wall Calendar",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 66.4,
+   "focus": false,
+   "final": 46.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Panchang calendars are bought ahead of 1 January 2027",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DYK6C285",
+   "title": "Sounce Car Phone Holder Mount for Dashboard, Windshield, Air Vent",
+   "category": "Car Accessories",
+   "store": "amazon",
+   "trend_score": 62,
+   "deal_score": 0,
+   "base_score": 41.2,
+   "focus": false,
+   "final": 45.4,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Car phone cradles have an Amazon Best Sellers category; this item's rank was not verified",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/electronics/1389407031"
+   }
+  },
+  {
+   "key": "B0G2TX8J4P",
+   "title": "Kalnirnay English Big Size Calendar 2027",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 64.4,
+   "focus": false,
+   "final": 45.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year 2027 wall calendar demand",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0H75NBTG3",
+   "title": "MASIWEAR Kundan Choker Necklace Set with Jhumka Earrings & Tikka",
+   "category": "Fashion",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 63.9,
+   "focus": false,
+   "final": 44.8,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding season jewellery demand",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B07BPGG972",
+   "title": "Kartique Brass Ganesha Diya Wall Hanging with Bells for Puja Room",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 63.4,
+   "focus": false,
+   "final": 44.5,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year and housewarming gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0HPT4RWP3",
+   "title": "Papboo 2027 Essential Kit Gift Box 2027 Stationery Gift Set",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 60.4,
+   "focus": false,
+   "final": 43.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DPC8B6T1",
+   "title": "1iAM Happy New Year 2027 Multicolor Banner & Balloons with Pump, 123 Pieces",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 60.4,
+   "focus": false,
+   "final": 43.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year's Eve party decoration demand",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DTPD5Z2H",
+   "title": "AFTERSTITCH Swan Showpieces for Home Decor, Couple Gift (White Pair)",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 60.4,
+   "focus": false,
+   "final": 43.0,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "Wedding season couple gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B09V35JR4L",
+   "title": "The Sikh Essential Gold Plated Khanda Sahib Ji Symbol, Car Dashboard",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 20,
+   "deal_score": 0,
+   "base_score": 66.4,
+   "focus": false,
+   "final": 41.2,
+   "kind": "trending",
+   "trend": {
+    "source": "google-trends",
+    "detail": "'veer bal diwas 2026' is trending today; a related Sikh devotional item (inferred link)",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0G4SFWJCR",
+   "title": "Silberoly 2027 Happy New Year Decoration Kit - 42 Pcs with Banner",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 32,
+   "deal_score": 0,
+   "base_score": 55.4,
+   "focus": false,
+   "final": 40.5,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year's Eve party decoration demand",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0C5MT21KB",
+   "title": "Neodrift Ganesh Idol for Car Dashboard Real 24kt & 999 Silver Plated",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 72.7,
+   "focus": false,
+   "final": 36.4,
+   "kind": "evergreen",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Appears in Amazon.in Dashboard Figurines & Idols bestseller list; boosted by Diwali gifting tail",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/automotive/5816261031/ref=sr_bs_1_5816261031_1"
+   }
+  },
+  {
+   "key": "B0G1YBM73M",
+   "title": "Livin'luxe Nataraja Round Embossed Wall Art",
+   "category": "Shiva Paintings",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 72.4,
+   "focus": false,
+   "final": 36.2,
+   "kind": "evergreen",
+   "trend": null
+  }
+ ]
+}

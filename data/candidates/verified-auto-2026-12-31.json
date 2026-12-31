@@ -1,0 +1,82 @@
+[
+ {
+  "asin": "B08WJ8MFM4",
+  "title": "Indian Metal Embroidered Flag with Golden Rod for Car Dashboard and Bonnet",
+  "category": "Car Accessories",
+  "blurb": "An embroidered Indian flag on a rod for the car.",
+  "seen_at": "https://www.amazon.in/Indian-National-Embroided-Golden-Dashboard/dp/B08WJ8MFM4",
+  "trend": {
+   "source": "festival",
+   "detail": "Republic Day on 26 January",
+   "evidence_url": "https://www.amazon.in/patriotic-car-flags-india/s?k=patriotic+car+flags+india"
+  },
+  "discovered_at": "2026-12-31T12:28",
+  "source": "trending-agent",
+  "_stars": 4.1,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-31",
+  "verified_at": "2026-12-31T12:30",
+  "_evidence": "https://www.amazon.in/Indian-National-Embroided-Golden-Dashboard/dp/B08WJ8MFM4"
+ },
+ {
+  "asin": "B0GD252NS6",
+  "title": "KASTO Finger Protection Tape for Kite Flying, Cut-Resistant (1 m x 1.5 cm)",
+  "category": "Gifts & Decor",
+  "blurb": "Tape that protects fingers from kite string while flying.",
+  "seen_at": "https://www.amazon.in/Protection-Flying-KASTO-Protector-Cut-Resistant-Meterx1-5/dp/B0GD252NS6",
+  "trend": {
+   "source": "festival",
+   "detail": "Makar Sankranti and Uttarayan kite flying in mid-January",
+   "evidence_url": "https://www.ndtvshopping.com/hobby-leisure/kite-flying-accessories-from-finger-tapes-to-reels-10721699"
+  },
+  "discovered_at": "2026-12-31T12:28",
+  "source": "trending-agent",
+  "_stars": 5.0,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-31",
+  "verified_at": "2026-12-31T12:30",
+  "_evidence": "https://www.amazon.in/Protection-Flying-KASTO-Protector-Cut-Resistant-Meterx1-5/dp/B0GD252NS6"
+ },
+ {
+  "asin": "B0CRPGMM5V",
+  "title": "Mini 3D Paper Kite Frills (Pack of 4) for Makar Sankranti Decoration",
+  "category": "Home Decor",
+  "blurb": "Hanging paper kites for Makar Sankranti decoration.",
+  "seen_at": "https://www.amazon.in/TOYXE-Paper-Frill-sankranti-Decoration/dp/B0CRPGMM5V",
+  "trend": {
+   "source": "festival",
+   "detail": "Makar Sankranti in mid-January",
+   "evidence_url": "https://www.amazon.in/lohri-decoration/s?k=lohri+decoration&page=2"
+  },
+  "discovered_at": "2026-12-31T12:28",
+  "source": "trending-agent",
+  "_stars": 4.0,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-31",
+  "verified_at": "2026-12-31T12:30",
+  "_evidence": "https://www.amazon.in/TOYXE-Paper-Frill-sankranti-Decoration/dp/B0CRPGMM5V"
+ },
+ {
+  "asin": "B0CFHNDB75",
+  "title": "Party Propz White Backdrop with Triangle Hanging, Fairy Light - 13 Pcs",
+  "category": "Home Decor",
+  "blurb": "A white backdrop set with hangings and fairy lights.",
+  "seen_at": "https://www.amazon.in/Party-Propz-Triangle-Hanging-Decoration/dp/B0CFHNDB75",
+  "trend": {
+   "source": "festival",
+   "detail": "Lohri and Pongal home decoration",
+   "evidence_url": "https://www.amazon.in/pongal-decoration/s?k=pongal+decoration"
+  },
+  "discovered_at": "2026-12-31T12:28",
+  "source": "trending-agent",
+  "_stars": 3.5,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2026-12-31",
+  "verified_at": "2026-12-31T12:31",
+  "_evidence": "https://www.amazon.in/Party-Propz-Triangle-Hanging-Decoration/dp/B0CFHNDB75"
+ }
+]

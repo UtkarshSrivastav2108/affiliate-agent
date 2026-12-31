@@ -975,7 +975,8 @@
    }
   ],
   "channels": {
-   "site": "2026-11-29T01:59:57"
+   "site": "2026-11-29T01:59:57",
+   "telegram": "2026-12-31T12:12:04"
   },
   "title": "Portronics Pico 5W Mini Portable Bluetooth Speaker with Mic",
   "category": "Electronics",
@@ -1003,16 +1004,19 @@
    "expiry": null,
    "campaign_ids": [],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-11-29T01:59:57"
+    "site": "2026-11-29T01:59:57",
+    "telegram": "2026-12-31T12:12:04"
    },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": "likely 0% (audio product, price not captured; excluded until a price under/over ₹3,000 MRP is verified)"
-  }
+  },
+  "published_unverified": false
  },
  "B09V2W1PRB": {
   "key": "B09V2W1PRB",
@@ -4780,6 +4784,18 @@
     "at": "2026-12-30T22:08:44",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-31T12:12:04",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-31T12:12:04",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4788,7 +4804,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-30T22:08:44",
+  "status_at": "2026-12-31T12:12:04",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5497,6 +5513,18 @@
     "at": "2026-12-30T22:08:44",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-31T12:12:04",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-31T12:12:04",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5505,7 +5533,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2026-12-30T22:08:44",
+  "status_at": "2026-12-31T12:12:04",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6582,6 +6610,18 @@
     "at": "2026-12-30T22:08:44",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-31T12:12:04",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-31T12:12:04",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6590,7 +6630,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2026-12-30T22:08:44",
+  "status_at": "2026-12-31T12:12:04",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7737,6 +7777,18 @@
     "at": "2026-12-30T22:08:44",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-31T12:12:04",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-31T12:12:04",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7745,7 +7797,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-30T22:08:44",
+  "status_at": "2026-12-31T12:12:04",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -8852,6 +8904,18 @@
     "at": "2026-12-30T22:08:44",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2026-12-31T12:12:04",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2026-12-31T12:12:04",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -8860,7 +8924,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2026-12-30T22:08:44",
+  "status_at": "2026-12-31T12:12:04",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -51023,21 +51087,31 @@
    "category": "Home Decor",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
-   "affiliate_url": null,
-   "source_url": null,
+   "affiliate_url": "https://www.amazon.in/dp/B0FTZ893XQ?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FTZ893XQ",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
    "price_original_source": null,
    "discount_pct": null,
-   "rating": null,
+   "rating": 5.0,
    "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
    "expiry": null,
-   "campaign_ids": [],
-   "content_status": "none",
-   "last_published_at": {},
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
    "clicks": null,
    "orders": null,
    "commission": null,
@@ -51183,21 +51257,29 @@
    "category": "Gifts & Decor",
    "retailer": "Amazon India",
    "affiliate_source": "amazon-associates",
-   "affiliate_url": null,
-   "source_url": null,
+   "affiliate_url": "https://www.amazon.in/dp/B0CWCY1YHF?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CWCY1YHF",
    "price_current": null,
    "price_source": "unavailable (PA-API locked; page prices are internal only)",
    "price_original": null,
    "price_original_source": null,
    "discount_pct": null,
-   "rating": null,
+   "rating": 3.8,
    "review_count": null,
-   "availability": null,
-   "verified_at": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
    "expiry": null,
-   "campaign_ids": [],
-   "content_status": "none",
-   "last_published_at": {},
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
    "clicks": null,
    "orders": null,
    "commission": null,
@@ -54199,7 +54281,42 @@
   "stars": 4.1,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0C2KG7KM8",
+   "name": "ART RJ14 Adiyogi Shiva Painting for Wall Decoration, Set of 5",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0C2KG7KM8?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0C2KG7KM8",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.1,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CKGVKL2F": {
   "key": "B0CKGVKL2F",
@@ -54227,7 +54344,42 @@
   "stars": 4.2,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0CKGVKL2F",
+   "name": "Mad Masters Lord Shiva Adiyogi Painting Photo Frame, 8x12 Inch",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0CKGVKL2F?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CKGVKL2F",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.2,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07NZKVM78": {
   "key": "B07NZKVM78",
@@ -54255,7 +54407,42 @@
   "stars": 4.6,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B07NZKVM78",
+   "name": "Gold Art India Ganesha Gold Plated Idol for Car Dashboard",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B07NZKVM78?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B07NZKVM78",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.6,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "evergreen-car",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GDXF45QN": {
   "key": "B0GDXF45QN",
@@ -54285,7 +54472,44 @@
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0GDXF45QN",
+   "name": "UNOVATE Hanuman Idol for Car Dashboard, Hanuman ji ki Murti",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0GDXF45QN?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0GDXF45QN",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.6,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "evergreen-car",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44",
+    "telegram": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DS9BTBJ6": {
   "key": "B0DS9BTBJ6",
@@ -54315,7 +54539,44 @@
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0DS9BTBJ6",
+   "name": "UNOVATE Lord Hanuman Idol for Car Dashboard, Home, Office Desk",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0DS9BTBJ6?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DS9BTBJ6",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.4,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "evergreen-car",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44",
+    "telegram": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0F2TVC737": {
   "key": "B0F2TVC737",
@@ -54343,7 +54604,39 @@
   "stars": 3.5,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0F2TVC737",
+   "name": "KRIDARSH Solar Aromatherapy Car Air Freshener",
+   "category": "Car Accessories",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0F2TVC737?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0F2TVC737",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.5,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "evergreen-car"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DFTM4Q66": {
   "key": "B0DFTM4Q66",
@@ -54371,7 +54664,43 @@
   "stars": 4.3,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0DFTM4Q66",
+   "name": "ArtX 7 Horses Vastu Frame Wall Art Painting, 58 x 45 cm",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0DFTM4Q66?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DFTM4Q66",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.3,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08WCG84TK": {
   "key": "B08WCG84TK",
@@ -54399,7 +54728,41 @@
   "stars": 4.3,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B08WCG84TK",
+   "name": "KridayKraft Kissing Swan Pair Showpiece, 14 cm Golden Aluminium",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B08WCG84TK?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B08WCG84TK",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.3,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08Z23M5LT": {
   "key": "B08Z23M5LT",
@@ -54429,7 +54792,45 @@
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B08Z23M5LT",
+   "name": "Craftomanic Meditating Buddha Statue for Home Decor, 23cm",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B08Z23M5LT?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B08Z23M5LT",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.3,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44",
+    "telegram": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BZM9WXSQ": {
   "key": "B0BZM9WXSQ",
@@ -54459,7 +54860,45 @@
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0BZM9WXSQ",
+   "name": "The Advitya Polymarble Meditating Buddha Statue",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0BZM9WXSQ?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0BZM9WXSQ",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.3,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44",
+    "telegram": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DKP5W67H": {
   "key": "B0DKP5W67H",
@@ -54487,7 +54926,41 @@
   "stars": 4.5,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0DKP5W67H",
+   "name": "Mimikry 2027 Desk Calendar, Aesthetic Standing Desktop",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0DKP5W67H?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DKP5W67H",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.5,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HN62XHNN": {
   "key": "B0HN62XHNN",
@@ -54515,7 +54988,41 @@
   "stars": 4.5,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0HN62XHNN",
+   "name": "Alicia Souza Interactive Calendoodler Calendar with Activities",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0HN62XHNN?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0HN62XHNN",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.5,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DCVPMR83": {
   "key": "B0DCVPMR83",
@@ -54543,7 +55050,42 @@
   "stars": 4.4,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0DCVPMR83",
+   "name": "Karigaari India Gold Finish Ganesh Idol for Car Dashboard",
+   "category": "Car Dashboard Idols",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0DCVPMR83?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DCVPMR83",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.4,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "evergreen-car",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G4VNFCG9": {
   "key": "B0G4VNFCG9",
@@ -54571,7 +55113,41 @@
   "stars": 5.0,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0G4VNFCG9",
+   "name": "New Year Diary 2027 with Dates, PU Leather Finish Hard Bound B5",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0G4VNFCG9?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0G4VNFCG9",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B009P2LKQ2": {
   "key": "B009P2LKQ2",
@@ -54599,7 +55175,43 @@
   "stars": 3.9,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B009P2LKQ2",
+   "name": "Bajaj Blow Hot 2000 Watts Fan Heater",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B009P2LKQ2?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B009P2LKQ2",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.9,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B091T61DWB": {
   "key": "B091T61DWB",
@@ -54627,7 +55239,43 @@
   "stars": 4.0,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B091T61DWB",
+   "name": "Bell Electric Blanket Single Bed, Four Heat Settings",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B091T61DWB?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B091T61DWB",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CNY17TTZ": {
   "key": "B0CNY17TTZ",
@@ -54655,7 +55303,43 @@
   "stars": 4.0,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0CNY17TTZ",
+   "name": "Antil's Soft Velvet Electric Rechargeable Hot Water Heating Bag",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0CNY17TTZ?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CNY17TTZ",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09Y5FZK9N": {
   "key": "B09Y5FZK9N",
@@ -54683,7 +55367,43 @@
   "stars": 3.9,
   "verified_at": "2026-12-30",
   "status_at": "2026-12-30T22:08:44",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B09Y5FZK9N",
+   "name": "Pigeon 1.5 L Electric Kettle and Stainless Steel Water Bottle Combo",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B09Y5FZK9N?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B09Y5FZK9N",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.9,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2026-12-30",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2026-12-30T22:08:44"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GNSHR53D": {
   "key": "B0GNSHR53D",
@@ -54701,7 +55421,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GNSHR53D",
+   "name": "Robustt Transparent Big Size Umbrella for Rain",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FDQDJD6M": {
   "key": "B0FDQDJD6M",
@@ -54719,7 +55465,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FDQDJD6M",
+   "name": "Portable Auto Travel Umbrella - Windproof, Auto Open/Close Button",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0B4H66M56": {
   "key": "B0B4H66M56",
@@ -54737,7 +55509,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0B4H66M56",
+   "name": "URVINOUS Big Size Windproof Umbrella, 3 Fold, Auto Open and Close (Black)",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DXD4WHKL": {
   "key": "B0DXD4WHKL",
@@ -54755,7 +55553,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DXD4WHKL",
+   "name": "Khannak Gold-Plated Kundan & Pearl Choker Necklace Set for Women",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07P3GRXN4": {
   "key": "B07P3GRXN4",
@@ -54773,7 +55597,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B07P3GRXN4",
+   "name": "Shining Diva Fashion Kundan Choker Jewellery Set for Women (Green)",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FYGGWGSP": {
   "key": "B0FYGGWGSP",
@@ -54791,7 +55641,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FYGGWGSP",
+   "name": "Traditional Kashmiri Red Woolen Shawl for Women with Floral Pattern",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09GGDZVQF": {
   "key": "B09GGDZVQF",
@@ -54809,7 +55685,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B09GGDZVQF",
+   "name": "Zamour Kashmiri White Shawl Stole for Women, Nalki Embroidery",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GD79N6QC": {
   "key": "B0GD79N6QC",
@@ -54827,7 +55729,33 @@
   "category": "Fashion",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GD79N6QC",
+   "name": "K D Winter Wear 3-in-1 Cap Muffler Gloves Set for Adults",
+   "category": "Fashion",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B00IJ72QWQ": {
   "key": "B00IJ72QWQ",
@@ -54845,7 +55773,33 @@
   "category": "Personal Care",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B00IJ72QWQ",
+   "name": "NIVEA Nourishing Body Milk 400ml Body Lotion",
+   "category": "Personal Care",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08KRCBH4J": {
   "key": "B08KRCBH4J",
@@ -54863,7 +55817,33 @@
   "category": "Personal Care",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B08KRCBH4J",
+   "name": "NIVEA Body Lotion, Nourishing Body Milk, 400 ml in NIVEA Care Box",
+   "category": "Personal Care",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B01MQZ7J8K": {
   "key": "B01MQZ7J8K",
@@ -54881,7 +55861,33 @@
   "category": "Home & Kitchen",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B01MQZ7J8K",
+   "name": "Prestige 1.5L PKOSS Stainless Steel Electric Kettle",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CJJ22YQY": {
   "key": "B0CJJ22YQY",
@@ -54899,7 +55905,33 @@
   "category": "Personal Care",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CJJ22YQY",
+   "name": "AGARO Electric Hot Water Bag HB361, Heating Pad (Pink)",
+   "category": "Personal Care",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DP6FY6KJ": {
   "key": "B0DP6FY6KJ",
@@ -54917,7 +55949,33 @@
   "category": "Personal Care",
   "store": "amazon",
   "status_at": "2026-12-30T22:08:44",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DP6FY6KJ",
+   "name": "Ross Electric Hot Water Bag & Heating Pad",
+   "category": "Personal Care",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HV1Y8M6K": {
   "key": "B0HV1Y8M6K",
@@ -54933,7 +55991,33 @@
   "channels": {},
   "title": "Kalnirnay 2027 Marathi Wall Calendar with Panchang Details",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HV1Y8M6K",
+   "name": "Kalnirnay 2027 Marathi Wall Calendar with Panchang Details",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HN29NP4D": {
   "key": "B0HN29NP4D",
@@ -54949,7 +56033,33 @@
   "channels": {},
   "title": "Kalnirnay Hindi Panchang Office Wall Calendar Periodical 2027 - 2 Pcs",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HN29NP4D",
+   "name": "Kalnirnay Hindi Panchang Office Wall Calendar Periodical 2027 - 2 Pcs",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B089RJ9BJW": {
   "key": "B089RJ9BJW",
@@ -54965,7 +56075,33 @@
   "channels": {},
   "title": "Collectible India Gold Plated Metal Radha Krishna Statue Showpiece",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B089RJ9BJW",
+   "name": "Collectible India Gold Plated Metal Radha Krishna Statue Showpiece",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B098JM3QQK": {
   "key": "B098JM3QQK",
@@ -54981,7 +56117,33 @@
   "channels": {},
   "title": "Artvarko Brass Ganesh Large Ganesha Diya with Bells, 5 Diyas, 9 Inches",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B098JM3QQK",
+   "name": "Artvarko Brass Ganesh Large Ganesha Diya with Bells, 5 Diyas, 9 Inches",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B079L7GHJN": {
   "key": "B079L7GHJN",
@@ -54997,7 +56159,33 @@
   "channels": {},
   "title": "Asleesha Car Air Perfume and Air Freshener",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B079L7GHJN",
+   "name": "Asleesha Car Air Perfume and Air Freshener",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HS7XBJFR": {
   "key": "B0HS7XBJFR",
@@ -55013,7 +56201,33 @@
   "channels": {},
   "title": "New Year Diary 2027 with Dates",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HS7XBJFR",
+   "name": "New Year Diary 2027 with Dates",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HSYGR7MX": {
   "key": "B0HSYGR7MX",
@@ -55029,7 +56243,33 @@
   "channels": {},
   "title": "Table Calendar 2027 for Office Desk",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HSYGR7MX",
+   "name": "Table Calendar 2027 for Office Desk",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HR63PJ5S": {
   "key": "B0HR63PJ5S",
@@ -55045,7 +56285,33 @@
   "channels": {},
   "title": "Happy New Year 2027 Balloon Decoration Kit",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HR63PJ5S",
+   "name": "Happy New Year 2027 Balloon Decoration Kit",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HTRFKQX3": {
   "key": "B0HTRFKQX3",
@@ -55061,7 +56327,33 @@
   "channels": {},
   "title": "Happy New Year Decoration Kit",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0HTRFKQX3",
+   "name": "Happy New Year Decoration Kit",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DFZF78J2": {
   "key": "B0DFZF78J2",
@@ -55077,7 +56369,33 @@
   "channels": {},
   "title": "SAARTHI Metal Kissing Swan Showpiece",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DFZF78J2",
+   "name": "SAARTHI Metal Kissing Swan Showpiece",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CW61N7XG": {
   "key": "B0CW61N7XG",
@@ -55093,6 +56411,32 @@
   "channels": {},
   "title": "Swan Pair Showpiece, Love Symbol, Pair of Kissing Duck",
   "status_at": "2026-12-30T22:08:44",
-  "source": "verified-auto-2026-12-30-rejected.json"
+  "source": "verified-auto-2026-12-30-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CW61N7XG",
+   "name": "Swan Pair Showpiece, Love Symbol, Pair of Kissing Duck",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }
