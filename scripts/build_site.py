@@ -725,7 +725,8 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
 </div></div></section>"""
     lds = [{"@context": "https://schema.org", "@type": "Organization", "name": L.NAME, "url": L.SITE_URL + "/",
             "publishingPrinciples": L.SITE_URL + "/how-we-write-guides.html",
-            "logo": L.SITE_URL + "/icon.png", "sameAs": L.same_as()},
+            "logo": L.SITE_URL + "/icon.png",
+            "parentOrganization": {"@type": "Organization", "@id": "https://goingsocial.netlify.app/#org", "name": "Going Social", "url": "https://goingsocial.netlify.app/"}, "sameAs": L.same_as()},
            {"@context": "https://schema.org", "@type": "WebSite", "name": L.NAME, "url": L.SITE_URL + "/", "inLanguage": "en-IN",
             "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": L.SITE_URL + "/search.html?q={search_term_string}"},
                                 "query-input": "required name=search_term_string"}}]
@@ -1159,7 +1160,7 @@ def related_guides(g, site=None, n=4):
     # Our own free pages on the same subject: useful to the reader, and Google finds them through these guides.
     free = ""
     if re.search(r"shiv|mahadev|trishul|rudraksh", g["slug"]):
-        base = "https://going-social-apps.web.app"
+        base = "https://goingsocial.netlify.app/apps"
         free = (f'<p class="gs-note">हमारे मुफ़्त पेज: <a href="{base}/hi/mahadev-wallpaper/">महादेव वॉलपेपर डाउनलोड</a>, <a href="{base}/hi/shiv-mantra-arth-sahit/">शिव मंत्र हिंदी अर्थ सहित</a></p>'
                 if lang == "hi" else
                 f'<p class="gs-note">Free from us: <a href="{base}/hi/mahadev-wallpaper/" hreflang="hi">Mahadev wallpapers to download</a>, <a href="{base}/hi/shiv-mantra-arth-sahit/" hreflang="hi">Shiv mantras with meaning (Hindi)</a>, <a href="{base}/shivoham/">the Shivoham app</a></p>')

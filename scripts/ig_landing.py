@@ -9,7 +9,7 @@ import re
 
 HANDLE = "bholenath.ki.katha"
 APP = "https://play.google.com/store/apps/details?id=com.goingsocial.shivoham&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dshop_page"
-WALLPAPERS = "https://going-social-apps.web.app/hi/mahadev-wallpaper/?utm_source=instagram&utm_medium=social&utm_campaign=ig_page"
+WALLPAPERS = "https://goingsocial.netlify.app/apps/hi/mahadev-wallpaper/?utm_source=instagram&utm_medium=social&utm_campaign=ig_page"
 # (section id, heading, line under it, [(ASIN, Hindi name, what to check)]). An item that leaves the catalogue disappears here too.
 # First group (owner, 31 Dec 2026): each ready reel names one of these and says "link profile par hai". The first three are the reels of 2, 3 and 4 Jan 2027.
 # No photos: we hold no licensed photo of these exact products, and store photos may only come from Amazon's API.

@@ -244,14 +244,14 @@ def footer(nav):
       <div><h2>Shop</h2><ul><li><a href="/picks.html">All picks</a></li>{cats}</ul></div>
       <div><h2>Discover</h2><ul><li><a href="/trending.html">Trending today</a></li><li><a href="/saved.html">Saved products</a></li>
         <li><a href="/guides.html">Guides &amp; tools</a></li><li><a href="/bank-offer-calculator.html">Bank offer calculator</a></li><li><a href="/fake-discount-guide.html">Spot fake discounts</a></li><li><a href="/all-pages.html">All pages</a></li>
-        <li><a href="https://going-social-apps.web.app/">Our Android apps</a></li></ul></div>
+        <li><a href="https://goingsocial.netlify.app/apps/">Our Android apps</a></li></ul></div>
       <div><h2>Company</h2><ul><li><a href="/about.html">About &amp; how we pick</a></li><li><a href="/how-we-write-guides.html">How we write guides</a></li><li><a href="/affiliate-disclosure.html">Affiliate disclosure</a></li>
         <li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms of use</a></li><li><a href="/about.html#contact">Contact</a></li></ul></div>
     </div>
     {hindi_guides_row()}
     <div class="gs-footer__legal">
       <p>{e(DISCLOSURE)}</p>
-      <p>© 2026 Going Social · <button class="gs-footer__theme" type="button" data-theme-reset>Use device theme</button></p>
+      <p>© 2026 <a href="https://goingsocial.netlify.app/">Going Social</a>, website design and ads, Delhi NCR · <button class="gs-footer__theme" type="button" data-theme-reset>Use device theme</button></p>
     </div>
   </div>
 </footer>
