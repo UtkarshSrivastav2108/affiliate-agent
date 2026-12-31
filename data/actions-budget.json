@@ -2964,8 +2964,12 @@
   "52992525699": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "52998651195": {
+   "name": "Coupon refresh",
+   "minutes": 5
   }
  },
- "used": 3031,
- "checked_at": "2026-12-31T21:53"
+ "used": 3036,
+ "checked_at": "2026-12-31T22:11"
 }
