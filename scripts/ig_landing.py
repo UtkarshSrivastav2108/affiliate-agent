@@ -126,7 +126,7 @@ FREE = ('<section id="free" class="app" aria-labelledby="h-free"><div class="app
 
 # Our Telegram channel (owner, 31 Dec 2026: bring people from our own pages to @goingsocial). Below the reel products, so the sales test stays readable.
 JOIN = ('<section id="telegram" class="app" aria-labelledby="h-tg"><h2 id="h-tg">Telegram पर जुड़िए</h2>'
-        '<p>रोज़ चुना हुआ सामान सीधे आपके फोन पर। जुड़ना फ्री है, जब चाहें छोड़ दें।</p>'
+        '<p>रोज़ एक फ्री महादेव वॉलपेपर और चुना हुआ सामान। जुड़ना फ्री है, जब चाहें छोड़ दें।</p>'
         '<a class="big" style="margin-top:14px" href="https://t.me/goingsocial" target="_blank" rel="noopener" data-placement="ig-telegram" data-ig-cat="telegram">@goingsocial से जुड़ें</a></section>')
 
 

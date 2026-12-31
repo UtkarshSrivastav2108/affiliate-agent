@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """One daily cap for everything posted to OUR Telegram channel (@goingsocial): product posts, coupon posts and
-our own promo post share TELEGRAM_DAILY_CAP (default 5). Partner-channel promo posts are other channels and are
+our own promo post share TELEGRAM_DAILY_CAP (default 4; the daily wallpaper, posted from the Mac at 07:30, is the fifth). Partner-channel promo posts are other channels and are
 not counted here (they have their own caps in telegram_growth_publish.py).
 
 Ledger: data/history/telegram-daily.json {"YYYY-MM-DD": [{"at", "kind", "key"}]} — committed with the other
@@ -28,7 +28,7 @@ def ledger_path():
 def daily_cap(env=None):
     env = env or gs.env
     try:
-        return max(0, min(50, int(env("TELEGRAM_DAILY_CAP") or gs.automation("telegram_daily_cap", 5) or 5)))
+        return max(0, min(50, int(env("TELEGRAM_DAILY_CAP") or gs.automation("telegram_daily_cap", 4) or 4)))
     except ValueError:
         return 5
 
