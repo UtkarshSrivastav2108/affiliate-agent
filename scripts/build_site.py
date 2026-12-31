@@ -1123,7 +1123,14 @@ def related_guides(g, site=None, n=4):
     hi_attr = ' lang="hi"'
     cards = "".join(f'<a class="coll" href="/guides/{e(x["slug"])}.html"{hi_attr if x.get("lang") == "hi" else ""}>'
                     f'<small>{"गाइड" if x.get("lang") == "hi" else "Guide"}</small><b>{e(x["h1"])}</b><span>{e(x["desc"])}</span></a>' for x in pick)
-    return f'<section class="gs-related-guides"><h2 class="gs-display">{head}</h2><div class="coll-grid" style="max-width:none">{cards}</div></section>'
+    # Our own free pages on the same subject: useful to the reader, and Google finds them through these guides.
+    free = ""
+    if re.search(r"shiv|mahadev|trishul|rudraksh", g["slug"]):
+        base = "https://going-social-apps.web.app"
+        free = (f'<p class="gs-note">हमारे मुफ़्त पेज: <a href="{base}/hi/mahadev-wallpaper/">महादेव वॉलपेपर डाउनलोड</a>, <a href="{base}/hi/shiv-mantra-arth-sahit/">शिव मंत्र हिंदी अर्थ सहित</a></p>'
+                if lang == "hi" else
+                f'<p class="gs-note">Free from us: <a href="{base}/hi/mahadev-wallpaper/" hreflang="hi">Mahadev wallpapers to download</a>, <a href="{base}/hi/shiv-mantra-arth-sahit/" hreflang="hi">Shiv mantras with meaning (Hindi)</a>, <a href="{base}/shivoham/">the Shivoham app</a></p>')
+    return f'<section class="gs-related-guides"><h2 class="gs-display">{head}</h2><div class="coll-grid" style="max-width:none">{cards}</div>{free}</section>'
 
 
 def hindi_hub(nav, site=None):
@@ -1157,6 +1164,20 @@ def hindi_hub(nav, site=None):
     return path
 
 
+def own_apps():
+    """data/our-apps.json: pages of the owner's own app and game sites (url, name)."""
+    f = ROOT / "data" / "our-apps.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+
+
+def apps_sitemap(site=None):
+    """/apps-sitemap.xml: the owner's app and game pages. Google never fetched the sitemap on their own web.app host (28 Dec
+    2026 on), but reads files here; both sites are verified by the same Search Console account, which allows this."""
+    ((site or SITE) / "apps-sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{e(x['url'])}</loc></url>\n" for x in own_apps()) + "</urlset>\n", encoding="utf-8")
+
+
 def all_pages_hub(pages, nav, site=None):
     """/all-pages.html: plain links to every indexable page. The footer of every page links here, so a crawler reaches
     any page (stories and product notes had as few as one inbound link) in two clicks. Returns the page's file name."""
@@ -1173,6 +1194,7 @@ def all_pages_hub(pages, nav, site=None):
         groups[slot.get(p.split("/")[0], 0) if "/" in p else 0][1].append((p, name or p))
     inner = "".join(f'<h2>{e(h)}</h2><ul>' + "".join(f'<li><a href="/{e(p)}">{e(n)}</a></li>' for p, n in items) + "</ul>"
                     for h, items in groups if items)
+    inner += '<h2>Our free Android apps and games</h2><ul>' + "".join(f'<li><a href="{e(x["url"])}">{e(x["name"])}</a></li>' for x in own_apps()) + "</ul>"
     (site / "all-pages.html").write_text(prose_page(
         "/all-pages.html", f"All pages | {L.NAME}",
         "A complete list of the shop pages, buying guides, coupons, product notes and visual stories on Going Social Deals.",
@@ -1919,6 +1941,7 @@ def main():
     # a mixed signal that wastes crawls on a new site). The final file decides, after overrides ran.
     pages = [p for p in dict.fromkeys(pages) if sitemap_ok(SITE / (p or "index.html"))]
     urls = "".join(f"  <url><loc>{base}{p}</loc>{lastmod(p)}{image_tag(p)}</url>\n" for p in pages)
+    apps_sitemap()
     (SITE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         f'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n{urls}</urlset>\n')
