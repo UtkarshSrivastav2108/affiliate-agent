@@ -1209,6 +1209,11 @@ def apps_sitemap(site=None):
     ((site or SITE) / "apps-sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{e(x['url'])}</loc></url>\n" for x in own_apps()) + "</urlset>\n", encoding="utf-8")
+    f = ROOT / "data" / "cinevia-pages.json"  # Cinevia's OTT lists, same reason
+    urls = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    ((site or SITE) / "cinevia-sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{e(u)}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
 
 
 def all_pages_hub(pages, nav, site=None):
@@ -1985,7 +1990,7 @@ def main():
     ai_bots = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot",
                "Google-Extended", "Bingbot", "Applebot", "Applebot-Extended", "DuckDuckBot"]
     (SITE / "robots.txt").write_text("User-agent: *\nAllow: /\n\n" + "".join(f"User-agent: {b}\n" for b in ai_bots)
-                                     + f"Allow: /\n\nSitemap: {base}sitemap.xml\n")
+                                     + f"Allow: /\n\nSitemap: {base}sitemap.xml\nSitemap: {base}apps-sitemap.xml\nSitemap: {base}cinevia-sitemap.xml\n")
     print("sitemap.xml:", len(dict.fromkeys(pages)), "urls")
     print("_redirects:", write_redirects(SITE, extra=COUPON_RULES), "aliases -> .html,", len(COUPON_RULES), "coupon /go/ rules")
     print("web tracking ID on hand-written pages:", web_tag_pages(SITE), "page(s) updated")

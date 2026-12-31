@@ -16,3 +16,5 @@ User-agent: DuckDuckBot
 Allow: /
 
 Sitemap: https://goingsocial-deals.netlify.app/sitemap.xml
+Sitemap: https://goingsocial-deals.netlify.app/apps-sitemap.xml
+Sitemap: https://goingsocial-deals.netlify.app/cinevia-sitemap.xml
