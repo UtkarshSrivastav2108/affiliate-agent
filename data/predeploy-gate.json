@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-31T14:29",
+ "checked_at": "2026-12-31T18:57",
  "deploy_allowed": true,
  "checks": {
   "tests": {
    "pass": true,
-   "detail": "Ran 629 tests in 90.064s OK (skipped=4)"
+   "detail": "Ran 633 tests in 72.538s OK (skipped=4)"
   },
   "site": {
    "pass": true,
@@ -28,7 +28,7 @@
   },
   "links": {
    "pass": true,
-   "detail": "link audit: 5185 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-12-31.md"
+   "detail": "link audit: 5190 affiliate links, 0 errors, 0 warnings -> reports/link-audit-2026-12-31.md"
   }
  }
 }
