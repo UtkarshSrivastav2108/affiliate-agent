@@ -2932,8 +2932,24 @@
   "52976550598": {
    "name": "Coupon refresh",
    "minutes": 4
+  },
+  "52985034651": {
+   "name": "SEO agent",
+   "minutes": 2
+  },
+  "52984637966": {
+   "name": "Coupon refresh",
+   "minutes": 2
+  },
+  "52984412333": {
+   "name": "Morning run",
+   "minutes": 1
+  },
+  "52983610217": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 3015,
- "checked_at": "2026-12-31T20:11"
+ "used": 3021,
+ "checked_at": "2026-12-31T20:33"
 }
