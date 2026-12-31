@@ -30,7 +30,7 @@ def daily_cap(env=None):
     try:
         return max(0, min(50, int(env("TELEGRAM_DAILY_CAP") or gs.automation("telegram_daily_cap", 4) or 4)))
     except ValueError:
-        return 5
+        return 4
 
 
 def _load(path):
