@@ -4,11 +4,11 @@ Errors: 0 · Warnings: 0
 
 | Source | Affiliate links checked |
 |---|---|
-| website | 4497 |
+| website | 4665 |
 | pinterest feed | 0 |
-| telegram (generated) | 289 |
+| telegram (generated) | 301 |
 | telegram queue | 84 |
-| content bundles | 20 |
+| content bundles | 10 |
 | regional calendar | 0 |
 | community drafts | 0 |
 | youtube metadata | 0 |

@@ -6543,5 +6543,215 @@
   "outcome": "approve",
   "detail": "4.1",
   "evidence": "https://www.amazon.in/Zennovate-Superior-Certified-Electric-150cmx80cm/dp/B0F9B48J9R"
+ },
+ "B07Y39NW5G": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/ACPL-Precious-Moments-Ganesh-Silver/dp/B07Y39NW5G"
+ },
+ "B0GFVLXYT3": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/TOUCH925-Book-Style-Keepsake-Devotional-Blessings/dp/B0GFVLXYT3"
+ },
+ "B0CPJ45QG1": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/LBV-Hallmark-Gangajal-Festivals-Corporate/dp/B0CPJ45QG1"
+ },
+ "B0841MWHTF": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/LVA-CREATIONS-Hallmark-anniversary-Festive-Dhanteras/dp/B0841MWHTF"
+ },
+ "B09N1Q91FG": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/GoldGiftIdeas-Silver-Ganesh-Lakshmi-Prosperity/dp/B09N1Q91FG"
+ },
+ "B08P5W3Z3T": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/grams-silver-Hallmark-birthday-anniversary-Festive/dp/B08P5W3Z3T"
+ },
+ "B0BQXS5TTT": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/LVA-CREATIONS-hallmarked-birthday-anniversary/dp/B0BQXS5TTT"
+ },
+ "B0DBRHCYSH": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/ARYANSH-Tricolor-Independence-Republic-Celebration/dp/B0DBRHCYSH"
+ },
+ "B0CR6M48ZF": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "reject",
+  "detail": "rating 3.3 below 3.5",
+  "evidence": "https://www.amazon.in/MOOLYAVAAN-PRODUCTS-Tricolor-Independence-Celebration/dp/B0CR6M48ZF"
+ },
+ "B0GKMPD3PV": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Tricolour-Decorative-Dashboard-Decoration-Patriotic/dp/B0GKMPD3PV"
+ },
+ "B08QVWR9VR": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/PartyFlex-Double-Tricolour-Dashboard-Tricolor/dp/B08QVWR9VR?s=bazaar"
+ },
+ "B07MGS1FWF": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "reject",
+  "detail": "rating 3.3 below 3.5",
+  "evidence": "https://www.amazon.in/BLP-Indian-National-Flag-Dashboard/dp/B07MGS1FWF"
+ },
+ "B083P1YH1Y": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "approve",
+  "detail": "5.0",
+  "evidence": "https://www.amazon.in/INSTOOK-INDIAN-DASHBOARD-CROSS-STYLE/dp/B083P1YH1Y"
+ },
+ "B09PGCRS9S": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/LEYSIN-Patang-Sankranthi-Wedding-Decorations/dp/B09PGCRS9S"
+ },
+ "B09NNT4HCP": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "approve",
+  "detail": "4.4",
+  "evidence": "https://www.amazon.in/Punyatva-Sankranti-Decoration-Function-Festival/dp/B09NNT4HCP?s=bazaar"
+ },
+ "B09P6FSJ5G": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://www.amazon.in/Punyatva-Handpainted-Sankranti-Sankranthi-Wedding/dp/B09P6FSJ5G"
+ },
+ "B09P6Q28DP": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "reject",
+  "detail": "variant of a product already listed (same title without size/colour/design)",
+  "evidence": "https://www.amazon.in/Punyatva-Handpainted-Sankranti-Sankranthi-Wedding/dp/B09P6Q28DP"
+ },
+ "B0CV4XQM92": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/KAVIN-Festival-Celebration-Sankranti-Decoration/dp/B0CV4XQM92"
+ },
+ "B0DRJ3PNL8": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "approve",
+  "detail": "4.0",
+  "evidence": "https://www.amazon.in/TOYXE-Makar-Sankranti-Hanging-Pieces/dp/B0DRJ3PNL8"
+ },
+ "B0DFCRPNPR": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "approve",
+  "detail": "3.7",
+  "evidence": "https://www.amazon.in/eCraftIndia-Hangings-Decoration-Sankranti-Decorative/dp/B0DFCRPNPR"
+ },
+ "B0BQC9D4ZG": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/TOYXE-Kites-Hanging-Outs-Pack/dp/B0BQC9D4ZG"
+ },
+ "B0DQLHTTBC": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "approve",
+  "detail": "4.3",
+  "evidence": "https://amazon.in/Party-Propz-Happy-Lohri-Decoration/dp/B0DQLHTTBC"
+ },
+ "B0BRJ4WF7V": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Festiko-Decoration-Backdrop-Decorations-Multicolor/dp/B0BRJ4WF7V"
+ },
+ "B0GCZP5M3W": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Zyozique%C2%AE-Traditional-Festival-Decorations-Decoration/dp/B0GCZP5M3W"
+ },
+ "B0CNWDBRZ6": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Party-Baazaar-Photography-Background-Decoration/dp/B0CNWDBRZ6"
+ },
+ "B0DQYC47W2": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Sri-Yagnaa-Pongal-Decoration-Sankranthi/dp/B0DQYC47W2"
+ },
+ "B0DQYFCGHT": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Sri-Yagnaa-Pongal-Decoration-Sankranthi/dp/B0DQYFCGHT?s=bazaar"
+ },
+ "B0G5QCQBT6": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Decoration-%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BE%E0%AE%B4%E0%AF%8D%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D-Reusable-Decorations-Cut-Outs/dp/B0G5QCQBT6"
+ },
+ "B0CPM7MXH8": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Backdropon-Festival-Decoration-Traditional-Background/dp/B0CPM7MXH8"
+ },
+ "B0CQ2CNH1G": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "reject",
+  "detail": "rating 3.2 below 3.5",
+  "evidence": "https://www.amazon.in/Sankranthi-Decorations-Bhogipallu-Background-Decoration/dp/B0CQ2CNH1G"
  }
 }

@@ -768,5 +768,19 @@
   "lang": "hi",
   "status": "published",
   "slug": "ghar-ke-liye-trishul-kaise-chune"
+ },
+ {
+  "date": "2027-01-01",
+  "cluster": "radha-krishna-painting",
+  "lang": "en",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
+ },
+ {
+  "date": "2027-01-01",
+  "cluster": "kitchen-storage",
+  "lang": "hi",
+  "status": "no fit",
+  "reason": "fewer than 3 catalogue products fit"
  }
 ]

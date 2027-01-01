@@ -4,10 +4,11 @@
   "source": "owner",
   "exact": true,
   "files": [
+   "clip.mp4",
    "photo-aac44527.jpg"
   ],
   "status": "READY",
-  "checked_at": "2027-01-01T12:14:07"
+  "checked_at": "2027-01-01T12:16:28"
  },
  "B07PNJGH6Q": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -285,47 +286,8 @@
   "checked_at": "2026-12-31T22:09:10"
  },
  "B0HLSSVFM1": {
-  "source": "openverse",
-  "kind": "image",
-  "exact": false,
-  "sha256": "4f1125fc0852339b34a0b95b11782273a1fb4dd21578a38eede0c17b5d247ac8",
-  "id": "797b6cd7-de88-48e8-ac2a-03910e49e5ea",
-  "url": "https://live.staticflickr.com/8205/8186932887_b774904596_b.jpg",
-  "title": "Still life of sweets & dry fruits",
-  "creator": "ramnath bhat",
-  "creator_url": "https://www.flickr.com/photos/31341155@N07",
-  "license": "by",
-  "license_version": "2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0/",
-  "foreign_landing_url": "https://www.flickr.com/photos/31341155@N07/8186932887",
-  "provider": "flickr",
-  "tags": [
-   "canoneos5dmarkii",
-   "colorful",
-   "digitalphotography",
-   "editorial",
-   "india",
-   "maharashtra",
-   "photography",
-   "pune",
-   "ramnathbhat",
-   "stilllife",
-   "stockphotography",
-   "tabletop",
-   "travel",
-   "bowl",
-   "closeup",
-   "desktop",
-   "food",
-   "health",
-   "healthy"
-  ],
-  "attribution": "Image: \"Still life of sweets & dry fruits\" by ramnath bhat, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/31341155@N07/8186932887",
-  "confident": true,
-  "relevance": "title has 'dry fruits', tags have 'food'",
-  "query": "dry fruits",
-  "status": "READY",
-  "checked_at": "2026-12-02T12:38:50"
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2027-01-01T12:25:21"
  },
  "B07LF3PQYF": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -605,27 +567,27 @@
  },
  "B08QNGKVJN": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-25T08:54:27"
+  "checked_at": "2027-01-01T12:25:17"
  },
  "B0C6FG6TCM": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-25T08:54:27"
+  "checked_at": "2027-01-01T12:25:17"
  },
  "B0D35XL1N2": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-25T08:54:28"
+  "checked_at": "2027-01-01T12:25:18"
  },
  "B0GV9DND8V": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-25T08:54:28"
+  "checked_at": "2027-01-01T12:25:18"
  },
  "B08X3T1R7H": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-25T08:54:29"
+  "checked_at": "2027-01-01T12:25:19"
  },
  "B0BCVW3TKJ": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
-  "checked_at": "2026-12-25T08:54:29"
+  "checked_at": "2027-01-01T12:25:20"
  },
  "B08QNDMG8V": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
@@ -826,5 +788,17 @@
  "B0CB833NHY": {
   "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
   "checked_at": "2026-12-31T12:26:54"
+ },
+ "B09ZQMZGWV": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2027-01-01T12:25:18"
+ },
+ "B08Z23M5LT": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2027-01-01T12:25:20"
+ },
+ "B0BZM9WXSQ": {
+  "status": "BLOCKED_NO_VALID_PRODUCT_VISUAL",
+  "checked_at": "2027-01-01T12:25:20"
  }
 }

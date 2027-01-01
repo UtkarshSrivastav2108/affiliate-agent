@@ -1,21 +1,21 @@
 # Product images (2027-01-01)
 
-- Products: 289
+- Products: 301
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
 - Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 250
+- Photo not available (compact panel, title + store button shown): 262
 - Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
 - Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 289 (39 representative, 250 tile)
+- Products with a verified image: 301 (39 representative, 262 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 250 unavailable
+- By status: 39 representative, 262 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (250)
+## Products still needing an exact photo (262)
 
 - 1408856778 Harry Potter : The Complete Collection (Set of 7 Books)
 - 1526620294 Harry Potter 1-3 Box Set
@@ -87,6 +87,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B08PZ72J5G NUTRI MIRACLE Nut and Chocolate Gift Hamper for Corporate Events and Employees
 - B08QNGKVJN eCraftIndia Golden Metal Radha Krishna Idol with Diya Showpiece
 - B08WCG84TK KridayKraft Kissing Swan Pair Showpiece, 14 cm Golden Aluminium
+- B08WJ8MFM4 Indian Metal Embroidered Flag with Golden Rod for Car Dashboard and Bonnet
 - B08X3T1R7H Laps of Luxury Shiva Parivar Car Dashboard Hanging Idol
 - B08YYSL2BH CraftVatika Romantic Couple Gift Showpiece Glass Dome with Lighting
 - B08Z23M5LT Craftomanic Meditating Buddha Statue for Home Decor, 23cm
@@ -107,6 +108,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09M789BBH nantan Handicrafts Love Couple Showpiece for Anniversary and Wedding Gifts
 - B09MMFCCX2 Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain
 - B09MSNCSTN LAZYBEEE 24'' Table Top Mini Christmas Tree with LED Lights & 30 Ornaments
+- B09N9TXKG5 New Year Gift Hamper: Golden Tray, Diary, Calendar, Chocolate Box, Candle, Card
 - B09NRBHC8C REFULGIX Rotating Sunset Projection Lamp with Remote
 - B09NSHQC2H Lifelong Electric Hot Water Bag
 - B09RB7BR2C AbhiKalpya Wall Photo Frame Collage, Set of 16
@@ -116,6 +118,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09X6TLWSB Two Moustaches Brass 8.5 Inches Dancing Ganesha Idol with Gemstone Work
 - B09Y5FZK9N Pigeon 1.5 L Electric Kettle and Stainless Steel Water Bottle Combo
 - B09YN35WB8 Lux Inferno Mens Cotton Thermal Set (Charcoal Melange)
+- B09ZQMZGWV PUJA Jitesh Arts Mahadev Shiv Painting with Frame and Glass, 11 x 14 inch
 - B09ZV8JZ9P Havells Electric Kettle Altro 1250 Watts 1.5 liters, Double Layered
 - B0B18R54LD Panchmukhi Rudraksha Mala, 108 Beads
 - B0B2LVSH9R Craftribal Decorative Ceramic Flower Vase, Set of 2
@@ -143,6 +146,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0C6FKVC8W Lux Inferno Men's Thermal Set
 - B0CB833NHY CraftVatika Metal Radha Krishna Statue Showpiece (3.2 Inch)
 - B0CFDWCYLQ Shoppersduniya Panchmukhi Hanuman Idol Statue for Car Dashboard Home & Office Sh
+- B0CFHNDB75 Party Propz White Backdrop with Triangle Hanging, Fairy Light - 13 Pcs
 - B0CFVN8ZJZ Longway Magma Fan Room Heater
 - B0CH18PGBP Longway Hot Max 2000/1000 W Fan Room Heater With ISI Approved (White)
 - B0CH3C3VFS Usha 2 Rod Quartz Heater
@@ -165,6 +169,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CPYHZLV5 Ritwika's Abstract Lord Shiva Canvas, Brown
 - B0CQRQK8L8 Noise ColorFit Pulse 3 Bluetooth Calling Smart Watch, 1.96" Display
 - B0CR1851X8 Incredible Gifts India Personalized Wedding Photo Frame Acrylic
+- B0CRPGMM5V Mini 3D Paper Kite Frills (Pack of 4) for Makar Sankranti Decoration
 - B0CST1FX5B Aromahpure Car Perfume Hanging Pod Combo, Lavender, Rose, Sandalwood (Pack 3)
 - B0CTFD4MGD Brass Design Studio Large Metal Flower Wall Art
 - B0CTQ9CZ1N Ambrane 10000mAh Power Bank, 22.5W Fast Charging, USB Type-C
@@ -182,6 +187,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0D9KB25P5 Shiva The Protector Statue for Car Dashboard, Home Decor Idol, Mahadev Murti, 12
 - B0D9S1V9QY LUMONY Electric Hot Water Bag Heat Pad with Charging Cord (Multicolour)
 - B0DB2R2HXX Modern Floating Wall Shelves, Set of 3
+- B0DB8Q4K2M THOLIYA ARTS 9 Inch Maa Saraswati Idol Sitting on Kamal with Veena
 - B0DC48TGM3 Anupam Dash 2027 Diary A5, 365 Days Daily Planner, Brown
 - B0DC6NHB6D LADECOR Hindu God Lord Shiva Large Wall Art Canvas Framed Paintings (36 x 48 Inc
 - B0DCC3ZJ2V Anupam Flxy 2027 Diary A5, 365 Days Daily Planner, One Page Per Day (Grey)
@@ -193,6 +199,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0DFQL9FZL TechPride Leaf LED Curtain String Lights
 - B0DFTM4Q66 ArtX 7 Horses Vastu Frame Wall Art Painting, 58 x 45 cm
 - B0DGTWJCBR Cortina White Ceramic Flower Vase
+- B0DHRVBWBW Healthy Treat Assorted Treat Christmas & New Year Gift Hamper
 - B0DHTZWZDG The Castle Decor Lord Shiva Painting with Frame, Big Size 27x48
 - B0DK1SC38C ESCAPER Motivational Desk Calendar 2027 (A5 Size), Inspirational Quotes
 - B0DKP5W67H Mimikry 2027 Desk Calendar, Aesthetic Standing Desktop
@@ -213,6 +220,8 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0F5KGC7N7 Soul Spark Wedding Gift Couple Showpiece
 - B0F6BXM35X SPIRITUALITYARTS Premium Brass Laxmi Ganesh Saraswati Idol (2.5 Inch) Set of 3
 - B0F7LLN5KL Multi-Photo Collage Gallery Wall Set, 11 Frames
+- B0F9B48J9R Zennovate Electric Under Blanket Bed Warmer with Multiple Heat Controls
+- B0FDGSWVXR Brass 3 Inch Mata Sharada Playing Veena Idol for Home, School, Puja Gifting
 - B0FDKKLYWV Prestige Astra 750W Mixer Grinder with 5 Jars
 - B0FJRN72WH QUEEN ART Traditional Kundan Necklace Set for Women
 - B0FKT3NB5W One94Store Deep Diya Curtain Decorative LED String Lights
@@ -237,6 +246,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0FYWMK1TS Purestory 2027 Small Calendar With Pad and Sticky Notes
 - B0FZKLDB7C Purestory 2027 Desk Calendar 6 x 9 inches with Planner - Atomic Habits
 - B0G1YBM73M Livin'luxe Nataraja Round Embossed Wall Art
+- B0G25D3FMG Tapish Electric Woollen Blanket for Single Bed
 - B0G2CQT8RD Christmas Wall Decorations LED Light Box
 - B0G2MK3HK6 LEDURE 2000W Velar Turbonite Room Heater with 1 Year Warranty
 - B0G2TX8J4P Kalnirnay English Big Size Calendar 2027
@@ -248,6 +258,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0G4SFWJCR Silberoly 2027 Happy New Year Decoration Kit - 42 Pcs with Banner
 - B0G4VNFCG9 New Year Diary 2027 with Dates, PU Leather Finish Hard Bound B5
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
+- B0GD252NS6 KASTO Finger Protection Tape for Kite Flying, Cut-Resistant (1 m x 1.5 cm)
 - B0GDXF45QN UNOVATE Hanuman Idol for Car Dashboard, Hanuman ji ki Murti
 - B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
 - B0GV88KY51 Romantic Couple Idol Showpiece for Gift
@@ -267,4 +278,5 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0HPT4RWP3 Papboo 2027 Essential Kit Gift Box 2027 Stationery Gift Set
 - B0HQ76MWCW New Year 2027, Kalnirnay Marathi Wall Calendar
 - B0HRTGVK23 Office-Decor Christmas Tree Ornaments Set, 10 Pcs Multicolor Xmas Decorations
+- B0HSM1WBZ9 Kal Niryan 2027 Hindi Panchang Calendar, Traditional Hindu Almanac, Wall Mount
 

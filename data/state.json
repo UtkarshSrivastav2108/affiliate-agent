@@ -12,19 +12,18 @@
   "verified-auto-2026-12-28.json",
   "verified-auto-2026-12-29.json",
   "verified-auto-2026-12-30.json",
+  "verified-auto-2026-12-31.json",
   "verified-batch1-pending.json",
   "verified-batch1-rejected.json",
   "verified-batch1.json"
  ],
  "last_run": "2027-01-01",
  "last_results": {
-  "coupons": "3 live coupon(s); expired today 0; admitad: 172 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
-  "build": "build + checks + pre-deploy gate OK",
-  "deploy": "deployed",
+  "trending": "OK: queued 50 new candidates (50 with a trend signal) for manual review",
   "report": "reports/daily/2027-01-01.md"
  },
  "feed": {
-  "checked_at": "2026-12-31T12:25:51",
+  "checked_at": "2027-01-01T12:25:02",
   "local": {
    "valid": true,
    "items": 87,
@@ -42,16 +41,16 @@
   "pinterest": {
    "profile": "https://www.pinterest.com/infogoingsocial/",
    "pins_listed": 25,
-   "latest_pin": "2026-12-23T13:47:55+00:00",
-   "pins_last_7_days": 0,
+   "latest_pin": "2026-12-31T13:45:44+00:00",
+   "pins_last_7_days": 6,
    "latest_titles": [
-    "Simple new year gift ideas for girlfriend, husband, boyfriend, friends",
-    "घर में गणेश जी की मूर्ति कहाँ, किस दिशा में और कितनी रखें? परंपरा के अ",
-    "Can you keep a Ganesh murti at home? Which direction, which spot, how "
+    "कार में गणेश जी, हनुमान जी या महादेव की मूर्ति? रखनी चाहिए या नहीं, मु",
+    "Makar Sankranti and Lohri 2027 gifts by occasion: til-gud with a keeps",
+    "इस पर राय अलग-अलग है। बहुत से परिवार इसे शुभ मानते हैं। कुछ ज्योतिषी क"
    ],
    "feed_items_newer_than_latest_pin": 0
   }
  },
- "last_deploy_hash": "9cb8da8cfe8afada3a016c7ab0eb4c7a411396916c67035e1dcb15f444212600",
+ "last_deploy_hash": "c8f4e5e3ef319b70862334ef680bec9d0969594e0ba906038f4c1421eb2773f6",
  "last_deploy": "2027-01-01"
 }

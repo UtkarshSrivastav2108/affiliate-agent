@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "status": "ok",
  "checked": 60,
  "results": {
@@ -117,7 +117,7 @@
   },
   "https://goingsocial-deals.netlify.app/coupons/acer.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -125,7 +125,7 @@
   },
   "https://goingsocial-deals.netlify.app/coupons/electronics.html": {
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "lastCrawlTime": null,
    "googleCanonical": null,
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -339,6 +339,14 @@
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
   },
+  "https://goingsocial-deals.netlify.app/guides/ghar-ke-liye-trishul-kaise-chune.html": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED"
+  },
   "https://goingsocial-deals.netlify.app/guides/ghar-ke-mandir-mein-kaun-si-murti-rakhein.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -446,7 +454,7 @@
   "https://goingsocial-deals.netlify.app/guides/lohri-makar-sankranti-gift-ideas.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-04T14:39:21Z",
+   "lastCrawlTime": "2026-12-31T12:35:34Z",
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/lohri-makar-sankranti-gift-ideas.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
@@ -454,7 +462,7 @@
   "https://goingsocial-deals.netlify.app/guides/lohri-makar-sankranti-gift-kaise-chune.html": {
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-03T07:21:31Z",
+   "lastCrawlTime": "2026-12-31T13:36:29Z",
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/lohri-makar-sankranti-gift-kaise-chune.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
@@ -474,22 +482,30 @@
    "googleCanonical": "https://goingsocial-deals.netlify.app/guides/mahadev-keychains.html",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED"
-  },
-  "https://goingsocial-deals.netlify.app/guides/mahadev-painting-living-room-ke-liye-kaise-chune.html": {
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "lastCrawlTime": "2026-12-03T04:10:17Z",
-   "googleCanonical": "https://goingsocial-deals.netlify.app/guides/mahadev-painting-living-room-ke-liye-kaise-chune.html",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED"
   }
  },
  "errors": {},
  "sitemaps": [
   {
+   "path": "https://goingsocial-deals.netlify.app/cinevia-sitemap.xml",
+   "lastSubmitted": "2026-12-31T15:16:31.156Z",
+   "lastDownloaded": "2026-12-31T15:16:32.299Z",
+   "isPending": false,
+   "errors": "0",
+   "warnings": "0"
+  },
+  {
    "path": "https://goingsocial-deals.netlify.app/sitemap.xml",
-   "lastSubmitted": "2026-12-30T08:15:13.193Z",
-   "lastDownloaded": "2026-12-30T08:15:14.357Z",
+   "lastSubmitted": "2026-12-31T08:33:19.558Z",
+   "lastDownloaded": "2026-12-31T08:33:20.545Z",
+   "isPending": false,
+   "errors": "0",
+   "warnings": "0"
+  },
+  {
+   "path": "https://goingsocial-deals.netlify.app/apps-sitemap.xml",
+   "lastSubmitted": "2026-12-31T08:33:07.974Z",
+   "lastDownloaded": "2026-12-31T08:33:10.094Z",
    "isPending": false,
    "errors": "0",
    "warnings": "0"

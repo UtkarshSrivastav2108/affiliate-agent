@@ -1,0 +1,62 @@
+[
+ {
+  "asin": "B0CR6M48ZF",
+  "title": "MOOLYAVAAN Indian Tricolor Flag For Bike and Scooty With Stand",
+  "category": "Car Accessories",
+  "blurb": "A tricolour flag with stand for two-wheelers.",
+  "seen_at": "https://www.amazon.in/MOOLYAVAAN-PRODUCTS-Tricolor-Independence-Celebration/dp/B0CR6M48ZF",
+  "trend": {
+   "source": "festival",
+   "detail": "Republic Day on 26 January",
+   "evidence_url": "https://www.amazon.in/tricolor-flag/s?k=tricolor+flag"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "rating 3.3 below 3.5"
+ },
+ {
+  "asin": "B07MGS1FWF",
+  "title": "BLP Indian National Flag Dual Side Print for Universal Car Dashboard",
+  "category": "Car Accessories",
+  "blurb": "A double-sided national flag for car dashboards and offices.",
+  "seen_at": "https://www.amazon.in/BLP-Indian-National-Flag-Dashboard/dp/B07MGS1FWF",
+  "trend": {
+   "source": "festival",
+   "detail": "Republic Day on 26 January",
+   "evidence_url": "https://www.amazon.in/indian-national-flag-for-car-dashboard/s?k=indian+national+flag+for+car+dashboard"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "rating 3.3 below 3.5"
+ },
+ {
+  "asin": "B09P6Q28DP",
+  "title": "Punyatva Handpainted Kite Potli (Set of 3, Green) Sankranti Return Gift",
+  "category": "Gifts & Decor",
+  "blurb": "A set of three green hand-painted kite potlis for Sankranti return gifting.",
+  "seen_at": "https://www.amazon.in/Punyatva-Handpainted-Sankranti-Sankranthi-Wedding/dp/B09P6Q28DP",
+  "trend": {
+   "source": "festival",
+   "detail": "Sankranti, Pongal and Lohri return gifting",
+   "evidence_url": "https://www.amazon.in/Punyatva-Handpainted-Sankranti-Sankranthi-Wedding/dp/B09P6Q28DP"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "variant of a product already listed (same title without size/colour/design)"
+ },
+ {
+  "asin": "B0CQ2CNH1G",
+  "title": "ZestEnter Sankranthi and Pongal Backdrop Cloth for Decorations (Blue)",
+  "category": "Home Decor",
+  "blurb": "A blue backdrop cloth for Sankranthi, Pongal and Bhogipallu decoration.",
+  "seen_at": "https://www.amazon.in/Sankranthi-Decorations-Bhogipallu-Background-Decoration/dp/B0CQ2CNH1G",
+  "trend": {
+   "source": "festival",
+   "detail": "Pongal and Sankranti in mid-January",
+   "evidence_url": "https://www.amazon.in/Sankranthi-Decorations-Bhogipallu-Background-Decoration/dp/B0CQ2CNH1G"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "rating 3.2 below 3.5"
+ }
+]
