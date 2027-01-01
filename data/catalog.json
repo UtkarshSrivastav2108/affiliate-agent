@@ -4824,6 +4824,18 @@
     "at": "2027-01-01T12:12:04",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4832,7 +4844,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2027-01-01T12:12:04",
+  "status_at": "2027-01-01T22:06:03",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5577,6 +5589,18 @@
     "at": "2027-01-01T12:12:04",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5585,7 +5609,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2027-01-01T12:12:04",
+  "status_at": "2027-01-01T22:06:03",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6698,6 +6722,18 @@
     "at": "2027-01-01T12:12:04",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6706,7 +6742,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2027-01-01T12:12:04",
+  "status_at": "2027-01-01T22:06:03",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7889,6 +7925,18 @@
     "at": "2027-01-01T12:12:04",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7897,7 +7945,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-01T12:12:04",
+  "status_at": "2027-01-01T22:06:03",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -9040,6 +9088,18 @@
     "at": "2027-01-01T12:12:04",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -9048,7 +9108,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-01T12:12:04",
+  "status_at": "2027-01-01T22:06:03",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -39709,7 +39769,8 @@
    }
   ],
   "channels": {
-   "site": "2026-12-23T22:07:15"
+   "site": "2026-12-23T22:07:15",
+   "telegram": "2027-01-01T22:06:03"
   },
   "title": "NIVEA Original Care Lip Balm",
   "category": "Beauty",
@@ -39747,7 +39808,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B00XA8PATK": {
   "key": "B00XA8PATK",
@@ -59742,5 +59804,1017 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B08WJ8MFM4": {
+  "key": "B08WJ8MFM4",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03"
+  },
+  "title": "Indian Metal Embroidered Flag with Golden Rod for Car Dashboard and Bonnet",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site"
+ },
+ "B0GD252NS6": {
+  "key": "B0GD252NS6",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03"
+  },
+  "title": "KASTO Finger Protection Tape for Kite Flying, Cut-Resistant (1 m x 1.5 cm)",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site"
+ },
+ "B0CRPGMM5V": {
+  "key": "B0CRPGMM5V",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03"
+  },
+  "title": "Mini 3D Paper Kite Frills (Pack of 4) for Makar Sankranti Decoration",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site"
+ },
+ "B0CFHNDB75": {
+  "key": "B0CFHNDB75",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03"
+  },
+  "title": "Party Propz White Backdrop with Triangle Hanging, Fairy Light - 13 Pcs",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 3.5,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site"
+ },
+ "B0HSM1WBZ9": {
+  "key": "B0HSM1WBZ9",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03"
+  },
+  "title": "Kal Niryan 2027 Hindi Panchang Calendar, Traditional Hindu Almanac, Wall Mount",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site"
+ },
+ "B0FDGSWVXR": {
+  "key": "B0FDGSWVXR",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03",
+   "telegram": "2027-01-01T22:06:03"
+  },
+  "title": "Brass 3 Inch Mata Sharada Playing Veena Idol for Home, School, Puja Gifting",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.7,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0DB8Q4K2M": {
+  "key": "B0DB8Q4K2M",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03",
+   "telegram": "2027-01-01T22:06:03"
+  },
+  "title": "THOLIYA ARTS 9 Inch Maa Saraswati Idol Sitting on Kamal with Veena",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B09ZQMZGWV": {
+  "key": "B09ZQMZGWV",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03"
+  },
+  "title": "PUJA Jitesh Arts Mahadev Shiv Painting with Frame and Glass, 11 x 14 inch",
+  "category": "Shiva Paintings",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site"
+ },
+ "B0DHRVBWBW": {
+  "key": "B0DHRVBWBW",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03"
+  },
+  "title": "Healthy Treat Assorted Treat Christmas & New Year Gift Hamper",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site"
+ },
+ "B09N9TXKG5": {
+  "key": "B09N9TXKG5",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03"
+  },
+  "title": "New Year Gift Hamper: Golden Tray, Diary, Calendar, Chocolate Box, Candle, Card",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site"
+ },
+ "B0G25D3FMG": {
+  "key": "B0G25D3FMG",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03"
+  },
+  "title": "Tapish Electric Woollen Blanket for Single Bed",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site"
+ },
+ "B0F9B48J9R": {
+  "key": "B0F9B48J9R",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-01T22:06:03",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-01T22:06:03",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-01T22:06:03"
+  },
+  "title": "Zennovate Electric Under Blanket Bed Warmer with Multiple Heat Controls",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2027-01-01",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "build_site"
+ },
+ "B0HMHW63Q9": {
+  "key": "B0HMHW63Q9",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Traditional Cow Lotus Pongal Backdrop Cloth 7 x 5 Ft, Pooja Background",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0D6GF195W": {
+  "key": "B0D6GF195W",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Republic Day Decor Items for Office, 26 January Tricolour Balloons",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0GGS1B7KY": {
+  "key": "B0GGS1B7KY",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Happy Republic Day Banner Decoration Items with 30 Pcs Tricolor Balloons",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0DRG25ZGB": {
+  "key": "B0DRG25ZGB",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Tri-Color Balloon Decorations for Republic Day",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B09H6Y7V6P": {
+  "key": "B09H6Y7V6P",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Republic Day & Independence Day Balloons Pack of 60",
+  "category": "Home Decor",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0CWX2QFKQ": {
+  "key": "B0CWX2QFKQ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "AuGrav Jewels Mumbai's Gateway of India 999 Pure Silver Coin 10 Grams",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B00HZIOGKA": {
+  "key": "B00HZIOGKA",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Crompton ACGIH-IHL102 1000-Watt Immersion Water Heater (Black)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0HPTKLPJG": {
+  "key": "B0HPTKLPJG",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Electric Hot Water Bag with Floral Print",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0DMK389WP": {
+  "key": "B0DMK389WP",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "WELTHERM Electric Bed Warmer for Double Bed, 160 x 150 cm, Dual Controllers",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B019C9YROO": {
+  "key": "B019C9YROO",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Expressions Polar Electric Bed Warmer Single Bed (150x80cm), 3 Heat Settings",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B019CF8LCC": {
+  "key": "B019CF8LCC",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Expressions Polar Electric Bed Warmer Double Bed Size",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0FGV5YQ6F": {
+  "key": "B0FGV5YQ6F",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Sponty Home Premium Polar Electric Bed Warmer Double Bed (60X60) Inch",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0DK1D5FPT": {
+  "key": "B0DK1D5FPT",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "WELTHERM Premium Electric Bed Warmer for Winter",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0GCF7W198": {
+  "key": "B0GCF7W198",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Amazon Basics Double Bed Electric Bed Warmer/Blanket 60 x 60 Inches",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0CK5KF17C": {
+  "key": "B0CK5KF17C",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Bell Double Bed Electric Blanket, Heating Bed Warmer with 4 Heat Settings",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0DDKJ58PD": {
+  "key": "B0DDKJ58PD",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-01T22:06:03",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "WELTHERM Premium Marino Electric Bed Warmer for Winter",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "research-agent"
+ },
+ "B0CR6M48ZF": {
+  "key": "B0CR6M48ZF",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "rating 3.3 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "MOOLYAVAAN Indian Tricolor Flag For Bike and Scooty With Stand",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B07MGS1FWF": {
+  "key": "B07MGS1FWF",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "rating 3.3 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "BLP Indian National Flag Dual Side Print for Universal Car Dashboard",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B09P6Q28DP": {
+  "key": "B09P6Q28DP",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "variant of a product already listed (same title without size/colour/design)"
+   }
+  ],
+  "channels": {},
+  "title": "Punyatva Handpainted Kite Potli (Set of 3, Green) Sankranti Return Gift",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0CQ2CNH1G": {
+  "key": "B0CQ2CNH1G",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "rating 3.2 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "ZestEnter Sankranthi and Pongal Backdrop Cloth for Decorations (Blue)",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0CPJ45QG1": {
+  "key": "B0CPJ45QG1",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "LBV Lakshmi Ji Silver Coin",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0841MWHTF": {
+  "key": "B0841MWHTF",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "10 Grams Pure Silver Coin Lakshmi Ganesh BIS Hallmark 999 Fine Silver",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B09N1Q91FG": {
+  "key": "B09N1Q91FG",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "GoldGiftIdeas Pure 999 Silver Laxmi Ganesh Coin for Pooja (10 Gram)",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B08P5W3Z3T": {
+  "key": "B08P5W3Z3T",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "5 Grams Pure Silver Coin Lakshmi Ganesh BIS Hallmark 999 Fine",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0BQXS5TTT": {
+  "key": "B0BQXS5TTT",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "LVA CREATIONS 5 Gram Lakshmi Ganesh Silver Coin 999 BIS Hallmarked",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0DBRHCYSH": {
+  "key": "B0DBRHCYSH",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "ARYANSH Shoppe Indian Tricolor Flag for Bike and Scooty with Stand",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0GKMPD3PV": {
+  "key": "B0GKMPD3PV",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Indian National Flag Metal Logo Tricolour Ashoka Chakra Car Dashboard Emblem",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B08QVWR9VR": {
+  "key": "B08QVWR9VR",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "PartyFlex Double Cross Indian Tricolour Flag For Car Dashboard (Pack of 1)",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B09PGCRS9S": {
+  "key": "B09PGCRS9S",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "LEYSIN 60 Pcs Small Kites/Patang for Pongal/Makar Sankranthi Decorations",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0CV4XQM92": {
+  "key": "B0CV4XQM92",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "KAVIN Set of 60 PCS Small Size Kites/Patang for Lohri, Makar Sankranti",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0BQC9D4ZG": {
+  "key": "B0BQC9D4ZG",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "TOYXE Paper Kites Hanging Cut Outs Pack of 10 Pcs",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0BRJ4WF7V": {
+  "key": "B0BRJ4WF7V",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Festiko Happy Lohri Banner With Kites, Drums & Fire Signs Backdrop",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0GCZP5M3W": {
+  "key": "B0GCZP5M3W",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Zyozique Traditional Happy 1st Lohri Festival Decorations Set, Paper Banner",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0CNWDBRZ6": {
+  "key": "B0CNWDBRZ6",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Party Baazaar Lohri Backdrop Punjabi Festival Photography Background 5x4 Feet",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0DQYC47W2": {
+  "key": "B0DQYC47W2",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Sri Yagnaa (Pongal - 1) Backdrop Cloth for Pongal Decoration 8x5 ft",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0DQYFCGHT": {
+  "key": "B0DQYFCGHT",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Sri Yagnaa (Pongal - 7) Backdrop Cloth for Pongal Decoration 8x5 ft",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0G5QCQBT6": {
+  "key": "B0G5QCQBT6",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Pongal Decoration Items பொங்கல் நல்வாழ்த்துக்கள் Reusable Cut Outs",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0CPM7MXH8": {
+  "key": "B0CPM7MXH8",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Backdropon Happy Pongal Festival Backdrop Cloth for Pooja Decoration 5x8",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B0F7Y4495B": {
+  "key": "B0F7Y4495B",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "rating 3.0 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "Xzotic 31-Pc Republic Day Decoration Kit",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
+ },
+ "B09HV6GCRZ": {
+  "key": "B09HV6GCRZ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-01T22:06:03",
+    "source": "verified-auto-2027-01-01-rejected.json",
+    "note": "rating 3.1 below 3.5"
+   }
+  ],
+  "channels": {},
+  "title": "GoldGiftIdeas Pure 999 Silver Happy Birthday Coin/Bar for Gift, 10 Grams",
+  "status_at": "2027-01-01T22:06:03",
+  "source": "verified-auto-2027-01-01-rejected.json"
  }
 }

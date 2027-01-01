@@ -58,5 +58,305 @@
   "discovered_at": "2027-01-01T12:27",
   "source": "trending-agent",
   "reason": "rating 3.2 below 3.5"
+ },
+ {
+  "asin": "B0CPJ45QG1",
+  "title": "LBV Lakshmi Ji Silver Coin",
+  "category": "Devotional",
+  "blurb": "A silver coin featuring Lakshmi Ji.",
+  "seen_at": "https://www.amazon.in/LBV-Hallmark-Gangajal-Festivals-Corporate/dp/B0CPJ45QG1",
+  "trend": {
+   "source": "google-trends",
+   "detail": "ચાંદી (silver) trending at 1000+ in India",
+   "evidence_url": ""
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0841MWHTF",
+  "title": "10 Grams Pure Silver Coin Lakshmi Ganesh BIS Hallmark 999 Fine Silver",
+  "category": "Devotional",
+  "blurb": "A 10 gram 999 silver Lakshmi Ganesh coin for gifting and pooja.",
+  "seen_at": "https://www.amazon.in/LVA-CREATIONS-Hallmark-anniversary-Festive-Dhanteras/dp/B0841MWHTF",
+  "trend": {
+   "source": "google-trends",
+   "detail": "ચાંદી (silver) trending at 1000+ in India",
+   "evidence_url": ""
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B09N1Q91FG",
+  "title": "GoldGiftIdeas Pure 999 Silver Laxmi Ganesh Coin for Pooja (10 Gram)",
+  "category": "Devotional",
+  "blurb": "A 10 gram 999 silver Laxmi Ganesh coin for the home temple or gifting.",
+  "seen_at": "https://www.amazon.in/GoldGiftIdeas-Silver-Ganesh-Lakshmi-Prosperity/dp/B09N1Q91FG",
+  "trend": {
+   "source": "google-trends",
+   "detail": "ચાંદી (silver) trending at 1000+ in India",
+   "evidence_url": ""
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B08P5W3Z3T",
+  "title": "5 Grams Pure Silver Coin Lakshmi Ganesh BIS Hallmark 999 Fine",
+  "category": "Devotional",
+  "blurb": "A 5 gram 999 silver Lakshmi Ganesh coin for gifting and pooja.",
+  "seen_at": "https://www.amazon.in/grams-silver-Hallmark-birthday-anniversary-Festive/dp/B08P5W3Z3T",
+  "trend": {
+   "source": "google-trends",
+   "detail": "ચાંદી (silver) trending at 1000+ in India",
+   "evidence_url": ""
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0BQXS5TTT",
+  "title": "LVA CREATIONS 5 Gram Lakshmi Ganesh Silver Coin 999 BIS Hallmarked",
+  "category": "Devotional",
+  "blurb": "A 5 gram hallmarked Lakshmi Ganesh silver coin for gifting.",
+  "seen_at": "https://www.amazon.in/LVA-CREATIONS-hallmarked-birthday-anniversary/dp/B0BQXS5TTT",
+  "trend": {
+   "source": "google-trends",
+   "detail": "ચાંદી (silver) trending at 1000+ in India",
+   "evidence_url": ""
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0DBRHCYSH",
+  "title": "ARYANSH Shoppe Indian Tricolor Flag for Bike and Scooty with Stand",
+  "category": "Car Accessories",
+  "blurb": "A tricolour flag with stand for bikes and scooters.",
+  "seen_at": "https://www.amazon.in/ARYANSH-Tricolor-Independence-Republic-Celebration/dp/B0DBRHCYSH",
+  "trend": {
+   "source": "festival",
+   "detail": "Republic Day on 26 January",
+   "evidence_url": "https://www.amazon.in/tiranga-flag/s?k=tiranga+flag"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0GKMPD3PV",
+  "title": "Indian National Flag Metal Logo Tricolour Ashoka Chakra Car Dashboard Emblem",
+  "category": "Car Accessories",
+  "blurb": "A metal tricolour emblem for a car dashboard or desk.",
+  "seen_at": "https://www.amazon.in/Tricolour-Decorative-Dashboard-Decoration-Patriotic/dp/B0GKMPD3PV",
+  "trend": {
+   "source": "festival",
+   "detail": "Republic Day on 26 January",
+   "evidence_url": "https://www.amazon.in/indian-flag-emblem-for-car/s?k=indian+flag+emblem+for+car"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B08QVWR9VR",
+  "title": "PartyFlex Double Cross Indian Tricolour Flag For Car Dashboard (Pack of 1)",
+  "category": "Car Accessories",
+  "blurb": "A crossed pair of tricolour flags for a car dashboard.",
+  "seen_at": "https://www.amazon.in/PartyFlex-Double-Tricolour-Dashboard-Tricolor/dp/B08QVWR9VR",
+  "trend": {
+   "source": "festival",
+   "detail": "Republic Day on 26 January",
+   "evidence_url": "https://www.amazon.in/patriotic-car-flags-india/s?k=patriotic+car+flags+india"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B09PGCRS9S",
+  "title": "LEYSIN 60 Pcs Small Kites/Patang for Pongal/Makar Sankranthi Decorations",
+  "category": "Home Decor",
+  "blurb": "A set of 60 small kites for Pongal, Sankranti and wedding decorations.",
+  "seen_at": "https://www.amazon.in/LEYSIN-Patang-Sankranthi-Wedding-Decorations/dp/B09PGCRS9S",
+  "trend": {
+   "source": "festival",
+   "detail": "Makar Sankranti and Pongal fall in mid-January",
+   "evidence_url": "https://www.amazon.in/LEYSIN-Patang-Sankranthi-Wedding-Decorations/dp/B09PGCRS9S"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0CV4XQM92",
+  "title": "KAVIN Set of 60 PCS Small Size Kites/Patang for Lohri, Makar Sankranti",
+  "category": "Home Decor",
+  "blurb": "A set of 60 small kites for Lohri, Sankranti and Basant Panchami decoration.",
+  "seen_at": "https://www.amazon.in/KAVIN-Festival-Celebration-Sankranti-Decoration/dp/B0CV4XQM92",
+  "trend": {
+   "source": "festival",
+   "detail": "Lohri and Makar Sankranti in mid-January",
+   "evidence_url": "https://www.amazon.in/KAVIN-Festival-Celebration-Sankranti-Decoration/dp/B0CV4XQM92"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0BQC9D4ZG",
+  "title": "TOYXE Paper Kites Hanging Cut Outs Pack of 10 Pcs",
+  "category": "Home Decor",
+  "blurb": "Ten paper kite cut-outs to hang as festive decoration.",
+  "seen_at": "https://www.amazon.in/TOYXE-Kites-Hanging-Outs-Pack/dp/B0BQC9D4ZG",
+  "trend": {
+   "source": "festival",
+   "detail": "Kite decor for Makar Sankranti",
+   "evidence_url": "https://www.amazon.in/TOYXE-Kites-Hanging-Outs-Pack/dp/B0BQC9D4ZG"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0BRJ4WF7V",
+  "title": "Festiko Happy Lohri Banner With Kites, Drums & Fire Signs Backdrop",
+  "category": "Home Decor",
+  "blurb": "A Happy Lohri banner with kite, drum and bonfire motifs.",
+  "seen_at": "https://www.amazon.in/Festiko-Decoration-Backdrop-Decorations-Multicolor/dp/B0BRJ4WF7V",
+  "trend": {
+   "source": "festival",
+   "detail": "Lohri is in mid-January",
+   "evidence_url": "https://www.amazon.in/Festiko-Decoration-Backdrop-Decorations-Multicolor/dp/B0BRJ4WF7V"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0GCZP5M3W",
+  "title": "Zyozique Traditional Happy 1st Lohri Festival Decorations Set, Paper Banner",
+  "category": "Home Decor",
+  "blurb": "A paper bunting banner set for a first Lohri celebration.",
+  "seen_at": "https://www.amazon.in/Zyozique%C2%AE-Traditional-Festival-Decorations-Decoration/dp/B0GCZP5M3W",
+  "trend": {
+   "source": "festival",
+   "detail": "Lohri is in mid-January",
+   "evidence_url": "https://www.amazon.in/Zyozique%C2%AE-Traditional-Festival-Decorations-Decoration/dp/B0GCZP5M3W"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0CNWDBRZ6",
+  "title": "Party Baazaar Lohri Backdrop Punjabi Festival Photography Background 5x4 Feet",
+  "category": "Home Decor",
+  "blurb": "A 5x4 feet Lohri backdrop for party photos.",
+  "seen_at": "https://www.amazon.in/Party-Baazaar-Photography-Background-Decoration/dp/B0CNWDBRZ6",
+  "trend": {
+   "source": "festival",
+   "detail": "Lohri is in mid-January",
+   "evidence_url": "https://www.amazon.in/Party-Baazaar-Photography-Background-Decoration/dp/B0CNWDBRZ6"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0DQYC47W2",
+  "title": "Sri Yagnaa (Pongal - 1) Backdrop Cloth for Pongal Decoration 8x5 ft",
+  "category": "Home Decor",
+  "blurb": "An 8x5 feet cloth backdrop for Pongal and Sankranti decoration.",
+  "seen_at": "https://www.amazon.in/Sri-Yagnaa-Pongal-Decoration-Sankranthi/dp/B0DQYC47W2",
+  "trend": {
+   "source": "festival",
+   "detail": "Pongal is in mid-January",
+   "evidence_url": "https://www.amazon.in/Sri-Yagnaa-Pongal-Decoration-Sankranthi/dp/B0DQYC47W2"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0DQYFCGHT",
+  "title": "Sri Yagnaa (Pongal - 7) Backdrop Cloth for Pongal Decoration 8x5 ft",
+  "category": "Home Decor",
+  "blurb": "A Sankranti-themed 8x5 feet backdrop cloth for Pongal.",
+  "seen_at": "https://www.amazon.in/Sri-Yagnaa-Pongal-Decoration-Sankranthi/dp/B0DQYFCGHT",
+  "trend": {
+   "source": "festival",
+   "detail": "Pongal is in mid-January",
+   "evidence_url": "https://www.amazon.in/Sri-Yagnaa-Pongal-Decoration-Sankranthi/dp/B0DQYFCGHT"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0G5QCQBT6",
+  "title": "Pongal Decoration Items பொங்கல் நல்வாழ்த்துக்கள் Reusable Cut Outs",
+  "category": "Home Decor",
+  "blurb": "Reusable Pongal greeting cut-outs for decoration.",
+  "seen_at": "https://www.amazon.in/Decoration-%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BE%E0%AE%B4%E0%AF%8D%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D-Reusable-Decorations-Cut-Outs/dp/B0G5QCQBT6",
+  "trend": {
+   "source": "festival",
+   "detail": "Pongal is in mid-January",
+   "evidence_url": "https://www.amazon.in/pongal-backdrop-decoration-items/s?k=pongal+backdrop+decoration+items"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0CPM7MXH8",
+  "title": "Backdropon Happy Pongal Festival Backdrop Cloth for Pooja Decoration 5x8",
+  "category": "Home Decor",
+  "blurb": "A 5x8 feet Happy Pongal background cloth for pooja decoration.",
+  "seen_at": "https://www.amazon.in/Backdropon-Festival-Decoration-Traditional-Background/dp/B0CPM7MXH8",
+  "trend": {
+   "source": "festival",
+   "detail": "Pongal is in mid-January",
+   "evidence_url": "https://www.amazon.in/Backdropon-Festival-Decoration-Traditional-Background/dp/B0CPM7MXH8"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "not confirmed by search twice"
+ },
+ {
+  "asin": "B0F7Y4495B",
+  "title": "Xzotic 31-Pc Republic Day Decoration Kit",
+  "category": "Home Decor",
+  "blurb": "A 31-piece Republic Day decoration kit.",
+  "seen_at": "https://www.amazon.in/Xzotic-31-Pc-Republic-Day-Decoration/dp/B0F7Y4495B",
+  "trend": {
+   "source": "festival",
+   "detail": "Republic Day on 26 January",
+   "evidence_url": "https://www.amazon.in/republic-day/s?k=republic+day"
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "rating 3.0 below 3.5"
+ },
+ {
+  "asin": "B09HV6GCRZ",
+  "title": "GoldGiftIdeas Pure 999 Silver Happy Birthday Coin/Bar for Gift, 10 Grams",
+  "category": "Gifts & Decor",
+  "blurb": "A 10 gram silver birthday bar for return gifting.",
+  "seen_at": "https://www.amazon.in/GoldGiftIdeas-Silver-Birthday-Colorful-Return/dp/B09HV6GCRZ",
+  "trend": {
+   "source": "google-trends",
+   "detail": "ચાંદી (silver) trending at 1000+ in India",
+   "evidence_url": ""
+  },
+  "discovered_at": "2027-01-01T12:27",
+  "source": "trending-agent",
+  "reason": "rating 3.1 below 3.5"
  }
 ]

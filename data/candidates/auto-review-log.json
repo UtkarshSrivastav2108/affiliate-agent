@@ -6547,57 +6547,57 @@
  "B07Y39NW5G": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "4.7",
   "evidence": "https://www.amazon.in/ACPL-Precious-Moments-Ganesh-Silver/dp/B07Y39NW5G"
  },
  "B0GFVLXYT3": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "approve",
+  "detail": "5.0",
   "evidence": "https://www.amazon.in/TOUCH925-Book-Style-Keepsake-Devotional-Blessings/dp/B0GFVLXYT3"
  },
  "B0CPJ45QG1": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/LBV-Hallmark-Gangajal-Festivals-Corporate/dp/B0CPJ45QG1"
  },
  "B0841MWHTF": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/LVA-CREATIONS-Hallmark-anniversary-Festive-Dhanteras/dp/B0841MWHTF"
  },
  "B09N1Q91FG": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/GoldGiftIdeas-Silver-Ganesh-Lakshmi-Prosperity/dp/B09N1Q91FG"
  },
  "B08P5W3Z3T": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/grams-silver-Hallmark-birthday-anniversary-Festive/dp/B08P5W3Z3T"
  },
  "B0BQXS5TTT": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/LVA-CREATIONS-hallmarked-birthday-anniversary/dp/B0BQXS5TTT"
  },
  "B0DBRHCYSH": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/ARYANSH-Tricolor-Independence-Republic-Celebration/dp/B0DBRHCYSH"
  },
  "B0CR6M48ZF": {
@@ -6610,15 +6610,15 @@
  "B0GKMPD3PV": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Tricolour-Decorative-Dashboard-Decoration-Patriotic/dp/B0GKMPD3PV"
  },
  "B08QVWR9VR": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/PartyFlex-Double-Tricolour-Dashboard-Tricolor/dp/B08QVWR9VR?s=bazaar"
  },
  "B07MGS1FWF": {
@@ -6638,8 +6638,8 @@
  "B09PGCRS9S": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/LEYSIN-Patang-Sankranthi-Wedding-Decorations/dp/B09PGCRS9S"
  },
  "B09NNT4HCP": {
@@ -6666,8 +6666,8 @@
  "B0CV4XQM92": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/KAVIN-Festival-Celebration-Sankranti-Decoration/dp/B0CV4XQM92"
  },
  "B0DRJ3PNL8": {
@@ -6687,8 +6687,8 @@
  "B0BQC9D4ZG": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/TOYXE-Kites-Hanging-Outs-Pack/dp/B0BQC9D4ZG"
  },
  "B0DQLHTTBC": {
@@ -6701,50 +6701,50 @@
  "B0BRJ4WF7V": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Festiko-Decoration-Backdrop-Decorations-Multicolor/dp/B0BRJ4WF7V"
  },
  "B0GCZP5M3W": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Zyozique%C2%AE-Traditional-Festival-Decorations-Decoration/dp/B0GCZP5M3W"
  },
  "B0CNWDBRZ6": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Party-Baazaar-Photography-Background-Decoration/dp/B0CNWDBRZ6"
  },
  "B0DQYC47W2": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Sri-Yagnaa-Pongal-Decoration-Sankranthi/dp/B0DQYC47W2"
  },
  "B0DQYFCGHT": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Sri-Yagnaa-Pongal-Decoration-Sankranthi/dp/B0DQYFCGHT?s=bazaar"
  },
  "B0G5QCQBT6": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Decoration-%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BE%E0%AE%B4%E0%AF%8D%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D-Reusable-Decorations-Cut-Outs/dp/B0G5QCQBT6"
  },
  "B0CPM7MXH8": {
   "attempts": 1,
   "last": "2027-01-01",
-  "outcome": "retry",
-  "detail": "not confirmed in search results",
+  "outcome": "reject",
+  "detail": "not confirmed by search twice",
   "evidence": "https://www.amazon.in/Backdropon-Festival-Decoration-Traditional-Background/dp/B0CPM7MXH8"
  },
  "B0CQ2CNH1G": {
@@ -6753,5 +6753,75 @@
   "outcome": "reject",
   "detail": "rating 3.2 below 3.5",
   "evidence": "https://www.amazon.in/Sankranthi-Decorations-Bhogipallu-Background-Decoration/dp/B0CQ2CNH1G"
+ },
+ "B0HMHW63Q9": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Traditional-Background-Varalakshmi-Janmashtami-Decoration/dp/B0HMHW63Q9"
+ },
+ "B0D6GF195W": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Republic-Decoration-Decorations-Tricolour-Balloons/dp/B0D6GF195W?s=bazaar"
+ },
+ "B0GGS1B7KY": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Republic-Decoration-Balloons-January-Tricolor/dp/B0GGS1B7KY"
+ },
+ "B0DRG25ZGB": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Tri-Color-Balloon-Decorations-Republic-Day/dp/B0DRG25ZGB"
+ },
+ "B0F7Y4495B": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "reject",
+  "detail": "rating 3.0 below 3.5",
+  "evidence": "https://www.amazon.in/Xzotic-31-Pc-Republic-Day-Decoration/dp/B0F7Y4495B?s=bazaar"
+ },
+ "B09Q14PW71": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "approve",
+  "detail": "3.8",
+  "evidence": "https://www.amazon.in/Atpata-Funky-Independence-Patriotic-decoration/dp/B09Q14PW71"
+ },
+ "B09H6Y7V6P": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/Forty-Wings-Independence-Celebration-Decoration/dp/B09H6Y7V6P"
+ },
+ "B09HV6GCRZ": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "reject",
+  "detail": "rating 3.1 below 3.5",
+  "evidence": "https://www.amazon.in/GoldGiftIdeas-Silver-Birthday-Colorful-Return/dp/B09HV6GCRZ"
+ },
+ "B0CWX2QFKQ": {
+  "attempts": 1,
+  "last": "2027-01-01",
+  "outcome": "retry",
+  "detail": "not confirmed in search results",
+  "evidence": "https://www.amazon.in/AuGrav-Mumbais-Gateway-India999-Certified/dp/B0CWX2QFKQ"
+ },
+ "B078C6HWZV": {
+  "attempts": 0,
+  "last": "2027-01-01",
+  "outcome": "approve",
+  "detail": "4.1",
+  "evidence": "https://arcus-www.amazon.in/Bajaj-Immersion-Water-Heater-1500-Watt/dp/B078C6HWZV"
  }
 }
