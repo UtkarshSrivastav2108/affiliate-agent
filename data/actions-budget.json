@@ -76,8 +76,12 @@
   "53126434058": {
    "name": "Coupon refresh",
    "minutes": 3
+  },
+  "53126957917": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 94,
- "checked_at": "2027-01-01T16:11"
+ "used": 95,
+ "checked_at": "2027-01-01T17:05"
 }
