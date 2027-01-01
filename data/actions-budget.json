@@ -124,8 +124,12 @@
   "53160255811": {
    "name": "Telegram posts",
    "minutes": 1
+  },
+  "53163834464": {
+   "name": "Evening run",
+   "minutes": 26
   }
  },
- "used": 107,
- "checked_at": "2027-01-01T22:06"
+ "used": 133,
+ "checked_at": "2027-01-01T22:10"
 }
