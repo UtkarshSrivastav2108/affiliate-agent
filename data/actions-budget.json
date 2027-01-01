@@ -25,11 +25,19 @@
    "name": "Facebook posts",
    "minutes": 1
   },
+  "53101968251": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "53101961455": {
+   "name": "Telegram posts",
+   "minutes": 1
+  },
   "53095815927": {
    "name": "Facebook posts",
    "minutes": 1
   }
  },
- "used": 30,
- "checked_at": "2027-01-01T12:10"
+ "used": 32,
+ "checked_at": "2027-01-01T12:11"
 }
