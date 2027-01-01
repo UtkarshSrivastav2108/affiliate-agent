@@ -19,7 +19,9 @@
  ],
  "last_run": "2027-01-01",
  "last_results": {
-  "trending": "OK: queued 50 new candidates (50 with a trend signal) for manual review",
+  "coupons": "3 live coupon(s); expired today 0; admitad: 172 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
+  "build": "build + checks + pre-deploy gate OK",
+  "deploy": "deployed",
   "report": "reports/daily/2027-01-01.md"
  },
  "feed": {
@@ -51,6 +53,6 @@
    "feed_items_newer_than_latest_pin": 0
   }
  },
- "last_deploy_hash": "c8f4e5e3ef319b70862334ef680bec9d0969594e0ba906038f4c1421eb2773f6",
+ "last_deploy_hash": "0d214ceb3fd7ec699b2383b6439aeb7c600f225a0eb93a8b9576d8b69e71d470",
  "last_deploy": "2027-01-01"
 }
