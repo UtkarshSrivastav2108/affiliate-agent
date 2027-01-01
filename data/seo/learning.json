@@ -4,15 +4,12 @@
   "devotional.html": 0.62,
   "car.html": 0.377,
   "home-decor.html": 0.001,
+  "home-kitchen.html": 0.0,
   "grooming.html": 0.0,
   "fashion.html": 0.0,
-  "home-kitchen.html": 0.0,
   "electronics.html": 0.0
  },
  "product_boost": {
-  "B07WMS7TWB": 0.0,
-  "B07D17R2PP": 0.0,
-  "B096XHWXGJ": 0.0,
   "B0CQRQK8L8": 0.0,
   "B07TTW14QL": 0.0,
   "B0GDXF45QN": 0.0,
@@ -23,6 +20,8 @@
   "B095SWYF6M": 0.01,
   "B099RQFRQH": 0.01,
   "B07YYV8GKK": 0.01,
+  "B07JQV83CC": 0.0,
+  "B007E9JC7W": 0.0,
   "B0CWY34GHS": 3.0,
   "B0GGRWS65G": 2.71,
   "B0D9KB25P5": 2.32,
@@ -82,8 +81,8 @@
   }
  ],
  "sources": {
-  "youtube_videos": 15,
-  "youtube_views_total": 12480,
+  "youtube_videos": 0,
+  "youtube_views_total": 0,
   "telegram_posts": 20,
   "telegram_views_total": 27,
   "site_outbound_clicks_7d": 0,
@@ -97,6 +96,7 @@
   }
  },
  "notes": [
+  "youtube: unavailable (HTTP Error 503: Service Unavailable)",
   "ga4: unavailable (HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n})"
  ]
 }
