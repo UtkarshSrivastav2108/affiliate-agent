@@ -100,8 +100,24 @@
   "53146446912": {
    "name": "Blogger posts",
    "minutes": 2
+  },
+  "53157548658": {
+   "name": "SEO agent",
+   "minutes": 1
+  },
+  "53157009335": {
+   "name": "Coupon refresh",
+   "minutes": 1
+  },
+  "53156904864": {
+   "name": "Morning run",
+   "minutes": 1
+  },
+  "53153256929": {
+   "name": "Facebook posts",
+   "minutes": 1
   }
  },
- "used": 101,
- "checked_at": "2027-01-01T20:10"
+ "used": 105,
+ "checked_at": "2027-01-01T21:10"
 }
