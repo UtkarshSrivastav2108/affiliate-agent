@@ -1,4 +1,4 @@
-# Product images (2027-01-01)
+# Product images (2027-01-02)
 
 - Products: 301
 - Real product photos: 0 (0 official API/owner, 0 brand-official)

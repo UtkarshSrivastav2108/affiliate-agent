@@ -1,0 +1,328 @@
+{
+ "date": "2027-01-02",
+ "status": "ok",
+ "source": "api",
+ "period": [
+  "2026-12-03",
+  "2026-12-30"
+ ],
+ "analysis": {
+  "totals": {
+   "clicks": 0,
+   "impressions": 62,
+   "ctr": 0.0,
+   "pages": 18,
+   "queries": 27
+  },
+  "top_pages": [
+   {
+    "page": "https://goingsocial-deals.netlify.app/coupons.html",
+    "clicks": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 5.4
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/buddha-statue-for-home-vastu.html",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 59.0
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/car-dashboard-idols.html",
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 35.6
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/curtain-fairy-lights-guide.html",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/kitchen-essentials-for-new-homes",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 74.0
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/kitchen-essentials-for-new-homes.html",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 81.0
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/lohri-makar-sankranti-gift-ideas.html",
+    "clicks": 0,
+    "impressions": 19,
+    "ctr": 0.0,
+    "position": 24.9
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/mandir-kis-disha-mein-rakhein-ghar-mein.html",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 28.0
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/mixer-grinder-kaise-chune.html",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/naye-ghar-ke-liye-kitchen-saman-list.html",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 25.0
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/shiv-ji-photo-at-home-where-to-place.html",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/shivling-ghar-me-kaise-rakhe.html",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 21.0
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/guides/trishul-for-home-buying-guide.html",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/p/b0bqn515df.html",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 26.5
+   },
+   {
+    "page": "https://goingsocial-deals.netlify.app/p/b0g3wkl185.html",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 6.8
+   }
+  ],
+  "top_queries": [
+   {
+    "query": "site:netlify.app \"amazon coupons\" \"promo codes -site:amazon.com -site:amazon.co.uk -site:amazon.co.jp -site:amazon.de -site:amazon.fr -site:amazon.in -site:amazon.ca -site:amazon.com.au -site:amazon.sg -site:amazon.com.be -site:amazon.it -site:amazon.es -site:amazon.nl -site:amazon.pl -site:amazon.se -site:amazonforum.com -site:aboutamazon.com -site:aws.amazon.com -site:amazonaws.com -site:awsstatic.com -site:cloudfront.net -site:reddit.com -site:facebook.com -site:instagram.com -site:twitter.com -site:x.com -site:youtube.com -site:linkedin.com -site:tiktok.com -site:pinterest.com -site:norton.com -site:avg.com -site:kaspersky.com -site:malwarebytes.com -site:bleepingcomputer.com -site:pcrisk.com -site:pcrisk.de -site:cyclonis.com -site:quora.com -site:justanswer.com -site:stackoverflow.com -site:github.com -site:medium.com -site:wikipedia.org -site:wikihow.com -site:wired.com -site:zdnet.com -site:cnet.com -site:theverge.com",
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 3.3
+   },
+   {
+    "query": "site:netlify.app \"amazon deals\" \"coupon -site:amazon.com -site:amazon.co.uk -site:amazon.co.jp -site:amazon.de -site:amazon.fr -site:amazon.in -site:amazon.ca -site:amazon.com.au -site:amazon.sg -site:amazon.com.be -site:amazon.it -site:amazon.es -site:amazon.nl -site:amazon.pl -site:amazon.se -site:amazonforum.com -site:aboutamazon.com -site:aws.amazon.com -site:amazonaws.com -site:awsstatic.com -site:cloudfront.net -site:reddit.com -site:facebook.com -site:instagram.com -site:twitter.com -site:x.com -site:youtube.com -site:linkedin.com -site:tiktok.com -site:pinterest.com -site:norton.com -site:avg.com -site:kaspersky.com -site:malwarebytes.com -site:bleepingcomputer.com -site:pcrisk.com -site:pcrisk.de -site:cyclonis.com -site:quora.com -site:justanswer.com -site:stackoverflow.com -site:github.com -site:medium.com -site:wikipedia.org -site:wikihow.com -site:wired.com -site:zdnet.com -site:cnet.com -site:theverge.com",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 20.0
+   },
+   {
+    "query": "where to keep gautama buddha statue at home",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 59.0
+   },
+   {
+    "query": "auspicious dashboard review",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "query": "how to stick idol on car dashboard",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 48.0
+   },
+   {
+    "query": "fairy light curtain hire",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "query": "kitchen essentials for new home",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 81.0
+   },
+   {
+    "query": "list of kitchen items for new home",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 74.0
+   },
+   {
+    "query": "gift for makar sankranti",
+    "clicks": 0,
+    "impressions": 15,
+    "ctr": 0.0,
+    "position": 29.3
+   },
+   {
+    "query": "gift for sankranti",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "query": "makar sankranti gifts",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "query": "sankranti gift ideas",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "query": "ghar ma mandir ni disha",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "query": "mandir disha at home",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 71.0
+   },
+   {
+    "query": "mandir ki disha in home",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 12.0
+   },
+   {
+    "query": "whip meaning in mixer grinder in hindi",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "query": "मिक्सर चुनते समय किन बातों का ध्यान रखना चाहिए?",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "query": "ghar ke saman ki list kitchen",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 25.0
+   },
+   {
+    "query": "can we keep lord shiva family photo at home",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "query": "can we keep lord shiva photo at home",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 1.0
+   }
+  ],
+  "low_ctr_pages": [],
+  "striking_distance": [],
+  "declining_pages": [],
+  "content_gaps": [
+   {
+    "query": "site:netlify.app \"amazon coupons\" \"promo codes -site:amazon.com -site:amazon.co.uk -site:amazon.co.jp -site:amazon.de -site:amazon.fr -site:amazon.in -site:amazon.ca -site:amazon.com.au -site:amazon.sg -site:amazon.com.be -site:amazon.it -site:amazon.es -site:amazon.nl -site:amazon.pl -site:amazon.se -site:amazonforum.com -site:aboutamazon.com -site:aws.amazon.com -site:amazonaws.com -site:awsstatic.com -site:cloudfront.net -site:reddit.com -site:facebook.com -site:instagram.com -site:twitter.com -site:x.com -site:youtube.com -site:linkedin.com -site:tiktok.com -site:pinterest.com -site:norton.com -site:avg.com -site:kaspersky.com -site:malwarebytes.com -site:bleepingcomputer.com -site:pcrisk.com -site:pcrisk.de -site:cyclonis.com -site:quora.com -site:justanswer.com -site:stackoverflow.com -site:github.com -site:medium.com -site:wikipedia.org -site:wikihow.com -site:wired.com -site:zdnet.com -site:cnet.com -site:theverge.com",
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 3.3
+   },
+   {
+    "query": "jagruk journal 27",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 6.8
+   },
+   {
+    "query": "auspicious dashboard review",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "query": "whip meaning in mixer grinder in hindi",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "query": "talking diary",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 26.5
+   },
+   {
+    "query": "site:netlify.app \"amazon deals\" \"coupon -site:amazon.com -site:amazon.co.uk -site:amazon.co.jp -site:amazon.de -site:amazon.fr -site:amazon.in -site:amazon.ca -site:amazon.com.au -site:amazon.sg -site:amazon.com.be -site:amazon.it -site:amazon.es -site:amazon.nl -site:amazon.pl -site:amazon.se -site:amazonforum.com -site:aboutamazon.com -site:aws.amazon.com -site:amazonaws.com -site:awsstatic.com -site:cloudfront.net -site:reddit.com -site:facebook.com -site:instagram.com -site:twitter.com -site:x.com -site:youtube.com -site:linkedin.com -site:tiktok.com -site:pinterest.com -site:norton.com -site:avg.com -site:kaspersky.com -site:malwarebytes.com -site:bleepingcomputer.com -site:pcrisk.com -site:pcrisk.de -site:cyclonis.com -site:quora.com -site:justanswer.com -site:stackoverflow.com -site:github.com -site:medium.com -site:wikipedia.org -site:wikihow.com -site:wired.com -site:zdnet.com -site:cnet.com -site:theverge.com",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 20.0
+   },
+   {
+    "query": "fairy light curtain hire",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "query": "fairy lights sizes",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 26.0
+   }
+  ]
+ }
+}
