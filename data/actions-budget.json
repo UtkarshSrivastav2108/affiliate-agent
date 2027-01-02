@@ -172,8 +172,12 @@
   "53239183314": {
    "name": "SEO agent",
    "minutes": 28
+  },
+  "53243377998": {
+   "name": "Telegram posts",
+   "minutes": 1
   }
  },
- "used": 173,
- "checked_at": "2027-01-02T09:10"
+ "used": 174,
+ "checked_at": "2027-01-02T09:11"
 }
