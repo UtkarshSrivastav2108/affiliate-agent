@@ -296,8 +296,20 @@
   "53322711543": {
    "name": "Evening run",
    "minutes": 27
+  },
+  "53332081474": {
+   "name": "Telegram posts",
+   "minutes": 1
+  },
+  "53327517393": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "53326027215": {
+   "name": "SEO agent",
+   "minutes": 24
   }
  },
- "used": 281,
- "checked_at": "2027-01-02T22:09"
+ "used": 307,
+ "checked_at": "2027-01-02T23:11"
 }
