@@ -256,8 +256,28 @@
   "53298725800": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "53307263444": {
+   "name": "SEO agent",
+   "minutes": 1
+  },
+  "53307044772": {
+   "name": "Coupon refresh",
+   "minutes": 1
+  },
+  "53306960544": {
+   "name": "Morning run",
+   "minutes": 2
+  },
+  "53305233471": {
+   "name": "Facebook posts",
+   "minutes": 1
+  },
+  "53305231152": {
+   "name": "Blogger posts",
+   "minutes": 2
   }
  },
- "used": 243,
- "checked_at": "2027-01-02T19:10"
+ "used": 250,
+ "checked_at": "2027-01-02T20:12"
 }
