@@ -138,5 +138,85 @@
   "_verified_by": "search-check agent (WebSearch only), 2027-01-02",
   "verified_at": "2027-01-02T12:30",
   "_evidence": "https://www.amazon.in/AccuPrints-Calendar-Planner-Tracker-Planning/dp/B0HTQRLN92"
+ },
+ {
+  "asin": "B0BSLBHVWP",
+  "title": "Gold Art India Ganesha Idol for Car Dashboard Showpiece",
+  "category": "Car Dashboard Idols",
+  "blurb": "A Ganesha idol for a car dashboard.",
+  "seen_at": "https://www.amazon.in/Gold-Art-India-Dashboard-Showpiece/dp/B0BSLBHVWP",
+  "trend": {
+   "source": "bestseller",
+   "detail": "Gold Art India car Ganesha idols appear in Idols & Figurines best sellers (brand-level signal)",
+   "evidence_url": "https://www.amazon.in/gp/bestsellers/kitchen/3591786031"
+  },
+  "discovered_at": "2027-01-02T12:28",
+  "source": "trending-agent",
+  "_stars": 4.6,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2027-01-02",
+  "verified_at": "2027-01-02T22:06",
+  "_evidence": "https://www.amazon.in/Gold-Art-India-Dashboard-Showpiece/dp/B0BSLBHVWP"
+ },
+ {
+  "asin": "B08VS88LTQ",
+  "title": "Gold Art India Ivory Ganesha Idol for Car Dashboard",
+  "category": "Car Dashboard Idols",
+  "blurb": "An ivory-coloured Ganesha idol for the dashboard or desk.",
+  "seen_at": "https://www.amazon.in/Gold-Art-India-Ceramic-Ganesha/dp/B08VS88LTQ",
+  "trend": {
+   "source": "bestseller",
+   "detail": "Gold Art India car Ganesha idols appear in Idols & Figurines best sellers (brand-level signal)",
+   "evidence_url": "https://www.amazon.in/gp/bestsellers/kitchen/3591786031"
+  },
+  "discovered_at": "2027-01-02T12:28",
+  "source": "trending-agent",
+  "_stars": 4.6,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2027-01-02",
+  "verified_at": "2027-01-02T22:06",
+  "_evidence": "https://www.amazon.in/Gold-Art-India-Ceramic-Ganesha/dp/B08VS88LTQ"
+ },
+ {
+  "asin": "B0HHZ9PSH6",
+  "title": "One94Store Net Mesh Warm White Fairy String Decorative Lights, 240 LED",
+  "category": "Home Decor",
+  "blurb": "A warm white LED net light for walls and backdrops.",
+  "seen_at": "https://www.amazon.in/One94Store-Decorative-Voltage-Outdoor-Decoration/dp/B0HHZ9PSH6",
+  "trend": {
+   "source": "bestseller",
+   "detail": "String lights feature in the Home & Furniture best sellers (category-level signal)",
+   "evidence_url": "https://www.amazon.in/gp/bestsellers/boost/10894244031"
+  },
+  "discovered_at": "2027-01-02T12:28",
+  "source": "trending-agent",
+  "_stars": 3.8,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2027-01-02",
+  "verified_at": "2027-01-02T22:07",
+  "_evidence": "https://www.amazon.in/One94Store-Decorative-Voltage-Outdoor-Decoration/dp/B0HHZ9PSH6"
+ },
+ {
+  "asin": "B0CMXG52KV",
+  "title": "Kimirica Vivah Experience Wedding Gift Set for Couple",
+  "category": "Gifts & Decor",
+  "blurb": "A bath and body gift set for a wedding couple.",
+  "seen_at": "https://www.amazon.in/Kimirica-Experience-Uniquely-contains-Luxuriously/dp/B0CMXG52KV",
+  "trend": {
+   "source": "google-trends",
+   "detail": "विवाह (wedding) is trending on Google Trends India",
+   "evidence_url": ""
+  },
+  "discovered_at": "2027-01-02T12:28",
+  "source": "trending-agent",
+  "_stars": 4.2,
+  "_available": true,
+  "store": "amazon",
+  "_verified_by": "search-check agent (WebSearch only), 2027-01-02",
+  "verified_at": "2027-01-02T22:07",
+  "_evidence": "https://www.amazon.in/Kimirica-Experience-Uniquely-contains-Luxuriously/dp/B0CMXG52KV"
  }
 ]

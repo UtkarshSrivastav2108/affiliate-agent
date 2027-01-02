@@ -1,0 +1,49 @@
+{
+ "date": "2027-01-02",
+ "channel": "telegram",
+ "status": "prepared (not sent)",
+ "picks": [
+  {
+   "campaign": "evergreen-devotional",
+   "product": "B09ZQMZGWV",
+   "title": "PUJA Jitesh Arts Mahadev Shiv Painting with Frame and Glass, 11 x 14 inch",
+   "category": "Shiva Paintings",
+   "score": 75.4
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B0FTZ893XQ",
+   "title": "White Marble Tealight Candle Holders with Brass Interior",
+   "category": "Home Decor",
+   "score": 68.9
+  },
+  {
+   "campaign": "evergreen-kitchen",
+   "product": "B0HLFTY3T4",
+   "title": "HomeBasic 1500W Immersion Rod Water Heater for Bucket, Shockproof Handle",
+   "category": "Home & Kitchen",
+   "score": 60.0
+  },
+  {
+   "campaign": "evergreen-car",
+   "product": "B07NZKVM78",
+   "title": "Gold Art India Ganesha Gold Plated Idol for Car Dashboard",
+   "category": "Car Dashboard Idols",
+   "score": 66.9
+  },
+  {
+   "campaign": "evergreen-devotional",
+   "product": "B0HQ76MWCW",
+   "title": "New Year 2027, Kalnirnay Marathi Wall Calendar",
+   "category": "Devotional",
+   "score": 72.4
+  },
+  {
+   "campaign": "evergreen-home-decor",
+   "product": "B0BFCZTYJH",
+   "title": "Litehom Led Net Mesh Fairy String Lights 144 LEDs Diwali Decoration",
+   "category": "Home Decor",
+   "score": 67.5
+  }
+ ]
+}

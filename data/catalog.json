@@ -4848,6 +4848,18 @@
     "at": "2027-01-02T12:12:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4856,7 +4868,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2027-01-02T12:12:02",
+  "status_at": "2027-01-02T22:07:53",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5625,6 +5637,18 @@
     "at": "2027-01-02T12:12:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5633,7 +5657,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2027-01-02T12:12:02",
+  "status_at": "2027-01-02T22:07:53",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6770,6 +6794,18 @@
     "at": "2027-01-02T12:12:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6778,7 +6814,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2027-01-02T12:12:02",
+  "status_at": "2027-01-02T22:07:53",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7985,6 +8021,18 @@
     "at": "2027-01-02T12:12:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7993,7 +8041,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-02T12:12:02",
+  "status_at": "2027-01-02T22:07:53",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -9160,6 +9208,18 @@
     "at": "2027-01-02T12:12:02",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -9168,7 +9228,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-02T12:12:02",
+  "status_at": "2027-01-02T22:07:53",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -43509,7 +43569,8 @@
    }
   ],
   "channels": {
-   "site": "2026-12-25T22:05:44"
+   "site": "2026-12-25T22:05:44",
+   "telegram": "2027-01-02T22:07:53"
   },
   "title": "Shining Diva Fashion Kundan Bridal Choker Necklace Set for Women (Green)",
   "category": "Fashion",
@@ -43547,7 +43608,8 @@
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B07P74K52R": {
   "key": "B07P74K52R",
@@ -60638,21 +60700,27 @@
  },
  "B0HMHW63Q9": {
   "key": "B0HMHW63Q9",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2027-01-01T22:06:03",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Traditional Cow Lotus Pongal Backdrop Cloth 7 x 5 Ft, Pooja Background",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0HMHW63Q9",
    "name": "Traditional Cow Lotus Pongal Backdrop Cloth 7 x 5 Ft, Pooja Background",
@@ -60682,21 +60750,27 @@
  },
  "B0D6GF195W": {
   "key": "B0D6GF195W",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2027-01-01T22:06:03",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Republic Day Decor Items for Office, 26 January Tricolour Balloons",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0D6GF195W",
    "name": "Republic Day Decor Items for Office, 26 January Tricolour Balloons",
@@ -60726,21 +60800,27 @@
  },
  "B0GGS1B7KY": {
   "key": "B0GGS1B7KY",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2027-01-01T22:06:03",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Happy Republic Day Banner Decoration Items with 30 Pcs Tricolor Balloons",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0GGS1B7KY",
    "name": "Happy Republic Day Banner Decoration Items with 30 Pcs Tricolor Balloons",
@@ -60770,21 +60850,27 @@
  },
  "B0DRG25ZGB": {
   "key": "B0DRG25ZGB",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2027-01-01T22:06:03",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Tri-Color Balloon Decorations for Republic Day",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0DRG25ZGB",
    "name": "Tri-Color Balloon Decorations for Republic Day",
@@ -60814,21 +60900,27 @@
  },
  "B09H6Y7V6P": {
   "key": "B09H6Y7V6P",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2027-01-01T22:06:03",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "Republic Day & Independence Day Balloons Pack of 60",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B09H6Y7V6P",
    "name": "Republic Day & Independence Day Balloons Pack of 60",
@@ -60858,21 +60950,27 @@
  },
  "B0CWX2QFKQ": {
   "key": "B0CWX2QFKQ",
-  "status": "pending_verification",
+  "status": "rejected",
   "history": [
    {
     "status": "pending_verification",
     "at": "2027-01-01T22:06:03",
     "source": "research-agent",
     "note": "queued for verify_asins"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
    }
   ],
   "channels": {},
   "title": "AuGrav Jewels Mumbai's Gateway of India 999 Pure Silver Coin 10 Grams",
   "category": "Gifts & Decor",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json",
   "offer": {
    "offer_id": "amzn:B0CWX2QFKQ",
    "name": "AuGrav Jewels Mumbai's Gateway of India 999 Pure Silver Coin 10 Grams",
@@ -62347,5 +62445,923 @@
    "commission": null,
    "commission_note": null
   }
+ },
+ "B083P1YH1Y": {
+  "key": "B083P1YH1Y",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-02T22:07:53",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-02T22:07:53",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-02T22:07:53"
+  },
+  "title": "InsTook Indian Flag Idol for Car Dashboard, Cross Style Pair 12CMX7CM",
+  "category": "Car Accessories",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2027-01-02",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "build_site"
+ },
+ "B09NNT4HCP": {
+  "key": "B09NNT4HCP",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-02T22:07:53",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-02T22:07:53",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-02T22:07:53"
+  },
+  "title": "Punyatva Kite Garland (Set of 2) Makar Sankranti Patang Decoration Items",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.4,
+  "verified_at": "2027-01-02",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "build_site"
+ },
+ "B09P6FSJ5G": {
+  "key": "B09P6FSJ5G",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-02T22:07:53",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-02T22:07:53",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-02T22:07:53"
+  },
+  "title": "Punyatva Handpainted Kite Potli (Set of 3, Pink) Sankranti Return Gift",
+  "category": "Gifts & Decor",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2027-01-02",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "build_site"
+ },
+ "B0DRJ3PNL8": {
+  "key": "B0DRJ3PNL8",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-02T22:07:53",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-02T22:07:53",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-02T22:07:53"
+  },
+  "title": "TOYXE Makar Sankranti Kites Hanging Wall Decor Items Set of 4 Pieces",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.0,
+  "verified_at": "2027-01-02",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "build_site"
+ },
+ "B0DFCRPNPR": {
+  "key": "B0DFCRPNPR",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-02T22:07:53",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-02T22:07:53",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-02T22:07:53"
+  },
+  "title": "eCraftIndia Woollen Kite Wall Hangings Pack of 8, Sankranti Decoration",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 3.7,
+  "verified_at": "2027-01-02",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "build_site"
+ },
+ "B0DQLHTTBC": {
+  "key": "B0DQLHTTBC",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-02T22:07:53",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-02T22:07:53",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-02T22:07:53"
+  },
+  "title": "Party Propz Happy Lohri Decoration Items Punjabi - 35 Pcs Multicolor",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 4.3,
+  "verified_at": "2027-01-02",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "build_site"
+ },
+ "B07Y39NW5G": {
+  "key": "B07Y39NW5G",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-02T22:07:53",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-02T22:07:53",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-02T22:07:53",
+   "telegram": "2027-01-02T22:07:53"
+  },
+  "title": "Precious Moments Laxmi Ganesh 10 Gram Silver Coin with Gift Box",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 4.7,
+  "verified_at": "2027-01-02",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B0GFVLXYT3": {
+  "key": "B0GFVLXYT3",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-02T22:07:53",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-02T22:07:53",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-02T22:07:53",
+   "telegram": "2027-01-02T22:07:53"
+  },
+  "title": "TOUCH925 Pure 999 Silver Lakshmi Ganesha Coin 1g",
+  "category": "Devotional",
+  "store": "amazon",
+  "stars": 5.0,
+  "verified_at": "2027-01-02",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "build_site",
+  "published_unverified": false
+ },
+ "B09Q14PW71": {
+  "key": "B09Q14PW71",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-02T22:07:53",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-02T22:07:53",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-02T22:07:53"
+  },
+  "title": "Atpata Funky 156pcs Tiranga Theme Patriotic Balloons Decor",
+  "category": "Home Decor",
+  "store": "amazon",
+  "stars": 3.8,
+  "verified_at": "2027-01-02",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "build_site"
+ },
+ "B078C6HWZV": {
+  "key": "B078C6HWZV",
+  "status": "published",
+  "history": [
+   {
+    "status": "verified",
+    "at": "2027-01-02T22:07:53",
+    "source": "verify_asins",
+    "note": "3.5★+ and live"
+   },
+   {
+    "status": "published",
+    "at": "2027-01-02T22:07:53",
+    "source": "build_site",
+    "note": "on site (and Telegram if posted)"
+   }
+  ],
+  "channels": {
+   "site": "2027-01-02T22:07:53"
+  },
+  "title": "Bajaj 1500 Watt Water Heater Immersion Rod",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "stars": 4.1,
+  "verified_at": "2027-01-02",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "build_site"
+ },
+ "B0826SCBCF": {
+  "key": "B0826SCBCF",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "SPS Marketing Brass Vessel - Pongal Pot/Uruli With Handle, Tin Lined",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B07KRYZMC7": {
+  "key": "B07KRYZMC7",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "SPS MARKETING Kumbakonam Brass Pongal Pot with Inner Tin Coating and Ladle",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B081JXWLMW": {
+  "key": "B081JXWLMW",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "SPS MARKETING Traditional Brass Pongal Pot with Inner Tin Coating (Size 4e)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0GDW5N9SC": {
+  "key": "B0GDW5N9SC",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Brass Pongal Pot (Size- Small, Serves 1 to 2, 2 litres Capacity)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0FMF4K2GL": {
+  "key": "B0FMF4K2GL",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "2-Pack Indian National Flag Tiranga Gold-Plated Metal Badge / Brooch",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0BR2BG5WK": {
+  "key": "B0BR2BG5WK",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Blossom Indian National Flag Pin Badges Tiranga Brooch Pack of 12",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0DBZYH6V5": {
+  "key": "B0DBZYH6V5",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Mushti Tricolor Tiranga Indian Flag Cloth Badge/Coat Pin/Brooch Pack of 2",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0BS9BFJ5K": {
+  "key": "B0BS9BFJ5K",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Orpat 2000 Watt Element Heater Fan Heater Room Heater Blower, White",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0GCFNYLDW": {
+  "key": "B0GCFNYLDW",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Eveready EP1500 1500W Immersion Heater Rod, Shock-Proof Body, 16A Plug",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0HCRH74N2": {
+  "key": "B0HCRH74N2",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Dolphin 1500W Immersion Water Heater Rod with SS Heating Element",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0D9M1R1Y5": {
+  "key": "B0D9M1R1Y5",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "HM Electric Immersion Water Heater Rod",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B08D74JGRL": {
+  "key": "B08D74JGRL",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Pigeon Crystal Glass Electric Kettle 1.8 Litre with LED Illumination",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0CTKHV7PT": {
+  "key": "B0CTKHV7PT",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Pigeon by Stovekraft Hot Plus Electric Kettle 1.5 litre (Green)",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0DV59PDLY": {
+  "key": "B0DV59PDLY",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Pigeon By Stovekraft Theros Electric Kettle Stainless Steel 1.7 Litre",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B01IQYNMTC": {
+  "key": "B01IQYNMTC",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Milton Glassy 1000 Thermosteel Water Bottle with Drinking Cup Lid",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B00G0N1KEQ": {
+  "key": "B00G0N1KEQ",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Milton Plain Lid 500 Thermosteel Water Bottle",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B0F1T7DBJR": {
+  "key": "B0F1T7DBJR",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Milton Prudent Thermosteel Bottle, 800 ml, Red",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B07YLTNKJC": {
+  "key": "B07YLTNKJC",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Milton Glassy 1000 Thermosteel Vacuum Insulated Flask with Cup Lid",
+  "category": "Home & Kitchen",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B089QMC1HM": {
+  "key": "B089QMC1HM",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "Lifelong LLM261 Electric Hot Water Bag",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B00Q5BJ19E": {
+  "key": "B00Q5BJ19E",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "MCP Electric Hot Water Bottle Heat Pad, Random Design and Color",
+  "category": "Personal Care",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B082HRJ7MB": {
+  "key": "B082HRJ7MB",
+  "status": "pending_verification",
+  "history": [
+   {
+    "status": "pending_verification",
+    "at": "2027-01-02T22:07:53",
+    "source": "research-agent",
+    "note": "queued for verify_asins"
+   }
+  ],
+  "channels": {},
+  "title": "AASA Women and Girls Jacquard Weave Woollen Shawl Winter Wear Stole",
+  "category": "Fashion",
+  "store": "amazon",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "research-agent"
+ },
+ "B019Z2FQSE": {
+  "key": "B019Z2FQSE",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Collectible India Lord Shiva Family Idol Figurine Statue",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0G1K2Y1PT": {
+  "key": "B0G1K2Y1PT",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Traditional Brass Pooja Thali Set with Deepak Diya and Stand",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0B4DL3FGN": {
+  "key": "B0B4DL3FGN",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "karigar creations Brass Pooja Thali Set of 8 Pieces",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0CQ2PPL69": {
+  "key": "B0CQ2PPL69",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Ritwika's Modern Wall Art Of Lord Shiva Blue Mahadev Canvas Painting",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B09R2H6D6H": {
+  "key": "B09R2H6D6H",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Antlantic Indian Flag Tiranga for Car Dashboard Table Home Decoration",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0BSL111G4": {
+  "key": "B0BSL111G4",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Gold Art India Mukut Ganesha Idol for Car Dashboard Maroon Red and Gold",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B079DXBNVW": {
+  "key": "B079DXBNVW",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Gold Plated Ganesha Idol/Car Dashboard Idol (7x5x4 cm)",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0DSJ2BXZ3": {
+  "key": "B0DSJ2BXZ3",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "YOURS DECOR Kite Wall Hanging for Home Decoration, Paper Kites Pack of 10",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0D2R9S1QL": {
+  "key": "B0D2R9S1QL",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Sellplus Lohri & Makar Sankranti 6 Pc Kite with Pom Pom Bell Toran",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B09P79RXTM": {
+  "key": "B09P79RXTM",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Punyatva Patang Dolls for Makar Sankranti Festival Decoration (Set of 2)",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0CCVKLFST": {
+  "key": "B0CCVKLFST",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Party Propz Happy Republic Day Decoration Items - 65pcs, Tricolour Bunting",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B07MQS79Z7": {
+  "key": "B07MQS79Z7",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Salvus App SOLUTIONS Tricolor Balloons for Republic Day Decoration",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0BCYRJ8WT": {
+  "key": "B0BCYRJ8WT",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "fizzytech Furry Ball 25 LED Warm White Decoration Fairy String Lights",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0G6L7T94Y": {
+  "key": "B0G6L7T94Y",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "JoyfulThreads Handcrafted Shubh Vivah Shadow Box 3D Wall Frame",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0CPBTDKWQ": {
+  "key": "B0CPBTDKWQ",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "HYPERFOODS Lohri Gift Hampers Gajak (400 Grams) Sweets Gift Pack",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
+ },
+ "B0G2RQ7D7Z": {
+  "key": "B0G2RQ7D7Z",
+  "status": "rejected",
+  "history": [
+   {
+    "status": "rejected",
+    "at": "2027-01-02T22:07:53",
+    "source": "verified-auto-2027-01-02-rejected.json",
+    "note": "not confirmed by search twice"
+   }
+  ],
+  "channels": {},
+  "title": "Hyperfoods Lohri Gifts Pack of 4 Gajak Gift Hamper 470 Grams",
+  "status_at": "2027-01-02T22:07:53",
+  "source": "verified-auto-2027-01-02-rejected.json"
  }
 }
