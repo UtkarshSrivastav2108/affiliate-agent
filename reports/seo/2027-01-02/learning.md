@@ -12,11 +12,11 @@ Read by: guide_writer (topic order), pin_plan (category pin order), video_pipeli
 ## Category weights (0-1)
 - devotional.html: 0.621
 - car.html: 0.377
-- fashion.html: 0.001
 - home-decor.html: 0.001
-- electronics.html: 0.0
+- fashion.html: 0.001
 - home-kitchen.html: 0.0
 - grooming.html: 0.0
+- electronics.html: 0.0
 
 ## Best performers
 - SAF Shiva Paintings for Wall Decoration, Set of Five, with Frames (76. (B0CWY34GHS): YouTube 0, Telegram 0, site clicks 31

@@ -3,15 +3,13 @@
  "category_weight": {
   "devotional.html": 0.621,
   "car.html": 0.377,
-  "fashion.html": 0.001,
   "home-decor.html": 0.001,
-  "electronics.html": 0.0,
+  "fashion.html": 0.001,
   "home-kitchen.html": 0.0,
-  "grooming.html": 0.0
+  "grooming.html": 0.0,
+  "electronics.html": 0.0
  },
  "product_boost": {
-  "B0GDXF45QN": 0.0,
-  "B0DS9BTBJ6": 0.0,
   "B08Z23M5LT": 0.01,
   "B0BZM9WXSQ": 0.01,
   "B07TBFY4VF": 0.01,
@@ -22,6 +20,8 @@
   "B007E9JC7W": 0.01,
   "B0DB8Q4K2M": 0.01,
   "B0FDGSWVXR": 0.01,
+  "B0CST1FX5B": 0.0,
+  "B07R5V2W1L": 0.0,
   "B0CWY34GHS": 3.0,
   "B0GGRWS65G": 2.71,
   "B0D9KB25P5": 2.32,
