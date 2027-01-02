@@ -3,15 +3,13 @@
  "category_weight": {
   "devotional.html": 0.621,
   "car.html": 0.377,
-  "home-decor.html": 0.001,
   "fashion.html": 0.001,
   "home-kitchen.html": 0.0,
   "grooming.html": 0.0,
+  "home-decor.html": 0.0,
   "electronics.html": 0.0
  },
  "product_boost": {
-  "B08Z23M5LT": 0.01,
-  "B0BZM9WXSQ": 0.01,
   "B07TBFY4VF": 0.01,
   "B095SWYF6M": 0.01,
   "B099RQFRQH": 0.01,
@@ -20,8 +18,10 @@
   "B007E9JC7W": 0.01,
   "B0DB8Q4K2M": 0.01,
   "B0FDGSWVXR": 0.01,
-  "B0CST1FX5B": 0.0,
-  "B07R5V2W1L": 0.0,
+  "B0CST1FX5B": 0.01,
+  "B07R5V2W1L": 0.01,
+  "B0GFVLXYT3": 0.01,
+  "B07Y39NW5G": 0.0,
   "B0CWY34GHS": 3.0,
   "B0GGRWS65G": 2.71,
   "B0D9KB25P5": 2.32,
@@ -81,10 +81,10 @@
   }
  ],
  "sources": {
-  "youtube_videos": 0,
-  "youtube_views_total": 0,
+  "youtube_videos": 15,
+  "youtube_views_total": 12446,
   "telegram_posts": 20,
-  "telegram_views_total": 35,
+  "telegram_views_total": 38,
   "site_outbound_clicks_7d": 0,
   "site_sessions_7d": 0,
   "sessions_by_source_7d": {},
@@ -96,7 +96,6 @@
   }
  },
  "notes": [
-  "youtube: unavailable (HTTP Error 503: Service Unavailable)",
   "ga4: unavailable (HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n})"
  ]
 }
