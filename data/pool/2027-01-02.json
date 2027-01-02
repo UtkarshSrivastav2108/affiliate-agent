@@ -1,0 +1,255 @@
+{
+ "date": "2027-01-02",
+ "size": 15,
+ "mix": {
+  "trending": 12,
+  "deal": 0,
+  "evergreen": 3
+ },
+ "note": "",
+ "items": [
+  {
+   "key": "B0GFVLXYT3",
+   "title": "TOUCH925 Pure 999 Silver Lakshmi Ganesha Coin 1g",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 52,
+   "deal_score": 0,
+   "base_score": 66.4,
+   "focus": false,
+   "final": 54.0,
+   "kind": "trending",
+   "trend": {
+    "source": "google-trends",
+    "detail": "ચાંદી (silver) trending at 1000+ in India",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B07Y39NW5G",
+   "title": "Precious Moments Laxmi Ganesh 10 Gram Silver Coin with Gift Box",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 52,
+   "deal_score": 0,
+   "base_score": 63.4,
+   "focus": false,
+   "final": 52.5,
+   "kind": "trending",
+   "trend": {
+    "source": "google-trends",
+    "detail": "ચાંદી (silver) trending at 1000+ in India",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B09NNT4HCP",
+   "title": "Punyatva Kite Garland (Set of 2) Makar Sankranti Patang Decoration Items",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 57.4,
+   "focus": false,
+   "final": 45.5,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Makar Sankranti falls in mid-January",
+    "evidence_url": "https://www.amazon.in/Punyatva-Sankranti-Decoration-Function-Festival/dp/B09NNT4HCP"
+   }
+  },
+  {
+   "key": "B0DQLHTTBC",
+   "title": "Party Propz Happy Lohri Decoration Items Punjabi - 35 Pcs Multicolor",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 56.4,
+   "focus": false,
+   "final": 45.0,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Lohri is in mid-January",
+    "evidence_url": "https://www.amazon.in/Party-Propz-Happy-Lohri-Decoration/dp/B0DQLHTTBC"
+   }
+  },
+  {
+   "key": "B083P1YH1Y",
+   "title": "InsTook Indian Flag Idol for Car Dashboard, Cross Style Pair 12CMX7CM",
+   "category": "Car Accessories",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 55.2,
+   "focus": false,
+   "final": 44.4,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Republic Day on 26 January",
+    "evidence_url": "https://www.amazon.in/india-flag-for-car/s?k=india+flag+for+car"
+   }
+  },
+  {
+   "key": "B09P6FSJ5G",
+   "title": "Punyatva Handpainted Kite Potli (Set of 3, Pink) Sankranti Return Gift",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 53.4,
+   "focus": false,
+   "final": 43.5,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Sankranti, Pongal and Lohri return gifting",
+    "evidence_url": "https://www.amazon.in/Punyatva-Handpainted-Sankranti-Sankranthi-Wedding/dp/B09P6FSJ5G"
+   }
+  },
+  {
+   "key": "B0DRJ3PNL8",
+   "title": "TOYXE Makar Sankranti Kites Hanging Wall Decor Items Set of 4 Pieces",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 53.4,
+   "focus": false,
+   "final": 43.5,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Makar Sankranti falls in mid-January",
+    "evidence_url": "https://www.amazon.in/TOYXE-Makar-Sankranti-Hanging-Pieces/dp/B0DRJ3PNL8"
+   }
+  },
+  {
+   "key": "B09Q14PW71",
+   "title": "Atpata Funky 156pcs Tiranga Theme Patriotic Balloons Decor",
+   "category": "Home Decor",
+   "store": "amazon",
+   "trend_score": 42,
+   "deal_score": 0,
+   "base_score": 51.4,
+   "focus": false,
+   "final": 42.5,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Republic Day on 26 January",
+    "evidence_url": "https://www.amazon.in/republic-day/s?k=republic+day"
+   }
+  },
+  {
+   "key": "B0DF5D9241",
+   "title": "Nozvera Radha Krishna Painting, Round Golden Frame",
+   "category": "Deity Paintings",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 81.2,
+   "focus": false,
+   "final": 40.6,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0B18R54LD",
+   "title": "Panchmukhi Rudraksha Mala, 108 Beads",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 79.0,
+   "focus": false,
+   "final": 39.5,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B084FFQK38",
+   "title": "U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic",
+   "category": "Car Dashboard Idols",
+   "store": "amazon",
+   "trend_score": 0,
+   "deal_score": 0,
+   "base_score": 77.1,
+   "focus": false,
+   "final": 38.5,
+   "kind": "evergreen",
+   "trend": null
+  },
+  {
+   "key": "B0H8HZ5TLG",
+   "title": "Solar Car Dashboard Air Freshener with Rotating Perfume Diffuser",
+   "category": "Car Accessories",
+   "store": "amazon",
+   "trend_score": 30,
+   "deal_score": 0,
+   "base_score": 51.2,
+   "focus": false,
+   "final": 37.6,
+   "kind": "trending",
+   "trend": {
+    "source": "bestseller",
+    "detail": "Solar rotating diffusers feature prominently in the Automobile Aroma Diffusers Best Sellers list (category-level signal)",
+    "evidence_url": "https://www.amazon.in/gp/bestsellers/automotive/52296795031"
+   }
+  },
+  {
+   "key": "B09X6TLWSB",
+   "title": "Two Moustaches Brass 8.5 Inches Dancing Ganesha Idol with Gemstone Work",
+   "category": "Devotional",
+   "store": "amazon",
+   "trend_score": 16,
+   "deal_score": 0,
+   "base_score": 62.4,
+   "focus": false,
+   "final": 37.6,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year and wedding season gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B0DHRVBWBW",
+   "title": "Healthy Treat Assorted Treat Christmas & New Year Gift Hamper",
+   "category": "Gifts & Decor",
+   "store": "amazon",
+   "trend_score": 24,
+   "deal_score": 0,
+   "base_score": 54.4,
+   "focus": false,
+   "final": 36.8,
+   "kind": "trending",
+   "trend": {
+    "source": "season",
+    "detail": "New Year gifting",
+    "evidence_url": ""
+   }
+  },
+  {
+   "key": "B08WJ8MFM4",
+   "title": "Indian Metal Embroidered Flag with Golden Rod for Car Dashboard and Bonnet",
+   "category": "Car Accessories",
+   "store": "amazon",
+   "trend_score": 34,
+   "deal_score": 0,
+   "base_score": 46.2,
+   "focus": false,
+   "final": 36.7,
+   "kind": "trending",
+   "trend": {
+    "source": "festival",
+    "detail": "Republic Day on 26 January",
+    "evidence_url": "https://www.amazon.in/patriotic-car-flags-india/s?k=patriotic+car+flags+india"
+   }
+  }
+ ]
+}

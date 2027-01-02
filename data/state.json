@@ -13,19 +13,18 @@
   "verified-auto-2026-12-29.json",
   "verified-auto-2026-12-30.json",
   "verified-auto-2026-12-31.json",
+  "verified-auto-2027-01-01.json",
   "verified-batch1-pending.json",
   "verified-batch1-rejected.json",
   "verified-batch1.json"
  ],
  "last_run": "2027-01-02",
  "last_results": {
-  "coupons": "3 live coupon(s); expired today 0; admitad: 172 fetched, 0 new, 0 published, 0 taken down; cuelinks: awaiting credentials",
-  "build": "build + checks + pre-deploy gate OK",
-  "deploy": "deployed",
+  "trending": "OK: queued 48 new candidates (48 with a trend signal) for manual review",
   "report": "reports/daily/2027-01-02.md"
  },
  "feed": {
-  "checked_at": "2027-01-01T12:25:02",
+  "checked_at": "2027-01-02T12:26:23",
   "local": {
    "valid": true,
    "items": 87,
@@ -43,16 +42,16 @@
   "pinterest": {
    "profile": "https://www.pinterest.com/infogoingsocial/",
    "pins_listed": 25,
-   "latest_pin": "2026-12-31T13:45:44+00:00",
-   "pins_last_7_days": 6,
+   "latest_pin": "2027-01-01T13:45:11+00:00",
+   "pins_last_7_days": 8,
    "latest_titles": [
-    "कार में गणेश जी, हनुमान जी या महादेव की मूर्ति? रखनी चाहिए या नहीं, मु",
-    "Makar Sankranti and Lohri 2027 gifts by occasion: til-gud with a keeps",
-    "इस पर राय अलग-अलग है। बहुत से परिवार इसे शुभ मानते हैं। कुछ ज्योतिषी क"
+    "मिक्सर चुनते समय क्या देखें: 500 या 750 वॉट, कितने जार, whip बटन का मत",
+    "Whip को पल्स भी कहते हैं। नॉब को whip की तरफ़ घुमाकर पकड़े रखें तो मोट",
+    "कार में गणेश जी, हनुमान जी या महादेव की मूर्ति? रखनी चाहिए या नहीं, मु"
    ],
    "feed_items_newer_than_latest_pin": 0
   }
  },
- "last_deploy_hash": "0ab45c9a58835df153fb3d0101c412afa41752568256595d0b8e9cacda63dd60",
+ "last_deploy_hash": "231bc709565f2fb82883a7add842548a23ef0929a7480f418e7346579a6734c4",
  "last_deploy": "2027-01-02"
 }

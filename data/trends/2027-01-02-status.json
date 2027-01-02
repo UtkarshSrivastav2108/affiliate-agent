@@ -1,0 +1,7 @@
+{
+ "date": "2027-01-02",
+ "status": "ok",
+ "detail": "queued 48 new candidates (48 with a trend signal) for manual review",
+ "queued": 48,
+ "at": "2027-01-02T12:28"
+}

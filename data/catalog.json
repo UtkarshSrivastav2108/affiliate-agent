@@ -4836,6 +4836,18 @@
     "at": "2027-01-01T22:06:03",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T12:12:02",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-02T12:12:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -4844,7 +4856,7 @@
   "title": "Saugat Traders Lord Shiva Idol for Car Dashboard Cold Brass Bronze Shiv Ji Murti",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
+  "status_at": "2027-01-02T12:12:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -5601,6 +5613,18 @@
     "at": "2027-01-01T22:06:03",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T12:12:02",
+    "source": "verified-auto-2026-12-03-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-02T12:12:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -5609,7 +5633,7 @@
   "title": "10Club Ganesha Idol for Car - Brass 100% with Yellow Antique Finish, 6.8 cm - Un",
   "category": "Car Dashboard Idols",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
+  "status_at": "2027-01-02T12:12:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -6734,6 +6758,18 @@
     "at": "2027-01-01T22:06:03",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T12:12:02",
+    "source": "verified-auto-2026-12-02-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-02T12:12:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -6742,7 +6778,7 @@
   "title": "Brass Trishul, 11 in, 400 g",
   "category": "Devotional",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
+  "status_at": "2027-01-02T12:12:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -7937,6 +7973,18 @@
     "at": "2027-01-01T22:06:03",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T12:12:02",
+    "source": "verified-auto-2026-12-08-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-02T12:12:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -7945,7 +7993,7 @@
   "title": "bomoe 18pcs Wall Collage Set - 6x 10,5x15 cm, 4x 13x18 cm, 4x 18x24 cm, 4x 20x30",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
+  "status_at": "2027-01-02T12:12:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -9100,6 +9148,18 @@
     "at": "2027-01-01T22:06:03",
     "source": "verified-batch1-rejected.json",
     "note": "currently unavailable"
+   },
+   {
+    "status": "rejected",
+    "at": "2027-01-02T12:12:02",
+    "source": "verified-auto-2026-12-09-rejected.json",
+    "note": "not confirmed by search twice"
+   },
+   {
+    "status": "expired",
+    "at": "2027-01-02T12:12:02",
+    "source": "verified-batch1-rejected.json",
+    "note": "currently unavailable"
    }
   ],
   "channels": {
@@ -9108,7 +9168,7 @@
   "title": "Handcrafted White & Gold Royal Elephant Statue Decorative Showpiece for Home Dec",
   "category": "Home Decor",
   "store": "amazon",
-  "status_at": "2027-01-01T22:06:03",
+  "status_at": "2027-01-02T12:12:02",
   "source": "verified-batch1-rejected.json",
   "published_unverified": true,
   "offer": {
@@ -39799,10 +39859,12 @@
    "expiry": null,
    "campaign_ids": [],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-12-23T22:07:15"
+    "site": "2026-12-23T22:07:15",
+    "telegram": "2027-01-01T22:06:03"
    },
    "clicks": null,
    "orders": null,
@@ -42937,7 +42999,8 @@
    }
   ],
   "channels": {
-   "site": "2026-12-25T22:05:44"
+   "site": "2026-12-25T22:05:44",
+   "telegram": "2027-01-02T12:12:02"
   },
   "title": "Aromahpure Car Perfume Hanging Pod Combo, Lavender, Rose, Sandalwood (Pack 3)",
   "category": "Car Accessories",
@@ -42968,16 +43031,19 @@
     "evergreen-car"
    ],
    "content_status": {
-    "site": "published"
+    "site": "published",
+    "telegram": "published"
    },
    "last_published_at": {
-    "site": "2026-12-25T22:05:44"
+    "site": "2026-12-25T22:05:44",
+    "telegram": "2027-01-02T12:12:02"
    },
    "clicks": null,
    "orders": null,
    "commission": null,
    "commission_note": null
-  }
+  },
+  "published_unverified": false
  },
  "B0BTD6QYCW": {
   "key": "B0BTD6QYCW",
@@ -59831,7 +59897,39 @@
   "stars": 4.1,
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B08WJ8MFM4",
+   "name": "Indian Metal Embroidered Flag with Golden Rod for Car Dashboard and Bonnet",
+   "category": "Car Accessories",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B08WJ8MFM4?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B08WJ8MFM4",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.1,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "evergreen-car"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GD252NS6": {
   "key": "B0GD252NS6",
@@ -59859,7 +59957,41 @@
   "stars": 5.0,
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0GD252NS6",
+   "name": "KASTO Finger Protection Tape for Kite Flying, Cut-Resistant (1 m x 1.5 cm)",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0GD252NS6?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0GD252NS6",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CRPGMM5V": {
   "key": "B0CRPGMM5V",
@@ -59887,7 +60019,43 @@
   "stars": 4.0,
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0CRPGMM5V",
+   "name": "Mini 3D Paper Kite Frills (Pack of 4) for Makar Sankranti Decoration",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0CRPGMM5V?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CRPGMM5V",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CFHNDB75": {
   "key": "B0CFHNDB75",
@@ -59915,7 +60083,43 @@
   "stars": 3.5,
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0CFHNDB75",
+   "name": "Party Propz White Backdrop with Triangle Hanging, Fairy Light - 13 Pcs",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0CFHNDB75?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0CFHNDB75",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 3.5,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HSM1WBZ9": {
   "key": "B0HSM1WBZ9",
@@ -59943,7 +60147,43 @@
   "stars": 5.0,
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0HSM1WBZ9",
+   "name": "Kal Niryan 2027 Hindi Panchang Calendar, Traditional Hindu Almanac, Wall Mount",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0HSM1WBZ9?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0HSM1WBZ9",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "diwali-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FDGSWVXR": {
   "key": "B0FDGSWVXR",
@@ -59973,7 +60213,45 @@
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0FDGSWVXR",
+   "name": "Brass 3 Inch Mata Sharada Playing Veena Idol for Home, School, Puja Gifting",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0FDGSWVXR?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0FDGSWVXR",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.7,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "diwali-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03",
+    "telegram": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DB8Q4K2M": {
   "key": "B0DB8Q4K2M",
@@ -60003,7 +60281,45 @@
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
   "source": "build_site",
-  "published_unverified": false
+  "published_unverified": false,
+  "offer": {
+   "offer_id": "amzn:B0DB8Q4K2M",
+   "name": "THOLIYA ARTS 9 Inch Maa Saraswati Idol Sitting on Kamal with Veena",
+   "category": "Devotional",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0DB8Q4K2M?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DB8Q4K2M",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "diwali-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published",
+    "telegram": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03",
+    "telegram": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09ZQMZGWV": {
   "key": "B09ZQMZGWV",
@@ -60031,7 +60347,42 @@
   "stars": 5.0,
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B09ZQMZGWV",
+   "name": "PUJA Jitesh Arts Mahadev Shiv Painting with Frame and Glass, 11 x 14 inch",
+   "category": "Shiva Paintings",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B09ZQMZGWV?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B09ZQMZGWV",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 5.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "evergreen-devotional",
+    "maha-shivratri-2027"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DHRVBWBW": {
   "key": "B0DHRVBWBW",
@@ -60059,7 +60410,41 @@
   "stars": 4.4,
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0DHRVBWBW",
+   "name": "Healthy Treat Assorted Treat Christmas & New Year Gift Hamper",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0DHRVBWBW?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0DHRVBWBW",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.4,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09N9TXKG5": {
   "key": "B09N9TXKG5",
@@ -60087,7 +60472,41 @@
   "stars": 4.3,
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B09N9TXKG5",
+   "name": "New Year Gift Hamper: Golden Tray, Diary, Calendar, Chocolate Box, Candle, Card",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B09N9TXKG5?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B09N9TXKG5",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.3,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-home-decor"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G25D3FMG": {
   "key": "B0G25D3FMG",
@@ -60115,7 +60534,43 @@
   "stars": 4.0,
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0G25D3FMG",
+   "name": "Tapish Electric Woollen Blanket for Single Bed",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0G25D3FMG?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0G25D3FMG",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.0,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0F9B48J9R": {
   "key": "B0F9B48J9R",
@@ -60143,7 +60598,43 @@
   "stars": 4.1,
   "verified_at": "2027-01-01",
   "status_at": "2027-01-01T22:06:03",
-  "source": "build_site"
+  "source": "build_site",
+  "offer": {
+   "offer_id": "amzn:B0F9B48J9R",
+   "name": "Zennovate Electric Under Blanket Bed Warmer with Multiple Heat Controls",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": "https://www.amazon.in/dp/B0F9B48J9R?tag=goingsocialweb-21",
+   "source_url": "https://www.amazon.in/dp/B0F9B48J9R",
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": 4.1,
+   "review_count": null,
+   "availability": true,
+   "verified_at": "2027-01-01",
+   "expiry": null,
+   "campaign_ids": [
+    "amazon-black-friday-2026",
+    "amazon-republic-day-2027",
+    "christmas-gifting-2026",
+    "diwali-2027",
+    "evergreen-kitchen"
+   ],
+   "content_status": {
+    "site": "published"
+   },
+   "last_published_at": {
+    "site": "2027-01-01T22:06:03"
+   },
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HMHW63Q9": {
   "key": "B0HMHW63Q9",
@@ -60161,7 +60652,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0HMHW63Q9",
+   "name": "Traditional Cow Lotus Pongal Backdrop Cloth 7 x 5 Ft, Pooja Background",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0D6GF195W": {
   "key": "B0D6GF195W",
@@ -60179,7 +60696,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0D6GF195W",
+   "name": "Republic Day Decor Items for Office, 26 January Tricolour Balloons",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GGS1B7KY": {
   "key": "B0GGS1B7KY",
@@ -60197,7 +60740,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GGS1B7KY",
+   "name": "Happy Republic Day Banner Decoration Items with 30 Pcs Tricolor Balloons",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DRG25ZGB": {
   "key": "B0DRG25ZGB",
@@ -60215,7 +60784,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DRG25ZGB",
+   "name": "Tri-Color Balloon Decorations for Republic Day",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09H6Y7V6P": {
   "key": "B09H6Y7V6P",
@@ -60233,7 +60828,33 @@
   "category": "Home Decor",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B09H6Y7V6P",
+   "name": "Republic Day & Independence Day Balloons Pack of 60",
+   "category": "Home Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CWX2QFKQ": {
   "key": "B0CWX2QFKQ",
@@ -60251,7 +60872,33 @@
   "category": "Gifts & Decor",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CWX2QFKQ",
+   "name": "AuGrav Jewels Mumbai's Gateway of India 999 Pure Silver Coin 10 Grams",
+   "category": "Gifts & Decor",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B00HZIOGKA": {
   "key": "B00HZIOGKA",
@@ -60269,7 +60916,33 @@
   "category": "Home & Kitchen",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B00HZIOGKA",
+   "name": "Crompton ACGIH-IHL102 1000-Watt Immersion Water Heater (Black)",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0HPTKLPJG": {
   "key": "B0HPTKLPJG",
@@ -60287,7 +60960,33 @@
   "category": "Personal Care",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0HPTKLPJG",
+   "name": "Electric Hot Water Bag with Floral Print",
+   "category": "Personal Care",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DMK389WP": {
   "key": "B0DMK389WP",
@@ -60305,7 +61004,33 @@
   "category": "Home & Kitchen",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DMK389WP",
+   "name": "WELTHERM Electric Bed Warmer for Double Bed, 160 x 150 cm, Dual Controllers",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B019C9YROO": {
   "key": "B019C9YROO",
@@ -60323,7 +61048,33 @@
   "category": "Home & Kitchen",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B019C9YROO",
+   "name": "Expressions Polar Electric Bed Warmer Single Bed (150x80cm), 3 Heat Settings",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B019CF8LCC": {
   "key": "B019CF8LCC",
@@ -60341,7 +61092,33 @@
   "category": "Home & Kitchen",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B019CF8LCC",
+   "name": "Expressions Polar Electric Bed Warmer Double Bed Size",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0FGV5YQ6F": {
   "key": "B0FGV5YQ6F",
@@ -60359,7 +61136,33 @@
   "category": "Home & Kitchen",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0FGV5YQ6F",
+   "name": "Sponty Home Premium Polar Electric Bed Warmer Double Bed (60X60) Inch",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DK1D5FPT": {
   "key": "B0DK1D5FPT",
@@ -60377,7 +61180,33 @@
   "category": "Home & Kitchen",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DK1D5FPT",
+   "name": "WELTHERM Premium Electric Bed Warmer for Winter",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GCF7W198": {
   "key": "B0GCF7W198",
@@ -60395,7 +61224,33 @@
   "category": "Home & Kitchen",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0GCF7W198",
+   "name": "Amazon Basics Double Bed Electric Bed Warmer/Blanket 60 x 60 Inches",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CK5KF17C": {
   "key": "B0CK5KF17C",
@@ -60413,7 +61268,33 @@
   "category": "Home & Kitchen",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0CK5KF17C",
+   "name": "Bell Double Bed Electric Blanket, Heating Bed Warmer with 4 Heat Settings",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DDKJ58PD": {
   "key": "B0DDKJ58PD",
@@ -60431,7 +61312,33 @@
   "category": "Home & Kitchen",
   "store": "amazon",
   "status_at": "2027-01-01T22:06:03",
-  "source": "research-agent"
+  "source": "research-agent",
+  "offer": {
+   "offer_id": "amzn:B0DDKJ58PD",
+   "name": "WELTHERM Premium Marino Electric Bed Warmer for Winter",
+   "category": "Home & Kitchen",
+   "retailer": "Amazon India",
+   "affiliate_source": "amazon-associates",
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CR6M48ZF": {
   "key": "B0CR6M48ZF",
@@ -60447,7 +61354,33 @@
   "channels": {},
   "title": "MOOLYAVAAN Indian Tricolor Flag For Bike and Scooty With Stand",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CR6M48ZF",
+   "name": "MOOLYAVAAN Indian Tricolor Flag For Bike and Scooty With Stand",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B07MGS1FWF": {
   "key": "B07MGS1FWF",
@@ -60463,7 +61396,33 @@
   "channels": {},
   "title": "BLP Indian National Flag Dual Side Print for Universal Car Dashboard",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B07MGS1FWF",
+   "name": "BLP Indian National Flag Dual Side Print for Universal Car Dashboard",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09P6Q28DP": {
   "key": "B09P6Q28DP",
@@ -60479,7 +61438,33 @@
   "channels": {},
   "title": "Punyatva Handpainted Kite Potli (Set of 3, Green) Sankranti Return Gift",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09P6Q28DP",
+   "name": "Punyatva Handpainted Kite Potli (Set of 3, Green) Sankranti Return Gift",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CQ2CNH1G": {
   "key": "B0CQ2CNH1G",
@@ -60495,7 +61480,33 @@
   "channels": {},
   "title": "ZestEnter Sankranthi and Pongal Backdrop Cloth for Decorations (Blue)",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CQ2CNH1G",
+   "name": "ZestEnter Sankranthi and Pongal Backdrop Cloth for Decorations (Blue)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CPJ45QG1": {
   "key": "B0CPJ45QG1",
@@ -60511,7 +61522,33 @@
   "channels": {},
   "title": "LBV Lakshmi Ji Silver Coin",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CPJ45QG1",
+   "name": "LBV Lakshmi Ji Silver Coin",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0841MWHTF": {
   "key": "B0841MWHTF",
@@ -60527,7 +61564,33 @@
   "channels": {},
   "title": "10 Grams Pure Silver Coin Lakshmi Ganesh BIS Hallmark 999 Fine Silver",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0841MWHTF",
+   "name": "10 Grams Pure Silver Coin Lakshmi Ganesh BIS Hallmark 999 Fine Silver",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09N1Q91FG": {
   "key": "B09N1Q91FG",
@@ -60543,7 +61606,33 @@
   "channels": {},
   "title": "GoldGiftIdeas Pure 999 Silver Laxmi Ganesh Coin for Pooja (10 Gram)",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09N1Q91FG",
+   "name": "GoldGiftIdeas Pure 999 Silver Laxmi Ganesh Coin for Pooja (10 Gram)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08P5W3Z3T": {
   "key": "B08P5W3Z3T",
@@ -60559,7 +61648,33 @@
   "channels": {},
   "title": "5 Grams Pure Silver Coin Lakshmi Ganesh BIS Hallmark 999 Fine",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B08P5W3Z3T",
+   "name": "5 Grams Pure Silver Coin Lakshmi Ganesh BIS Hallmark 999 Fine",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BQXS5TTT": {
   "key": "B0BQXS5TTT",
@@ -60575,7 +61690,33 @@
   "channels": {},
   "title": "LVA CREATIONS 5 Gram Lakshmi Ganesh Silver Coin 999 BIS Hallmarked",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BQXS5TTT",
+   "name": "LVA CREATIONS 5 Gram Lakshmi Ganesh Silver Coin 999 BIS Hallmarked",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DBRHCYSH": {
   "key": "B0DBRHCYSH",
@@ -60591,7 +61732,33 @@
   "channels": {},
   "title": "ARYANSH Shoppe Indian Tricolor Flag for Bike and Scooty with Stand",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DBRHCYSH",
+   "name": "ARYANSH Shoppe Indian Tricolor Flag for Bike and Scooty with Stand",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GKMPD3PV": {
   "key": "B0GKMPD3PV",
@@ -60607,7 +61774,33 @@
   "channels": {},
   "title": "Indian National Flag Metal Logo Tricolour Ashoka Chakra Car Dashboard Emblem",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0GKMPD3PV",
+   "name": "Indian National Flag Metal Logo Tricolour Ashoka Chakra Car Dashboard Emblem",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B08QVWR9VR": {
   "key": "B08QVWR9VR",
@@ -60623,7 +61816,33 @@
   "channels": {},
   "title": "PartyFlex Double Cross Indian Tricolour Flag For Car Dashboard (Pack of 1)",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B08QVWR9VR",
+   "name": "PartyFlex Double Cross Indian Tricolour Flag For Car Dashboard (Pack of 1)",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09PGCRS9S": {
   "key": "B09PGCRS9S",
@@ -60639,7 +61858,33 @@
   "channels": {},
   "title": "LEYSIN 60 Pcs Small Kites/Patang for Pongal/Makar Sankranthi Decorations",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09PGCRS9S",
+   "name": "LEYSIN 60 Pcs Small Kites/Patang for Pongal/Makar Sankranthi Decorations",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CV4XQM92": {
   "key": "B0CV4XQM92",
@@ -60655,7 +61900,33 @@
   "channels": {},
   "title": "KAVIN Set of 60 PCS Small Size Kites/Patang for Lohri, Makar Sankranti",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CV4XQM92",
+   "name": "KAVIN Set of 60 PCS Small Size Kites/Patang for Lohri, Makar Sankranti",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BQC9D4ZG": {
   "key": "B0BQC9D4ZG",
@@ -60671,7 +61942,33 @@
   "channels": {},
   "title": "TOYXE Paper Kites Hanging Cut Outs Pack of 10 Pcs",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BQC9D4ZG",
+   "name": "TOYXE Paper Kites Hanging Cut Outs Pack of 10 Pcs",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0BRJ4WF7V": {
   "key": "B0BRJ4WF7V",
@@ -60687,7 +61984,33 @@
   "channels": {},
   "title": "Festiko Happy Lohri Banner With Kites, Drums & Fire Signs Backdrop",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0BRJ4WF7V",
+   "name": "Festiko Happy Lohri Banner With Kites, Drums & Fire Signs Backdrop",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0GCZP5M3W": {
   "key": "B0GCZP5M3W",
@@ -60703,7 +62026,33 @@
   "channels": {},
   "title": "Zyozique Traditional Happy 1st Lohri Festival Decorations Set, Paper Banner",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0GCZP5M3W",
+   "name": "Zyozique Traditional Happy 1st Lohri Festival Decorations Set, Paper Banner",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CNWDBRZ6": {
   "key": "B0CNWDBRZ6",
@@ -60719,7 +62068,33 @@
   "channels": {},
   "title": "Party Baazaar Lohri Backdrop Punjabi Festival Photography Background 5x4 Feet",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CNWDBRZ6",
+   "name": "Party Baazaar Lohri Backdrop Punjabi Festival Photography Background 5x4 Feet",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DQYC47W2": {
   "key": "B0DQYC47W2",
@@ -60735,7 +62110,33 @@
   "channels": {},
   "title": "Sri Yagnaa (Pongal - 1) Backdrop Cloth for Pongal Decoration 8x5 ft",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DQYC47W2",
+   "name": "Sri Yagnaa (Pongal - 1) Backdrop Cloth for Pongal Decoration 8x5 ft",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0DQYFCGHT": {
   "key": "B0DQYFCGHT",
@@ -60751,7 +62152,33 @@
   "channels": {},
   "title": "Sri Yagnaa (Pongal - 7) Backdrop Cloth for Pongal Decoration 8x5 ft",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0DQYFCGHT",
+   "name": "Sri Yagnaa (Pongal - 7) Backdrop Cloth for Pongal Decoration 8x5 ft",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0G5QCQBT6": {
   "key": "B0G5QCQBT6",
@@ -60767,7 +62194,33 @@
   "channels": {},
   "title": "Pongal Decoration Items பொங்கல் நல்வாழ்த்துக்கள் Reusable Cut Outs",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0G5QCQBT6",
+   "name": "Pongal Decoration Items பொங்கல் நல்வாழ்த்துக்கள் Reusable Cut Outs",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0CPM7MXH8": {
   "key": "B0CPM7MXH8",
@@ -60783,7 +62236,33 @@
   "channels": {},
   "title": "Backdropon Happy Pongal Festival Backdrop Cloth for Pooja Decoration 5x8",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0CPM7MXH8",
+   "name": "Backdropon Happy Pongal Festival Backdrop Cloth for Pooja Decoration 5x8",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B0F7Y4495B": {
   "key": "B0F7Y4495B",
@@ -60799,7 +62278,33 @@
   "channels": {},
   "title": "Xzotic 31-Pc Republic Day Decoration Kit",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B0F7Y4495B",
+   "name": "Xzotic 31-Pc Republic Day Decoration Kit",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  },
  "B09HV6GCRZ": {
   "key": "B09HV6GCRZ",
@@ -60815,6 +62320,32 @@
   "channels": {},
   "title": "GoldGiftIdeas Pure 999 Silver Happy Birthday Coin/Bar for Gift, 10 Grams",
   "status_at": "2027-01-01T22:06:03",
-  "source": "verified-auto-2027-01-01-rejected.json"
+  "source": "verified-auto-2027-01-01-rejected.json",
+  "offer": {
+   "offer_id": "amzn:B09HV6GCRZ",
+   "name": "GoldGiftIdeas Pure 999 Silver Happy Birthday Coin/Bar for Gift, 10 Grams",
+   "category": null,
+   "retailer": null,
+   "affiliate_source": null,
+   "affiliate_url": null,
+   "source_url": null,
+   "price_current": null,
+   "price_source": "unavailable (PA-API locked; page prices are internal only)",
+   "price_original": null,
+   "price_original_source": null,
+   "discount_pct": null,
+   "rating": null,
+   "review_count": null,
+   "availability": null,
+   "verified_at": null,
+   "expiry": null,
+   "campaign_ids": [],
+   "content_status": "none",
+   "last_published_at": {},
+   "clicks": null,
+   "orders": null,
+   "commission": null,
+   "commission_note": null
+  }
  }
 }

@@ -189,6 +189,10 @@
    "name": "Facebook posts",
    "minutes": 1
   },
+  "53261466421": {
+   "name": "Blogger posts",
+   "minutes": 2
+  },
   "53261461745": {
    "name": "Telegram posts",
    "minutes": 1
@@ -196,8 +200,12 @@
   "53255433311": {
    "name": "Facebook posts",
    "minutes": 1
+  },
+  "53261457397": {
+   "name": "Coupon refresh",
+   "minutes": 5
   }
  },
- "used": 179,
- "checked_at": "2027-01-02T12:11"
+ "used": 186,
+ "checked_at": "2027-01-02T12:28"
 }

@@ -1,21 +1,21 @@
 # Product images (2027-01-02)
 
-- Products: 301
+- Products: 311
 - Real product photos: 0 (0 official API/owner, 0 brand-official)
-- Representative licensed photos (labelled "Similar item", CC attribution): 39
-- Photo not available (compact panel, title + store button shown): 262
-- Stored locally: 39 · served from the source's URL: 0 · temporary (24 h refresh): 0
-- Duplicate images across products: 7 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
+- Representative licensed photos (labelled "Similar item", CC attribution): 41
+- Photo not available (compact panel, title + store button shown): 270
+- Stored locally: 41 · served from the source's URL: 0 · temporary (24 h refresh): 0
+- Duplicate images across products: 8 (B0G1BS4QF4 = B07WMS7TWB; B08BXGNK36 = B0123G8CZ8; B0CJTKBMK7 = B07WMS7TWB; B08L1WH5WH = B08NYJKG4D; B0G5FQJDP2 = B08NYJKG4D)
 - Real-photo coverage: 0% (target 80%)
-- Products with a verified image: 301 (39 representative, 262 tile)
+- Products with a verified image: 311 (41 representative, 270 tile)
 - Products hidden because no valid image exists: 0
 - Amazon Creators API (real product photos): NOT_CONFIGURED (needs AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET)
 
-- By status: 39 representative, 262 unavailable
+- By status: 41 representative, 270 unavailable
 
 Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifying sales in 30 days), owner-curated brand photos with permission (data/brand-images.json), the owner's own photos.
 
-## Products still needing an exact photo (262)
+## Products still needing an exact photo (270)
 
 - 1408856778 Harry Potter : The Complete Collection (Set of 7 Books)
 - 1526620294 Harry Potter 1-3 Box Set
@@ -40,6 +40,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B074RHMP5R Expressions Polar Electric Bed Warmer - Electric Under Blanket, Single Bed
 - B0756K5DYZ Prestige Iris 750W Mixer Grinder, 3 Steel Jars + Juicer Jar
 - B077D7382D The Bangalore Press English Table Top Calendar - 2027 (Pack of 4)
+- B078C6HWZV Bajaj 1500 Watt Water Heater Immersion Rod
 - B078YVH3VF ESPLANADE Brass Sleeping Buddha Reclining Statue Showpiece
 - B07BMVVJFT Collectible India Laxmi Ganesh Idol Set with Hanging Bells Wooden Temple Base
 - B07BPGG972 Kartique Brass Ganesha Diya Wall Hanging with Bells for Puja Room
@@ -62,6 +63,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B07VX71FZP Amazon Brand - Solimo 2000-Watts Room Heater (ISI certified, White)
 - B07XJYFM5V Gold Plated Apple Shaped Ganesha Car Dashboard Idol
 - B07XLZ5D7T Collectible India Laxmi Ganesh Set Idol Showpiece Metal Gold Plated
+- B07Y39NW5G Precious Moments Laxmi Ganesh 10 Gram Silver Coin with Gift Box
 - B07YLT853Z Milton Glassy 1000 Thermosteel Vacuum Insulated Flask with Jacket 1000 ml
 - B07YYV8GKK APPS2Car Magnetic Car Phone Holder Mount with Suction Cup
 - B07ZQBTZJ6 Onlymat "Don't Ring Bell" Coir Doormat
@@ -70,6 +72,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B081WY4GBS Onlymat "Scrub The Floor" Coir Doormat
 - B0834Q1VK4 MILTON Delicious Lunch Box, 3 Steel Containers + Tumbler
 - B083KGR7BC MILTON Steel On 5 Tier Insulated Tiffin, 1.80 L
+- B083P1YH1Y InsTook Indian Flag Idol for Car Dashboard, Cross Style Pair 12CMX7CM
 - B084FFQK38 U&U Lord Shiva Car Dashboard Idol, Double Sided Acrylic
 - B085GP6SJK Orpat OEH-1220 Fan Heater White and OEH-1260 Fan Heater Grey Combo
 - B085GPW32G Orpat OEH-1220 2000W Fan Heater & OEI 187 1200W Dry Iron Combo
@@ -78,7 +81,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B08F3JJ9HP Mannarcraft Nilavilakku - Kerala Brass Oil Lamp (Set of 2, 9 Inch Height)
 - B08GZ3RCHC 100LED Fairy Light Battery Operated LED Lights with Timer, Warm White, 10M
 - B08HJQYF9W fizzytech Crystal Ball String Lights 3 Meter 15 LED, Plug-in Fairy Lights
-- B08HR96F84 INTERNATIONAL GIFT Silver Plated Radha Krishna Tree Idol with Velvet Box
 - B08HZBFQC5 HUNTSMANS ERA Winter Beanie Cap, Neck Warmer and Gloves Set (3 Piece) Black
 - B08L7HY8CZ HOME LIGHTING 300 LED Window Curtain Lights with Remote
 - B08MV82R99 Bajaj Immersion Rod Heater
@@ -109,8 +111,11 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B09MMFCCX2 Aura Spiritual Trishul Om Swastika Shiva Shankar Mahadev Keyring Metal Keychain
 - B09MSNCSTN LAZYBEEE 24'' Table Top Mini Christmas Tree with LED Lights & 30 Ornaments
 - B09N9TXKG5 New Year Gift Hamper: Golden Tray, Diary, Calendar, Chocolate Box, Candle, Card
+- B09NNT4HCP Punyatva Kite Garland (Set of 2) Makar Sankranti Patang Decoration Items
 - B09NRBHC8C REFULGIX Rotating Sunset Projection Lamp with Remote
 - B09NSHQC2H Lifelong Electric Hot Water Bag
+- B09P6FSJ5G Punyatva Handpainted Kite Potli (Set of 3, Pink) Sankranti Return Gift
+- B09Q14PW71 Atpata Funky 156pcs Tiranga Theme Patriotic Balloons Decor
 - B09RB7BR2C AbhiKalpya Wall Photo Frame Collage, Set of 16
 - B09RXY328G VM DECOR Wooden Floating Wall Shelves, Set of 4 (Teak)
 - B09V35JR4L The Sikh Essential Gold Plated Khanda Sahib Ji Symbol, Car Dashboard
@@ -159,7 +164,6 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0CKGVKL2F Mad Masters Lord Shiva Adiyogi Painting Photo Frame, 8x12 Inch
 - B0CKLNVLQS fizzytech Artificial Leaf Curtain Lights
 - B0CM3VLNF8 BEHOMA Metal Owls Votive Holder Mother and Child Set
-- B0CM8LW18Z ARK Faux Fur Woolen Stole for Women, Winter Warm Wedding Shawl, White
 - B0CMV64P7H Hasruna Enterprise Woolen Winter Cap with Neck Muffler and Hand Gloves Set
 - B0CN3CQQD3 Nimson Complete Essential Winter Care Combo Pack of 8 With Travel Pouch
 - B0CNTKLQ69 The Decor Wick Set of 3 Christmas LED Table Tree Set with Wooden Base
@@ -196,6 +200,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0DCVPMR83 Karigaari India Gold Finish Ganesh Idol for Car Dashboard
 - B0DDY6MJGR 999STORE Abstract Shiva Canvas Painting Art Meditative Lord Shiva Portrait
 - B0DFC48VC6 Arkasto Seven Horses Vastu Art, Golden Frame, 40 cm x 40 cm
+- B0DFCRPNPR eCraftIndia Woollen Kite Wall Hangings Pack of 8, Sankranti Decoration
 - B0DFQL9FZL TechPride Leaf LED Curtain String Lights
 - B0DFTM4Q66 ArtX 7 Horses Vastu Frame Wall Art Painting, 58 x 45 cm
 - B0DGTWJCBR Cortina White Ceramic Flower Vase
@@ -211,6 +216,8 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0DP2S1Y2N Kaameri Bazaar Table Calendar 2027 for Office & Desk
 - B0DPC8B6T1 1iAM Happy New Year 2027 Multicolor Banner & Balloons with Pump, 123 Pieces
 - B0DPVCGGXJ Bajaj Blow Warm Fan Room Heater 2 Heat Settings 2000/1000W Black
+- B0DQLHTTBC Party Propz Happy Lohri Decoration Items Punjabi - 35 Pcs Multicolor
+- B0DRJ3PNL8 TOYXE Makar Sankranti Kites Hanging Wall Decor Items Set of 4 Pieces
 - B0DS9BTBJ6 UNOVATE Lord Hanuman Idol for Car Dashboard, Home, Office Desk
 - B0DT1PCM7F SPIRITUALITYARTS Small Divine Ganesh Laxmi 3 Inch Premium Brass Idol with Base
 - B0DTPD5Z2H AFTERSTITCH Swan Showpieces for Home Decor, Couple Gift (White Pair)
@@ -260,6 +267,7 @@ Sources that can add real photos: Amazon Creators API (eligibility: ~10 qualifyi
 - B0G8KJRDMM Hanging Metal Wall Art, Ginkgo, Moon and Flower Ring (42 cm)
 - B0GD252NS6 KASTO Finger Protection Tape for Kite Flying, Cut-Resistant (1 m x 1.5 cm)
 - B0GDXF45QN UNOVATE Hanuman Idol for Car Dashboard, Hanuman ji ki Murti
+- B0GFVLXYT3 TOUCH925 Pure 999 Silver Lakshmi Ganesha Coin 1g
 - B0GGRWS65G Lord Shiva Trishul with Om & Damru Decorative Idol (Resin, 4.5 inch), Gold Finis
 - B0GV88KY51 Romantic Couple Idol Showpiece for Gift
 - B0GV9DND8V The Hanging Story Shiv Family Wall Painting

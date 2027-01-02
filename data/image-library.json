@@ -2129,5 +2129,185 @@
   "reasons": [
    "no product type for a similar-image search"
   ]
+ },
+ "B0HN1SN4H5": {
+  "asin": "B0HN1SN4H5",
+  "status": "none",
+  "checked_at": "2027-01-02T06:43:56+00:00",
+  "reasons": [
+   "bc3b2ee8-3422-46f0-a924-75065072dee4: license by-sa not allowed",
+   "8d7c1294-28ba-4825-a4e7-68e875390def: not relevant (title lacks core keyword)",
+   "8f82092a-8425-456d-9998-4414054e31c9: not relevant (title lacks core keyword)",
+   "4da43910-c5f1-440e-820f-28356cff52f7: not relevant (title lacks core keyword)",
+   "c868c0ca-eca8-457c-9ab8-fd6155986749: title does not name the product type (room heater)"
+  ]
+ },
+ "B0H9LK148H": {
+  "asin": "B0H9LK148H",
+  "status": "none",
+  "checked_at": "2027-01-02T06:43:57+00:00",
+  "reasons": [
+   "bc3b2ee8-3422-46f0-a924-75065072dee4: license by-sa not allowed",
+   "8d7c1294-28ba-4825-a4e7-68e875390def: not relevant (title lacks core keyword)",
+   "8f82092a-8425-456d-9998-4414054e31c9: not relevant (title lacks core keyword)",
+   "4da43910-c5f1-440e-820f-28356cff52f7: not relevant (title lacks core keyword)",
+   "c868c0ca-eca8-457c-9ab8-fd6155986749: title does not name the product type (room heater)"
+  ]
+ },
+ "B0FQHCZ25W": {
+  "asin": "B0FQHCZ25W",
+  "status": "none",
+  "checked_at": "2027-01-02T06:43:59+00:00",
+  "reasons": [
+   "bc3b2ee8-3422-46f0-a924-75065072dee4: license by-sa not allowed",
+   "8d7c1294-28ba-4825-a4e7-68e875390def: not relevant (title lacks core keyword)",
+   "8f82092a-8425-456d-9998-4414054e31c9: not relevant (title lacks core keyword)",
+   "4da43910-c5f1-440e-820f-28356cff52f7: not relevant (title lacks core keyword)",
+   "c868c0ca-eca8-457c-9ab8-fd6155986749: title does not name the product type (room heater)"
+  ]
+ },
+ "B0DP2S1Y2N": {
+  "asin": "B0DP2S1Y2N",
+  "status": "none",
+  "checked_at": "2027-01-02T06:44:00+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B08HZBFQC5": {
+  "asin": "B08HZBFQC5",
+  "status": "none",
+  "checked_at": "2027-01-02T06:44:02+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0CM8LW18Z": {
+  "asin": "B0CM8LW18Z",
+  "path": "/assets/products/openverse/B0CM8LW18Z-e310aac6.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2027-01-02T06:44:05+00:00",
+  "validated_at": "2027-01-02T06:44:05+00:00",
+  "sha256": "e310aac65f7061c843ac090ed5037ff24d1e8e6b4b14748a4d46c23bd6a9c97c",
+  "expires_at": null,
+  "openverse_id": "0b4c2a91-7f36-4ad0-aa21-63e64ce98034",
+  "title": "WOOLEN BLACK KUTCHHI SHAWL",
+  "creator": "RubyGoes",
+  "creator_url": "https://www.flickr.com/photos/61997808@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/61997808@N00/4195734357",
+  "provider": "flickr",
+  "attribution": "Image: \"WOOLEN BLACK KUTCHHI SHAWL\" by RubyGoes, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/61997808@N00/4195734357 (resized)",
+  "relevance": "title has 'shawl', tags have 'shawl'",
+  "query": "woolen shawl"
+ },
+ "B08HR96F84": {
+  "asin": "B08HR96F84",
+  "path": "/assets/products/openverse/B08HR96F84-7c808703.jpg",
+  "source": "openverse",
+  "exact": false,
+  "merchant": "amazon",
+  "network": "amazon_associates",
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "permission": "CC licence allows commercial use and modification",
+  "store_local": true,
+  "acquired_at": "2027-01-02T06:44:08+00:00",
+  "validated_at": "2027-01-02T06:44:08+00:00",
+  "sha256": "7c80870397dd6ca8768d97224ff7e4b7ca71b5a8b2d1e71b11fc27554e7b71d2",
+  "expires_at": null,
+  "openverse_id": "d2de4f3b-89df-42f7-858d-59fea789259e",
+  "title": "Radha Krishna painting",
+  "creator": "Deepanjali",
+  "creator_url": "https://www.flickr.com/photos/54997849@N00",
+  "foreign_landing_url": "https://www.flickr.com/photos/54997849@N00/273671842",
+  "provider": "flickr",
+  "attribution": "Image: \"Radha Krishna painting\" by Deepanjali, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Openverse: https://www.flickr.com/photos/54997849@N00/273671842 (resized)",
+  "relevance": "title has 'krishna', tags have 'art', form 'painting'",
+  "query": "radha krishna painting"
+ },
+ "B07BMVVJFT": {
+  "asin": "B07BMVVJFT",
+  "status": "none",
+  "checked_at": "2027-01-02T06:44:10+00:00",
+  "reasons": [
+   "8a3a998d-ca5e-4922-8247-7fa97782c509: license by-sa not allowed",
+   "b04161f3-d3e9-4b9c-8fd6-ecfc256647c0: not relevant (title lacks core keyword)",
+   "cd20987e-5b58-40dc-96c8-2f1d1c760575: not relevant (tags lack product keywords)",
+   "bc896770-73c7-4ebf-ba43-1333f97c42b0: license by-sa not allowed",
+   "8a62d332-6700-4294-999a-1063ef90a67e: license by-sa not allowed"
+  ]
+ },
+ "B095YYFCMJ": {
+  "asin": "B095YYFCMJ",
+  "status": "none",
+  "checked_at": "2027-01-02T06:44:11+00:00",
+  "reasons": [
+   "8a3a998d-ca5e-4922-8247-7fa97782c509: license by-sa not allowed",
+   "b04161f3-d3e9-4b9c-8fd6-ecfc256647c0: not relevant (title lacks core keyword)",
+   "cd20987e-5b58-40dc-96c8-2f1d1c760575: not relevant (tags lack product keywords)",
+   "bc896770-73c7-4ebf-ba43-1333f97c42b0: license by-sa not allowed",
+   "8a62d332-6700-4294-999a-1063ef90a67e: license by-sa not allowed"
+  ]
+ },
+ "B09V35JR4L": {
+  "asin": "B09V35JR4L",
+  "status": "none",
+  "checked_at": "2027-01-02T06:44:13+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B07G5CH6K4": {
+  "asin": "B07G5CH6K4",
+  "status": "none",
+  "checked_at": "2027-01-02T06:44:14+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0BWTMK826": {
+  "asin": "B0BWTMK826",
+  "status": "none",
+  "checked_at": "2027-01-02T06:44:16+00:00",
+  "reasons": [
+   "8a3a998d-ca5e-4922-8247-7fa97782c509: license by-sa not allowed",
+   "b04161f3-d3e9-4b9c-8fd6-ecfc256647c0: not relevant (title lacks core keyword)",
+   "cd20987e-5b58-40dc-96c8-2f1d1c760575: not relevant (tags lack product keywords)",
+   "bc896770-73c7-4ebf-ba43-1333f97c42b0: license by-sa not allowed",
+   "8a62d332-6700-4294-999a-1063ef90a67e: license by-sa not allowed"
+  ]
+ },
+ "B092VG17GH": {
+  "asin": "B092VG17GH",
+  "status": "none",
+  "checked_at": "2027-01-02T06:44:17+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B074RHMP5R": {
+  "asin": "B074RHMP5R",
+  "status": "none",
+  "checked_at": "2027-01-02T06:44:19+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
+ },
+ "B0FR97D4WV": {
+  "asin": "B0FR97D4WV",
+  "status": "none",
+  "checked_at": "2027-01-02T06:44:20+00:00",
+  "reasons": [
+   "no product type for a similar-image search"
+  ]
  }
 }
