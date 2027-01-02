@@ -653,7 +653,7 @@ def home_page(products, featured, trending, more, collections_, tag, nav, cat_ti
     {L.search_form("hero", "Search products or brands", prefill=False)}
     <div class="gs-quick" aria-label="Popular categories">{quick}<a href="/trending.html">Trending today</a></div>"""
     trust_box = f"""<aside class="gs-trust" aria-label="How we pick"><h2>Why trust these picks</h2><ul>{trust}</ul>
-    <p class="gs-trust__about">Going Social Deals is an independent site that picks useful home, kitchen, devotional and lifestyle products from Amazon India. We are not the seller: every store link is an affiliate link that opens the store. <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
+    <p class="gs-trust__about">Going Social Deals is an independent site that picks useful home, kitchen, devotional and lifestyle products from Amazon India. We are not the seller: every store link is an affiliate link that opens the store. You order and pay there, and the store handles delivery, returns and refunds. <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
     <a class="gs-link-more" href="/about.html#how-we-pick">How we pick {L.I['arrow']}</a></aside>"""
     if hero_pic:  # owner's banner: image hero (text on the calm left side; on phones the image sits above the text)
         hero_html = f"""<section class="gs-hero gs-hero--image">{hero_pic}
@@ -849,7 +849,7 @@ def detail_page(p, tag, related, nav):
       <p class="pd__lede">{e(p.get('blurb', ''))}</p>{price}
       <div class="pd__box pd__cta">
         <a class="gs-btn gs-btn--primary gs-btn--block" href="{e(affiliate_url(p, tag))}" target="_blank" rel="sponsored nofollow noopener" lang="hi">{e(buy_label(p))}</a>
-        <p class="pd__fine">Sold and shipped by the merchant on {e(store_label(p))}, which shows today’s price and delivery. Affiliate link · <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
+        <p class="pd__fine">Sold and shipped by the merchant on {e(store_label(p))}, which shows today’s price. You pay the store, and the store handles delivery, returns and refunds. Affiliate link · <a href="/affiliate-disclosure.html">Affiliate disclosure</a></p>
         {wishlink_cta(p)}
         <div class="pd__row"><button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-save="{e(k)}" aria-pressed="false">{L.I['heart']}Save</button>
           <button class="gs-btn gs-btn--outline gs-btn--sm" type="button" data-share="{L.SITE_URL}{ppath(k)}" data-title="{e(p['title'])}">{L.I['share']}Share</button></div>

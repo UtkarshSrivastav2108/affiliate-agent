@@ -2,11 +2,12 @@
  * - Fixed to the bottom, respects the safe-area inset, and pads <body> by its own height so nothing is covered.
  * - Dismissible for the browser session (sessionStorage; works without it, just not remembered).
  * - Hidden while a form field has focus, so it never sits over an input or the on-screen keyboard.
+ * - On a product page (/p/) the bar carries that product's store button instead, and shows only while the page's own button is off screen.
  * - No countdowns, no urgency claims. Events go through window.gsTrack (track.js), with no personal data.
  */
 (function () {
   var KEY = "gs_tg_cta_dismissed";
-  try { if (sessionStorage.getItem(KEY) === "1") return; } catch (e) {}
+  try { if (sessionStorage.getItem(KEY) === "1" && !document.querySelector(".pd__cta")) return; } catch (e) {}
   if (document.getElementById("gs-tg")) return;
 
   function track(name) {
@@ -33,6 +34,7 @@
     + ".gs-tg__x:hover{color:var(--tg-text)}"
     + ".gs-tg__btn:focus-visible,.gs-tg__x:focus-visible{outline:3px solid var(--tg-ring);outline-offset:2px}"
     + "@media (max-width:520px){.gs-tg__txt span{display:none}.gs-tg__txt strong{font-size:14px}.gs-tg__btn{padding:0 14px}}"
+    + ".gs-tg__txt small{display:block;font-size:12px;color:var(--tg-muted)}.gs-tg__one{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
     + "@media print{.gs-tg{display:none}}";
   var style = document.createElement("style");
   style.textContent = css;
@@ -51,6 +53,25 @@
     + '<button type="button" class="gs-tg__x" aria-label="Dismiss Telegram banner">&times;</button>'
     + '</div>';
 
+  // Product page: the next step is opening the store, so the bar repeats that one button.
+  var buy = document.querySelector(".pd__cta a.gs-btn--primary[href]");
+  var title = document.querySelector(".pd h1");
+  var product = !!(buy && title);
+  if (product) {
+    bar.setAttribute("aria-label", "Open this product on the store");
+    bar.innerHTML = '<div class="gs-tg__in"><div class="gs-tg__txt"><strong class="gs-tg__one"></strong>'
+      + '<small>Affiliate link. The store handles delivery and returns.</small></div></div>';
+    bar.querySelector("strong").textContent = title.textContent;
+    var go = buy.cloneNode(true);
+    go.removeAttribute("id");
+    go.className = "gs-tg__btn";
+    bar.firstChild.appendChild(go);
+    bar.style.visibility = "hidden";
+    if (window.IntersectionObserver) {
+      new IntersectionObserver(function (en) { bar.style.visibility = en[en.length - 1].isIntersecting ? "hidden" : ""; }).observe(buy);
+    } else { bar.style.visibility = ""; }
+  }
+
   var body = document.body;
   var basePad = parseFloat(getComputedStyle(body).paddingBottom) || 0;
   // Padding stays while the bar is only hidden for a focused field, so the page never jumps.
@@ -64,10 +85,10 @@
   body.appendChild(bar);
   pad();
   if (window.ResizeObserver) new ResizeObserver(pad).observe(bar); else window.addEventListener("resize", pad);
-  track("telegram_cta_impression");
+  if (!product) track("telegram_cta_impression");
 
-  bar.querySelector(".gs-tg__btn").addEventListener("click", function () { track("telegram_cta_click"); });
-  bar.querySelector(".gs-tg__x").addEventListener("click", function () {
+  bar.querySelector(".gs-tg__btn").addEventListener("click", function () { track(product ? "product_bar_click" : "telegram_cta_click"); });
+  if (!product) bar.querySelector(".gs-tg__x").addEventListener("click", function () {
     try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
     track("telegram_cta_dismiss");
     bar.remove();
